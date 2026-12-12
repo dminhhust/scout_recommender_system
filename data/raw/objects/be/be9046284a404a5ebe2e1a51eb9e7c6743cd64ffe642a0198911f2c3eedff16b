@@ -1,0 +1,63 @@
+{
+  "TopLists": [
+    {
+      "StatName": "penalty_save",
+      "Title": "Penalty saves",
+      "Subtitle": "Penalties faced",
+      "LocalizedTitleId": "penalty_saves",
+      "LocalizedSubtitleId": "penalties_faced",
+      "StatList": [
+        {
+          "ParticipantName": "Anthony Lopes",
+          "ParticiantId": 167035,
+          "TeamId": 8121,
+          "TeamColor": "#000000",
+          "StatValue": 1.0,
+          "SubStatValue": 2.0,
+          "MinutesPlayed": 900,
+          "MatchesPlayed": 10,
+          "StatValueCount": 1,
+          "Rank": 1,
+          "ParticipantCountryCode": "POR",
+          "TeamName": "Angers"
+        },
+        {
+          "ParticipantName": "Nicolas Kocik",
+          "ParticiantId": 722531,
+          "TeamId": 8682,
+          "TeamColor": "#D60000",
+          "StatValue": 1.0,
+          "SubStatValue": 2.0,
+          "MinutesPlayed": 711,
+          "MatchesPlayed": 8,
+          "StatValueCount": 1,
+          "Rank": 1,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Le Mans"
+        },
+        {
+          "ParticipantName": "Yéhvann Diouf",
+          "ParticiantId": 766574,
+          "TeamId": 9831,
+          "TeamColor": "#181818",
+          "StatValue": 1.0,
+          "SubStatValue": 3.0,
+          "MinutesPlayed": 900,
+          "MatchesPlayed": 10,
+          "StatValueCount": 1,
+          "Rank": 3,
+          "ParticipantCountryCode": "SEN",
+          "TeamName": "Nice"
+        }
+      ],
+      "StatFormat": "number",
+      "SubstatFormat": "number",
+      "StatDecimals": 0,
+      "SubstatDecimals": 0,
+      "Order": 43,
+      "Category": "Goalkeeping",
+      "LocalizedCategoryId": "goalkeeping"
+    }
+  ],
+  "LeagueName": "Ligue 1"
+}

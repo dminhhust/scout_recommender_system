@@ -1,0 +1,5345 @@
+{
+  "TopLists": [
+    {
+      "StatName": "rating",
+      "Title": "FotMob rating",
+      "Subtitle": "Player of the Match",
+      "LocalizedTitleId": "rating_title",
+      "LocalizedSubtitleId": "rating_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "Lionel Messi",
+          "ParticiantId": 30981,
+          "TeamId": 9847,
+          "TeamColor": "#273F6D",
+          "StatValue": 8.18,
+          "SubStatValue": 6.0,
+          "MinutesPlayed": 2842,
+          "MatchesPlayed": 32,
+          "StatValueCount": 32,
+          "Rank": 1,
+          "ParticipantCountryCode": "ARG",
+          "TeamName": "Paris Saint-Germain",
+          "Positions": [
+            104,
+            85,
+            103
+          ]
+        },
+        {
+          "ParticipantName": "Neymar",
+          "ParticiantId": 19533,
+          "TeamId": 9847,
+          "TeamColor": "#273F6D",
+          "StatValue": 8.0,
+          "SubStatValue": 6.0,
+          "MinutesPlayed": 1552,
+          "MatchesPlayed": 20,
+          "StatValueCount": 20,
+          "Rank": 2,
+          "ParticipantCountryCode": "BRA",
+          "TeamName": "Paris Saint-Germain",
+          "Positions": [
+            106,
+            85
+          ]
+        },
+        {
+          "ParticipantName": "Kylian Mbappé",
+          "ParticiantId": 701154,
+          "TeamId": 9847,
+          "TeamColor": "#273F6D",
+          "StatValue": 7.94,
+          "SubStatValue": 9.0,
+          "MinutesPlayed": 2822,
+          "MatchesPlayed": 34,
+          "StatValueCount": 34,
+          "Rank": 3,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Paris Saint-Germain",
+          "Positions": [
+            115,
+            87
+          ]
+        },
+        {
+          "ParticipantName": "Rémy Cabella",
+          "ParticiantId": 199834,
+          "TeamId": 8639,
+          "TeamColor": "#E01D13",
+          "StatValue": 7.78,
+          "SubStatValue": 5.0,
+          "MinutesPlayed": 2531,
+          "MatchesPlayed": 32,
+          "StatValueCount": 32,
+          "Rank": 4,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Lille",
+          "Positions": [
+            87,
+            83,
+            84
+          ]
+        },
+        {
+          "ParticipantName": "Alexandre Lacazette",
+          "ParticiantId": 169193,
+          "TeamId": 9748,
+          "TeamColor": "#0160A0",
+          "StatValue": 7.62,
+          "SubStatValue": 6.0,
+          "MinutesPlayed": 2937,
+          "MatchesPlayed": 35,
+          "StatValueCount": 35,
+          "Rank": 5,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Lyon",
+          "Positions": [
+            106
+          ]
+        },
+        {
+          "ParticipantName": "Téji Savanier",
+          "ParticiantId": 179515,
+          "TeamId": 10249,
+          "TeamColor": "#40547D",
+          "StatValue": 7.61,
+          "SubStatValue": 6.0,
+          "MinutesPlayed": 2557,
+          "MatchesPlayed": 30,
+          "StatValueCount": 30,
+          "Rank": 6,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Montpellier",
+          "Positions": [
+            85
+          ]
+        },
+        {
+          "ParticipantName": "Enzo Le Fée",
+          "ParticiantId": 1049999,
+          "TeamId": 8689,
+          "TeamColor": "#F05330",
+          "StatValue": 7.56,
+          "SubStatValue": 5.0,
+          "MinutesPlayed": 3037,
+          "MatchesPlayed": 35,
+          "StatValueCount": 35,
+          "Rank": 7,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Lorient",
+          "Positions": [
+            87,
+            85,
+            76,
+            78,
+            104
+          ]
+        },
+        {
+          "ParticipantName": "Jonathan David",
+          "ParticiantId": 939569,
+          "TeamId": 8639,
+          "TeamColor": "#E01D13",
+          "StatValue": 7.55,
+          "SubStatValue": 8.0,
+          "MinutesPlayed": 3176,
+          "MatchesPlayed": 37,
+          "StatValueCount": 37,
+          "Rank": 8,
+          "ParticipantCountryCode": "CAN",
+          "TeamName": "Lille",
+          "Positions": [
+            105,
+            85
+          ]
+        },
+        {
+          "ParticipantName": "Seko Fofana",
+          "ParticiantId": 602211,
+          "TeamId": 8588,
+          "TeamColor": "#d89f00",
+          "StatValue": 7.53,
+          "SubStatValue": 3.0,
+          "MinutesPlayed": 3078,
+          "MatchesPlayed": 35,
+          "StatValueCount": 35,
+          "Rank": 9,
+          "ParticipantCountryCode": "CIV",
+          "TeamName": "Lens",
+          "Positions": [
+            77
+          ]
+        },
+        {
+          "ParticipantName": "Benjamin Bourigeaud",
+          "ParticiantId": 441871,
+          "TeamId": 9851,
+          "TeamColor": "#E13327",
+          "StatValue": 7.53,
+          "SubStatValue": 8.0,
+          "MinutesPlayed": 3084,
+          "MatchesPlayed": 37,
+          "StatValueCount": 37,
+          "Rank": 10,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Rennes",
+          "Positions": [
+            64,
+            84,
+            73
+          ]
+        },
+        {
+          "ParticipantName": "Benjamin André",
+          "ParticiantId": 148830,
+          "TeamId": 8639,
+          "TeamColor": "#E01D13",
+          "StatValue": 7.5,
+          "SubStatValue": 3.0,
+          "MinutesPlayed": 2919,
+          "MatchesPlayed": 34,
+          "StatValueCount": 34,
+          "Rank": 11,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Lille",
+          "Positions": [
+            64,
+            74
+          ]
+        },
+        {
+          "ParticipantName": "Pierre Lees-Melou",
+          "ParticiantId": 660462,
+          "TeamId": 8521,
+          "TeamColor": "#ED1C24",
+          "StatValue": 7.48,
+          "SubStatValue": 4.0,
+          "MinutesPlayed": 2773,
+          "MatchesPlayed": 32,
+          "StatValueCount": 32,
+          "Rank": 12,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Brest",
+          "Positions": [
+            75,
+            64
+          ]
+        },
+        {
+          "ParticipantName": "Valentin Rongier",
+          "ParticiantId": 562719,
+          "TeamId": 8592,
+          "TeamColor": "#007EC1",
+          "StatValue": 7.48,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 3034,
+          "MatchesPlayed": 36,
+          "StatValueCount": 36,
+          "Rank": 13,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Marseille",
+          "Positions": [
+            75,
+            64
+          ]
+        },
+        {
+          "ParticipantName": "Florian Sotoca",
+          "ParticiantId": 612699,
+          "TeamId": 8588,
+          "TeamColor": "#d89f00",
+          "StatValue": 7.46,
+          "SubStatValue": 3.0,
+          "MinutesPlayed": 3062,
+          "MatchesPlayed": 38,
+          "StatValueCount": 38,
+          "Rank": 14,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Lens",
+          "Positions": [
+            84
+          ]
+        },
+        {
+          "ParticipantName": "Branco van den Boomen",
+          "ParticiantId": 505059,
+          "TeamId": 9941,
+          "TeamColor": "#5b417b",
+          "StatValue": 7.45,
+          "SubStatValue": 3.0,
+          "MinutesPlayed": 2891,
+          "MatchesPlayed": 35,
+          "StatValueCount": 35,
+          "Rank": 15,
+          "ParticipantCountryCode": "NED",
+          "TeamName": "Toulouse",
+          "Positions": [
+            75,
+            66
+          ]
+        },
+        {
+          "ParticipantName": "Jean-Ricner Bellegarde",
+          "ParticiantId": 769166,
+          "TeamId": 9848,
+          "TeamColor": "#294A92",
+          "StatValue": 7.45,
+          "SubStatValue": 4.0,
+          "MinutesPlayed": 2427,
+          "MatchesPlayed": 30,
+          "StatValueCount": 30,
+          "Rank": 16,
+          "ParticipantCountryCode": "HAI",
+          "TeamName": "Strasbourg",
+          "Positions": [
+            84,
+            73,
+            64,
+            107
+          ]
+        },
+        {
+          "ParticipantName": "Nabil Bentaleb",
+          "ParticiantId": 500520,
+          "TeamId": 8121,
+          "TeamColor": "#000000",
+          "StatValue": 7.41,
+          "SubStatValue": 3.0,
+          "MinutesPlayed": 2491,
+          "MatchesPlayed": 30,
+          "StatValueCount": 30,
+          "Rank": 17,
+          "ParticipantCountryCode": "ALG",
+          "TeamName": "Angers",
+          "Positions": [
+            64,
+            74,
+            36
+          ]
+        },
+        {
+          "ParticipantName": "Nuno Mendes",
+          "ParticiantId": 1158945,
+          "TeamId": 9847,
+          "TeamColor": "#273F6D",
+          "StatValue": 7.4,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1553,
+          "MatchesPlayed": 23,
+          "StatValueCount": 22,
+          "Rank": 18,
+          "ParticipantCountryCode": "POR",
+          "TeamName": "Paris Saint-Germain",
+          "Positions": [
+            38
+          ]
+        },
+        {
+          "ParticipantName": "Aleksandr Golovin",
+          "ParticiantId": 586388,
+          "TeamId": 9829,
+          "TeamColor": "#C80C13",
+          "StatValue": 7.39,
+          "SubStatValue": 3.0,
+          "MinutesPlayed": 2480,
+          "MatchesPlayed": 34,
+          "StatValueCount": 34,
+          "Rank": 19,
+          "ParticipantCountryCode": "RUS",
+          "TeamName": "Monaco",
+          "Positions": [
+            86,
+            87,
+            66
+          ]
+        },
+        {
+          "ParticipantName": "Marco Verratti",
+          "ParticiantId": 190972,
+          "TeamId": 9847,
+          "TeamColor": "#273F6D",
+          "StatValue": 7.38,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2205,
+          "MatchesPlayed": 29,
+          "StatValueCount": 29,
+          "Rank": 20,
+          "ParticipantCountryCode": "ITA",
+          "TeamName": "Paris Saint-Germain",
+          "Positions": [
+            66
+          ]
+        },
+        {
+          "ParticipantName": "Jonathan Clauss",
+          "ParticiantId": 715301,
+          "TeamId": 8592,
+          "TeamColor": "#007EC1",
+          "StatValue": 7.38,
+          "SubStatValue": 3.0,
+          "MinutesPlayed": 2601,
+          "MatchesPlayed": 34,
+          "StatValueCount": 34,
+          "Rank": 21,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Marseille",
+          "Positions": [
+            71,
+            32,
+            62
+          ]
+        },
+        {
+          "ParticipantName": "Przemyslaw Frankowski",
+          "ParticiantId": 402419,
+          "TeamId": 8588,
+          "TeamColor": "#d89f00",
+          "StatValue": 7.37,
+          "SubStatValue": 3.0,
+          "MinutesPlayed": 2837,
+          "MatchesPlayed": 37,
+          "StatValueCount": 37,
+          "Rank": 22,
+          "ParticipantCountryCode": "POL",
+          "TeamName": "Lens",
+          "Positions": [
+            71,
+            32,
+            51
+          ]
+        },
+        {
+          "ParticipantName": "Stijn Spierings",
+          "ParticiantId": 614602,
+          "TeamId": 9941,
+          "TeamColor": "#5b417b",
+          "StatValue": 7.36,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 3123,
+          "MatchesPlayed": 36,
+          "StatValueCount": 36,
+          "Rank": 23,
+          "ParticipantCountryCode": "NED",
+          "TeamName": "Toulouse",
+          "Positions": [
+            74,
+            66
+          ]
+        },
+        {
+          "ParticipantName": "Maxence Caqueret",
+          "ParticiantId": 846000,
+          "TeamId": 9748,
+          "TeamColor": "#0160A0",
+          "StatValue": 7.36,
+          "SubStatValue": 2.0,
+          "MinutesPlayed": 2778,
+          "MatchesPlayed": 36,
+          "StatValueCount": 36,
+          "Rank": 24,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Lyon",
+          "Positions": [
+            66,
+            85
+          ]
+        },
+        {
+          "ParticipantName": "Facundo Medina",
+          "ParticiantId": 812652,
+          "TeamId": 8588,
+          "TeamColor": "#d89f00",
+          "StatValue": 7.35,
+          "SubStatValue": 2.0,
+          "MinutesPlayed": 2783,
+          "MatchesPlayed": 32,
+          "StatValueCount": 32,
+          "Rank": 25,
+          "ParticipantCountryCode": "ARG",
+          "TeamName": "Lens",
+          "Positions": [
+            37,
+            38
+          ]
+        },
+        {
+          "ParticipantName": "Jordan Veretout",
+          "ParticiantId": 261313,
+          "TeamId": 8592,
+          "TeamColor": "#007EC1",
+          "StatValue": 7.35,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 2863,
+          "MatchesPlayed": 38,
+          "StatValueCount": 38,
+          "Rank": 26,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Marseille",
+          "Positions": [
+            66,
+            76
+          ]
+        },
+        {
+          "ParticipantName": "Jonathan Gradit",
+          "ParticiantId": 513072,
+          "TeamId": 8588,
+          "TeamColor": "#d89f00",
+          "StatValue": 7.34,
+          "SubStatValue": 2.0,
+          "MinutesPlayed": 2830,
+          "MatchesPlayed": 33,
+          "StatValueCount": 33,
+          "Rank": 27,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Lens",
+          "Positions": [
+            33
+          ]
+        },
+        {
+          "ParticipantName": "Johan Gastien",
+          "ParticiantId": 119434,
+          "TeamId": 8311,
+          "TeamColor": "#AF1C41",
+          "StatValue": 7.34,
+          "SubStatValue": 3.0,
+          "MinutesPlayed": 2607,
+          "MatchesPlayed": 31,
+          "StatValueCount": 31,
+          "Rank": 28,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Clermont",
+          "Positions": [
+            64,
+            74
+          ]
+        },
+        {
+          "ParticipantName": "Achraf Hakimi",
+          "ParticiantId": 770881,
+          "TeamId": 9847,
+          "TeamColor": "#273F6D",
+          "StatValue": 7.33,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 2053,
+          "MatchesPlayed": 28,
+          "StatValueCount": 26,
+          "Rank": 29,
+          "ParticipantCountryCode": "MAR",
+          "TeamName": "Paris Saint-Germain",
+          "Positions": [
+            32
+          ]
+        },
+        {
+          "ParticipantName": "Azor Matusiwa",
+          "ParticiantId": 797594,
+          "TeamId": 9837,
+          "TeamColor": "#FF4C4C",
+          "StatValue": 7.33,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 2492,
+          "MatchesPlayed": 30,
+          "StatValueCount": 30,
+          "Rank": 29,
+          "ParticipantCountryCode": "NED",
+          "TeamName": "Reims",
+          "Positions": [
+            64,
+            73,
+            86
+          ]
+        },
+        {
+          "ParticipantName": "Wissam Ben Yedder",
+          "ParticiantId": 210184,
+          "TeamId": 9829,
+          "TeamColor": "#C80C13",
+          "StatValue": 7.33,
+          "SubStatValue": 6.0,
+          "MinutesPlayed": 2127,
+          "MatchesPlayed": 32,
+          "StatValueCount": 31,
+          "Rank": 31,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Monaco",
+          "Positions": [
+            106
+          ]
+        },
+        {
+          "ParticipantName": "Fabián Ruiz",
+          "ParticiantId": 605654,
+          "TeamId": 9847,
+          "TeamColor": "#273F6D",
+          "StatValue": 7.33,
+          "SubStatValue": 2.0,
+          "MinutesPlayed": 1898,
+          "MatchesPlayed": 27,
+          "StatValueCount": 27,
+          "Rank": 32,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Paris Saint-Germain",
+          "Positions": [
+            77
+          ]
+        },
+        {
+          "ParticipantName": "Kevin Danso",
+          "ParticiantId": 754126,
+          "TeamId": 8588,
+          "TeamColor": "#d89f00",
+          "StatValue": 7.31,
+          "SubStatValue": 2.0,
+          "MinutesPlayed": 3234,
+          "MatchesPlayed": 37,
+          "StatValueCount": 37,
+          "Rank": 33,
+          "ParticipantCountryCode": "AUT",
+          "TeamName": "Lens",
+          "Positions": [
+            34
+          ]
+        },
+        {
+          "ParticipantName": "Dante",
+          "ParticiantId": 38432,
+          "TeamId": 9831,
+          "TeamColor": "#181818",
+          "StatValue": 7.3,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 3300,
+          "MatchesPlayed": 37,
+          "StatValueCount": 37,
+          "Rank": 34,
+          "ParticipantCountryCode": "BRA",
+          "TeamName": "Nice",
+          "Positions": [
+            35
+          ]
+        },
+        {
+          "ParticipantName": "Jean-Clair Todibo",
+          "ParticiantId": 955214,
+          "TeamId": 9831,
+          "TeamColor": "#181818",
+          "StatValue": 7.3,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 2871,
+          "MatchesPlayed": 34,
+          "StatValueCount": 33,
+          "Rank": 34,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Nice",
+          "Positions": [
+            33
+          ]
+        },
+        {
+          "ParticipantName": "Jonathan Bamba",
+          "ParticiantId": 466478,
+          "TeamId": 8639,
+          "TeamColor": "#E01D13",
+          "StatValue": 7.3,
+          "SubStatValue": 3.0,
+          "MinutesPlayed": 2789,
+          "MatchesPlayed": 34,
+          "StatValueCount": 34,
+          "Rank": 36,
+          "ParticipantCountryCode": "CIV",
+          "TeamName": "Lille",
+          "Positions": [
+            107,
+            78
+          ]
+        },
+        {
+          "ParticipantName": "Caio Henrique",
+          "ParticiantId": 769525,
+          "TeamId": 9829,
+          "TeamColor": "#C80C13",
+          "StatValue": 7.29,
+          "SubStatValue": 5.0,
+          "MinutesPlayed": 2898,
+          "MatchesPlayed": 35,
+          "StatValueCount": 35,
+          "Rank": 37,
+          "ParticipantCountryCode": "BRA",
+          "TeamName": "Monaco",
+          "Positions": [
+            38,
+            37,
+            68,
+            79
+          ]
+        },
+        {
+          "ParticipantName": "Neto Borges",
+          "ParticiantId": 917628,
+          "TeamId": 8311,
+          "TeamColor": "#AF1C41",
+          "StatValue": 7.28,
+          "SubStatValue": 3.0,
+          "MinutesPlayed": 2838,
+          "MatchesPlayed": 33,
+          "StatValueCount": 33,
+          "Rank": 38,
+          "ParticipantCountryCode": "BRA",
+          "TeamName": "Clermont",
+          "Positions": [
+            37,
+            68,
+            79,
+            38
+          ]
+        },
+        {
+          "ParticipantName": "Youssouf Fofana",
+          "ParticiantId": 954621,
+          "TeamId": 9829,
+          "TeamColor": "#C80C13",
+          "StatValue": 7.28,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 3089,
+          "MatchesPlayed": 36,
+          "StatValueCount": 36,
+          "Rank": 39,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Monaco",
+          "Positions": [
+            73,
+            64
+          ]
+        },
+        {
+          "ParticipantName": "Yunis Abdelhamid",
+          "ParticiantId": 289001,
+          "TeamId": 9837,
+          "TeamColor": "#FF4C4C",
+          "StatValue": 7.28,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 3330,
+          "MatchesPlayed": 37,
+          "StatValueCount": 37,
+          "Rank": 39,
+          "ParticipantCountryCode": "MAR",
+          "TeamName": "Reims",
+          "Positions": [
+            36
+          ]
+        },
+        {
+          "ParticipantName": "Malo Gusto",
+          "ParticiantId": 1197250,
+          "TeamId": 9748,
+          "TeamColor": "#0160A0",
+          "StatValue": 7.27,
+          "SubStatValue": 2.0,
+          "MinutesPlayed": 1602,
+          "MatchesPlayed": 21,
+          "StatValueCount": 20,
+          "Rank": 41,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Lyon",
+          "Positions": [
+            32,
+            38,
+            64
+          ]
+        },
+        {
+          "ParticipantName": "Terem Moffi",
+          "ParticiantId": 885005,
+          "TeamId": 9831,
+          "TeamColor": "#181818",
+          "StatValue": 7.27,
+          "SubStatValue": 5.0,
+          "MinutesPlayed": 2728,
+          "MatchesPlayed": 34,
+          "StatValueCount": 34,
+          "Rank": 42,
+          "ParticipantCountryCode": "NGA",
+          "TeamName": "Nice",
+          "Positions": [
+            105
+          ]
+        },
+        {
+          "ParticipantName": "Hicham Boudaoui",
+          "ParticiantId": 1033099,
+          "TeamId": 9831,
+          "TeamColor": "#181818",
+          "StatValue": 7.27,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 1881,
+          "MatchesPlayed": 27,
+          "StatValueCount": 27,
+          "Rank": 43,
+          "ParticipantCountryCode": "ALG",
+          "TeamName": "Nice",
+          "Positions": [
+            73,
+            64
+          ]
+        },
+        {
+          "ParticipantName": "Fabien Centonze",
+          "ParticiantId": 660887,
+          "TeamId": 9830,
+          "TeamColor": "#d1a302",
+          "StatValue": 7.26,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 1691,
+          "MatchesPlayed": 23,
+          "StatValueCount": 23,
+          "Rank": 44,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Nantes",
+          "Positions": [
+            51,
+            71
+          ]
+        },
+        {
+          "ParticipantName": "Alidu Seidu",
+          "ParticiantId": 1177779,
+          "TeamId": 8311,
+          "TeamColor": "#AF1C41",
+          "StatValue": 7.26,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 2462,
+          "MatchesPlayed": 28,
+          "StatValueCount": 28,
+          "Rank": 44,
+          "ParticipantCountryCode": "GHA",
+          "TeamName": "Clermont",
+          "Positions": [
+            33,
+            32
+          ]
+        },
+        {
+          "ParticipantName": "Chancel Mbemba",
+          "ParticiantId": 277761,
+          "TeamId": 8592,
+          "TeamColor": "#007EC1",
+          "StatValue": 7.25,
+          "SubStatValue": 2.0,
+          "MinutesPlayed": 2849,
+          "MatchesPlayed": 36,
+          "StatValueCount": 35,
+          "Rank": 46,
+          "ParticipantCountryCode": "COD",
+          "TeamName": "Marseille",
+          "Positions": [
+            34
+          ]
+        },
+        {
+          "ParticipantName": "Mikkel Desler",
+          "ParticiantId": 402995,
+          "TeamId": 9941,
+          "TeamColor": "#5b417b",
+          "StatValue": 7.24,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 2261,
+          "MatchesPlayed": 27,
+          "StatValueCount": 27,
+          "Rank": 47,
+          "ParticipantCountryCode": "DEN",
+          "TeamName": "Toulouse",
+          "Positions": [
+            32,
+            72,
+            62
+          ]
+        },
+        {
+          "ParticipantName": "Nicolás Tagliafico",
+          "ParticiantId": 195750,
+          "TeamId": 9748,
+          "TeamColor": "#0160A0",
+          "StatValue": 7.24,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 2993,
+          "MatchesPlayed": 34,
+          "StatValueCount": 34,
+          "Rank": 47,
+          "ParticipantCountryCode": "ARG",
+          "TeamName": "Lyon",
+          "Positions": [
+            38,
+            37
+          ]
+        },
+        {
+          "ParticipantName": "Franck Honorat",
+          "ParticiantId": 501543,
+          "TeamId": 8521,
+          "TeamColor": "#ED1C24",
+          "StatValue": 7.23,
+          "SubStatValue": 2.0,
+          "MinutesPlayed": 2544,
+          "MatchesPlayed": 33,
+          "StatValueCount": 33,
+          "Rank": 49,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Brest",
+          "Positions": [
+            83,
+            84,
+            104,
+            72
+          ]
+        },
+        {
+          "ParticipantName": "Amine Gouiri",
+          "ParticiantId": 844437,
+          "TeamId": 9851,
+          "TeamColor": "#E13327",
+          "StatValue": 7.23,
+          "SubStatValue": 2.0,
+          "MinutesPlayed": 2758,
+          "MatchesPlayed": 36,
+          "StatValueCount": 36,
+          "Rank": 49,
+          "ParticipantCountryCode": "ALG",
+          "TeamName": "Rennes",
+          "Positions": [
+            105,
+            107,
+            85
+          ]
+        },
+        {
+          "ParticipantName": "Bradley Barcola",
+          "ParticiantId": 1297165,
+          "TeamId": 9748,
+          "TeamColor": "#0160A0",
+          "StatValue": 7.23,
+          "SubStatValue": 2.0,
+          "MinutesPlayed": 1436,
+          "MatchesPlayed": 26,
+          "StatValueCount": 23,
+          "Rank": 49,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Lyon",
+          "Positions": [
+            107,
+            103,
+            105
+          ]
+        },
+        {
+          "ParticipantName": "Emmanuel Agbadou",
+          "ParticiantId": 1114979,
+          "TeamId": 9837,
+          "TeamColor": "#FF4C4C",
+          "StatValue": 7.22,
+          "SubStatValue": 2.0,
+          "MinutesPlayed": 2388,
+          "MatchesPlayed": 29,
+          "StatValueCount": 29,
+          "Rank": 52,
+          "ParticipantCountryCode": "CIV",
+          "TeamName": "Reims",
+          "Positions": [
+            35
+          ]
+        },
+        {
+          "ParticipantName": "Danilo Pereira",
+          "ParticiantId": 240235,
+          "TeamId": 9847,
+          "TeamColor": "#273F6D",
+          "StatValue": 7.22,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2410,
+          "MatchesPlayed": 33,
+          "StatValueCount": 31,
+          "Rank": 53,
+          "ParticipantCountryCode": "POR",
+          "TeamName": "Paris Saint-Germain",
+          "Positions": [
+            36,
+            64
+          ]
+        },
+        {
+          "ParticipantName": "Gaëtan Laborde",
+          "ParticiantId": 492158,
+          "TeamId": 9831,
+          "TeamColor": "#181818",
+          "StatValue": 7.21,
+          "SubStatValue": 3.0,
+          "MinutesPlayed": 2762,
+          "MatchesPlayed": 37,
+          "StatValueCount": 37,
+          "Rank": 54,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Nice",
+          "Positions": [
+            105
+          ]
+        },
+        {
+          "ParticipantName": "Corentin Tolisso",
+          "ParticiantId": 473852,
+          "TeamId": 9748,
+          "TeamColor": "#0160A0",
+          "StatValue": 7.21,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 2045,
+          "MatchesPlayed": 30,
+          "StatValueCount": 30,
+          "Rank": 55,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Lyon",
+          "Positions": [
+            85,
+            77,
+            66
+          ]
+        },
+        {
+          "ParticipantName": "Baptiste Santamaría",
+          "ParticiantId": 478105,
+          "TeamId": 9851,
+          "TeamColor": "#E13327",
+          "StatValue": 7.2,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 1814,
+          "MatchesPlayed": 25,
+          "StatValueCount": 25,
+          "Rank": 56,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Rennes",
+          "Positions": [
+            74,
+            66
+          ]
+        },
+        {
+          "ParticipantName": "Sergio Ramos",
+          "ParticiantId": 30962,
+          "TeamId": 9847,
+          "TeamColor": "#273F6D",
+          "StatValue": 7.2,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2709,
+          "MatchesPlayed": 33,
+          "StatValueCount": 33,
+          "Rank": 57,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Paris Saint-Germain",
+          "Positions": [
+            36
+          ]
+        },
+        {
+          "ParticipantName": "Jérémy Doku",
+          "ParticiantId": 942368,
+          "TeamId": 9851,
+          "TeamColor": "#E13327",
+          "StatValue": 7.2,
+          "SubStatValue": 4.0,
+          "MinutesPlayed": 1285,
+          "MatchesPlayed": 29,
+          "StatValueCount": 27,
+          "Rank": 58,
+          "ParticipantCountryCode": "BEL",
+          "TeamName": "Rennes",
+          "Positions": [
+            87,
+            83
+          ]
+        },
+        {
+          "ParticipantName": "Alexander Djiku",
+          "ParticiantId": 407765,
+          "TeamId": 9848,
+          "TeamColor": "#294A92",
+          "StatValue": 7.19,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2681,
+          "MatchesPlayed": 31,
+          "StatValueCount": 31,
+          "Rank": 59,
+          "ParticipantCountryCode": "GHA",
+          "TeamName": "Strasbourg",
+          "Positions": [
+            36
+          ]
+        },
+        {
+          "ParticipantName": "Vanderson",
+          "ParticiantId": 1207992,
+          "TeamId": 9829,
+          "TeamColor": "#C80C13",
+          "StatValue": 7.19,
+          "SubStatValue": 2.0,
+          "MinutesPlayed": 2218,
+          "MatchesPlayed": 31,
+          "StatValueCount": 30,
+          "Rank": 60,
+          "ParticipantCountryCode": "BRA",
+          "TeamName": "Monaco",
+          "Positions": [
+            32,
+            62,
+            72
+          ]
+        },
+        {
+          "ParticipantName": "Nicolas Pépé",
+          "ParticiantId": 575735,
+          "TeamId": 9831,
+          "TeamColor": "#181818",
+          "StatValue": 7.19,
+          "SubStatValue": 2.0,
+          "MinutesPlayed": 1527,
+          "MatchesPlayed": 19,
+          "StatValueCount": 19,
+          "Rank": 60,
+          "ParticipantCountryCode": "CIV",
+          "TeamName": "Nice",
+          "Positions": [
+            72,
+            104,
+            83
+          ]
+        },
+        {
+          "ParticipantName": "Rominigue Kouamé",
+          "ParticiantId": 865030,
+          "TeamId": 10242,
+          "TeamColor": "#2A50A1",
+          "StatValue": 7.19,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 2669,
+          "MatchesPlayed": 32,
+          "StatValueCount": 32,
+          "Rank": 62,
+          "ParticipantCountryCode": "MLI",
+          "TeamName": "Troyes",
+          "Positions": [
+            73,
+            64
+          ]
+        },
+        {
+          "ParticipantName": "Rayan Cherki",
+          "ParticiantId": 1104053,
+          "TeamId": 9748,
+          "TeamColor": "#0160A0",
+          "StatValue": 7.19,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 1871,
+          "MatchesPlayed": 34,
+          "StatValueCount": 31,
+          "Rank": 62,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Lyon",
+          "Positions": [
+            85,
+            83,
+            88
+          ]
+        },
+        {
+          "ParticipantName": "Himad Abdelli",
+          "ParticiantId": 956659,
+          "TeamId": 8121,
+          "TeamColor": "#000000",
+          "StatValue": 7.18,
+          "SubStatValue": 3.0,
+          "MinutesPlayed": 2140,
+          "MatchesPlayed": 30,
+          "StatValueCount": 28,
+          "Rank": 64,
+          "ParticipantCountryCode": "ALG",
+          "TeamName": "Angers",
+          "Positions": [
+            66,
+            85,
+            77
+          ]
+        },
+        {
+          "ParticipantName": "Adrien Truffert",
+          "ParticiantId": 1177358,
+          "TeamId": 9851,
+          "TeamColor": "#E13327",
+          "StatValue": 7.18,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 1960,
+          "MatchesPlayed": 28,
+          "StatValueCount": 26,
+          "Rank": 65,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Rennes",
+          "Positions": [
+            38,
+            79
+          ]
+        },
+        {
+          "ParticipantName": "Andrei Girotto",
+          "ParticiantId": 498655,
+          "TeamId": 9830,
+          "TeamColor": "#d1a302",
+          "StatValue": 7.17,
+          "SubStatValue": 3.0,
+          "MinutesPlayed": 3154,
+          "MatchesPlayed": 36,
+          "StatValueCount": 36,
+          "Rank": 66,
+          "ParticipantCountryCode": "BRA",
+          "TeamName": "Nantes",
+          "Positions": [
+            34
+          ]
+        },
+        {
+          "ParticipantName": "Sead Kolasinac",
+          "ParticiantId": 304345,
+          "TeamId": 8592,
+          "TeamColor": "#007EC1",
+          "StatValue": 7.17,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 2217,
+          "MatchesPlayed": 33,
+          "StatValueCount": 30,
+          "Rank": 67,
+          "ParticipantCountryCode": "BIH",
+          "TeamName": "Marseille",
+          "Positions": [
+            37,
+            38
+          ]
+        },
+        {
+          "ParticipantName": "Benjamin Lecomte",
+          "ParticiantId": 210114,
+          "TeamId": 10249,
+          "TeamColor": "#40547D",
+          "StatValue": 7.17,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1710,
+          "MatchesPlayed": 19,
+          "StatValueCount": 19,
+          "Rank": 68,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Montpellier",
+          "Positions": [
+            11
+          ]
+        },
+        {
+          "ParticipantName": "Alexis Sánchez",
+          "ParticiantId": 50047,
+          "TeamId": 8592,
+          "TeamColor": "#007EC1",
+          "StatValue": 7.16,
+          "SubStatValue": 4.0,
+          "MinutesPlayed": 2697,
+          "MatchesPlayed": 35,
+          "StatValueCount": 35,
+          "Rank": 69,
+          "ParticipantCountryCode": "CHI",
+          "TeamName": "Marseille",
+          "Positions": [
+            106,
+            83,
+            85
+          ]
+        },
+        {
+          "ParticipantName": "Romain Faivre",
+          "ParticiantId": 904021,
+          "TeamId": 8689,
+          "TeamColor": "#F05330",
+          "StatValue": 7.16,
+          "SubStatValue": 2.0,
+          "MinutesPlayed": 1549,
+          "MatchesPlayed": 26,
+          "StatValueCount": 24,
+          "Rank": 70,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Lorient",
+          "Positions": [
+            83
+          ]
+        },
+        {
+          "ParticipantName": "Loïs Openda",
+          "ParticiantId": 747767,
+          "TeamId": 8588,
+          "TeamColor": "#d89f00",
+          "StatValue": 7.16,
+          "SubStatValue": 5.0,
+          "MinutesPlayed": 2530,
+          "MatchesPlayed": 38,
+          "StatValueCount": 38,
+          "Rank": 71,
+          "ParticipantCountryCode": "BEL",
+          "TeamName": "Lens",
+          "Positions": [
+            105
+          ]
+        },
+        {
+          "ParticipantName": "Samuel Gigot",
+          "ParticiantId": 478112,
+          "TeamId": 8592,
+          "TeamColor": "#007EC1",
+          "StatValue": 7.16,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 1886,
+          "MatchesPlayed": 26,
+          "StatValueCount": 26,
+          "Rank": 72,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Marseille",
+          "Positions": [
+            34
+          ]
+        },
+        {
+          "ParticipantName": "Salis Abdul Samed",
+          "ParticiantId": 1074642,
+          "TeamId": 8588,
+          "TeamColor": "#d89f00",
+          "StatValue": 7.15,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2896,
+          "MatchesPlayed": 33,
+          "StatValueCount": 33,
+          "Rank": 73,
+          "ParticipantCountryCode": "GHA",
+          "TeamName": "Lens",
+          "Positions": [
+            66,
+            75
+          ]
+        },
+        {
+          "ParticipantName": "Hamari Traoré",
+          "ParticiantId": 426892,
+          "TeamId": 9851,
+          "TeamColor": "#E13327",
+          "StatValue": 7.14,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2531,
+          "MatchesPlayed": 31,
+          "StatValueCount": 31,
+          "Rank": 74,
+          "ParticipantCountryCode": "MLI",
+          "TeamName": "Rennes",
+          "Positions": [
+            32,
+            51
+          ]
+        },
+        {
+          "ParticipantName": "Marshall Munetsi",
+          "ParticiantId": 786580,
+          "TeamId": 9837,
+          "TeamColor": "#FF4C4C",
+          "StatValue": 7.14,
+          "SubStatValue": 3.0,
+          "MinutesPlayed": 2707,
+          "MatchesPlayed": 34,
+          "StatValueCount": 34,
+          "Rank": 75,
+          "ParticipantCountryCode": "ZIM",
+          "TeamName": "Reims",
+          "Positions": [
+            73,
+            84,
+            66,
+            103
+          ]
+        },
+        {
+          "ParticipantName": "Mohamed Camara",
+          "ParticiantId": 924518,
+          "TeamId": 9829,
+          "TeamColor": "#C80C13",
+          "StatValue": 7.13,
+          "SubStatValue": 2.0,
+          "MinutesPlayed": 2198,
+          "MatchesPlayed": 29,
+          "StatValueCount": 29,
+          "Rank": 76,
+          "ParticipantCountryCode": "MLI",
+          "TeamName": "Monaco",
+          "Positions": [
+            64,
+            75
+          ]
+        },
+        {
+          "ParticipantName": "Castello Lukeba",
+          "ParticiantId": 1253852,
+          "TeamId": 9748,
+          "TeamColor": "#0160A0",
+          "StatValue": 7.13,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2985,
+          "MatchesPlayed": 34,
+          "StatValueCount": 34,
+          "Rank": 77,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Lyon",
+          "Positions": [
+            36
+          ]
+        },
+        {
+          "ParticipantName": "Gideon Mensah",
+          "ParticiantId": 771630,
+          "TeamId": 8583,
+          "TeamColor": "#055DC6",
+          "StatValue": 7.13,
+          "SubStatValue": 3.0,
+          "MinutesPlayed": 2263,
+          "MatchesPlayed": 26,
+          "StatValueCount": 26,
+          "Rank": 78,
+          "ParticipantCountryCode": "GHA",
+          "TeamName": "Auxerre",
+          "Positions": [
+            38,
+            59,
+            37,
+            78
+          ]
+        },
+        {
+          "ParticipantName": "Laurent Abergel",
+          "ParticiantId": 413525,
+          "TeamId": 8689,
+          "TeamColor": "#F05330",
+          "StatValue": 7.13,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2350,
+          "MatchesPlayed": 29,
+          "StatValueCount": 29,
+          "Rank": 79,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Lorient",
+          "Positions": [
+            66,
+            76
+          ]
+        },
+        {
+          "ParticipantName": "Habibou Mouhamadou Diallo",
+          "ParticiantId": 601145,
+          "TeamId": 9848,
+          "TeamColor": "#294A92",
+          "StatValue": 7.12,
+          "SubStatValue": 5.0,
+          "MinutesPlayed": 2877,
+          "MatchesPlayed": 37,
+          "StatValueCount": 37,
+          "Rank": 80,
+          "ParticipantCountryCode": "SEN",
+          "TeamName": "Strasbourg",
+          "Positions": [
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Saîf-Eddine Khaoui",
+          "ParticiantId": 481044,
+          "TeamId": 8311,
+          "TeamColor": "#AF1C41",
+          "StatValue": 7.12,
+          "SubStatValue": 2.0,
+          "MinutesPlayed": 2032,
+          "MatchesPlayed": 34,
+          "StatValueCount": 33,
+          "Rank": 81,
+          "ParticipantCountryCode": "TUN",
+          "TeamName": "Clermont",
+          "Positions": [
+            85
+          ]
+        },
+        {
+          "ParticipantName": "Sinaly Diomandé",
+          "ParticiantId": 1133081,
+          "TeamId": 9748,
+          "TeamColor": "#0160A0",
+          "StatValue": 7.12,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1959,
+          "MatchesPlayed": 24,
+          "StatValueCount": 24,
+          "Rank": 82,
+          "ParticipantCountryCode": "CIV",
+          "TeamName": "Lyon",
+          "Positions": [
+            34
+          ]
+        },
+        {
+          "ParticipantName": "Cengiz Ünder",
+          "ParticiantId": 603477,
+          "TeamId": 8592,
+          "TeamColor": "#007EC1",
+          "StatValue": 7.12,
+          "SubStatValue": 6.0,
+          "MinutesPlayed": 2495,
+          "MatchesPlayed": 37,
+          "StatValueCount": 37,
+          "Rank": 83,
+          "ParticipantCountryCode": "TUR",
+          "TeamName": "Marseille",
+          "Positions": [
+            83
+          ]
+        },
+        {
+          "ParticipantName": "Khéphren Thuram-Ulien",
+          "ParticiantId": 980793,
+          "TeamId": 9831,
+          "TeamColor": "#181818",
+          "StatValue": 7.12,
+          "SubStatValue": 2.0,
+          "MinutesPlayed": 2556,
+          "MatchesPlayed": 35,
+          "StatValueCount": 34,
+          "Rank": 84,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Nice",
+          "Positions": [
+            66,
+            77
+          ]
+        },
+        {
+          "ParticipantName": "Alexsandro Ribeiro",
+          "ParticiantId": 1186553,
+          "TeamId": 8639,
+          "TeamColor": "#E01D13",
+          "StatValue": 7.11,
+          "SubStatValue": 2.0,
+          "MinutesPlayed": 1610,
+          "MatchesPlayed": 21,
+          "StatValueCount": 20,
+          "Rank": 85,
+          "ParticipantCountryCode": "BRA",
+          "TeamName": "Lille",
+          "Positions": [
+            36
+          ]
+        },
+        {
+          "ParticipantName": "Romain Del Castillo",
+          "ParticiantId": 696263,
+          "TeamId": 8521,
+          "TeamColor": "#ED1C24",
+          "StatValue": 7.11,
+          "SubStatValue": 3.0,
+          "MinutesPlayed": 1430,
+          "MatchesPlayed": 27,
+          "StatValueCount": 25,
+          "Rank": 86,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Brest",
+          "Positions": [
+            83,
+            85
+          ]
+        },
+        {
+          "ParticipantName": "Melvin Bard",
+          "ParticiantId": 1092403,
+          "TeamId": 9831,
+          "TeamColor": "#181818",
+          "StatValue": 7.1,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2457,
+          "MatchesPlayed": 33,
+          "StatValueCount": 33,
+          "Rank": 87,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Nice",
+          "Positions": [
+            37,
+            38,
+            68,
+            78
+          ]
+        },
+        {
+          "ParticipantName": "Ludovic Blas",
+          "ParticiantId": 693171,
+          "TeamId": 9830,
+          "TeamColor": "#d1a302",
+          "StatValue": 7.1,
+          "SubStatValue": 3.0,
+          "MinutesPlayed": 2819,
+          "MatchesPlayed": 37,
+          "StatValueCount": 37,
+          "Rank": 88,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Nantes",
+          "Positions": [
+            72,
+            73,
+            88,
+            103
+          ]
+        },
+        {
+          "ParticipantName": "Vitinha",
+          "ParticiantId": 1061249,
+          "TeamId": 9847,
+          "TeamColor": "#273F6D",
+          "StatValue": 7.1,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2457,
+          "MatchesPlayed": 36,
+          "StatValueCount": 36,
+          "Rank": 89,
+          "ParticipantCountryCode": "POR",
+          "TeamName": "Paris Saint-Germain",
+          "Positions": [
+            75,
+            65
+          ]
+        },
+        {
+          "ParticipantName": "Jordan Lotomba",
+          "ParticiantId": 643771,
+          "TeamId": 9831,
+          "TeamColor": "#181818",
+          "StatValue": 7.1,
+          "SubStatValue": 2.0,
+          "MinutesPlayed": 2453,
+          "MatchesPlayed": 33,
+          "StatValueCount": 33,
+          "Rank": 90,
+          "ParticipantCountryCode": "SUI",
+          "TeamName": "Nice",
+          "Positions": [
+            32,
+            38
+          ]
+        },
+        {
+          "ParticipantName": "Sofiane Diop",
+          "ParticiantId": 953812,
+          "TeamId": 9831,
+          "TeamColor": "#181818",
+          "StatValue": 7.09,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 1295,
+          "MatchesPlayed": 23,
+          "StatValueCount": 23,
+          "Rank": 91,
+          "ParticipantCountryCode": "MAR",
+          "TeamName": "Nice",
+          "Positions": [
+            85,
+            107,
+            105,
+            77,
+            78
+          ]
+        },
+        {
+          "ParticipantName": "Quentin Merlin",
+          "ParticiantId": 1233931,
+          "TeamId": 9830,
+          "TeamColor": "#d1a302",
+          "StatValue": 7.09,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1801,
+          "MatchesPlayed": 24,
+          "StatValueCount": 23,
+          "Rank": 92,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Nantes",
+          "Positions": [
+            38,
+            79,
+            71,
+            59,
+            77
+          ]
+        },
+        {
+          "ParticipantName": "Folarin Balogun",
+          "ParticiantId": 982677,
+          "TeamId": 9837,
+          "TeamColor": "#FF4C4C",
+          "StatValue": 7.09,
+          "SubStatValue": 4.0,
+          "MinutesPlayed": 3011,
+          "MatchesPlayed": 37,
+          "StatValueCount": 37,
+          "Rank": 93,
+          "ParticipantCountryCode": "USA",
+          "TeamName": "Reims",
+          "Positions": [
+            105
+          ]
+        },
+        {
+          "ParticipantName": "Issiaga Sylla",
+          "ParticiantId": 409193,
+          "TeamId": 10249,
+          "TeamColor": "#40547D",
+          "StatValue": 7.08,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2681,
+          "MatchesPlayed": 32,
+          "StatValueCount": 33,
+          "Rank": 94,
+          "ParticipantCountryCode": "GUI",
+          "TeamName": "Montpellier",
+          "Positions": [
+            38,
+            68,
+            32,
+            78
+          ]
+        },
+        {
+          "ParticipantName": "Axel Disasi",
+          "ParticiantId": 696646,
+          "TeamId": 9829,
+          "TeamColor": "#C80C13",
+          "StatValue": 7.07,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 3330,
+          "MatchesPlayed": 38,
+          "StatValueCount": 38,
+          "Rank": 95,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Monaco",
+          "Positions": [
+            36
+          ]
+        },
+        {
+          "ParticipantName": "Marquinhos",
+          "ParticiantId": 267365,
+          "TeamId": 9847,
+          "TeamColor": "#273F6D",
+          "StatValue": 7.07,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2718,
+          "MatchesPlayed": 33,
+          "StatValueCount": 32,
+          "Rank": 95,
+          "ParticipantCountryCode": "BRA",
+          "TeamName": "Paris Saint-Germain",
+          "Positions": [
+            34
+          ]
+        },
+        {
+          "ParticipantName": "Ismaily",
+          "ParticiantId": 185949,
+          "TeamId": 8639,
+          "TeamColor": "#E01D13",
+          "StatValue": 7.07,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1784,
+          "MatchesPlayed": 23,
+          "StatValueCount": 23,
+          "Rank": 95,
+          "ParticipantCountryCode": "BRA",
+          "TeamName": "Lille",
+          "Positions": [
+            38
+          ]
+        },
+        {
+          "ParticipantName": "Leonardo Balerdi",
+          "ParticiantId": 958464,
+          "TeamId": 8592,
+          "TeamColor": "#007EC1",
+          "StatValue": 7.07,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2642,
+          "MatchesPlayed": 35,
+          "StatValueCount": 34,
+          "Rank": 95,
+          "ParticipantCountryCode": "ARG",
+          "TeamName": "Marseille",
+          "Positions": [
+            34
+          ]
+        },
+        {
+          "ParticipantName": "Dimitri Payet",
+          "ParticiantId": 25496,
+          "TeamId": 8592,
+          "TeamColor": "#007EC1",
+          "StatValue": 7.07,
+          "SubStatValue": 2.0,
+          "MinutesPlayed": 827,
+          "MatchesPlayed": 24,
+          "StatValueCount": 20,
+          "Rank": 99,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Marseille",
+          "Positions": [
+            77
+          ]
+        },
+        {
+          "ParticipantName": "Junya Ito",
+          "ParticiantId": 604044,
+          "TeamId": 9837,
+          "TeamColor": "#FF4C4C",
+          "StatValue": 7.07,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 2928,
+          "MatchesPlayed": 35,
+          "StatValueCount": 35,
+          "Rank": 100,
+          "ParticipantCountryCode": "JPN",
+          "TeamName": "Reims",
+          "Positions": [
+            83,
+            107,
+            72,
+            84
+          ]
+        },
+        {
+          "ParticipantName": "Rafael Ratão",
+          "ParticiantId": 490656,
+          "TeamId": 9941,
+          "TeamColor": "#5b417b",
+          "StatValue": 7.06,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 1869,
+          "MatchesPlayed": 30,
+          "StatValueCount": 30,
+          "Rank": 101,
+          "ParticipantCountryCode": "BRA",
+          "TeamName": "Toulouse",
+          "Positions": [
+            115,
+            85,
+            107
+          ]
+        },
+        {
+          "ParticipantName": "Adrien Thomasson",
+          "ParticiantId": 317062,
+          "TeamId": 8588,
+          "TeamColor": "#d89f00",
+          "StatValue": 7.06,
+          "SubStatValue": 2.0,
+          "MinutesPlayed": 2225,
+          "MatchesPlayed": 35,
+          "StatValueCount": 34,
+          "Rank": 102,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Lens",
+          "Positions": [
+            66,
+            76
+          ]
+        },
+        {
+          "ParticipantName": "Maximiliano Caufriez",
+          "ParticiantId": 658612,
+          "TeamId": 8311,
+          "TeamColor": "#AF1C41",
+          "StatValue": 7.05,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 2223,
+          "MatchesPlayed": 26,
+          "StatValueCount": 26,
+          "Rank": 103,
+          "ParticipantCountryCode": "BEL",
+          "TeamName": "Clermont",
+          "Positions": [
+            34
+          ]
+        },
+        {
+          "ParticipantName": "Tiago Djaló",
+          "ParticiantId": 866358,
+          "TeamId": 8639,
+          "TeamColor": "#E01D13",
+          "StatValue": 7.05,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 2021,
+          "MatchesPlayed": 25,
+          "StatValueCount": 25,
+          "Rank": 103,
+          "ParticipantCountryCode": "POR",
+          "TeamName": "Lille",
+          "Positions": [
+            34
+          ]
+        },
+        {
+          "ParticipantName": "Mattéo Guendouzi",
+          "ParticiantId": 800609,
+          "TeamId": 8592,
+          "TeamColor": "#007EC1",
+          "StatValue": 7.04,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2110,
+          "MatchesPlayed": 33,
+          "StatValueCount": 32,
+          "Rank": 105,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Marseille",
+          "Positions": [
+            64,
+            73,
+            35
+          ]
+        },
+        {
+          "ParticipantName": "Deiver Machado",
+          "ParticiantId": 578756,
+          "TeamId": 8588,
+          "TeamColor": "#d89f00",
+          "StatValue": 7.04,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 2205,
+          "MatchesPlayed": 33,
+          "StatValueCount": 32,
+          "Rank": 106,
+          "ParticipantCountryCode": "COL",
+          "TeamName": "Lens",
+          "Positions": [
+            68,
+            79,
+            38
+          ]
+        },
+        {
+          "ParticipantName": "Lovro Majer",
+          "ParticiantId": 762721,
+          "TeamId": 9851,
+          "TeamColor": "#E13327",
+          "StatValue": 7.04,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1666,
+          "MatchesPlayed": 32,
+          "StatValueCount": 30,
+          "Rank": 107,
+          "ParticipantCountryCode": "CRO",
+          "TeamName": "Rennes",
+          "Positions": [
+            85,
+            88
+          ]
+        },
+        {
+          "ParticipantName": "Rony Lopes",
+          "ParticiantId": 435669,
+          "TeamId": 10242,
+          "TeamColor": "#2A50A1",
+          "StatValue": 7.03,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 2355,
+          "MatchesPlayed": 32,
+          "StatValueCount": 32,
+          "Rank": 108,
+          "ParticipantCountryCode": "POR",
+          "TeamName": "Troyes",
+          "Positions": [
+            85,
+            103
+          ]
+        },
+        {
+          "ParticipantName": "Arthur Theate",
+          "ParticiantId": 1173250,
+          "TeamId": 9851,
+          "TeamColor": "#E13327",
+          "StatValue": 7.03,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 3129,
+          "MatchesPlayed": 35,
+          "StatValueCount": 35,
+          "Rank": 108,
+          "ParticipantCountryCode": "BEL",
+          "TeamName": "Rennes",
+          "Positions": [
+            37,
+            38
+          ]
+        },
+        {
+          "ParticipantName": "Youcef Belaïli",
+          "ParticiantId": 535523,
+          "TeamId": 8576,
+          "TeamColor": "#D80005",
+          "StatValue": 7.02,
+          "SubStatValue": 3.0,
+          "MinutesPlayed": 1519,
+          "MatchesPlayed": 23,
+          "StatValueCount": 23,
+          "Rank": 110,
+          "ParticipantCountryCode": "ALG",
+          "TeamName": "Ajaccio",
+          "Positions": [
+            87
+          ]
+        },
+        {
+          "ParticipantName": "Hamza Sakhi",
+          "ParticiantId": 491901,
+          "TeamId": 8583,
+          "TeamColor": "#055DC6",
+          "StatValue": 7.02,
+          "SubStatValue": 2.0,
+          "MinutesPlayed": 1660,
+          "MatchesPlayed": 27,
+          "StatValueCount": 26,
+          "Rank": 111,
+          "ParticipantCountryCode": "MAR",
+          "TeamName": "Auxerre",
+          "Positions": [
+            84
+          ]
+        },
+        {
+          "ParticipantName": "Yehvann Diouf",
+          "ParticiantId": 766574,
+          "TeamId": 9837,
+          "TeamColor": "#FF4C4C",
+          "StatValue": 7.01,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 2790,
+          "MatchesPlayed": 31,
+          "StatValueCount": 31,
+          "Rank": 112,
+          "ParticipantCountryCode": "SEN",
+          "TeamName": "Reims",
+          "Positions": [
+            11
+          ]
+        },
+        {
+          "ParticipantName": "Nuno Tavares",
+          "ParticiantId": 957118,
+          "TeamId": 8592,
+          "TeamColor": "#007EC1",
+          "StatValue": 7.01,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 2348,
+          "MatchesPlayed": 31,
+          "StatValueCount": 31,
+          "Rank": 112,
+          "ParticipantCountryCode": "POR",
+          "TeamName": "Marseille",
+          "Positions": [
+            38
+          ]
+        },
+        {
+          "ParticipantName": "Adam Ounas",
+          "ParticiantId": 684978,
+          "TeamId": 8639,
+          "TeamColor": "#E01D13",
+          "StatValue": 7.01,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1065,
+          "MatchesPlayed": 21,
+          "StatValueCount": 19,
+          "Rank": 114,
+          "ParticipantCountryCode": "ALG",
+          "TeamName": "Lille",
+          "Positions": [
+            83,
+            85
+          ]
+        },
+        {
+          "ParticipantName": "Krépin Diatta",
+          "ParticiantId": 837061,
+          "TeamId": 9829,
+          "TeamColor": "#C80C13",
+          "StatValue": 7.01,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 2075,
+          "MatchesPlayed": 31,
+          "StatValueCount": 31,
+          "Rank": 115,
+          "ParticipantCountryCode": "SEN",
+          "TeamName": "Monaco",
+          "Positions": [
+            32,
+            62,
+            86
+          ]
+        },
+        {
+          "ParticipantName": "Rasmus Nicolaisen",
+          "ParticiantId": 656491,
+          "TeamId": 9941,
+          "TeamColor": "#5b417b",
+          "StatValue": 7.01,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 2996,
+          "MatchesPlayed": 34,
+          "StatValueCount": 34,
+          "Rank": 115,
+          "ParticipantCountryCode": "DEN",
+          "TeamName": "Toulouse",
+          "Positions": [
+            37
+          ]
+        },
+        {
+          "ParticipantName": "Angel Gomes",
+          "ParticiantId": 848667,
+          "TeamId": 8639,
+          "TeamColor": "#E01D13",
+          "StatValue": 7.0,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 2834,
+          "MatchesPlayed": 36,
+          "StatValueCount": 36,
+          "Rank": 117,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Lille",
+          "Positions": [
+            85,
+            64,
+            75
+          ]
+        },
+        {
+          "ParticipantName": "Brendan Chardonnet",
+          "ParticiantId": 448865,
+          "TeamId": 8521,
+          "TeamColor": "#ED1C24",
+          "StatValue": 7.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2489,
+          "MatchesPlayed": 30,
+          "StatValueCount": 29,
+          "Rank": 118,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Brest",
+          "Positions": [
+            34
+          ]
+        },
+        {
+          "ParticipantName": "Alexis Flips",
+          "ParticiantId": 889521,
+          "TeamId": 9837,
+          "TeamColor": "#FF4C4C",
+          "StatValue": 7.0,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 1996,
+          "MatchesPlayed": 33,
+          "StatValueCount": 33,
+          "Rank": 119,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Reims",
+          "Positions": [
+            86
+          ]
+        },
+        {
+          "ParticipantName": "André Gomes",
+          "ParticiantId": 361770,
+          "TeamId": 8639,
+          "TeamColor": "#E01D13",
+          "StatValue": 7.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1628,
+          "MatchesPlayed": 26,
+          "StatValueCount": 25,
+          "Rank": 120,
+          "ParticipantCountryCode": "POR",
+          "TeamName": "Lille",
+          "Positions": [
+            76
+          ]
+        },
+        {
+          "ParticipantName": "Gédéon Kalulu",
+          "ParticiantId": 1022309,
+          "TeamId": 8689,
+          "TeamColor": "#F05330",
+          "StatValue": 6.99,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 2442,
+          "MatchesPlayed": 29,
+          "StatValueCount": 29,
+          "Rank": 121,
+          "ParticipantCountryCode": "COD",
+          "TeamName": "Lorient",
+          "Positions": [
+            32,
+            72
+          ]
+        },
+        {
+          "ParticipantName": "Bafodé Diakité",
+          "ParticiantId": 979752,
+          "TeamId": 8639,
+          "TeamColor": "#E01D13",
+          "StatValue": 6.99,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 2655,
+          "MatchesPlayed": 33,
+          "StatValueCount": 33,
+          "Rank": 121,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Lille",
+          "Positions": [
+            34
+          ]
+        },
+        {
+          "ParticipantName": "Thiago Mendes",
+          "ParticiantId": 339032,
+          "TeamId": 9748,
+          "TeamColor": "#0160A0",
+          "StatValue": 6.98,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 2061,
+          "MatchesPlayed": 31,
+          "StatValueCount": 29,
+          "Rank": 123,
+          "ParticipantCountryCode": "BRA",
+          "TeamName": "Lyon",
+          "Positions": [
+            66,
+            86
+          ]
+        },
+        {
+          "ParticipantName": "Arnaud Nordin",
+          "ParticiantId": 770340,
+          "TeamId": 10249,
+          "TeamColor": "#40547D",
+          "StatValue": 6.98,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 2416,
+          "MatchesPlayed": 36,
+          "StatValueCount": 34,
+          "Rank": 123,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Montpellier",
+          "Positions": [
+            107,
+            86,
+            105
+          ]
+        },
+        {
+          "ParticipantName": "Elye Wahi",
+          "ParticiantId": 1213430,
+          "TeamId": 10249,
+          "TeamColor": "#40547D",
+          "StatValue": 6.97,
+          "SubStatValue": 3.0,
+          "MinutesPlayed": 2530,
+          "MatchesPlayed": 33,
+          "StatValueCount": 33,
+          "Rank": 125,
+          "ParticipantCountryCode": "CIV",
+          "TeamName": "Montpellier",
+          "Positions": [
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Karl Toko Ekambi",
+          "ParticiantId": 426906,
+          "TeamId": 9851,
+          "TeamColor": "#E13327",
+          "StatValue": 6.97,
+          "SubStatValue": 2.0,
+          "MinutesPlayed": 2332,
+          "MatchesPlayed": 36,
+          "StatValueCount": 34,
+          "Rank": 126,
+          "ParticipantCountryCode": "CMR",
+          "TeamName": "Rennes",
+          "Positions": [
+            115,
+            87
+          ]
+        },
+        {
+          "ParticipantName": "Zakaria Aboukhlal",
+          "ParticiantId": 846761,
+          "TeamId": 9941,
+          "TeamColor": "#5b417b",
+          "StatValue": 6.96,
+          "SubStatValue": 3.0,
+          "MinutesPlayed": 2478,
+          "MatchesPlayed": 37,
+          "StatValueCount": 37,
+          "Rank": 127,
+          "ParticipantCountryCode": "MAR",
+          "TeamName": "Toulouse",
+          "Positions": [
+            79,
+            87
+          ]
+        },
+        {
+          "ParticipantName": "Sanjin Prcic",
+          "ParticiantId": 290022,
+          "TeamId": 9848,
+          "TeamColor": "#294A92",
+          "StatValue": 6.95,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1633,
+          "MatchesPlayed": 29,
+          "StatValueCount": 26,
+          "Rank": 128,
+          "ParticipantCountryCode": "BIH",
+          "TeamName": "Strasbourg",
+          "Positions": [
+            75
+          ]
+        },
+        {
+          "ParticipantName": "Brice Samba",
+          "ParticiantId": 279714,
+          "TeamId": 8588,
+          "TeamColor": "#d89f00",
+          "StatValue": 6.95,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 3330,
+          "MatchesPlayed": 37,
+          "StatValueCount": 37,
+          "Rank": 129,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Lens",
+          "Positions": [
+            11
+          ]
+        },
+        {
+          "ParticipantName": "Joris Chotard",
+          "ParticiantId": 1079548,
+          "TeamId": 10249,
+          "TeamColor": "#40547D",
+          "StatValue": 6.94,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 2462,
+          "MatchesPlayed": 35,
+          "StatValueCount": 34,
+          "Rank": 130,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Montpellier",
+          "Positions": [
+            64,
+            75
+          ]
+        },
+        {
+          "ParticipantName": "Thomas Foket",
+          "ParticiantId": 346142,
+          "TeamId": 9837,
+          "TeamColor": "#FF4C4C",
+          "StatValue": 6.94,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 1983,
+          "MatchesPlayed": 24,
+          "StatValueCount": 24,
+          "Rank": 130,
+          "ParticipantCountryCode": "BEL",
+          "TeamName": "Reims",
+          "Positions": [
+            32
+          ]
+        },
+        {
+          "ParticipantName": "Pedro Chirivella",
+          "ParticiantId": 680031,
+          "TeamId": 9830,
+          "TeamColor": "#d1a302",
+          "StatValue": 6.94,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2041,
+          "MatchesPlayed": 26,
+          "StatValueCount": 26,
+          "Rank": 132,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Nantes",
+          "Positions": [
+            75,
+            64
+          ]
+        },
+        {
+          "ParticipantName": "Thibault De Smet",
+          "ParticiantId": 784448,
+          "TeamId": 9837,
+          "TeamColor": "#FF4C4C",
+          "StatValue": 6.94,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1761,
+          "MatchesPlayed": 22,
+          "StatValueCount": 21,
+          "Rank": 132,
+          "ParticipantCountryCode": "BEL",
+          "TeamName": "Reims",
+          "Positions": [
+            38,
+            59
+          ]
+        },
+        {
+          "ParticipantName": "Mory Diaw",
+          "ParticiantId": 466436,
+          "TeamId": 8311,
+          "TeamColor": "#AF1C41",
+          "StatValue": 6.94,
+          "SubStatValue": 3.0,
+          "MinutesPlayed": 3330,
+          "MatchesPlayed": 37,
+          "StatValueCount": 37,
+          "Rank": 134,
+          "ParticipantCountryCode": "SEN",
+          "TeamName": "Clermont",
+          "Positions": [
+            11
+          ]
+        },
+        {
+          "ParticipantName": "Ruslan Malinovsky",
+          "ParticiantId": 459658,
+          "TeamId": 8592,
+          "TeamColor": "#007EC1",
+          "StatValue": 6.92,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1232,
+          "MatchesPlayed": 20,
+          "StatValueCount": 19,
+          "Rank": 135,
+          "ParticipantCountryCode": "UKR",
+          "TeamName": "Marseille",
+          "Positions": [
+            73,
+            85,
+            66
+          ]
+        },
+        {
+          "ParticipantName": "Maxime Le Marchand",
+          "ParticiantId": 173952,
+          "TeamId": 9848,
+          "TeamColor": "#294A92",
+          "StatValue": 6.92,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2015,
+          "MatchesPlayed": 26,
+          "StatValueCount": 26,
+          "Rank": 135,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Strasbourg",
+          "Positions": [
+            37
+          ]
+        },
+        {
+          "ParticipantName": "Jean-Charles Castelletto",
+          "ParticiantId": 439368,
+          "TeamId": 9830,
+          "TeamColor": "#d1a302",
+          "StatValue": 6.92,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2569,
+          "MatchesPlayed": 32,
+          "StatValueCount": 31,
+          "Rank": 135,
+          "ParticipantCountryCode": "CMR",
+          "TeamName": "Nantes",
+          "Positions": [
+            34
+          ]
+        },
+        {
+          "ParticipantName": "Nicolas Pallois",
+          "ParticiantId": 198277,
+          "TeamId": 9830,
+          "TeamColor": "#d1a302",
+          "StatValue": 6.91,
+          "SubStatValue": 2.0,
+          "MinutesPlayed": 2217,
+          "MatchesPlayed": 26,
+          "StatValueCount": 26,
+          "Rank": 138,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Nantes",
+          "Positions": [
+            36
+          ]
+        },
+        {
+          "ParticipantName": "Vincent Le Goff",
+          "ParticiantId": 188467,
+          "TeamId": 8689,
+          "TeamColor": "#F05330",
+          "StatValue": 6.91,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 3330,
+          "MatchesPlayed": 37,
+          "StatValueCount": 37,
+          "Rank": 139,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Lorient",
+          "Positions": [
+            38
+          ]
+        },
+        {
+          "ParticipantName": "Flavien Tait",
+          "ParticiantId": 428815,
+          "TeamId": 9851,
+          "TeamColor": "#E13327",
+          "StatValue": 6.91,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 1684,
+          "MatchesPlayed": 30,
+          "StatValueCount": 29,
+          "Rank": 140,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Rennes",
+          "Positions": [
+            65
+          ]
+        },
+        {
+          "ParticipantName": "Pau López",
+          "ParticiantId": 532942,
+          "TeamId": 8592,
+          "TeamColor": "#007EC1",
+          "StatValue": 6.91,
+          "SubStatValue": 2.0,
+          "MinutesPlayed": 2925,
+          "MatchesPlayed": 33,
+          "StatValueCount": 33,
+          "Rank": 141,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Marseille",
+          "Positions": [
+            11
+          ]
+        },
+        {
+          "ParticipantName": "Jean-Kévin Duverne",
+          "ParticiantId": 769168,
+          "TeamId": 8521,
+          "TeamColor": "#ED1C24",
+          "StatValue": 6.91,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2514,
+          "MatchesPlayed": 34,
+          "StatValueCount": 30,
+          "Rank": 142,
+          "ParticipantCountryCode": "HAI",
+          "TeamName": "Brest",
+          "Positions": [
+            36,
+            62,
+            72,
+            32
+          ]
+        },
+        {
+          "ParticipantName": "Gianluigi Donnarumma",
+          "ParticiantId": 618878,
+          "TeamId": 9847,
+          "TeamColor": "#273F6D",
+          "StatValue": 6.9,
+          "SubStatValue": 3.0,
+          "MinutesPlayed": 3410,
+          "MatchesPlayed": 38,
+          "StatValueCount": 38,
+          "Rank": 143,
+          "ParticipantCountryCode": "ITA",
+          "TeamName": "Paris Saint-Germain",
+          "Positions": [
+            11
+          ]
+        },
+        {
+          "ParticipantName": "Ismaël Doukouré",
+          "ParticiantId": 1178332,
+          "TeamId": 9848,
+          "TeamColor": "#294A92",
+          "StatValue": 6.9,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 2301,
+          "MatchesPlayed": 28,
+          "StatValueCount": 28,
+          "Rank": 144,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Strasbourg",
+          "Positions": [
+            36,
+            66,
+            32
+          ]
+        },
+        {
+          "ParticipantName": "Rayan Raveloson",
+          "ParticiantId": 591529,
+          "TeamId": 8583,
+          "TeamColor": "#055DC6",
+          "StatValue": 6.9,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2427,
+          "MatchesPlayed": 34,
+          "StatValueCount": 29,
+          "Rank": 145,
+          "ParticipantCountryCode": "MAD",
+          "TeamName": "Auxerre",
+          "Positions": [
+            74,
+            64
+          ]
+        },
+        {
+          "ParticipantName": "Maxime Gonalons",
+          "ParticiantId": 182923,
+          "TeamId": 8311,
+          "TeamColor": "#AF1C41",
+          "StatValue": 6.9,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1458,
+          "MatchesPlayed": 25,
+          "StatValueCount": 22,
+          "Rank": 145,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Clermont",
+          "Positions": [
+            64
+          ]
+        },
+        {
+          "ParticipantName": "Guillermo Maripán",
+          "ParticiantId": 402830,
+          "TeamId": 9829,
+          "TeamColor": "#C80C13",
+          "StatValue": 6.9,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2160,
+          "MatchesPlayed": 26,
+          "StatValueCount": 26,
+          "Rank": 145,
+          "ParticipantCountryCode": "CHI",
+          "TeamName": "Monaco",
+          "Positions": [
+            35
+          ]
+        },
+        {
+          "ParticipantName": "Aaron Ramsey",
+          "ParticiantId": 75489,
+          "TeamId": 9831,
+          "TeamColor": "#181818",
+          "StatValue": 6.9,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1588,
+          "MatchesPlayed": 27,
+          "StatValueCount": 27,
+          "Rank": 145,
+          "ParticipantCountryCode": "WAL",
+          "TeamName": "Nice",
+          "Positions": [
+            85
+          ]
+        },
+        {
+          "ParticipantName": "Jordan Ferri",
+          "ParticiantId": 210119,
+          "TeamId": 10249,
+          "TeamColor": "#40547D",
+          "StatValue": 6.9,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 2747,
+          "MatchesPlayed": 34,
+          "StatValueCount": 34,
+          "Rank": 149,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Montpellier",
+          "Positions": [
+            76,
+            64
+          ]
+        },
+        {
+          "ParticipantName": "Lilian Brassier",
+          "ParticiantId": 1073941,
+          "TeamId": 8521,
+          "TeamColor": "#ED1C24",
+          "StatValue": 6.89,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 3093,
+          "MatchesPlayed": 36,
+          "StatValueCount": 35,
+          "Rank": 150,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Brest",
+          "Positions": [
+            37
+          ]
+        },
+        {
+          "ParticipantName": "Breel Embolo",
+          "ParticiantId": 527103,
+          "TeamId": 9829,
+          "TeamColor": "#C80C13",
+          "StatValue": 6.89,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 1853,
+          "MatchesPlayed": 32,
+          "StatValueCount": 32,
+          "Rank": 151,
+          "ParticipantCountryCode": "SUI",
+          "TeamName": "Monaco",
+          "Positions": [
+            106
+          ]
+        },
+        {
+          "ParticipantName": "Steve Mounié",
+          "ParticiantId": 478527,
+          "TeamId": 8521,
+          "TeamColor": "#ED1C24",
+          "StatValue": 6.89,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 1662,
+          "MatchesPlayed": 23,
+          "StatValueCount": 23,
+          "Rank": 151,
+          "ParticipantCountryCode": "BEN",
+          "TeamName": "Brest",
+          "Positions": [
+            105
+          ]
+        },
+        {
+          "ParticipantName": "José Fonte",
+          "ParticiantId": 26552,
+          "TeamId": 8639,
+          "TeamColor": "#E01D13",
+          "StatValue": 6.88,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 2592,
+          "MatchesPlayed": 31,
+          "StatValueCount": 31,
+          "Rank": 153,
+          "ParticipantCountryCode": "POR",
+          "TeamName": "Lille",
+          "Positions": [
+            35
+          ]
+        },
+        {
+          "ParticipantName": "Dimitri Liénard",
+          "ParticiantId": 466285,
+          "TeamId": 9848,
+          "TeamColor": "#294A92",
+          "StatValue": 6.88,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1545,
+          "MatchesPlayed": 28,
+          "StatValueCount": 26,
+          "Rank": 154,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Strasbourg",
+          "Positions": [
+            58
+          ]
+        },
+        {
+          "ParticipantName": "Eliesse Ben Seghir",
+          "ParticiantId": 1393439,
+          "TeamId": 9829,
+          "TeamColor": "#C80C13",
+          "StatValue": 6.88,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 1060,
+          "MatchesPlayed": 19,
+          "StatValueCount": 19,
+          "Rank": 155,
+          "ParticipantCountryCode": "MAR",
+          "TeamName": "Monaco",
+          "Positions": [
+            88,
+            86,
+            78
+          ]
+        },
+        {
+          "ParticipantName": "Mateusz Wieteska",
+          "ParticiantId": 555646,
+          "TeamId": 8311,
+          "TeamColor": "#AF1C41",
+          "StatValue": 6.88,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 3119,
+          "MatchesPlayed": 35,
+          "StatValueCount": 35,
+          "Rank": 155,
+          "ParticipantCountryCode": "POL",
+          "TeamName": "Clermont",
+          "Positions": [
+            34
+          ]
+        },
+        {
+          "ParticipantName": "Mahdi Camara",
+          "ParticiantId": 770321,
+          "TeamId": 8521,
+          "TeamColor": "#ED1C24",
+          "StatValue": 6.87,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1826,
+          "MatchesPlayed": 31,
+          "StatValueCount": 31,
+          "Rank": 157,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Brest",
+          "Positions": [
+            73,
+            71,
+            66
+          ]
+        },
+        {
+          "ParticipantName": "Lucas Perrin",
+          "ParticiantId": 863856,
+          "TeamId": 9848,
+          "TeamColor": "#294A92",
+          "StatValue": 6.87,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 1761,
+          "MatchesPlayed": 26,
+          "StatValueCount": 24,
+          "Rank": 158,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Strasbourg",
+          "Positions": [
+            36
+          ]
+        },
+        {
+          "ParticipantName": "Elbasan Rashani",
+          "ParticiantId": 196972,
+          "TeamId": 8311,
+          "TeamColor": "#AF1C41",
+          "StatValue": 6.87,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2172,
+          "MatchesPlayed": 32,
+          "StatValueCount": 30,
+          "Rank": 159,
+          "ParticipantCountryCode": "KVX",
+          "TeamName": "Clermont",
+          "Positions": [
+            87,
+            78
+          ]
+        },
+        {
+          "ParticipantName": "Xavier Chavalerin",
+          "ParticiantId": 354479,
+          "TeamId": 10242,
+          "TeamColor": "#2A50A1",
+          "StatValue": 6.86,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2422,
+          "MatchesPlayed": 34,
+          "StatValueCount": 32,
+          "Rank": 160,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Troyes",
+          "Positions": [
+            73
+          ]
+        },
+        {
+          "ParticipantName": "Juan Bernat",
+          "ParticiantId": 282691,
+          "TeamId": 9847,
+          "TeamColor": "#273F6D",
+          "StatValue": 6.86,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 1646,
+          "MatchesPlayed": 28,
+          "StatValueCount": 27,
+          "Rank": 161,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Paris Saint-Germain",
+          "Positions": [
+            78
+          ]
+        },
+        {
+          "ParticipantName": "Maxime Dupé",
+          "ParticiantId": 263511,
+          "TeamId": 9941,
+          "TeamColor": "#5b417b",
+          "StatValue": 6.85,
+          "SubStatValue": 2.0,
+          "MinutesPlayed": 3420,
+          "MatchesPlayed": 38,
+          "StatValueCount": 38,
+          "Rank": 162,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Toulouse",
+          "Positions": [
+            11
+          ]
+        },
+        {
+          "ParticipantName": "Farès Chaïbi",
+          "ParticiantId": 1345875,
+          "TeamId": 9941,
+          "TeamColor": "#5b417b",
+          "StatValue": 6.85,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 2344,
+          "MatchesPlayed": 36,
+          "StatValueCount": 36,
+          "Rank": 163,
+          "ParticipantCountryCode": "ALG",
+          "TeamName": "Toulouse",
+          "Positions": [
+            64,
+            77,
+            86,
+            87,
+            82
+          ]
+        },
+        {
+          "ParticipantName": "Massadio Haïdara",
+          "ParticiantId": 240236,
+          "TeamId": 8588,
+          "TeamColor": "#d89f00",
+          "StatValue": 6.85,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 1655,
+          "MatchesPlayed": 36,
+          "StatValueCount": 30,
+          "Rank": 163,
+          "ParticipantCountryCode": "MLI",
+          "TeamName": "Lens",
+          "Positions": [
+            38
+          ]
+        },
+        {
+          "ParticipantName": "Montassar Talbi",
+          "ParticiantId": 846392,
+          "TeamId": 8689,
+          "TeamColor": "#F05330",
+          "StatValue": 6.85,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 3420,
+          "MatchesPlayed": 38,
+          "StatValueCount": 38,
+          "Rank": 165,
+          "ParticipantCountryCode": "TUN",
+          "TeamName": "Lorient",
+          "Positions": [
+            35
+          ]
+        },
+        {
+          "ParticipantName": "Vincent Marchetti",
+          "ParticiantId": 640292,
+          "TeamId": 8576,
+          "TeamColor": "#D80005",
+          "StatValue": 6.85,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 2461,
+          "MatchesPlayed": 31,
+          "StatValueCount": 31,
+          "Rank": 166,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Ajaccio",
+          "Positions": [
+            75,
+            66
+          ]
+        },
+        {
+          "ParticipantName": "Jérémy Le Douaron",
+          "ParticiantId": 917808,
+          "TeamId": 8521,
+          "TeamColor": "#ED1C24",
+          "StatValue": 6.85,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 2077,
+          "MatchesPlayed": 32,
+          "StatValueCount": 30,
+          "Rank": 166,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Brest",
+          "Positions": [
+            86,
+            107
+          ]
+        },
+        {
+          "ParticipantName": "Anthony Rouault",
+          "ParticiantId": 1079554,
+          "TeamId": 9941,
+          "TeamColor": "#5b417b",
+          "StatValue": 6.85,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 3316,
+          "MatchesPlayed": 37,
+          "StatValueCount": 37,
+          "Rank": 166,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Toulouse",
+          "Positions": [
+            34
+          ]
+        },
+        {
+          "ParticipantName": "Mathias Autret",
+          "ParticiantId": 192316,
+          "TeamId": 8583,
+          "TeamColor": "#055DC6",
+          "StatValue": 6.84,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1299,
+          "MatchesPlayed": 23,
+          "StatValueCount": 22,
+          "Rank": 169,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Auxerre",
+          "Positions": [
+            88
+          ]
+        },
+        {
+          "ParticipantName": "Alban Lafont",
+          "ParticiantId": 698273,
+          "TeamId": 9830,
+          "TeamColor": "#d1a302",
+          "StatValue": 6.84,
+          "SubStatValue": 5.0,
+          "MinutesPlayed": 3329,
+          "MatchesPlayed": 37,
+          "StatValueCount": 37,
+          "Rank": 170,
+          "ParticipantCountryCode": "CIV",
+          "TeamName": "Nantes",
+          "Positions": [
+            11
+          ]
+        },
+        {
+          "ParticipantName": "Johann Lepenant",
+          "ParticiantId": 1180481,
+          "TeamId": 9748,
+          "TeamColor": "#0160A0",
+          "StatValue": 6.84,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1934,
+          "MatchesPlayed": 31,
+          "StatValueCount": 30,
+          "Rank": 171,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Lyon",
+          "Positions": [
+            86,
+            73,
+            66
+          ]
+        },
+        {
+          "ParticipantName": "Haris Belkebla",
+          "ParticiantId": 561869,
+          "TeamId": 8521,
+          "TeamColor": "#ED1C24",
+          "StatValue": 6.84,
+          "SubStatValue": 2.0,
+          "MinutesPlayed": 2657,
+          "MatchesPlayed": 38,
+          "StatValueCount": 37,
+          "Rank": 172,
+          "ParticipantCountryCode": "ALG",
+          "TeamName": "Brest",
+          "Positions": [
+            64,
+            77
+          ]
+        },
+        {
+          "ParticipantName": "Saël Kumbedi",
+          "ParticiantId": 1327298,
+          "TeamId": 9748,
+          "TeamColor": "#0160A0",
+          "StatValue": 6.83,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1317,
+          "MatchesPlayed": 20,
+          "StatValueCount": 20,
+          "Rank": 173,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Lyon",
+          "Positions": [
+            32,
+            62
+          ]
+        },
+        {
+          "ParticipantName": "Kasper Schmeichel",
+          "ParticiantId": 37770,
+          "TeamId": 9831,
+          "TeamColor": "#181818",
+          "StatValue": 6.82,
+          "SubStatValue": 4.0,
+          "MinutesPlayed": 3240,
+          "MatchesPlayed": 36,
+          "StatValueCount": 36,
+          "Rank": 174,
+          "ParticipantCountryCode": "DEN",
+          "TeamName": "Nice",
+          "Positions": [
+            11
+          ]
+        },
+        {
+          "ParticipantName": "Faitout Maouassa",
+          "ParticiantId": 660506,
+          "TeamId": 10249,
+          "TeamColor": "#40547D",
+          "StatValue": 6.82,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 1933,
+          "MatchesPlayed": 33,
+          "StatValueCount": 33,
+          "Rank": 175,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Montpellier",
+          "Positions": [
+            68
+          ]
+        },
+        {
+          "ParticipantName": "Jens-Lys Cajuste",
+          "ParticiantId": 801120,
+          "TeamId": 9837,
+          "TeamColor": "#FF4C4C",
+          "StatValue": 6.82,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1530,
+          "MatchesPlayed": 31,
+          "StatValueCount": 31,
+          "Rank": 176,
+          "ParticipantCountryCode": "SWE",
+          "TeamName": "Reims",
+          "Positions": [
+            66
+          ]
+        },
+        {
+          "ParticipantName": "Noah Fadiga",
+          "ParticiantId": 988119,
+          "TeamId": 8521,
+          "TeamColor": "#ED1C24",
+          "StatValue": 6.81,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 1312,
+          "MatchesPlayed": 21,
+          "StatValueCount": 19,
+          "Rank": 177,
+          "ParticipantCountryCode": "SEN",
+          "TeamName": "Brest",
+          "Positions": [
+            38,
+            32,
+            37
+          ]
+        },
+        {
+          "ParticipantName": "Timothy Weah",
+          "ParticiantId": 889536,
+          "TeamId": 8639,
+          "TeamColor": "#E01D13",
+          "StatValue": 6.81,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1747,
+          "MatchesPlayed": 29,
+          "StatValueCount": 27,
+          "Rank": 178,
+          "ParticipantCountryCode": "USA",
+          "TeamName": "Lille",
+          "Positions": [
+            62,
+            32,
+            87,
+            72
+          ]
+        },
+        {
+          "ParticipantName": "Birama Touré",
+          "ParticiantId": 348408,
+          "TeamId": 8583,
+          "TeamColor": "#055DC6",
+          "StatValue": 6.81,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 3403,
+          "MatchesPlayed": 38,
+          "StatValueCount": 38,
+          "Rank": 178,
+          "ParticipantCountryCode": "MLI",
+          "TeamName": "Auxerre",
+          "Positions": [
+            64,
+            74
+          ]
+        },
+        {
+          "ParticipantName": "Bradley Locko",
+          "ParticiantId": 1285784,
+          "TeamId": 8521,
+          "TeamColor": "#ED1C24",
+          "StatValue": 6.81,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1326,
+          "MatchesPlayed": 22,
+          "StatValueCount": 19,
+          "Rank": 178,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Brest",
+          "Positions": [
+            38
+          ]
+        },
+        {
+          "ParticipantName": "Muhammed Cham",
+          "ParticiantId": 1092903,
+          "TeamId": 8311,
+          "TeamColor": "#AF1C41",
+          "StatValue": 6.81,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1975,
+          "MatchesPlayed": 38,
+          "StatValueCount": 34,
+          "Rank": 178,
+          "ParticipantCountryCode": "AUT",
+          "TeamName": "Clermont",
+          "Positions": [
+            85
+          ]
+        },
+        {
+          "ParticipantName": "Souleymane Touré",
+          "ParticiantId": 1180547,
+          "TeamId": 8583,
+          "TeamColor": "#055DC6",
+          "StatValue": 6.81,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 1655,
+          "MatchesPlayed": 24,
+          "StatValueCount": 22,
+          "Rank": 182,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Auxerre",
+          "Positions": [
+            37
+          ]
+        },
+        {
+          "ParticipantName": "Ross Barkley",
+          "ParticiantId": 215384,
+          "TeamId": 9831,
+          "TeamColor": "#181818",
+          "StatValue": 6.81,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 921,
+          "MatchesPlayed": 27,
+          "StatValueCount": 22,
+          "Rank": 183,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Nice",
+          "Positions": [
+            85,
+            64
+          ]
+        },
+        {
+          "ParticipantName": "Mama Baldé",
+          "ParticiantId": 541933,
+          "TeamId": 10242,
+          "TeamColor": "#2A50A1",
+          "StatValue": 6.8,
+          "SubStatValue": 3.0,
+          "MinutesPlayed": 2671,
+          "MatchesPlayed": 34,
+          "StatValueCount": 34,
+          "Rank": 184,
+          "ParticipantCountryCode": "GNB",
+          "TeamName": "Troyes",
+          "Positions": [
+            107,
+            115,
+            83
+          ]
+        },
+        {
+          "ParticipantName": "Habib Diarra",
+          "ParticiantId": 1285866,
+          "TeamId": 9848,
+          "TeamColor": "#294A92",
+          "StatValue": 6.8,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 1627,
+          "MatchesPlayed": 29,
+          "StatValueCount": 28,
+          "Rank": 185,
+          "ParticipantCountryCode": "SEN",
+          "TeamName": "Strasbourg",
+          "Positions": [
+            73,
+            85,
+            72
+          ]
+        },
+        {
+          "ParticipantName": "Julien Ponceau",
+          "ParticiantId": 955206,
+          "TeamId": 8689,
+          "TeamColor": "#F05330",
+          "StatValue": 6.8,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1662,
+          "MatchesPlayed": 31,
+          "StatValueCount": 27,
+          "Rank": 186,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Lorient",
+          "Positions": [
+            76,
+            64,
+            85,
+            78
+          ]
+        },
+        {
+          "ParticipantName": "Jubal",
+          "ParticiantId": 493731,
+          "TeamId": 8583,
+          "TeamColor": "#055DC6",
+          "StatValue": 6.8,
+          "SubStatValue": 2.0,
+          "MinutesPlayed": 3216,
+          "MatchesPlayed": 37,
+          "StatValueCount": 37,
+          "Rank": 187,
+          "ParticipantCountryCode": "BRA",
+          "TeamName": "Auxerre",
+          "Positions": [
+            35
+          ]
+        },
+        {
+          "ParticipantName": "Thomas Mangani",
+          "ParticiantId": 41098,
+          "TeamId": 8576,
+          "TeamColor": "#D80005",
+          "StatValue": 6.79,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1328,
+          "MatchesPlayed": 26,
+          "StatValueCount": 19,
+          "Rank": 188,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Ajaccio",
+          "Positions": [
+            75
+          ]
+        },
+        {
+          "ParticipantName": "Issa Kaboré",
+          "ParticiantId": 1099974,
+          "TeamId": 8592,
+          "TeamColor": "#007EC1",
+          "StatValue": 6.79,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1021,
+          "MatchesPlayed": 22,
+          "StatValueCount": 21,
+          "Rank": 188,
+          "ParticipantCountryCode": "BFA",
+          "TeamName": "Marseille",
+          "Positions": [
+            62,
+            71,
+            32
+          ]
+        },
+        {
+          "ParticipantName": "Kévin Gameiro",
+          "ParticiantId": 26392,
+          "TeamId": 9848,
+          "TeamColor": "#294A92",
+          "StatValue": 6.79,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 2101,
+          "MatchesPlayed": 34,
+          "StatValueCount": 32,
+          "Rank": 190,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Strasbourg",
+          "Positions": [
+            105
+          ]
+        },
+        {
+          "ParticipantName": "Falaye Sacko",
+          "ParticiantId": 643652,
+          "TeamId": 10249,
+          "TeamColor": "#40547D",
+          "StatValue": 6.79,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2579,
+          "MatchesPlayed": 35,
+          "StatValueCount": 33,
+          "Rank": 191,
+          "ParticipantCountryCode": "MLI",
+          "TeamName": "Montpellier",
+          "Positions": [
+            32
+          ]
+        },
+        {
+          "ParticipantName": "Steve Mandanda",
+          "ParticiantId": 31293,
+          "TeamId": 9851,
+          "TeamColor": "#E13327",
+          "StatValue": 6.79,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 3014,
+          "MatchesPlayed": 34,
+          "StatValueCount": 34,
+          "Rank": 191,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Rennes",
+          "Positions": [
+            11
+          ]
+        },
+        {
+          "ParticipantName": "Mathieu Coutadeur",
+          "ParticiantId": 40685,
+          "TeamId": 8576,
+          "TeamColor": "#D80005",
+          "StatValue": 6.78,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1951,
+          "MatchesPlayed": 27,
+          "StatValueCount": 25,
+          "Rank": 193,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Ajaccio",
+          "Positions": [
+            65
+          ]
+        },
+        {
+          "ParticipantName": "David Da Costa",
+          "ParticiantId": 1138769,
+          "TeamId": 8588,
+          "TeamColor": "#d89f00",
+          "StatValue": 6.78,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1409,
+          "MatchesPlayed": 31,
+          "StatValueCount": 29,
+          "Rank": 193,
+          "ParticipantCountryCode": "POR",
+          "TeamName": "Lens",
+          "Positions": [
+            85,
+            75,
+            78,
+            107,
+            106
+          ]
+        },
+        {
+          "ParticipantName": "Hugo Magnetti",
+          "ParticiantId": 812415,
+          "TeamId": 8521,
+          "TeamColor": "#ED1C24",
+          "StatValue": 6.78,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1687,
+          "MatchesPlayed": 32,
+          "StatValueCount": 29,
+          "Rank": 193,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Brest",
+          "Positions": [
+            66,
+            77
+          ]
+        },
+        {
+          "ParticipantName": "Christopher Jullien",
+          "ParticiantId": 314437,
+          "TeamId": 10249,
+          "TeamColor": "#40547D",
+          "StatValue": 6.78,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2696,
+          "MatchesPlayed": 30,
+          "StatValueCount": 30,
+          "Rank": 193,
+          "ParticipantCountryCode": "GLP",
+          "TeamName": "Montpellier",
+          "Positions": [
+            36
+          ]
+        },
+        {
+          "ParticipantName": "Nuno da Costa",
+          "ParticiantId": 671326,
+          "TeamId": 8583,
+          "TeamColor": "#055DC6",
+          "StatValue": 6.77,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 2013,
+          "MatchesPlayed": 33,
+          "StatValueCount": 33,
+          "Rank": 197,
+          "ParticipantCountryCode": "CPV",
+          "TeamName": "Auxerre",
+          "Positions": [
+            115,
+            87
+          ]
+        },
+        {
+          "ParticipantName": "Dion Lopy",
+          "ParticiantId": 1053685,
+          "TeamId": 9837,
+          "TeamColor": "#FF4C4C",
+          "StatValue": 6.77,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1377,
+          "MatchesPlayed": 29,
+          "StatValueCount": 24,
+          "Rank": 198,
+          "ParticipantCountryCode": "SEN",
+          "TeamName": "Reims",
+          "Positions": [
+            66,
+            77
+          ]
+        },
+        {
+          "ParticipantName": "Hugo Ekitiké",
+          "ParticiantId": 1197030,
+          "TeamId": 9847,
+          "TeamColor": "#273F6D",
+          "StatValue": 6.77,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 1153,
+          "MatchesPlayed": 25,
+          "StatValueCount": 22,
+          "Rank": 199,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Paris Saint-Germain",
+          "Positions": [
+            115,
+            87
+          ]
+        },
+        {
+          "ParticipantName": "Grejohn Kyei",
+          "ParticiantId": 562695,
+          "TeamId": 8311,
+          "TeamColor": "#AF1C41",
+          "StatValue": 6.77,
+          "SubStatValue": 4.0,
+          "MinutesPlayed": 2241,
+          "MatchesPlayed": 37,
+          "StatValueCount": 34,
+          "Rank": 200,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Clermont",
+          "Positions": [
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Moussa Sissoko",
+          "ParticiantId": 94550,
+          "TeamId": 9830,
+          "TeamColor": "#d1a302",
+          "StatValue": 6.77,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1923,
+          "MatchesPlayed": 30,
+          "StatValueCount": 27,
+          "Rank": 201,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Nantes",
+          "Positions": [
+            73,
+            66,
+            83,
+            84
+          ]
+        },
+        {
+          "ParticipantName": "Carlos Soler",
+          "ParticiantId": 708890,
+          "TeamId": 9847,
+          "TeamColor": "#273F6D",
+          "StatValue": 6.77,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1186,
+          "MatchesPlayed": 26,
+          "StatValueCount": 22,
+          "Rank": 201,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Paris Saint-Germain",
+          "Positions": [
+            86,
+            76,
+            66
+          ]
+        },
+        {
+          "ParticipantName": "Pablo Rosario",
+          "ParticiantId": 664226,
+          "TeamId": 9831,
+          "TeamColor": "#181818",
+          "StatValue": 6.76,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1760,
+          "MatchesPlayed": 31,
+          "StatValueCount": 28,
+          "Rank": 203,
+          "ParticipantCountryCode": "DOM",
+          "TeamName": "Nice",
+          "Positions": [
+            75,
+            34,
+            32,
+            65
+          ]
+        },
+        {
+          "ParticipantName": "Mickaël Barreto",
+          "ParticiantId": 240725,
+          "TeamId": 8576,
+          "TeamColor": "#D80005",
+          "StatValue": 6.76,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1328,
+          "MatchesPlayed": 20,
+          "StatValueCount": 20,
+          "Rank": 203,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Ajaccio",
+          "Positions": [
+            73
+          ]
+        },
+        {
+          "ParticipantName": "Arnaud Kalimuendo-Muinga",
+          "ParticiantId": 1095445,
+          "TeamId": 9851,
+          "TeamColor": "#E13327",
+          "StatValue": 6.76,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 1862,
+          "MatchesPlayed": 30,
+          "StatValueCount": 27,
+          "Rank": 205,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Rennes",
+          "Positions": [
+            105,
+            103,
+            107,
+            86
+          ]
+        },
+        {
+          "ParticipantName": "Yohann Magnin",
+          "ParticiantId": 951972,
+          "TeamId": 8311,
+          "TeamColor": "#AF1C41",
+          "StatValue": 6.76,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2390,
+          "MatchesPlayed": 38,
+          "StatValueCount": 37,
+          "Rank": 206,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Clermont",
+          "Positions": [
+            65
+          ]
+        },
+        {
+          "ParticipantName": "Alexis Claude-Maurice",
+          "ParticiantId": 689065,
+          "TeamId": 8588,
+          "TeamColor": "#d89f00",
+          "StatValue": 6.75,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 659,
+          "MatchesPlayed": 22,
+          "StatValueCount": 20,
+          "Rank": 207,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Lens",
+          "Positions": [
+            86,
+            107,
+            105
+          ]
+        },
+        {
+          "ParticipantName": "Wahbi Khazri",
+          "ParticiantId": 166019,
+          "TeamId": 10249,
+          "TeamColor": "#40547D",
+          "StatValue": 6.75,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1642,
+          "MatchesPlayed": 27,
+          "StatValueCount": 27,
+          "Rank": 208,
+          "ParticipantCountryCode": "TUN",
+          "TeamName": "Montpellier",
+          "Positions": [
+            106
+          ]
+        },
+        {
+          "ParticipantName": "Lesley Ugochukwu",
+          "ParticiantId": 1200631,
+          "TeamId": 9851,
+          "TeamColor": "#E13327",
+          "StatValue": 6.74,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1326,
+          "MatchesPlayed": 26,
+          "StatValueCount": 21,
+          "Rank": 209,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Rennes",
+          "Positions": [
+            73,
+            64,
+            85
+          ]
+        },
+        {
+          "ParticipantName": "Thijs Dallinga",
+          "ParticiantId": 885085,
+          "TeamId": 9941,
+          "TeamColor": "#5b417b",
+          "StatValue": 6.74,
+          "SubStatValue": 2.0,
+          "MinutesPlayed": 2362,
+          "MatchesPlayed": 36,
+          "StatValueCount": 36,
+          "Rank": 210,
+          "ParticipantCountryCode": "NED",
+          "TeamName": "Toulouse",
+          "Positions": [
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Moses Simon",
+          "ParticiantId": 467486,
+          "TeamId": 9830,
+          "TeamColor": "#d1a302",
+          "StatValue": 6.73,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 2358,
+          "MatchesPlayed": 34,
+          "StatValueCount": 34,
+          "Rank": 211,
+          "ParticipantCountryCode": "NGA",
+          "TeamName": "Nantes",
+          "Positions": [
+            107,
+            78,
+            106
+          ]
+        },
+        {
+          "ParticipantName": "Ibrahima Koné",
+          "ParticiantId": 928119,
+          "TeamId": 8689,
+          "TeamColor": "#F05330",
+          "StatValue": 6.73,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 1567,
+          "MatchesPlayed": 37,
+          "StatValueCount": 28,
+          "Rank": 211,
+          "ParticipantCountryCode": "MLI",
+          "TeamName": "Lorient",
+          "Positions": [
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Désiré Doué",
+          "ParticiantId": 1339208,
+          "TeamId": 9851,
+          "TeamColor": "#E13327",
+          "StatValue": 6.72,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1114,
+          "MatchesPlayed": 26,
+          "StatValueCount": 24,
+          "Rank": 213,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Rennes",
+          "Positions": [
+            103,
+            105,
+            87,
+            77
+          ]
+        },
+        {
+          "ParticipantName": "Stéphane Diarra",
+          "ParticiantId": 731036,
+          "TeamId": 8689,
+          "TeamColor": "#F05330",
+          "StatValue": 6.71,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 1068,
+          "MatchesPlayed": 28,
+          "StatValueCount": 23,
+          "Rank": 214,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Lorient",
+          "Positions": [
+            82
+          ]
+        },
+        {
+          "ParticipantName": "Théo Le Bris",
+          "ParticiantId": 1292354,
+          "TeamId": 8689,
+          "TeamColor": "#F05330",
+          "StatValue": 6.71,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1448,
+          "MatchesPlayed": 27,
+          "StatValueCount": 27,
+          "Rank": 215,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Lorient",
+          "Positions": [
+            62,
+            76
+          ]
+        },
+        {
+          "ParticipantName": "Samuel Moutoussamy",
+          "ParticiantId": 866108,
+          "TeamId": 9830,
+          "TeamColor": "#d1a302",
+          "StatValue": 6.71,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2397,
+          "MatchesPlayed": 35,
+          "StatValueCount": 34,
+          "Rank": 215,
+          "ParticipantCountryCode": "COD",
+          "TeamName": "Nantes",
+          "Positions": [
+            64,
+            74
+          ]
+        },
+        {
+          "ParticipantName": "Anthony Lopes",
+          "ParticiantId": 167035,
+          "TeamId": 9748,
+          "TeamColor": "#0160A0",
+          "StatValue": 6.71,
+          "SubStatValue": 2.0,
+          "MinutesPlayed": 2817,
+          "MatchesPlayed": 32,
+          "StatValueCount": 32,
+          "Rank": 217,
+          "ParticipantCountryCode": "POR",
+          "TeamName": "Lyon",
+          "Positions": [
+            11
+          ]
+        },
+        {
+          "ParticipantName": "Renaud Ripart",
+          "ParticiantId": 348420,
+          "TeamId": 10242,
+          "TeamColor": "#2A50A1",
+          "StatValue": 6.7,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1318,
+          "MatchesPlayed": 26,
+          "StatValueCount": 22,
+          "Rank": 218,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Troyes",
+          "Positions": [
+            115,
+            83
+          ]
+        },
+        {
+          "ParticipantName": "Thierno Baldé",
+          "ParticiantId": 1274059,
+          "TeamId": 10242,
+          "TeamColor": "#2A50A1",
+          "StatValue": 6.7,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2160,
+          "MatchesPlayed": 31,
+          "StatValueCount": 29,
+          "Rank": 218,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Troyes",
+          "Positions": [
+            32
+          ]
+        },
+        {
+          "ParticipantName": "Andy Delort",
+          "ParticiantId": 183530,
+          "TeamId": 9830,
+          "TeamColor": "#d1a302",
+          "StatValue": 6.7,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 1251,
+          "MatchesPlayed": 26,
+          "StatValueCount": 22,
+          "Rank": 220,
+          "ParticipantCountryCode": "ALG",
+          "TeamName": "Nantes",
+          "Positions": [
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Brecht Dejaeghere",
+          "ParticiantId": 208929,
+          "TeamId": 9941,
+          "TeamColor": "#5b417b",
+          "StatValue": 6.7,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1828,
+          "MatchesPlayed": 30,
+          "StatValueCount": 29,
+          "Rank": 221,
+          "ParticipantCountryCode": "BEL",
+          "TeamName": "Toulouse",
+          "Positions": [
+            64,
+            84
+          ]
+        },
+        {
+          "ParticipantName": "Jim Allevinah",
+          "ParticiantId": 1011026,
+          "TeamId": 8311,
+          "TeamColor": "#AF1C41",
+          "StatValue": 6.69,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2245,
+          "MatchesPlayed": 36,
+          "StatValueCount": 35,
+          "Rank": 222,
+          "ParticipantCountryCode": "GAB",
+          "TeamName": "Clermont",
+          "Positions": [
+            87,
+            103
+          ]
+        },
+        {
+          "ParticipantName": "Colin Dagba",
+          "ParticiantId": 949213,
+          "TeamId": 9848,
+          "TeamColor": "#294A92",
+          "StatValue": 6.69,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 957,
+          "MatchesPlayed": 21,
+          "StatValueCount": 21,
+          "Rank": 222,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Strasbourg",
+          "Positions": [
+            33,
+            32,
+            62
+          ]
+        },
+        {
+          "ParticipantName": "Batista Mendy",
+          "ParticiantId": 1078729,
+          "TeamId": 8121,
+          "TeamColor": "#000000",
+          "StatValue": 6.68,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2870,
+          "MatchesPlayed": 35,
+          "StatValueCount": 35,
+          "Rank": 224,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Angers",
+          "Positions": [
+            66,
+            77,
+            84
+          ]
+        },
+        {
+          "ParticipantName": "Julien Laporte",
+          "ParticiantId": 604349,
+          "TeamId": 8689,
+          "TeamColor": "#F05330",
+          "StatValue": 6.68,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1656,
+          "MatchesPlayed": 20,
+          "StatValueCount": 20,
+          "Rank": 224,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Lorient",
+          "Positions": [
+            34
+          ]
+        },
+        {
+          "ParticipantName": "Léo Leroy",
+          "ParticiantId": 1022688,
+          "TeamId": 10249,
+          "TeamColor": "#40547D",
+          "StatValue": 6.67,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1189,
+          "MatchesPlayed": 27,
+          "StatValueCount": 25,
+          "Rank": 226,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Montpellier",
+          "Positions": [
+            64,
+            74,
+            84
+          ]
+        },
+        {
+          "ParticipantName": "Akim Zedadka",
+          "ParticiantId": 542777,
+          "TeamId": 8583,
+          "TeamColor": "#055DC6",
+          "StatValue": 6.67,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1951,
+          "MatchesPlayed": 28,
+          "StatValueCount": 25,
+          "Rank": 226,
+          "ParticipantCountryCode": "ALG",
+          "TeamName": "Auxerre",
+          "Positions": [
+            32
+          ]
+        },
+        {
+          "ParticipantName": "Evann Guessand",
+          "ParticiantId": 1087966,
+          "TeamId": 9830,
+          "TeamColor": "#d1a302",
+          "StatValue": 6.66,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 1257,
+          "MatchesPlayed": 30,
+          "StatValueCount": 24,
+          "Rank": 228,
+          "ParticipantCountryCode": "CIV",
+          "TeamName": "Nantes",
+          "Positions": [
+            83,
+            106,
+            107,
+            86
+          ]
+        },
+        {
+          "ParticipantName": "Adrien Hunou",
+          "ParticiantId": 447107,
+          "TeamId": 8121,
+          "TeamColor": "#000000",
+          "StatValue": 6.66,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 2246,
+          "MatchesPlayed": 34,
+          "StatValueCount": 33,
+          "Rank": 228,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Angers",
+          "Positions": [
+            66
+          ]
+        },
+        {
+          "ParticipantName": "Kamory Doumbia",
+          "ParticiantId": 1310270,
+          "TeamId": 9837,
+          "TeamColor": "#FF4C4C",
+          "StatValue": 6.66,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1154,
+          "MatchesPlayed": 26,
+          "StatValueCount": 25,
+          "Rank": 230,
+          "ParticipantCountryCode": "MLI",
+          "TeamName": "Reims",
+          "Positions": [
+            85,
+            77
+          ]
+        },
+        {
+          "ParticipantName": "Marco Bizot",
+          "ParticiantId": 195782,
+          "TeamId": 8521,
+          "TeamColor": "#ED1C24",
+          "StatValue": 6.66,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 3330,
+          "MatchesPlayed": 37,
+          "StatValueCount": 37,
+          "Rank": 231,
+          "ParticipantCountryCode": "NED",
+          "TeamName": "Brest",
+          "Positions": [
+            11
+          ]
+        },
+        {
+          "ParticipantName": "Jean-Eudes Aholou",
+          "ParticiantId": 504314,
+          "TeamId": 9848,
+          "TeamColor": "#294A92",
+          "StatValue": 6.65,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 1299,
+          "MatchesPlayed": 30,
+          "StatValueCount": 26,
+          "Rank": 232,
+          "ParticipantCountryCode": "CIV",
+          "TeamName": "Strasbourg",
+          "Positions": [
+            77,
+            64
+          ]
+        },
+        {
+          "ParticipantName": "Jackson Porozo",
+          "ParticiantId": 1032039,
+          "TeamId": 10242,
+          "TeamColor": "#2A50A1",
+          "StatValue": 6.65,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 1616,
+          "MatchesPlayed": 22,
+          "StatValueCount": 20,
+          "Rank": 232,
+          "ParticipantCountryCode": "ECU",
+          "TeamName": "Troyes",
+          "Positions": [
+            34,
+            38
+          ]
+        },
+        {
+          "ParticipantName": "Gerzino Nyamsi",
+          "ParticiantId": 881153,
+          "TeamId": 9848,
+          "TeamColor": "#294A92",
+          "StatValue": 6.64,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 1579,
+          "MatchesPlayed": 20,
+          "StatValueCount": 20,
+          "Rank": 234,
+          "ParticipantCountryCode": "CMR",
+          "TeamName": "Strasbourg",
+          "Positions": [
+            34
+          ]
+        },
+        {
+          "ParticipantName": "Wilson Odobert",
+          "ParticiantId": 1341387,
+          "TeamId": 10242,
+          "TeamColor": "#2A50A1",
+          "StatValue": 6.64,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1766,
+          "MatchesPlayed": 32,
+          "StatValueCount": 29,
+          "Rank": 235,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Troyes",
+          "Positions": [
+            103,
+            87,
+            85
+          ]
+        },
+        {
+          "ParticipantName": "Birger Meling",
+          "ParticiantId": 566681,
+          "TeamId": 9851,
+          "TeamColor": "#E13327",
+          "StatValue": 6.64,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1198,
+          "MatchesPlayed": 27,
+          "StatValueCount": 22,
+          "Rank": 235,
+          "ParticipantCountryCode": "NOR",
+          "TeamName": "Rennes",
+          "Positions": [
+            38,
+            32,
+            78
+          ]
+        },
+        {
+          "ParticipantName": "Mostafa Mohamed",
+          "ParticiantId": 817500,
+          "TeamId": 9830,
+          "TeamColor": "#d1a302",
+          "StatValue": 6.63,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1933,
+          "MatchesPlayed": 36,
+          "StatValueCount": 36,
+          "Rank": 237,
+          "ParticipantCountryCode": "EGY",
+          "TeamName": "Nantes",
+          "Positions": [
+            105
+          ]
+        },
+        {
+          "ParticipantName": "Mohamed Youssouf",
+          "ParticiantId": 109590,
+          "TeamId": 8576,
+          "TeamColor": "#D80005",
+          "StatValue": 6.63,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2458,
+          "MatchesPlayed": 30,
+          "StatValueCount": 30,
+          "Rank": 237,
+          "ParticipantCountryCode": "COM",
+          "TeamName": "Ajaccio",
+          "Positions": [
+            75
+          ]
+        },
+        {
+          "ParticipantName": "Alexander Nübel",
+          "ParticiantId": 554534,
+          "TeamId": 9829,
+          "TeamColor": "#C80C13",
+          "StatValue": 6.62,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 3420,
+          "MatchesPlayed": 38,
+          "StatValueCount": 38,
+          "Rank": 239,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "Monaco",
+          "Positions": [
+            11
+          ]
+        },
+        {
+          "ParticipantName": "Yan Valery",
+          "ParticiantId": 789596,
+          "TeamId": 8121,
+          "TeamColor": "#000000",
+          "StatValue": 6.62,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2503,
+          "MatchesPlayed": 30,
+          "StatValueCount": 30,
+          "Rank": 239,
+          "ParticipantCountryCode": "TUN",
+          "TeamName": "Angers",
+          "Positions": [
+            32,
+            73,
+            51,
+            64,
+            33,
+            71
+          ]
+        },
+        {
+          "ParticipantName": "Florent Ogier",
+          "ParticiantId": 210401,
+          "TeamId": 8311,
+          "TeamColor": "#AF1C41",
+          "StatValue": 6.62,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1695,
+          "MatchesPlayed": 26,
+          "StatValueCount": 22,
+          "Rank": 239,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Clermont",
+          "Positions": [
+            34
+          ]
+        },
+        {
+          "ParticipantName": "Yoann Salmier",
+          "ParticiantId": 593612,
+          "TeamId": 10242,
+          "TeamColor": "#2A50A1",
+          "StatValue": 6.62,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2650,
+          "MatchesPlayed": 32,
+          "StatValueCount": 31,
+          "Rank": 239,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Troyes",
+          "Positions": [
+            36
+          ]
+        },
+        {
+          "ParticipantName": "Ibrahima Sissoko",
+          "ParticiantId": 660327,
+          "TeamId": 9848,
+          "TeamColor": "#294A92",
+          "StatValue": 6.61,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1303,
+          "MatchesPlayed": 26,
+          "StatValueCount": 25,
+          "Rank": 243,
+          "ParticipantCountryCode": "MLI",
+          "TeamName": "Strasbourg",
+          "Positions": [
+            75,
+            66,
+            84,
+            33
+          ]
+        },
+        {
+          "ParticipantName": "Maxime Estève",
+          "ParticiantId": 1250443,
+          "TeamId": 10249,
+          "TeamColor": "#40547D",
+          "StatValue": 6.61,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1645,
+          "MatchesPlayed": 23,
+          "StatValueCount": 22,
+          "Rank": 243,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Montpellier",
+          "Positions": [
+            36
+          ]
+        },
+        {
+          "ParticipantName": "Ismaël Diallo",
+          "ParticiantId": 693174,
+          "TeamId": 8576,
+          "TeamColor": "#D80005",
+          "StatValue": 6.61,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2182,
+          "MatchesPlayed": 28,
+          "StatValueCount": 28,
+          "Rank": 243,
+          "ParticipantCountryCode": "CIV",
+          "TeamName": "Ajaccio",
+          "Positions": [
+            38
+          ]
+        },
+        {
+          "ParticipantName": "Lucas Chevalier",
+          "ParticiantId": 1177131,
+          "TeamId": 8639,
+          "TeamColor": "#E01D13",
+          "StatValue": 6.61,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2880,
+          "MatchesPlayed": 32,
+          "StatValueCount": 32,
+          "Rank": 243,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Lille",
+          "Positions": [
+            11
+          ]
+        },
+        {
+          "ParticipantName": "Renato Sanches",
+          "ParticiantId": 589344,
+          "TeamId": 9847,
+          "TeamColor": "#273F6D",
+          "StatValue": 6.6,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 705,
+          "MatchesPlayed": 23,
+          "StatValueCount": 20,
+          "Rank": 247,
+          "ParticipantCountryCode": "POR",
+          "TeamName": "Paris Saint-Germain",
+          "Positions": [
+            74,
+            66
+          ]
+        },
+        {
+          "ParticipantName": "Moussa Diarra",
+          "ParticiantId": 1054522,
+          "TeamId": 9941,
+          "TeamColor": "#5b417b",
+          "StatValue": 6.59,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1219,
+          "MatchesPlayed": 23,
+          "StatValueCount": 21,
+          "Rank": 248,
+          "ParticipantCountryCode": "MLI",
+          "TeamName": "Toulouse",
+          "Positions": [
+            36,
+            38
+          ]
+        },
+        {
+          "ParticipantName": "Cyrille Bayala",
+          "ParticiantId": 517981,
+          "TeamId": 8576,
+          "TeamColor": "#D80005",
+          "StatValue": 6.59,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2015,
+          "MatchesPlayed": 33,
+          "StatValueCount": 32,
+          "Rank": 248,
+          "ParticipantCountryCode": "BFA",
+          "TeamName": "Ajaccio",
+          "Positions": [
+            73
+          ]
+        },
+        {
+          "ParticipantName": "Gauthier Hein",
+          "ParticiantId": 763974,
+          "TeamId": 8583,
+          "TeamColor": "#055DC6",
+          "StatValue": 6.59,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1885,
+          "MatchesPlayed": 35,
+          "StatValueCount": 32,
+          "Rank": 248,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Auxerre",
+          "Positions": [
+            85,
+            104,
+            103,
+            71
+          ]
+        },
+        {
+          "ParticipantName": "Stephy Mavididi",
+          "ParticiantId": 759580,
+          "TeamId": 10249,
+          "TeamColor": "#40547D",
+          "StatValue": 6.59,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 1286,
+          "MatchesPlayed": 26,
+          "StatValueCount": 26,
+          "Rank": 251,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Montpellier",
+          "Positions": [
+            87
+          ]
+        },
+        {
+          "ParticipantName": "Abdu Conté",
+          "ParticiantId": 819871,
+          "TeamId": 10242,
+          "TeamColor": "#2A50A1",
+          "StatValue": 6.59,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1318,
+          "MatchesPlayed": 19,
+          "StatValueCount": 19,
+          "Rank": 252,
+          "ParticipantCountryCode": "POR",
+          "TeamName": "Troyes",
+          "Positions": [
+            78,
+            38
+          ]
+        },
+        {
+          "ParticipantName": "Matz Sels",
+          "ParticiantId": 181069,
+          "TeamId": 9848,
+          "TeamColor": "#294A92",
+          "StatValue": 6.59,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 3420,
+          "MatchesPlayed": 38,
+          "StatValueCount": 38,
+          "Rank": 252,
+          "ParticipantCountryCode": "BEL",
+          "TeamName": "Strasbourg",
+          "Positions": [
+            11
+          ]
+        },
+        {
+          "ParticipantName": "Mathias Pereira Lage",
+          "ParticiantId": 725398,
+          "TeamId": 8521,
+          "TeamColor": "#ED1C24",
+          "StatValue": 6.58,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1269,
+          "MatchesPlayed": 24,
+          "StatValueCount": 23,
+          "Rank": 254,
+          "ParticipantCountryCode": "POR",
+          "TeamName": "Brest",
+          "Positions": [
+            106,
+            86,
+            107
+          ]
+        },
+        {
+          "ParticipantName": "Andreas Bruus",
+          "ParticiantId": 821101,
+          "TeamId": 10242,
+          "TeamColor": "#2A50A1",
+          "StatValue": 6.58,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1626,
+          "MatchesPlayed": 27,
+          "StatValueCount": 22,
+          "Rank": 254,
+          "ParticipantCountryCode": "DEN",
+          "TeamName": "Troyes",
+          "Positions": [
+            51,
+            72
+          ]
+        },
+        {
+          "ParticipantName": "Souleyman Doumbia",
+          "ParticiantId": 797603,
+          "TeamId": 8121,
+          "TeamColor": "#000000",
+          "StatValue": 6.57,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1792,
+          "MatchesPlayed": 24,
+          "StatValueCount": 24,
+          "Rank": 256,
+          "ParticipantCountryCode": "CIV",
+          "TeamName": "Angers",
+          "Positions": [
+            38
+          ]
+        },
+        {
+          "ParticipantName": "Lassine Sinayoko",
+          "ParticiantId": 923196,
+          "TeamId": 8583,
+          "TeamColor": "#055DC6",
+          "StatValue": 6.57,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 1568,
+          "MatchesPlayed": 33,
+          "StatValueCount": 30,
+          "Rank": 257,
+          "ParticipantCountryCode": "MLI",
+          "TeamName": "Auxerre",
+          "Positions": [
+            115,
+            103,
+            72,
+            107,
+            78
+          ]
+        },
+        {
+          "ParticipantName": "Billal Brahimi",
+          "ParticiantId": 961770,
+          "TeamId": 9831,
+          "TeamColor": "#181818",
+          "StatValue": 6.57,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 785,
+          "MatchesPlayed": 26,
+          "StatValueCount": 23,
+          "Rank": 257,
+          "ParticipantCountryCode": "ALG",
+          "TeamName": "Nice",
+          "Positions": [
+            84
+          ]
+        },
+        {
+          "ParticipantName": "Pierrick Capelle",
+          "ParticiantId": 310836,
+          "TeamId": 8121,
+          "TeamColor": "#000000",
+          "StatValue": 6.56,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1425,
+          "MatchesPlayed": 26,
+          "StatValueCount": 24,
+          "Rank": 259,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Angers",
+          "Positions": [
+            73,
+            66
+          ]
+        },
+        {
+          "ParticipantName": "Yasser Larouci",
+          "ParticiantId": 1068902,
+          "TeamId": 10242,
+          "TeamColor": "#2A50A1",
+          "StatValue": 6.56,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1799,
+          "MatchesPlayed": 30,
+          "StatValueCount": 28,
+          "Rank": 259,
+          "ParticipantCountryCode": "ALG",
+          "TeamName": "Troyes",
+          "Positions": [
+            38
+          ]
+        },
+        {
+          "ParticipantName": "Gaëtan Perrin",
+          "ParticiantId": 708435,
+          "TeamId": 8583,
+          "TeamColor": "#055DC6",
+          "StatValue": 6.56,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 1385,
+          "MatchesPlayed": 37,
+          "StatValueCount": 34,
+          "Rank": 261,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Auxerre",
+          "Positions": [
+            83,
+            72,
+            87,
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Ignatius Ganago",
+          "ParticiantId": 863708,
+          "TeamId": 9830,
+          "TeamColor": "#d1a302",
+          "StatValue": 6.56,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1574,
+          "MatchesPlayed": 32,
+          "StatValueCount": 32,
+          "Rank": 262,
+          "ParticipantCountryCode": "CMR",
+          "TeamName": "Nantes",
+          "Positions": [
+            104,
+            87,
+            78
+          ]
+        },
+        {
+          "ParticipantName": "Adil Rami",
+          "ParticiantId": 77741,
+          "TeamId": 10242,
+          "TeamColor": "#2A50A1",
+          "StatValue": 6.55,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1600,
+          "MatchesPlayed": 20,
+          "StatValueCount": 20,
+          "Rank": 263,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Troyes",
+          "Positions": [
+            35
+          ]
+        },
+        {
+          "ParticipantName": "Eliot Matazo",
+          "ParticiantId": 1178514,
+          "TeamId": 9829,
+          "TeamColor": "#C80C13",
+          "StatValue": 6.55,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1173,
+          "MatchesPlayed": 23,
+          "StatValueCount": 19,
+          "Rank": 263,
+          "ParticipantCountryCode": "BEL",
+          "TeamName": "Monaco",
+          "Positions": [
+            66
+          ]
+        },
+        {
+          "ParticipantName": "Bonke Innocent",
+          "ParticiantId": 566675,
+          "TeamId": 8689,
+          "TeamColor": "#F05330",
+          "StatValue": 6.54,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1183,
+          "MatchesPlayed": 25,
+          "StatValueCount": 22,
+          "Rank": 265,
+          "ParticipantCountryCode": "NGA",
+          "TeamName": "Lorient",
+          "Positions": [
+            64
+          ]
+        },
+        {
+          "ParticipantName": "Miha Blazic",
+          "ParticiantId": 251237,
+          "TeamId": 8121,
+          "TeamColor": "#000000",
+          "StatValue": 6.54,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1979,
+          "MatchesPlayed": 24,
+          "StatValueCount": 24,
+          "Rank": 265,
+          "ParticipantCountryCode": "SVN",
+          "TeamName": "Angers",
+          "Positions": [
+            35
+          ]
+        },
+        {
+          "ParticipantName": "Yoann Cathline",
+          "ParticiantId": 1234634,
+          "TeamId": 8689,
+          "TeamColor": "#F05330",
+          "StatValue": 6.54,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1084,
+          "MatchesPlayed": 23,
+          "StatValueCount": 20,
+          "Rank": 265,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Lorient",
+          "Positions": [
+            87,
+            78
+          ]
+        },
+        {
+          "ParticipantName": "Yvon Mvogo",
+          "ParticiantId": 274787,
+          "TeamId": 8689,
+          "TeamColor": "#F05330",
+          "StatValue": 6.52,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1813,
+          "MatchesPlayed": 21,
+          "StatValueCount": 21,
+          "Rank": 268,
+          "ParticipantCountryCode": "SUI",
+          "TeamName": "Lorient",
+          "Positions": [
+            11
+          ]
+        },
+        {
+          "ParticipantName": "Mickaël Alphonse",
+          "ParticiantId": 465965,
+          "TeamId": 8576,
+          "TeamColor": "#D80005",
+          "StatValue": 6.51,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 1355,
+          "MatchesPlayed": 26,
+          "StatValueCount": 21,
+          "Rank": 269,
+          "ParticipantCountryCode": "GLP",
+          "TeamName": "Ajaccio",
+          "Positions": [
+            38
+          ]
+        },
+        {
+          "ParticipantName": "Oumar Gonzalez",
+          "ParticiantId": 771292,
+          "TeamId": 8576,
+          "TeamColor": "#D80005",
+          "StatValue": 6.5,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2578,
+          "MatchesPlayed": 30,
+          "StatValueCount": 30,
+          "Rank": 270,
+          "ParticipantCountryCode": "CMR",
+          "TeamName": "Ajaccio",
+          "Positions": [
+            34
+          ]
+        },
+        {
+          "ParticipantName": "Youssouf M'Changama",
+          "ParticiantId": 308824,
+          "TeamId": 8583,
+          "TeamColor": "#055DC6",
+          "StatValue": 6.5,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1076,
+          "MatchesPlayed": 26,
+          "StatValueCount": 20,
+          "Rank": 270,
+          "ParticipantCountryCode": "COM",
+          "TeamName": "Auxerre",
+          "Positions": [
+            86,
+            73
+          ]
+        },
+        {
+          "ParticipantName": "Bamba Dieng",
+          "ParticiantId": 1230848,
+          "TeamId": 8689,
+          "TeamColor": "#F05330",
+          "StatValue": 6.49,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 935,
+          "MatchesPlayed": 25,
+          "StatValueCount": 22,
+          "Rank": 272,
+          "ParticipantCountryCode": "SEN",
+          "TeamName": "Lorient",
+          "Positions": [
+            105
+          ]
+        },
+        {
+          "ParticipantName": "Gauthier Gallon",
+          "ParticiantId": 348409,
+          "TeamId": 10242,
+          "TeamColor": "#2A50A1",
+          "StatValue": 6.48,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2668,
+          "MatchesPlayed": 30,
+          "StatValueCount": 30,
+          "Rank": 273,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Troyes",
+          "Positions": [
+            11
+          ]
+        },
+        {
+          "ParticipantName": "Romain Hamouma",
+          "ParticiantId": 179845,
+          "TeamId": 8576,
+          "TeamColor": "#D80005",
+          "StatValue": 6.47,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1086,
+          "MatchesPlayed": 19,
+          "StatValueCount": 19,
+          "Rank": 274,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Ajaccio",
+          "Positions": [
+            105
+          ]
+        },
+        {
+          "ParticipantName": "Julian Jeanvier",
+          "ParticiantId": 352844,
+          "TeamId": 8583,
+          "TeamColor": "#055DC6",
+          "StatValue": 6.45,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1759,
+          "MatchesPlayed": 22,
+          "StatValueCount": 22,
+          "Rank": 275,
+          "ParticipantCountryCode": "GUI",
+          "TeamName": "Auxerre",
+          "Positions": [
+            37
+          ]
+        },
+        {
+          "ParticipantName": "Mitchell van Bergen",
+          "ParticiantId": 709734,
+          "TeamId": 9837,
+          "TeamColor": "#FF4C4C",
+          "StatValue": 6.45,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 888,
+          "MatchesPlayed": 28,
+          "StatValueCount": 23,
+          "Rank": 275,
+          "ParticipantCountryCode": "NED",
+          "TeamName": "Reims",
+          "Positions": [
+            83
+          ]
+        },
+        {
+          "ParticipantName": "Abdallah Sima",
+          "ParticiantId": 1189856,
+          "TeamId": 8121,
+          "TeamColor": "#000000",
+          "StatValue": 6.44,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1832,
+          "MatchesPlayed": 34,
+          "StatValueCount": 32,
+          "Rank": 277,
+          "ParticipantCountryCode": "SEN",
+          "TeamName": "Angers",
+          "Positions": [
+            86
+          ]
+        },
+        {
+          "ParticipantName": "Ryad Nouri",
+          "ParticiantId": 179823,
+          "TeamId": 8576,
+          "TeamColor": "#D80005",
+          "StatValue": 6.43,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1690,
+          "MatchesPlayed": 33,
+          "StatValueCount": 32,
+          "Rank": 278,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Ajaccio",
+          "Positions": [
+            72
+          ]
+        },
+        {
+          "ParticipantName": "Mounaïm El Idrissy",
+          "ParticiantId": 971794,
+          "TeamId": 8576,
+          "TeamColor": "#D80005",
+          "StatValue": 6.43,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 2507,
+          "MatchesPlayed": 32,
+          "StatValueCount": 32,
+          "Rank": 279,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Ajaccio",
+          "Positions": [
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Arbër Zeneli",
+          "ParticiantId": 520659,
+          "TeamId": 9837,
+          "TeamColor": "#FF4C4C",
+          "StatValue": 6.43,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 999,
+          "MatchesPlayed": 23,
+          "StatValueCount": 20,
+          "Rank": 279,
+          "ParticipantCountryCode": "KVX",
+          "TeamName": "Reims",
+          "Positions": [
+            107,
+            103,
+            72
+          ]
+        },
+        {
+          "ParticipantName": "M'Baye Niang",
+          "ParticiantId": 46241,
+          "TeamId": 8583,
+          "TeamColor": "#055DC6",
+          "StatValue": 6.42,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1486,
+          "MatchesPlayed": 30,
+          "StatValueCount": 26,
+          "Rank": 281,
+          "ParticipantCountryCode": "SEN",
+          "TeamName": "Auxerre",
+          "Positions": [
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Komnen Andric",
+          "ParticiantId": 435719,
+          "TeamId": 8311,
+          "TeamColor": "#AF1C41",
+          "StatValue": 6.42,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 1443,
+          "MatchesPlayed": 34,
+          "StatValueCount": 31,
+          "Rank": 282,
+          "ParticipantCountryCode": "SRB",
+          "TeamName": "Clermont",
+          "Positions": [
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Ismail Jakobs",
+          "ParticiantId": 906945,
+          "TeamId": 9829,
+          "TeamColor": "#C80C13",
+          "StatValue": 6.42,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1100,
+          "MatchesPlayed": 32,
+          "StatValueCount": 23,
+          "Rank": 283,
+          "ParticipantCountryCode": "SEN",
+          "TeamName": "Monaco",
+          "Positions": [
+            38
+          ]
+        },
+        {
+          "ParticipantName": "Benjamin Leroy",
+          "ParticiantId": 181619,
+          "TeamId": 8576,
+          "TeamColor": "#D80005",
+          "StatValue": 6.42,
+          "SubStatValue": 2.0,
+          "MinutesPlayed": 2799,
+          "MatchesPlayed": 32,
+          "StatValueCount": 31,
+          "Rank": 284,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Ajaccio",
+          "Positions": [
+            11
+          ]
+        },
+        {
+          "ParticipantName": "Cédric Avinel",
+          "ParticiantId": 46431,
+          "TeamId": 8576,
+          "TeamColor": "#D80005",
+          "StatValue": 6.4,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1792,
+          "MatchesPlayed": 24,
+          "StatValueCount": 21,
+          "Rank": 285,
+          "ParticipantCountryCode": "GLP",
+          "TeamName": "Ajaccio",
+          "Positions": [
+            34
+          ]
+        },
+        {
+          "ParticipantName": "Kevin Spadanuda",
+          "ParticiantId": 1086018,
+          "TeamId": 8576,
+          "TeamColor": "#D80005",
+          "StatValue": 6.39,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1066,
+          "MatchesPlayed": 22,
+          "StatValueCount": 21,
+          "Rank": 286,
+          "ParticipantCountryCode": "SUI",
+          "TeamName": "Ajaccio",
+          "Positions": [
+            67,
+            76,
+            87
+          ]
+        },
+        {
+          "ParticipantName": "Sada Thioub",
+          "ParticiantId": 611534,
+          "TeamId": 8121,
+          "TeamColor": "#000000",
+          "StatValue": 6.39,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1055,
+          "MatchesPlayed": 27,
+          "StatValueCount": 22,
+          "Rank": 286,
+          "ParticipantCountryCode": "SEN",
+          "TeamName": "Angers",
+          "Positions": [
+            51
+          ]
+        },
+        {
+          "ParticipantName": "Amine Salama",
+          "ParticiantId": 1332549,
+          "TeamId": 8121,
+          "TeamColor": "#000000",
+          "StatValue": 6.37,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1245,
+          "MatchesPlayed": 25,
+          "StatValueCount": 24,
+          "Rank": 288,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Angers",
+          "Positions": [
+            106,
+            83
+          ]
+        },
+        {
+          "ParticipantName": "Erik Palmer-Brown",
+          "ParticiantId": 525133,
+          "TeamId": 10242,
+          "TeamColor": "#2A50A1",
+          "StatValue": 6.36,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 3193,
+          "MatchesPlayed": 38,
+          "StatValueCount": 37,
+          "Rank": 289,
+          "ParticipantCountryCode": "USA",
+          "TeamName": "Troyes",
+          "Positions": [
+            34
+          ]
+        },
+        {
+          "ParticipantName": "Cédric Hountondji",
+          "ParticiantId": 473858,
+          "TeamId": 8121,
+          "TeamColor": "#000000",
+          "StatValue": 6.35,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 3097,
+          "MatchesPlayed": 36,
+          "StatValueCount": 36,
+          "Rank": 290,
+          "ParticipantCountryCode": "BEN",
+          "TeamName": "Angers",
+          "Positions": [
+            34
+          ]
+        },
+        {
+          "ParticipantName": "Moussa Dembélé",
+          "ParticiantId": 509148,
+          "TeamId": 9748,
+          "TeamColor": "#0160A0",
+          "StatValue": 6.32,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 865,
+          "MatchesPlayed": 23,
+          "StatValueCount": 19,
+          "Rank": 291,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Lyon",
+          "Positions": [
+            106
+          ]
+        },
+        {
+          "ParticipantName": "Valère Germain",
+          "ParticiantId": 239259,
+          "TeamId": 10249,
+          "TeamColor": "#40547D",
+          "StatValue": 6.29,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 669,
+          "MatchesPlayed": 31,
+          "StatValueCount": 21,
+          "Rank": 292,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Montpellier",
+          "Positions": [
+            105,
+            86
+          ]
+        },
+        {
+          "ParticipantName": "Abdoulaye Bamba",
+          "ParticiantId": 210400,
+          "TeamId": 8121,
+          "TeamColor": "#000000",
+          "StatValue": 6.29,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1358,
+          "MatchesPlayed": 21,
+          "StatValueCount": 19,
+          "Rank": 292,
+          "ParticipantCountryCode": "CIV",
+          "TeamName": "Angers",
+          "Positions": [
+            34
+          ]
+        },
+        {
+          "ParticipantName": "Clément Vidal",
+          "ParticiantId": 1078287,
+          "TeamId": 8576,
+          "TeamColor": "#D80005",
+          "StatValue": 6.24,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 1901,
+          "MatchesPlayed": 26,
+          "StatValueCount": 22,
+          "Rank": 294,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Ajaccio",
+          "Positions": [
+            35
+          ]
+        },
+        {
+          "ParticipantName": "Ado Onaiwu",
+          "ParticiantId": 628310,
+          "TeamId": 9941,
+          "TeamColor": "#5b417b",
+          "StatValue": 6.22,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1068,
+          "MatchesPlayed": 34,
+          "StatValueCount": 31,
+          "Rank": 295,
+          "ParticipantCountryCode": "JPN",
+          "TeamName": "Toulouse",
+          "Positions": [
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Iké Ugbo",
+          "ParticiantId": 759823,
+          "TeamId": 10242,
+          "TeamColor": "#2A50A1",
+          "StatValue": 6.15,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 888,
+          "MatchesPlayed": 25,
+          "StatValueCount": 20,
+          "Rank": 296,
+          "ParticipantCountryCode": "CAN",
+          "TeamName": "Troyes",
+          "Positions": [
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Paul Bernardoni",
+          "ParticiantId": 602493,
+          "TeamId": 8121,
+          "TeamColor": "#000000",
+          "StatValue": 6.12,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 2430,
+          "MatchesPlayed": 27,
+          "StatValueCount": 27,
+          "Rank": 297,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Angers",
+          "Positions": [
+            11
+          ]
+        },
+        {
+          "ParticipantName": "Benoit Costil",
+          "ParticiantId": 11319,
+          "TeamId": 8583,
+          "TeamColor": "#055DC6",
+          "StatValue": 6.12,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 1710,
+          "MatchesPlayed": 19,
+          "StatValueCount": 19,
+          "Rank": 297,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Auxerre",
+          "Positions": [
+            11
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 2,
+      "SubstatDecimals": 0,
+      "Order": 4,
+      "Category": "Top Stat",
+      "LocalizedCategoryId": "top_stats"
+    }
+  ],
+  "LeagueName": "Ligue 1"
+}

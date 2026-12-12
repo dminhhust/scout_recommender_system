@@ -1,0 +1,4194 @@
+{
+  "TopLists": [
+    {
+      "StatName": "goals",
+      "Title": "Top scorer",
+      "Subtitle": "Penalty goals",
+      "LocalizedTitleId": "goals_title",
+      "LocalizedSubtitleId": "goals_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "Karim Benzema",
+          "ParticiantId": 26166,
+          "TeamId": 8633,
+          "TeamColor": "#085098",
+          "StatValue": 27.0,
+          "SubStatValue": 7.0,
+          "MinutesPlayed": 2596,
+          "MatchesPlayed": 32,
+          "StatValueCount": 19,
+          "Rank": 1,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Real Madrid",
+          "Positions": [
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Iago Aspas",
+          "ParticiantId": 174472,
+          "TeamId": 9910,
+          "TeamColor": "#67ade0",
+          "StatValue": 18.0,
+          "SubStatValue": 3.0,
+          "MinutesPlayed": 3093,
+          "MatchesPlayed": 37,
+          "StatValueCount": 14,
+          "Rank": 2,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Celta de Vigo",
+          "Positions": [
+            103,
+            84
+          ]
+        },
+        {
+          "ParticipantName": "Vinícius Júnior",
+          "ParticiantId": 846033,
+          "TeamId": 8633,
+          "TeamColor": "#085098",
+          "StatValue": 17.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2699,
+          "MatchesPlayed": 35,
+          "StatValueCount": 12,
+          "Rank": 3,
+          "ParticipantCountryCode": "BRA",
+          "TeamName": "Real Madrid",
+          "Positions": [
+            107,
+            106,
+            78
+          ]
+        }
+      ],
+      "StatFormat": "number",
+      "SubstatFormat": "number",
+      "StatDecimals": 0,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/87/season/16520/goals.json",
+      "Order": 1,
+      "Category": "Top Stat",
+      "LocalizedCategoryId": "top_stats"
+    },
+    {
+      "StatName": "goal_assist",
+      "Title": "Assists",
+      "Subtitle": "Expected assist (xA)",
+      "LocalizedTitleId": "goal_assist_title",
+      "LocalizedSubtitleId": "expected_assists",
+      "StatList": [
+        {
+          "ParticipantName": "Ousmane Dembélé",
+          "ParticiantId": 692984,
+          "TeamId": 8634,
+          "TeamColor": "#971e48",
+          "StatValue": 13.0,
+          "SubStatValue": 9.2,
+          "MinutesPlayed": 1411,
+          "MatchesPlayed": 21,
+          "StatValueCount": 9,
+          "Rank": 1,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Barcelona",
+          "Positions": [
+            105,
+            83
+          ]
+        },
+        {
+          "ParticipantName": "Karim Benzema",
+          "ParticiantId": 26166,
+          "TeamId": 8633,
+          "TeamColor": "#085098",
+          "StatValue": 12.0,
+          "SubStatValue": 7.4,
+          "MinutesPlayed": 2596,
+          "MatchesPlayed": 32,
+          "StatValueCount": 9,
+          "Rank": 2,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Real Madrid",
+          "Positions": [
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Iker Muniain",
+          "ParticiantId": 179772,
+          "TeamId": 8315,
+          "TeamColor": "#E2001A",
+          "StatValue": 10.0,
+          "SubStatValue": 8.4,
+          "MinutesPlayed": 2802,
+          "MatchesPlayed": 35,
+          "StatValueCount": 9,
+          "Rank": 3,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Athletic Club",
+          "Positions": [
+            85
+          ]
+        }
+      ],
+      "StatFormat": "number",
+      "SubstatFormat": "fraction",
+      "StatDecimals": 0,
+      "SubstatDecimals": 1,
+      "StatLocation": "https://data.fotmob.com/stats/87/season/16520/goal_assist.json",
+      "Order": 2,
+      "Category": "Top Stat",
+      "LocalizedCategoryId": "top_stats"
+    },
+    {
+      "StatName": "_goals_and_goal_assist",
+      "Title": "Goals + Assists",
+      "Subtitle": "xG + xA",
+      "LocalizedTitleId": "goals_and_assists",
+      "LocalizedSubtitleId": "xg_and_xa",
+      "StatList": [
+        {
+          "ParticipantName": "Karim Benzema",
+          "ParticiantId": 26166,
+          "TeamId": 8633,
+          "TeamColor": "#085098",
+          "StatValue": 39.0,
+          "SubStatValue": 31.5,
+          "MinutesPlayed": 2596,
+          "MatchesPlayed": 32,
+          "StatValueCount": 1,
+          "Rank": 1,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Real Madrid",
+          "Positions": [
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Vinícius Júnior",
+          "ParticiantId": 846033,
+          "TeamId": 8633,
+          "TeamColor": "#085098",
+          "StatValue": 27.0,
+          "SubStatValue": 20.2,
+          "MinutesPlayed": 2699,
+          "MatchesPlayed": 35,
+          "StatValueCount": 1,
+          "Rank": 2,
+          "ParticipantCountryCode": "BRA",
+          "TeamName": "Real Madrid",
+          "Positions": [
+            107,
+            106,
+            78
+          ]
+        },
+        {
+          "ParticipantName": "Iago Aspas",
+          "ParticiantId": 174472,
+          "TeamId": 9910,
+          "TeamColor": "#67ade0",
+          "StatValue": 24.0,
+          "SubStatValue": 20.0,
+          "MinutesPlayed": 3093,
+          "MatchesPlayed": 37,
+          "StatValueCount": 1,
+          "Rank": 3,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Celta de Vigo",
+          "Positions": [
+            103,
+            84
+          ]
+        }
+      ],
+      "StatFormat": "number",
+      "SubstatFormat": "fraction",
+      "StatDecimals": 0,
+      "SubstatDecimals": 1,
+      "StatLocation": "https://data.fotmob.com/stats/87/season/16520/_goals_and_goal_assist.json",
+      "Order": 3,
+      "Category": "Top Stat",
+      "LocalizedCategoryId": "top_stats"
+    },
+    {
+      "StatName": "rating",
+      "Title": "FotMob rating",
+      "Subtitle": "Player of the Match",
+      "LocalizedTitleId": "rating_title",
+      "LocalizedSubtitleId": "rating_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "Karim Benzema",
+          "ParticiantId": 26166,
+          "TeamId": 8633,
+          "TeamColor": "#085098",
+          "StatValue": 8.03,
+          "SubStatValue": 12.0,
+          "MinutesPlayed": 2596,
+          "MatchesPlayed": 32,
+          "StatValueCount": 32,
+          "Rank": 1,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Real Madrid",
+          "Positions": [
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Vinícius Júnior",
+          "ParticiantId": 846033,
+          "TeamId": 8633,
+          "TeamColor": "#085098",
+          "StatValue": 7.79,
+          "SubStatValue": 6.0,
+          "MinutesPlayed": 2699,
+          "MatchesPlayed": 35,
+          "StatValueCount": 34,
+          "Rank": 2,
+          "ParticipantCountryCode": "BRA",
+          "TeamName": "Real Madrid",
+          "Positions": [
+            107,
+            106,
+            78
+          ]
+        },
+        {
+          "ParticipantName": "Jordi Alba",
+          "ParticiantId": 150739,
+          "TeamId": 8634,
+          "TeamColor": "#971e48",
+          "StatValue": 7.78,
+          "SubStatValue": 3.0,
+          "MinutesPlayed": 2648,
+          "MatchesPlayed": 30,
+          "StatValueCount": 30,
+          "Rank": 3,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Barcelona",
+          "Positions": [
+            38,
+            107
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 2,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/87/season/16520/rating.json",
+      "Order": 4,
+      "Category": "Top Stat",
+      "LocalizedCategoryId": "top_stats"
+    },
+    {
+      "StatName": "mins_played",
+      "Title": "Minutes played",
+      "Subtitle": "Total matches",
+      "LocalizedTitleId": "minutes_played",
+      "LocalizedSubtitleId": "penalty_conceded_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "Jan Oblak",
+          "ParticiantId": 177126,
+          "TeamId": 9906,
+          "TeamColor": "#C63527",
+          "StatValue": 3420.0,
+          "SubStatValue": 38.0,
+          "MinutesPlayed": 3420,
+          "MatchesPlayed": 38,
+          "StatValueCount": 38,
+          "Rank": 1,
+          "ParticipantCountryCode": "SVN",
+          "TeamName": "Atlético de Madrid",
+          "Positions": [
+            11
+          ]
+        },
+        {
+          "ParticipantName": "Jeremías Ledesma",
+          "ParticiantId": 486981,
+          "TeamId": 8385,
+          "TeamColor": "#1868B0",
+          "StatValue": 3420.0,
+          "SubStatValue": 38.0,
+          "MinutesPlayed": 3420,
+          "MatchesPlayed": 38,
+          "StatValueCount": 38,
+          "Rank": 1,
+          "ParticipantCountryCode": "ARG",
+          "TeamName": "Cádiz",
+          "Positions": [
+            11
+          ]
+        },
+        {
+          "ParticipantName": "Matías Dituro",
+          "ParticiantId": 592412,
+          "TeamId": 9910,
+          "TeamColor": "#67ade0",
+          "StatValue": 3420.0,
+          "SubStatValue": 38.0,
+          "MinutesPlayed": 3420,
+          "MatchesPlayed": 38,
+          "StatValueCount": 38,
+          "Rank": 1,
+          "ParticipantCountryCode": "ARG",
+          "TeamName": "Celta de Vigo",
+          "Positions": [
+            11
+          ]
+        }
+      ],
+      "StatFormat": "number",
+      "SubstatFormat": "number",
+      "StatDecimals": 0,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/87/season/16520/mins_played.json",
+      "Order": 5,
+      "Category": "Top Stat",
+      "LocalizedCategoryId": "top_stats"
+    },
+    {
+      "StatName": "goals_per_90",
+      "Title": "Goals per 90",
+      "Subtitle": "Goals",
+      "LocalizedTitleId": "goals_per_90_title",
+      "LocalizedSubtitleId": "goals",
+      "StatList": [
+        {
+          "ParticipantName": "Karim Benzema",
+          "ParticiantId": 26166,
+          "TeamId": 8633,
+          "TeamColor": "#085098",
+          "StatValue": 0.94,
+          "SubStatValue": 27.0,
+          "MinutesPlayed": 2596,
+          "MatchesPlayed": 32,
+          "StatValueCount": 19,
+          "Rank": 1,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Real Madrid",
+          "Positions": [
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Luuk de Jong",
+          "ParticiantId": 150201,
+          "TeamId": 8634,
+          "TeamColor": "#971e48",
+          "StatValue": 0.84,
+          "SubStatValue": 6.0,
+          "MinutesPlayed": 643,
+          "MatchesPlayed": 21,
+          "StatValueCount": 6,
+          "Rank": 2,
+          "ParticipantCountryCode": "NED",
+          "TeamName": "Barcelona",
+          "Positions": [
+            105
+          ]
+        },
+        {
+          "ParticipantName": "Juanmi",
+          "ParticiantId": 191873,
+          "TeamId": 8603,
+          "TeamColor": "#009048",
+          "StatValue": 0.67,
+          "SubStatValue": 16.0,
+          "MinutesPlayed": 2145,
+          "MatchesPlayed": 33,
+          "StatValueCount": 12,
+          "Rank": 3,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Real Betis",
+          "Positions": [
+            115
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 2,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/87/season/16520/goals_per_90.json",
+      "Order": 11,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "expected_goals",
+      "Title": "Expected goals (xG)",
+      "Subtitle": "Goals",
+      "LocalizedTitleId": "expected_goals",
+      "LocalizedSubtitleId": "goals",
+      "StatList": [
+        {
+          "ParticipantName": "Karim Benzema",
+          "ParticiantId": 26166,
+          "TeamId": 8633,
+          "TeamColor": "#085098",
+          "StatValue": 24.1,
+          "SubStatValue": 27.0,
+          "MinutesPlayed": 2596,
+          "MatchesPlayed": 32,
+          "StatValueCount": 31,
+          "Rank": 1,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Real Madrid",
+          "Positions": [
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Raúl de Tomás",
+          "ParticiantId": 359196,
+          "TeamId": 8558,
+          "TeamColor": "#1954B2",
+          "StatValue": 15.0,
+          "SubStatValue": 17.0,
+          "MinutesPlayed": 2923,
+          "MatchesPlayed": 34,
+          "StatValueCount": 33,
+          "Rank": 2,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Espanyol",
+          "Positions": [
+            115
+          ]
+        },
+        {
+          "ParticipantName": "José Luis Morales",
+          "ParticiantId": 477472,
+          "TeamId": 8581,
+          "TeamColor": "#335686",
+          "StatValue": 14.4,
+          "SubStatValue": 13.0,
+          "MinutesPlayed": 2723,
+          "MatchesPlayed": 35,
+          "StatValueCount": 30,
+          "Rank": 3,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Levante",
+          "Positions": [
+            106
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/87/season/16520/expected_goals.json",
+      "Order": 12,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "expected_goals_per_90",
+      "Title": "Expected goals (xG) per 90",
+      "Subtitle": "Goals per 90",
+      "LocalizedTitleId": "expected_goals_per_90",
+      "LocalizedSubtitleId": "goals_per_90_title",
+      "StatList": [
+        {
+          "ParticipantName": "Karim Benzema",
+          "ParticiantId": 26166,
+          "TeamId": 8633,
+          "TeamColor": "#085098",
+          "StatValue": 0.84,
+          "SubStatValue": 0.94,
+          "MinutesPlayed": 2596,
+          "MatchesPlayed": 32,
+          "StatValueCount": 31,
+          "Rank": 1,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Real Madrid",
+          "Positions": [
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Arnaut Danjuma",
+          "ParticiantId": 704151,
+          "TeamId": 10205,
+          "TeamColor": "#e19d00",
+          "StatValue": 0.72,
+          "SubStatValue": 0.61,
+          "MinutesPlayed": 1477,
+          "MatchesPlayed": 23,
+          "StatValueCount": 21,
+          "Rank": 2,
+          "ParticipantCountryCode": "NED",
+          "TeamName": "Villarreal",
+          "Positions": [
+            78,
+            106,
+            87
+          ]
+        },
+        {
+          "ParticipantName": "Luuk de Jong",
+          "ParticiantId": 150201,
+          "TeamId": 8634,
+          "TeamColor": "#971e48",
+          "StatValue": 0.65,
+          "SubStatValue": 0.84,
+          "MinutesPlayed": 643,
+          "MatchesPlayed": 21,
+          "StatValueCount": 13,
+          "Rank": 3,
+          "ParticipantCountryCode": "NED",
+          "TeamName": "Barcelona",
+          "Positions": [
+            105
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "fraction",
+      "StatDecimals": 2,
+      "SubstatDecimals": 2,
+      "StatLocation": "https://data.fotmob.com/stats/87/season/16520/expected_goals_per_90.json",
+      "Order": 13,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "expected_goalsontarget",
+      "Title": "Expected goals on target (xGOT)",
+      "Subtitle": "Goals",
+      "LocalizedTitleId": "expected_goals_on_target_variant",
+      "LocalizedSubtitleId": "goals",
+      "StatList": [
+        {
+          "ParticipantName": "Karim Benzema",
+          "ParticiantId": 26166,
+          "TeamId": 8633,
+          "TeamColor": "#085098",
+          "StatValue": 25.2,
+          "SubStatValue": 27.0,
+          "MinutesPlayed": 2596,
+          "MatchesPlayed": 32,
+          "StatValueCount": 27,
+          "Rank": 1,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Real Madrid",
+          "Positions": [
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Iago Aspas",
+          "ParticiantId": 174472,
+          "TeamId": 9910,
+          "TeamColor": "#67ade0",
+          "StatValue": 18.4,
+          "SubStatValue": 18.0,
+          "MinutesPlayed": 3093,
+          "MatchesPlayed": 37,
+          "StatValueCount": 24,
+          "Rank": 2,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Celta de Vigo",
+          "Positions": [
+            103,
+            84
+          ]
+        },
+        {
+          "ParticipantName": "Raúl de Tomás",
+          "ParticiantId": 359196,
+          "TeamId": 8558,
+          "TeamColor": "#1954B2",
+          "StatValue": 18.1,
+          "SubStatValue": 17.0,
+          "MinutesPlayed": 2923,
+          "MatchesPlayed": 34,
+          "StatValueCount": 24,
+          "Rank": 3,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Espanyol",
+          "Positions": [
+            115
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/87/season/16520/expected_goalsontarget.json",
+      "Order": 14,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "ontarget_scoring_att",
+      "Title": "Shots on target per 90",
+      "Subtitle": "Shots on target",
+      "LocalizedTitleId": "shots_on_target_per_90",
+      "LocalizedSubtitleId": "ShotsOnTarget",
+      "StatList": [
+        {
+          "ParticipantName": "Karim Benzema",
+          "ParticiantId": 26166,
+          "TeamId": 8633,
+          "TeamColor": "#085098",
+          "StatValue": 2.0,
+          "SubStatValue": 46.1,
+          "MinutesPlayed": 2596,
+          "MatchesPlayed": 32,
+          "StatValueCount": 27,
+          "Rank": 1,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Real Madrid",
+          "Positions": [
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Marco Asensio",
+          "ParticiantId": 498033,
+          "TeamId": 8633,
+          "TeamColor": "#085098",
+          "StatValue": 1.8,
+          "SubStatValue": 53.1,
+          "MinutesPlayed": 1728,
+          "MatchesPlayed": 31,
+          "StatValueCount": 15,
+          "Rank": 2,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Real Madrid",
+          "Positions": [
+            85,
+            83,
+            73,
+            64
+          ]
+        },
+        {
+          "ParticipantName": "Arnaut Danjuma",
+          "ParticiantId": 704151,
+          "TeamId": 10205,
+          "TeamColor": "#e19d00",
+          "StatValue": 1.8,
+          "SubStatValue": 46.8,
+          "MinutesPlayed": 1477,
+          "MatchesPlayed": 23,
+          "StatValueCount": 14,
+          "Rank": 3,
+          "ParticipantCountryCode": "NED",
+          "TeamName": "Villarreal",
+          "Positions": [
+            78,
+            106,
+            87
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "percent",
+      "StatDecimals": 1,
+      "SubstatDecimals": 1,
+      "StatLocation": "https://data.fotmob.com/stats/87/season/16520/ontarget_scoring_att.json",
+      "Order": 15,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "total_scoring_att",
+      "Title": "Shots per 90",
+      "Subtitle": "Shot conversion rate",
+      "LocalizedTitleId": "shots_per_90",
+      "LocalizedSubtitleId": "shot_conversion_rate",
+      "StatList": [
+        {
+          "ParticipantName": "Bebé",
+          "ParticiantId": 210065,
+          "TeamId": 8370,
+          "TeamColor": "#EB3A32",
+          "StatValue": 5.3,
+          "SubStatValue": 2.0,
+          "MinutesPlayed": 851,
+          "MatchesPlayed": 29,
+          "StatValueCount": 24,
+          "Rank": 1,
+          "ParticipantCountryCode": "CPV",
+          "TeamName": "Rayo Vallecano",
+          "Positions": [
+            87
+          ]
+        },
+        {
+          "ParticipantName": "Karim Benzema",
+          "ParticiantId": 26166,
+          "TeamId": 8633,
+          "TeamColor": "#085098",
+          "StatValue": 4.4,
+          "SubStatValue": 21.1,
+          "MinutesPlayed": 2596,
+          "MatchesPlayed": 32,
+          "StatValueCount": 31,
+          "Rank": 2,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Real Madrid",
+          "Positions": [
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Arnaut Danjuma",
+          "ParticiantId": 704151,
+          "TeamId": 10205,
+          "TeamColor": "#e19d00",
+          "StatValue": 3.8,
+          "SubStatValue": 16.1,
+          "MinutesPlayed": 1477,
+          "MatchesPlayed": 23,
+          "StatValueCount": 21,
+          "Rank": 3,
+          "ParticipantCountryCode": "NED",
+          "TeamName": "Villarreal",
+          "Positions": [
+            78,
+            106,
+            87
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "percent",
+      "StatDecimals": 1,
+      "SubstatDecimals": 1,
+      "StatLocation": "https://data.fotmob.com/stats/87/season/16520/total_scoring_att.json",
+      "Order": 16,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "accurate_pass",
+      "Title": "Accurate passes per 90",
+      "Subtitle": "Pass success",
+      "LocalizedTitleId": "accurate_pass_per_90",
+      "LocalizedSubtitleId": "accurate_pass_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "Toni Kroos",
+          "ParticiantId": 95078,
+          "TeamId": 8633,
+          "TeamColor": "#085098",
+          "StatValue": 87.1,
+          "SubStatValue": 94.9,
+          "MinutesPlayed": 2108,
+          "MatchesPlayed": 28,
+          "StatValueCount": 28,
+          "Rank": 1,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "Real Madrid",
+          "Positions": [
+            66
+          ]
+        },
+        {
+          "ParticipantName": "Clément Lenglet",
+          "ParticiantId": 488412,
+          "TeamId": 8634,
+          "TeamColor": "#971e48",
+          "StatValue": 81.4,
+          "SubStatValue": 91.0,
+          "MinutesPlayed": 818,
+          "MatchesPlayed": 21,
+          "StatValueCount": 20,
+          "Rank": 2,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Barcelona",
+          "Positions": [
+            36
+          ]
+        },
+        {
+          "ParticipantName": "Jordi Alba",
+          "ParticiantId": 150739,
+          "TeamId": 8634,
+          "TeamColor": "#971e48",
+          "StatValue": 70.4,
+          "SubStatValue": 86.6,
+          "MinutesPlayed": 2648,
+          "MatchesPlayed": 30,
+          "StatValueCount": 30,
+          "Rank": 3,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Barcelona",
+          "Positions": [
+            38,
+            107
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "percent",
+      "StatDecimals": 1,
+      "SubstatDecimals": 1,
+      "StatLocation": "https://data.fotmob.com/stats/87/season/16520/accurate_pass.json",
+      "Order": 17,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "big_chance_created",
+      "Title": "Big chances created",
+      "Subtitle": "Total assists",
+      "LocalizedTitleId": "big_chance_created_team_title",
+      "LocalizedSubtitleId": "big_chance_created_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "Karim Benzema",
+          "ParticiantId": 26166,
+          "TeamId": 8633,
+          "TeamColor": "#085098",
+          "StatValue": 15.0,
+          "SubStatValue": 12.0,
+          "MinutesPlayed": 2596,
+          "MatchesPlayed": 32,
+          "StatValueCount": 10,
+          "Rank": 1,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Real Madrid",
+          "Positions": [
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Iker Muniain",
+          "ParticiantId": 179772,
+          "TeamId": 8315,
+          "TeamColor": "#E2001A",
+          "StatValue": 15.0,
+          "SubStatValue": 10.0,
+          "MinutesPlayed": 2802,
+          "MatchesPlayed": 35,
+          "StatValueCount": 9,
+          "Rank": 2,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Athletic Club",
+          "Positions": [
+            85
+          ]
+        },
+        {
+          "ParticipantName": "Ousmane Dembélé",
+          "ParticiantId": 692984,
+          "TeamId": 8634,
+          "TeamColor": "#971e48",
+          "StatValue": 13.0,
+          "SubStatValue": 13.0,
+          "MinutesPlayed": 1411,
+          "MatchesPlayed": 21,
+          "StatValueCount": 10,
+          "Rank": 3,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Barcelona",
+          "Positions": [
+            105,
+            83
+          ]
+        }
+      ],
+      "StatFormat": "number",
+      "SubstatFormat": "number",
+      "StatDecimals": 0,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/87/season/16520/big_chance_created.json",
+      "Order": 18,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "total_att_assist",
+      "Title": "Chances created",
+      "Subtitle": "Chances created per 90",
+      "LocalizedTitleId": "chances_created",
+      "LocalizedSubtitleId": "chances_created_per_90",
+      "StatList": [
+        {
+          "ParticipantName": "Iker Muniain",
+          "ParticiantId": 179772,
+          "TeamId": 8315,
+          "TeamColor": "#E2001A",
+          "StatValue": 107.0,
+          "SubStatValue": 3.4,
+          "MinutesPlayed": 2802,
+          "MatchesPlayed": 35,
+          "StatValueCount": 32,
+          "Rank": 1,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Athletic Club",
+          "Positions": [
+            85
+          ]
+        },
+        {
+          "ParticipantName": "Nabil Fekir",
+          "ParticiantId": 469852,
+          "TeamId": 8603,
+          "TeamColor": "#009048",
+          "StatValue": 84.0,
+          "SubStatValue": 2.7,
+          "MinutesPlayed": 2807,
+          "MatchesPlayed": 34,
+          "StatValueCount": 33,
+          "Rank": 2,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Real Betis",
+          "Positions": [
+            85,
+            106
+          ]
+        },
+        {
+          "ParticipantName": "Vinícius Júnior",
+          "ParticiantId": 846033,
+          "TeamId": 8633,
+          "TeamColor": "#085098",
+          "StatValue": 68.0,
+          "SubStatValue": 2.3,
+          "MinutesPlayed": 2699,
+          "MatchesPlayed": 35,
+          "StatValueCount": 32,
+          "Rank": 3,
+          "ParticipantCountryCode": "BRA",
+          "TeamName": "Real Madrid",
+          "Positions": [
+            107,
+            106,
+            78
+          ]
+        }
+      ],
+      "StatFormat": "number",
+      "SubstatFormat": "fraction",
+      "StatDecimals": 0,
+      "SubstatDecimals": 1,
+      "StatLocation": "https://data.fotmob.com/stats/87/season/16520/total_att_assist.json",
+      "Order": 19,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "accurate_long_balls",
+      "Title": "Accurate long balls per 90",
+      "Subtitle": "Successful long balls %",
+      "LocalizedTitleId": "accurate_long_balls_title",
+      "LocalizedSubtitleId": "accurate_long_balls_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "Toni Kroos",
+          "ParticiantId": 95078,
+          "TeamId": 8633,
+          "TeamColor": "#085098",
+          "StatValue": 9.3,
+          "SubStatValue": 87.2,
+          "MinutesPlayed": 2108,
+          "MatchesPlayed": 28,
+          "StatValueCount": 27,
+          "Rank": 1,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "Real Madrid",
+          "Positions": [
+            66
+          ]
+        },
+        {
+          "ParticipantName": "Casemiro",
+          "ParticiantId": 208494,
+          "TeamId": 8633,
+          "TeamColor": "#085098",
+          "StatValue": 6.1,
+          "SubStatValue": 76.1,
+          "MinutesPlayed": 2575,
+          "MatchesPlayed": 32,
+          "StatValueCount": 32,
+          "Rank": 2,
+          "ParticipantCountryCode": "BRA",
+          "TeamName": "Real Madrid",
+          "Positions": [
+            64,
+            75
+          ]
+        },
+        {
+          "ParticipantName": "Alejandro Catena",
+          "ParticiantId": 814663,
+          "TeamId": 8370,
+          "TeamColor": "#EB3A32",
+          "StatValue": 6.1,
+          "SubStatValue": 56.4,
+          "MinutesPlayed": 3240,
+          "MatchesPlayed": 36,
+          "StatValueCount": 36,
+          "Rank": 3,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Rayo Vallecano",
+          "Positions": [
+            35
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "percent",
+      "StatDecimals": 1,
+      "SubstatDecimals": 1,
+      "StatLocation": "https://data.fotmob.com/stats/87/season/16520/accurate_long_balls.json",
+      "Order": 20,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "expected_assists",
+      "Title": "Expected assist (xA)",
+      "Subtitle": "Assists",
+      "LocalizedTitleId": "expected_assists",
+      "LocalizedSubtitleId": "goal_assist_title",
+      "StatList": [
+        {
+          "ParticipantName": "Ousmane Dembélé",
+          "ParticiantId": 692984,
+          "TeamId": 8634,
+          "TeamColor": "#971e48",
+          "StatValue": 9.2,
+          "SubStatValue": 13.0,
+          "MinutesPlayed": 1411,
+          "MatchesPlayed": 21,
+          "StatValueCount": 21,
+          "Rank": 1,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Barcelona",
+          "Positions": [
+            105,
+            83
+          ]
+        },
+        {
+          "ParticipantName": "Iker Muniain",
+          "ParticiantId": 179772,
+          "TeamId": 8315,
+          "TeamColor": "#E2001A",
+          "StatValue": 8.4,
+          "SubStatValue": 10.0,
+          "MinutesPlayed": 2802,
+          "MatchesPlayed": 35,
+          "StatValueCount": 35,
+          "Rank": 2,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Athletic Club",
+          "Positions": [
+            85
+          ]
+        },
+        {
+          "ParticipantName": "Vinícius Júnior",
+          "ParticiantId": 846033,
+          "TeamId": 8633,
+          "TeamColor": "#085098",
+          "StatValue": 7.7,
+          "SubStatValue": 10.0,
+          "MinutesPlayed": 2699,
+          "MatchesPlayed": 35,
+          "StatValueCount": 35,
+          "Rank": 3,
+          "ParticipantCountryCode": "BRA",
+          "TeamName": "Real Madrid",
+          "Positions": [
+            107,
+            106,
+            78
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/87/season/16520/expected_assists.json",
+      "Order": 21,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "expected_assists_per_90",
+      "Title": "Expected assist (xA) per 90",
+      "Subtitle": "Assists per 90",
+      "LocalizedTitleId": "expected_assists_per_90",
+      "LocalizedSubtitleId": "assists_per_90",
+      "StatList": [
+        {
+          "ParticipantName": "Ousmane Dembélé",
+          "ParticiantId": 692984,
+          "TeamId": 8634,
+          "TeamColor": "#971e48",
+          "StatValue": 0.59,
+          "SubStatValue": 0.8,
+          "MinutesPlayed": 1411,
+          "MatchesPlayed": 21,
+          "StatValueCount": 21,
+          "Rank": 1,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Barcelona",
+          "Positions": [
+            105,
+            83
+          ]
+        },
+        {
+          "ParticipantName": "Samuel Chukwueze",
+          "ParticiantId": 688300,
+          "TeamId": 10205,
+          "TeamColor": "#e19d00",
+          "StatValue": 0.28,
+          "SubStatValue": 0.2,
+          "MinutesPlayed": 1329,
+          "MatchesPlayed": 27,
+          "StatValueCount": 27,
+          "Rank": 2,
+          "ParticipantCountryCode": "NGA",
+          "TeamName": "Villarreal",
+          "Positions": [
+            87,
+            103,
+            72
+          ]
+        },
+        {
+          "ParticipantName": "Memphis Depay",
+          "ParticiantId": 303824,
+          "TeamId": 8634,
+          "TeamColor": "#971e48",
+          "StatValue": 0.28,
+          "SubStatValue": 0.1,
+          "MinutesPlayed": 1847,
+          "MatchesPlayed": 28,
+          "StatValueCount": 28,
+          "Rank": 3,
+          "ParticipantCountryCode": "NED",
+          "TeamName": "Barcelona",
+          "Positions": [
+            106
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "fraction",
+      "StatDecimals": 2,
+      "SubstatDecimals": 1,
+      "StatLocation": "https://data.fotmob.com/stats/87/season/16520/expected_assists_per_90.json",
+      "Order": 22,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "_expected_goals_and_expected_assists_per_90",
+      "Title": "xG + xA per 90",
+      "Subtitle": "Goals + Assists per 90",
+      "LocalizedTitleId": "xg_and_xa_per_90",
+      "LocalizedSubtitleId": "goals_and_assists_per_90",
+      "StatList": [
+        {
+          "ParticipantName": "Karim Benzema",
+          "ParticiantId": 26166,
+          "TeamId": 8633,
+          "TeamColor": "#085098",
+          "StatValue": 1.09,
+          "SubStatValue": 1.35,
+          "MinutesPlayed": 2596,
+          "MatchesPlayed": 32,
+          "StatValueCount": 1,
+          "Rank": 1,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Real Madrid",
+          "Positions": [
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Arnaut Danjuma",
+          "ParticiantId": 704151,
+          "TeamId": 10205,
+          "TeamColor": "#e19d00",
+          "StatValue": 0.82,
+          "SubStatValue": 0.79,
+          "MinutesPlayed": 1477,
+          "MatchesPlayed": 23,
+          "StatValueCount": 1,
+          "Rank": 2,
+          "ParticipantCountryCode": "NED",
+          "TeamName": "Villarreal",
+          "Positions": [
+            78,
+            106,
+            87
+          ]
+        },
+        {
+          "ParticipantName": "Memphis Depay",
+          "ParticiantId": 303824,
+          "TeamId": 8634,
+          "TeamColor": "#971e48",
+          "StatValue": 0.82,
+          "SubStatValue": 0.68,
+          "MinutesPlayed": 1847,
+          "MatchesPlayed": 28,
+          "StatValueCount": 1,
+          "Rank": 3,
+          "ParticipantCountryCode": "NED",
+          "TeamName": "Barcelona",
+          "Positions": [
+            106
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "fraction",
+      "StatDecimals": 2,
+      "SubstatDecimals": 2,
+      "StatLocation": "https://data.fotmob.com/stats/87/season/16520/_expected_goals_and_expected_assists_per_90.json",
+      "Order": 23,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "won_contest",
+      "Title": "Successful dribbles per 90",
+      "Subtitle": "Dribble percentage",
+      "LocalizedTitleId": "won_contest_per_90",
+      "LocalizedSubtitleId": "won_contest_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "Samuel Chukwueze",
+          "ParticiantId": 688300,
+          "TeamId": 10205,
+          "TeamColor": "#e19d00",
+          "StatValue": 4.5,
+          "SubStatValue": 53.2,
+          "MinutesPlayed": 1329,
+          "MatchesPlayed": 27,
+          "StatValueCount": 19,
+          "Rank": 1,
+          "ParticipantCountryCode": "NGA",
+          "TeamName": "Villarreal",
+          "Positions": [
+            87,
+            103,
+            72
+          ]
+        },
+        {
+          "ParticipantName": "Ousmane Dembélé",
+          "ParticiantId": 692984,
+          "TeamId": 8634,
+          "TeamColor": "#971e48",
+          "StatValue": 3.8,
+          "SubStatValue": 65.6,
+          "MinutesPlayed": 1411,
+          "MatchesPlayed": 21,
+          "StatValueCount": 17,
+          "Rank": 2,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Barcelona",
+          "Positions": [
+            105,
+            83
+          ]
+        },
+        {
+          "ParticipantName": "Óscar Trejo",
+          "ParticiantId": 21414,
+          "TeamId": 8370,
+          "TeamColor": "#EB3A32",
+          "StatValue": 3.6,
+          "SubStatValue": 64.6,
+          "MinutesPlayed": 2023,
+          "MatchesPlayed": 32,
+          "StatValueCount": 27,
+          "Rank": 3,
+          "ParticipantCountryCode": "ARG",
+          "TeamName": "Rayo Vallecano",
+          "Positions": [
+            85,
+            73,
+            104
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "percent",
+      "StatDecimals": 1,
+      "SubstatDecimals": 1,
+      "StatLocation": "https://data.fotmob.com/stats/87/season/16520/won_contest.json",
+      "Order": 24,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "big_chance_missed",
+      "Title": "Big chances missed",
+      "Subtitle": "Shot conversion rate",
+      "LocalizedTitleId": "big_chance_missed_title",
+      "LocalizedSubtitleId": "shot_conversion_rate",
+      "StatList": [
+        {
+          "ParticipantName": "Karim Benzema",
+          "ParticiantId": 26166,
+          "TeamId": 8633,
+          "TeamColor": "#085098",
+          "StatValue": 18.0,
+          "SubStatValue": 21.1,
+          "MinutesPlayed": 2596,
+          "MatchesPlayed": 32,
+          "StatValueCount": 13,
+          "Rank": 1,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Real Madrid",
+          "Positions": [
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Iñaki Williams",
+          "ParticiantId": 604105,
+          "TeamId": 8315,
+          "TeamColor": "#E2001A",
+          "StatValue": 16.0,
+          "SubStatValue": 8.4,
+          "MinutesPlayed": 2786,
+          "MatchesPlayed": 38,
+          "StatValueCount": 12,
+          "Rank": 2,
+          "ParticipantCountryCode": "GHA",
+          "TeamName": "Athletic Club",
+          "Positions": [
+            83,
+            115,
+            87,
+            72
+          ]
+        },
+        {
+          "ParticipantName": "Rafa Mir",
+          "ParticiantId": 640492,
+          "TeamId": 8302,
+          "TeamColor": "#C90F20",
+          "StatValue": 15.0,
+          "SubStatValue": 16.1,
+          "MinutesPlayed": 1801,
+          "MatchesPlayed": 34,
+          "StatValueCount": 11,
+          "Rank": 3,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Sevilla",
+          "Positions": [
+            104,
+            88
+          ]
+        }
+      ],
+      "StatFormat": "number",
+      "SubstatFormat": "percent",
+      "StatDecimals": 0,
+      "SubstatDecimals": 1,
+      "StatLocation": "https://data.fotmob.com/stats/87/season/16520/big_chance_missed.json",
+      "Order": 25,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "penalty_won",
+      "Title": "Penalties won",
+      "Subtitle": "Fouled per 90",
+      "LocalizedTitleId": "penalty_won_title",
+      "LocalizedSubtitleId": "was_fouled_per_90",
+      "StatList": [
+        {
+          "ParticipantName": "Vinícius Júnior",
+          "ParticiantId": 846033,
+          "TeamId": 8633,
+          "TeamColor": "#085098",
+          "StatValue": 4.0,
+          "SubStatValue": 2.5,
+          "MinutesPlayed": 2699,
+          "MatchesPlayed": 35,
+          "StatValueCount": 4,
+          "Rank": 1,
+          "ParticipantCountryCode": "BRA",
+          "TeamName": "Real Madrid",
+          "Positions": [
+            107,
+            106,
+            78
+          ]
+        },
+        {
+          "ParticipantName": "Anthony Lozano",
+          "ParticiantId": 210282,
+          "TeamId": 8385,
+          "TeamColor": "#1868B0",
+          "StatValue": 4.0,
+          "SubStatValue": 2.0,
+          "MinutesPlayed": 1677,
+          "MatchesPlayed": 31,
+          "StatValueCount": 4,
+          "Rank": 2,
+          "ParticipantCountryCode": "HON",
+          "TeamName": "Cádiz",
+          "Positions": [
+            115,
+            87
+          ]
+        },
+        {
+          "ParticipantName": "Memphis Depay",
+          "ParticiantId": 303824,
+          "TeamId": 8634,
+          "TeamColor": "#971e48",
+          "StatValue": 3.0,
+          "SubStatValue": 2.1,
+          "MinutesPlayed": 1847,
+          "MatchesPlayed": 28,
+          "StatValueCount": 3,
+          "Rank": 3,
+          "ParticipantCountryCode": "NED",
+          "TeamName": "Barcelona",
+          "Positions": [
+            106
+          ]
+        }
+      ],
+      "StatFormat": "number",
+      "SubstatFormat": "fraction",
+      "StatDecimals": 0,
+      "SubstatDecimals": 1,
+      "StatLocation": "https://data.fotmob.com/stats/87/season/16520/penalty_won.json",
+      "Order": 26,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "defensive_contributions",
+      "Title": "Defensive actions per 90",
+      "Subtitle": "Total defensive actions",
+      "LocalizedTitleId": "defensive_actions_per_90",
+      "LocalizedSubtitleId": "defensive_actions",
+      "StatList": [
+        {
+          "ParticipantName": "Omar Alderete",
+          "ParticiantId": 751998,
+          "TeamId": 10267,
+          "TeamColor": "#ff671f",
+          "StatValue": 9.6,
+          "SubStatValue": 256.0,
+          "MinutesPlayed": 2411,
+          "MatchesPlayed": 29,
+          "StatValueCount": 1,
+          "Rank": 1,
+          "ParticipantCountryCode": "PAR",
+          "TeamName": "Valencia CF",
+          "Positions": [
+            36
+          ]
+        },
+        {
+          "ParticipantName": "Gabriel Paulista",
+          "ParticiantId": 177503,
+          "TeamId": 10267,
+          "TeamColor": "#ff671f",
+          "StatValue": 8.9,
+          "SubStatValue": 157.0,
+          "MinutesPlayed": 1596,
+          "MatchesPlayed": 19,
+          "StatValueCount": 1,
+          "Rank": 2,
+          "ParticipantCountryCode": "BRA",
+          "TeamName": "Valencia CF",
+          "Positions": [
+            34
+          ]
+        },
+        {
+          "ParticipantName": "Marc Bartra",
+          "ParticiantId": 195305,
+          "TeamId": 8603,
+          "TeamColor": "#009048",
+          "StatValue": 8.8,
+          "SubStatValue": 196.0,
+          "MinutesPlayed": 1994,
+          "MatchesPlayed": 23,
+          "StatValueCount": 1,
+          "Rank": 3,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Real Betis",
+          "Positions": [
+            34
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/87/season/16520/defensive_contributions.json",
+      "Order": 27,
+      "Category": "Defending",
+      "LocalizedCategoryId": "defense"
+    },
+    {
+      "StatName": "total_tackle",
+      "Title": "Tackles per 90",
+      "Subtitle": "Total tackles",
+      "LocalizedTitleId": "tackle_per_90",
+      "LocalizedSubtitleId": "matchstats.headers.tackles",
+      "StatList": [
+        {
+          "ParticipantName": "Eduardo Camavinga",
+          "ParticiantId": 1015185,
+          "TeamId": 8633,
+          "TeamColor": "#085098",
+          "StatValue": 3.8,
+          "SubStatValue": 52.0,
+          "MinutesPlayed": 1229,
+          "MatchesPlayed": 26,
+          "StatValueCount": 19,
+          "Rank": 1,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Real Madrid",
+          "Positions": [
+            66,
+            78,
+            76,
+            38
+          ]
+        },
+        {
+          "ParticipantName": "Florentino",
+          "ParticiantId": 793255,
+          "TeamId": 8305,
+          "TeamColor": "#084888",
+          "StatValue": 3.8,
+          "SubStatValue": 42.0,
+          "MinutesPlayed": 984,
+          "MatchesPlayed": 22,
+          "StatValueCount": 16,
+          "Rank": 2,
+          "ParticipantCountryCode": "POR",
+          "TeamName": "Getafe",
+          "Positions": [
+            76,
+            66
+          ]
+        },
+        {
+          "ParticipantName": "Óscar Valentín",
+          "ParticiantId": 956622,
+          "TeamId": 8370,
+          "TeamColor": "#EB3A32",
+          "StatValue": 3.6,
+          "SubStatValue": 102.0,
+          "MinutesPlayed": 2575,
+          "MatchesPlayed": 35,
+          "StatValueCount": 31,
+          "Rank": 3,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Rayo Vallecano",
+          "Positions": [
+            64,
+            75
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/87/season/16520/total_tackle.json",
+      "Order": 28,
+      "Category": "Defending",
+      "LocalizedCategoryId": "defense"
+    },
+    {
+      "StatName": "interception",
+      "Title": "Interceptions per 90",
+      "Subtitle": "Total interceptions",
+      "LocalizedTitleId": "interception_title",
+      "LocalizedSubtitleId": "total_interception",
+      "StatList": [
+        {
+          "ParticipantName": "Carlos Akapo",
+          "ParticiantId": 477590,
+          "TeamId": 8385,
+          "TeamColor": "#1868B0",
+          "StatValue": 2.5,
+          "SubStatValue": 51.0,
+          "MinutesPlayed": 1847,
+          "MatchesPlayed": 25,
+          "StatValueCount": 21,
+          "Rank": 1,
+          "ParticipantCountryCode": "EQG",
+          "TeamName": "Cádiz",
+          "Positions": [
+            32,
+            66
+          ]
+        },
+        {
+          "ParticipantName": "Pathé Ciss",
+          "ParticiantId": 872396,
+          "TeamId": 8370,
+          "TeamColor": "#EB3A32",
+          "StatValue": 2.5,
+          "SubStatValue": 30.0,
+          "MinutesPlayed": 1085,
+          "MatchesPlayed": 31,
+          "StatValueCount": 22,
+          "Rank": 2,
+          "ParticipantCountryCode": "SEN",
+          "TeamName": "Rayo Vallecano",
+          "Positions": [
+            64,
+            36,
+            74
+          ]
+        },
+        {
+          "ParticipantName": "Jens Jønsson",
+          "ParticiantId": 274334,
+          "TeamId": 8385,
+          "TeamColor": "#1868B0",
+          "StatValue": 2.3,
+          "SubStatValue": 34.0,
+          "MinutesPlayed": 1312,
+          "MatchesPlayed": 22,
+          "StatValueCount": 18,
+          "Rank": 3,
+          "ParticipantCountryCode": "DEN",
+          "TeamName": "Cádiz",
+          "Positions": [
+            85
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/87/season/16520/interception.json",
+      "Order": 29,
+      "Category": "Defending",
+      "LocalizedCategoryId": "defense"
+    },
+    {
+      "StatName": "effective_clearance",
+      "Title": "Clearances per 90",
+      "Subtitle": "Total clearances",
+      "LocalizedTitleId": "effective_clearance_per_90",
+      "LocalizedSubtitleId": "effective_clearance_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "Leandro Cabrera",
+          "ParticiantId": 169586,
+          "TeamId": 8558,
+          "TeamColor": "#1954B2",
+          "StatValue": 5.8,
+          "SubStatValue": 215.0,
+          "MinutesPlayed": 3330,
+          "MatchesPlayed": 37,
+          "StatValueCount": 37,
+          "Rank": 1,
+          "ParticipantCountryCode": "URU",
+          "TeamName": "Espanyol",
+          "Positions": [
+            36
+          ]
+        },
+        {
+          "ParticipantName": "Omar Alderete",
+          "ParticiantId": 751998,
+          "TeamId": 10267,
+          "TeamColor": "#ff671f",
+          "StatValue": 5.6,
+          "SubStatValue": 150.0,
+          "MinutesPlayed": 2411,
+          "MatchesPlayed": 29,
+          "StatValueCount": 27,
+          "Rank": 2,
+          "ParticipantCountryCode": "PAR",
+          "TeamName": "Valencia CF",
+          "Positions": [
+            36
+          ]
+        },
+        {
+          "ParticipantName": "Germán Sánchez",
+          "ParticiantId": 640265,
+          "TeamId": 7878,
+          "TeamColor": "#D5001C",
+          "StatValue": 5.3,
+          "SubStatValue": 136.0,
+          "MinutesPlayed": 2296,
+          "MatchesPlayed": 32,
+          "StatValueCount": 29,
+          "Rank": 3,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Granada CF",
+          "Positions": [
+            36
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/87/season/16520/effective_clearance.json",
+      "Order": 30,
+      "Category": "Defending",
+      "LocalizedCategoryId": "defense"
+    },
+    {
+      "StatName": "outfielder_block",
+      "Title": "Blocks per 90",
+      "Subtitle": "Total blocks",
+      "LocalizedTitleId": "outfielder_block_title",
+      "LocalizedSubtitleId": "outfielder_block_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "Domingos Duarte",
+          "ParticiantId": 566425,
+          "TeamId": 7878,
+          "TeamColor": "#D5001C",
+          "StatValue": 1.1,
+          "SubStatValue": 20.0,
+          "MinutesPlayed": 1689,
+          "MatchesPlayed": 21,
+          "StatValueCount": 13,
+          "Rank": 1,
+          "ParticipantCountryCode": "POR",
+          "TeamName": "Granada CF",
+          "Positions": [
+            35
+          ]
+        },
+        {
+          "ParticipantName": "Diego Carlos",
+          "ParticiantId": 570434,
+          "TeamId": 8302,
+          "TeamColor": "#C90F20",
+          "StatValue": 1.0,
+          "SubStatValue": 33.0,
+          "MinutesPlayed": 2958,
+          "MatchesPlayed": 34,
+          "StatValueCount": 21,
+          "Rank": 2,
+          "ParticipantCountryCode": "BRA",
+          "TeamName": "Sevilla",
+          "Positions": [
+            36
+          ]
+        },
+        {
+          "ParticipantName": "Enzo Roco",
+          "ParticiantId": 193930,
+          "TeamId": 10268,
+          "TeamColor": "#00662D",
+          "StatValue": 1.0,
+          "SubStatValue": 27.0,
+          "MinutesPlayed": 2555,
+          "MatchesPlayed": 30,
+          "StatValueCount": 15,
+          "Rank": 3,
+          "ParticipantCountryCode": "CHI",
+          "TeamName": "Elche",
+          "Positions": [
+            34
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/87/season/16520/outfielder_block.json",
+      "Order": 31,
+      "Category": "Defending",
+      "LocalizedCategoryId": "defense"
+    },
+    {
+      "StatName": "ball_recovery",
+      "Title": "Recoveries per 90",
+      "Subtitle": "Total recoveries",
+      "LocalizedTitleId": "recoveries_per_90",
+      "LocalizedSubtitleId": "recoveries",
+      "StatList": [
+        {
+          "ParticipantName": "Luís Maximiano",
+          "ParticiantId": 777035,
+          "TeamId": 7878,
+          "TeamColor": "#D5001C",
+          "StatValue": 10.7,
+          "SubStatValue": 372.0,
+          "MinutesPlayed": 3137,
+          "MatchesPlayed": 35,
+          "StatValueCount": 35,
+          "Rank": 1,
+          "ParticipantCountryCode": "POR",
+          "TeamName": "Granada CF",
+          "Positions": [
+            11
+          ]
+        },
+        {
+          "ParticipantName": "Diego Lopez",
+          "ParticiantId": 41466,
+          "TeamId": 8558,
+          "TeamColor": "#1954B2",
+          "StatValue": 9.7,
+          "SubStatValue": 343.0,
+          "MinutesPlayed": 3178,
+          "MatchesPlayed": 36,
+          "StatValueCount": 36,
+          "Rank": 2,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Espanyol",
+          "Positions": [
+            11
+          ]
+        },
+        {
+          "ParticipantName": "Edgar Badia",
+          "ParticiantId": 303353,
+          "TeamId": 10268,
+          "TeamColor": "#00662D",
+          "StatValue": 9.6,
+          "SubStatValue": 231.0,
+          "MinutesPlayed": 2160,
+          "MatchesPlayed": 24,
+          "StatValueCount": 24,
+          "Rank": 3,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Elche",
+          "Positions": [
+            11
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/87/season/16520/ball_recovery.json",
+      "Order": 32,
+      "Category": "Defending",
+      "LocalizedCategoryId": "defense"
+    },
+    {
+      "StatName": "penalty_conceded",
+      "Title": "Penalties conceded",
+      "Subtitle": "Total matches",
+      "LocalizedTitleId": "penalty_conceded_title",
+      "LocalizedSubtitleId": "penalty_conceded_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "Domingos Duarte",
+          "ParticiantId": 566425,
+          "TeamId": 7878,
+          "TeamColor": "#D5001C",
+          "StatValue": 3.0,
+          "SubStatValue": 21.0,
+          "MinutesPlayed": 1689,
+          "MatchesPlayed": 21,
+          "StatValueCount": 3,
+          "Rank": 1,
+          "ParticipantCountryCode": "POR",
+          "TeamName": "Granada CF",
+          "Positions": [
+            35
+          ]
+        },
+        {
+          "ParticipantName": "Iván Balliu",
+          "ParticiantId": 264885,
+          "TeamId": 8370,
+          "TeamColor": "#EB3A32",
+          "StatValue": 3.0,
+          "SubStatValue": 35.0,
+          "MinutesPlayed": 3148,
+          "MatchesPlayed": 35,
+          "StatValueCount": 3,
+          "Rank": 2,
+          "ParticipantCountryCode": "ALB",
+          "TeamName": "Rayo Vallecano",
+          "Positions": [
+            32
+          ]
+        },
+        {
+          "ParticipantName": "Juan Cala",
+          "ParticiantId": 112205,
+          "TeamId": 8385,
+          "TeamColor": "#1868B0",
+          "StatValue": 2.0,
+          "SubStatValue": 14.0,
+          "MinutesPlayed": 945,
+          "MatchesPlayed": 14,
+          "StatValueCount": 2,
+          "Rank": 3,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Cádiz",
+          "Positions": [
+            36
+          ]
+        }
+      ],
+      "StatFormat": "number",
+      "SubstatFormat": "number",
+      "StatDecimals": 0,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/87/season/16520/penalty_conceded.json",
+      "Order": 33,
+      "Category": "Defending",
+      "LocalizedCategoryId": "defense"
+    },
+    {
+      "StatName": "poss_won_att_3rd",
+      "Title": "Possession won final 3rd per 90",
+      "Subtitle": "Possession won midfield per 90",
+      "LocalizedTitleId": "poss_won_att_3rd_per_90",
+      "LocalizedSubtitleId": "poss_won_mid_3rd_per_90",
+      "StatList": [
+        {
+          "ParticipantName": "Enrique Barja",
+          "ParticiantId": 574624,
+          "TeamId": 8371,
+          "TeamColor": "#af1428",
+          "StatValue": 1.7,
+          "SubStatValue": 3.9,
+          "MinutesPlayed": 863,
+          "MatchesPlayed": 21,
+          "StatValueCount": 9,
+          "Rank": 1,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Osasuna",
+          "Positions": [
+            87
+          ]
+        },
+        {
+          "ParticipantName": "Kike García",
+          "ParticiantId": 183353,
+          "TeamId": 8371,
+          "TeamColor": "#af1428",
+          "StatValue": 1.4,
+          "SubStatValue": 1.5,
+          "MinutesPlayed": 1857,
+          "MatchesPlayed": 33,
+          "StatValueCount": 19,
+          "Rank": 2,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Osasuna",
+          "Positions": [
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Óscar Trejo",
+          "ParticiantId": 21414,
+          "TeamId": 8370,
+          "TeamColor": "#EB3A32",
+          "StatValue": 1.3,
+          "SubStatValue": 3.7,
+          "MinutesPlayed": 2023,
+          "MatchesPlayed": 32,
+          "StatValueCount": 16,
+          "Rank": 3,
+          "ParticipantCountryCode": "ARG",
+          "TeamName": "Rayo Vallecano",
+          "Positions": [
+            85,
+            73,
+            104
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "fraction",
+      "StatDecimals": 1,
+      "SubstatDecimals": 1,
+      "StatLocation": "https://data.fotmob.com/stats/87/season/16520/poss_won_att_3rd.json",
+      "Order": 34,
+      "Category": "Defending",
+      "LocalizedCategoryId": "defense"
+    },
+    {
+      "StatName": "clean_sheet",
+      "Title": "Clean sheets",
+      "Subtitle": "Goals conceded",
+      "LocalizedTitleId": "clean_sheet_title",
+      "LocalizedSubtitleId": "goals_conceded",
+      "StatList": [
+        {
+          "ParticipantName": "Alex Remiro",
+          "ParticiantId": 616539,
+          "TeamId": 8560,
+          "TeamColor": "#0056B3",
+          "StatValue": 19.0,
+          "SubStatValue": 32.0,
+          "MinutesPlayed": 3150,
+          "MatchesPlayed": 35,
+          "StatValueCount": 19,
+          "Rank": 1,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Real Sociedad",
+          "Positions": [
+            11
+          ]
+        },
+        {
+          "ParticipantName": "Thibaut Courtois",
+          "ParticiantId": 170323,
+          "TeamId": 8633,
+          "TeamColor": "#085098",
+          "StatValue": 16.0,
+          "SubStatValue": 29.0,
+          "MinutesPlayed": 3240,
+          "MatchesPlayed": 36,
+          "StatValueCount": 16,
+          "Rank": 2,
+          "ParticipantCountryCode": "BEL",
+          "TeamName": "Real Madrid",
+          "Positions": [
+            11
+          ]
+        },
+        {
+          "ParticipantName": "Gerónimo Rulli",
+          "ParticiantId": 245555,
+          "TeamId": 10205,
+          "TeamColor": "#e19d00",
+          "StatValue": 14.0,
+          "SubStatValue": 28.0,
+          "MinutesPlayed": 2880,
+          "MatchesPlayed": 32,
+          "StatValueCount": 14,
+          "Rank": 3,
+          "ParticipantCountryCode": "ARG",
+          "TeamName": "Villarreal",
+          "Positions": [
+            11
+          ]
+        }
+      ],
+      "StatFormat": "number",
+      "SubstatFormat": "number",
+      "StatDecimals": 0,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/87/season/16520/clean_sheet.json",
+      "Order": 35,
+      "Category": "Goalkeeping",
+      "LocalizedCategoryId": "goalkeeping"
+    },
+    {
+      "StatName": "_save_percentage",
+      "Title": "Save percentage",
+      "Subtitle": "Goals conceded",
+      "LocalizedTitleId": "save_percentage",
+      "LocalizedSubtitleId": "goals_conceded",
+      "StatList": [
+        {
+          "ParticipantName": "Thibaut Courtois",
+          "ParticiantId": 170323,
+          "TeamId": 8633,
+          "TeamColor": "#085098",
+          "StatValue": 76.2,
+          "SubStatValue": 29.0,
+          "MinutesPlayed": 3240,
+          "MatchesPlayed": 36,
+          "StatValueCount": 1,
+          "Rank": 1,
+          "ParticipantCountryCode": "BEL",
+          "TeamName": "Real Madrid",
+          "Positions": [
+            11
+          ]
+        },
+        {
+          "ParticipantName": "Yassine Bounou",
+          "ParticiantId": 340020,
+          "TeamId": 8302,
+          "TeamColor": "#C90F20",
+          "StatValue": 76.0,
+          "SubStatValue": 24.0,
+          "MinutesPlayed": 2790,
+          "MatchesPlayed": 31,
+          "StatValueCount": 1,
+          "Rank": 2,
+          "ParticipantCountryCode": "MAR",
+          "TeamName": "Sevilla",
+          "Positions": [
+            11
+          ]
+        },
+        {
+          "ParticipantName": "Unai Simón",
+          "ParticiantId": 660625,
+          "TeamId": 8315,
+          "TeamColor": "#E2001A",
+          "StatValue": 72.8,
+          "SubStatValue": 31.0,
+          "MinutesPlayed": 3060,
+          "MatchesPlayed": 34,
+          "StatValueCount": 1,
+          "Rank": 3,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Athletic Club",
+          "Positions": [
+            11
+          ]
+        }
+      ],
+      "StatFormat": "percent",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/87/season/16520/_save_percentage.json",
+      "Order": 36,
+      "Category": "Goalkeeping",
+      "LocalizedCategoryId": "goalkeeping"
+    },
+    {
+      "StatName": "saves",
+      "Title": "Saves per 90",
+      "Subtitle": "Total saves",
+      "LocalizedTitleId": "saves_per_90",
+      "LocalizedSubtitleId": "saves_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "Luís Maximiano",
+          "ParticiantId": 777035,
+          "TeamId": 7878,
+          "TeamColor": "#D5001C",
+          "StatValue": 3.6,
+          "SubStatValue": 127.0,
+          "MinutesPlayed": 3137,
+          "MatchesPlayed": 35,
+          "StatValueCount": 33,
+          "Rank": 1,
+          "ParticipantCountryCode": "POR",
+          "TeamName": "Granada CF",
+          "Positions": [
+            11
+          ]
+        },
+        {
+          "ParticipantName": "Diego Lopez",
+          "ParticiantId": 41466,
+          "TeamId": 8558,
+          "TeamColor": "#1954B2",
+          "StatValue": 3.3,
+          "SubStatValue": 115.0,
+          "MinutesPlayed": 3178,
+          "MatchesPlayed": 36,
+          "StatValueCount": 34,
+          "Rank": 2,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Espanyol",
+          "Positions": [
+            11
+          ]
+        },
+        {
+          "ParticipantName": "Edgar Badia",
+          "ParticiantId": 303353,
+          "TeamId": 10268,
+          "TeamColor": "#00662D",
+          "StatValue": 3.3,
+          "SubStatValue": 79.0,
+          "MinutesPlayed": 2160,
+          "MatchesPlayed": 24,
+          "StatValueCount": 24,
+          "Rank": 3,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Elche",
+          "Positions": [
+            11
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/87/season/16520/saves.json",
+      "Order": 37,
+      "Category": "Goalkeeping",
+      "LocalizedCategoryId": "goalkeeping"
+    },
+    {
+      "StatName": "_goals_prevented",
+      "Title": "Goals prevented",
+      "Subtitle": "Goals conceded",
+      "LocalizedTitleId": "goals_prevented",
+      "LocalizedSubtitleId": "goals_conceded",
+      "StatList": [
+        {
+          "ParticipantName": "Thibaut Courtois",
+          "ParticiantId": 170323,
+          "TeamId": 8633,
+          "TeamColor": "#085098",
+          "StatValue": 4.9,
+          "SubStatValue": 29.0,
+          "MinutesPlayed": 3240,
+          "MatchesPlayed": 36,
+          "StatValueCount": 1,
+          "Rank": 1,
+          "ParticipantCountryCode": "BEL",
+          "TeamName": "Real Madrid",
+          "Positions": [
+            11
+          ]
+        },
+        {
+          "ParticipantName": "Jeremías Ledesma",
+          "ParticiantId": 486981,
+          "TeamId": 8385,
+          "TeamColor": "#1868B0",
+          "StatValue": 4.1,
+          "SubStatValue": 51.0,
+          "MinutesPlayed": 3420,
+          "MatchesPlayed": 38,
+          "StatValueCount": 1,
+          "Rank": 2,
+          "ParticipantCountryCode": "ARG",
+          "TeamName": "Cádiz",
+          "Positions": [
+            11
+          ]
+        },
+        {
+          "ParticipantName": "Yassine Bounou",
+          "ParticiantId": 340020,
+          "TeamId": 8302,
+          "TeamColor": "#C90F20",
+          "StatValue": 3.0,
+          "SubStatValue": 24.0,
+          "MinutesPlayed": 2790,
+          "MatchesPlayed": 31,
+          "StatValueCount": 1,
+          "Rank": 3,
+          "ParticipantCountryCode": "MAR",
+          "TeamName": "Sevilla",
+          "Positions": [
+            11
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/87/season/16520/_goals_prevented.json",
+      "Order": 38,
+      "Category": "Goalkeeping",
+      "LocalizedCategoryId": "goalkeeping"
+    },
+    {
+      "StatName": "goals_conceded",
+      "Title": "Goals conceded per 90",
+      "Subtitle": "Goals conceded",
+      "LocalizedTitleId": "goals_conceded_per_90",
+      "LocalizedSubtitleId": "goals_conceded",
+      "StatList": [
+        {
+          "ParticipantName": "Dani Cárdenas",
+          "ParticiantId": 1041445,
+          "TeamId": 8581,
+          "TeamColor": "#335686",
+          "StatValue": 1.9,
+          "SubStatValue": 46.0,
+          "MinutesPlayed": 2160,
+          "MatchesPlayed": 24,
+          "StatValueCount": 19,
+          "Rank": 1,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Levante",
+          "Positions": [
+            11
+          ]
+        },
+        {
+          "ParticipantName": "Fernando Pacheco",
+          "ParticiantId": 241059,
+          "TeamId": 9866,
+          "TeamColor": "#0351A3",
+          "StatValue": 1.8,
+          "SubStatValue": 60.0,
+          "MinutesPlayed": 3054,
+          "MatchesPlayed": 34,
+          "StatValueCount": 28,
+          "Rank": 2,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Alavés",
+          "Positions": [
+            11
+          ]
+        },
+        {
+          "ParticipantName": "Luís Maximiano",
+          "ParticiantId": 777035,
+          "TeamId": 7878,
+          "TeamColor": "#D5001C",
+          "StatValue": 1.6,
+          "SubStatValue": 55.0,
+          "MinutesPlayed": 3137,
+          "MatchesPlayed": 35,
+          "StatValueCount": 27,
+          "Rank": 3,
+          "ParticipantCountryCode": "POR",
+          "TeamName": "Granada CF",
+          "Positions": [
+            11
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/87/season/16520/goals_conceded.json",
+      "Order": 39,
+      "Category": "Goalkeeping",
+      "LocalizedCategoryId": "goalkeeping"
+    },
+    {
+      "StatName": "fouls",
+      "Title": "Fouls committed per 90",
+      "Subtitle": "Yellow cards",
+      "LocalizedTitleId": "fouls_committed_per_90",
+      "LocalizedSubtitleId": "yellow_cards",
+      "StatList": [
+        {
+          "ParticipantName": "Jaime Mata",
+          "ParticiantId": 573748,
+          "TeamId": 8305,
+          "TeamColor": "#084888",
+          "StatValue": 3.4,
+          "SubStatValue": 7.0,
+          "MinutesPlayed": 660,
+          "MatchesPlayed": 22,
+          "StatValueCount": 14,
+          "Rank": 1,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Getafe",
+          "Positions": [
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Iván Alejo",
+          "ParticiantId": 640089,
+          "TeamId": 8385,
+          "TeamColor": "#1868B0",
+          "StatValue": 3.1,
+          "SubStatValue": 7.0,
+          "MinutesPlayed": 1068,
+          "MatchesPlayed": 20,
+          "StatValueCount": 15,
+          "Rank": 2,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Cádiz",
+          "Positions": [
+            32
+          ]
+        },
+        {
+          "ParticipantName": "Nico González",
+          "ParticiantId": 1280132,
+          "TeamId": 8634,
+          "TeamColor": "#971e48",
+          "StatValue": 3.0,
+          "SubStatValue": 6.0,
+          "MinutesPlayed": 1109,
+          "MatchesPlayed": 27,
+          "StatValueCount": 19,
+          "Rank": 3,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Barcelona",
+          "Positions": [
+            65,
+            75
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/87/season/16520/fouls.json",
+      "Order": 40,
+      "Category": "Discipline",
+      "LocalizedCategoryId": "discipline"
+    },
+    {
+      "StatName": "yellow_card",
+      "Title": "Yellow cards",
+      "Subtitle": "Red cards",
+      "LocalizedTitleId": "yellow_cards",
+      "LocalizedSubtitleId": "red_cards",
+      "StatList": [
+        {
+          "ParticipantName": "Omar Alderete",
+          "ParticiantId": 751998,
+          "TeamId": 10267,
+          "TeamColor": "#ff671f",
+          "StatValue": 15.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2411,
+          "MatchesPlayed": 29,
+          "StatValueCount": 15,
+          "Rank": 1,
+          "ParticipantCountryCode": "PAR",
+          "TeamName": "Valencia CF",
+          "Positions": [
+            36
+          ]
+        },
+        {
+          "ParticipantName": "Damián Suárez",
+          "ParticiantId": 195335,
+          "TeamId": 8305,
+          "TeamColor": "#084888",
+          "StatValue": 13.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2720,
+          "MatchesPlayed": 35,
+          "StatValueCount": 13,
+          "Rank": 2,
+          "ParticipantCountryCode": "URU",
+          "TeamName": "Getafe",
+          "Positions": [
+            32,
+            62
+          ]
+        },
+        {
+          "ParticipantName": "Mauro Arambarri",
+          "ParticiantId": 625340,
+          "TeamId": 8305,
+          "TeamColor": "#084888",
+          "StatValue": 13.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2667,
+          "MatchesPlayed": 31,
+          "StatValueCount": 13,
+          "Rank": 2,
+          "ParticipantCountryCode": "URU",
+          "TeamName": "Getafe",
+          "Positions": [
+            77
+          ]
+        }
+      ],
+      "StatFormat": "number",
+      "SubstatFormat": "number",
+      "StatDecimals": 0,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/87/season/16520/yellow_card.json",
+      "Order": 41,
+      "Category": "Discipline",
+      "LocalizedCategoryId": "discipline"
+    },
+    {
+      "StatName": "red_card",
+      "Title": "Red cards",
+      "Subtitle": "Yellow cards",
+      "LocalizedTitleId": "red_cards",
+      "LocalizedSubtitleId": "yellow_cards",
+      "StatList": [
+        {
+          "ParticipantName": "Geoffrey Kondogbia",
+          "ParticiantId": 214972,
+          "TeamId": 9906,
+          "TeamColor": "#C63527",
+          "StatValue": 2.0,
+          "SubStatValue": 9.0,
+          "MinutesPlayed": 1883,
+          "MatchesPlayed": 28,
+          "StatValueCount": 2,
+          "Rank": 1,
+          "ParticipantCountryCode": "CTA",
+          "TeamName": "Atlético de Madrid",
+          "Positions": [
+            64,
+            36,
+            74
+          ]
+        },
+        {
+          "ParticipantName": "Hugo Guillamón",
+          "ParticiantId": 1120936,
+          "TeamId": 10267,
+          "TeamColor": "#ff671f",
+          "StatValue": 2.0,
+          "SubStatValue": 8.0,
+          "MinutesPlayed": 2366,
+          "MatchesPlayed": 31,
+          "StatValueCount": 2,
+          "Rank": 2,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Valencia CF",
+          "Positions": [
+            64
+          ]
+        },
+        {
+          "ParticipantName": "Iñigo Martínez",
+          "ParticiantId": 282676,
+          "TeamId": 8315,
+          "TeamColor": "#E2001A",
+          "StatValue": 2.0,
+          "SubStatValue": 7.0,
+          "MinutesPlayed": 2343,
+          "MatchesPlayed": 27,
+          "StatValueCount": 2,
+          "Rank": 3,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Athletic Club",
+          "Positions": [
+            36,
+            38
+          ]
+        }
+      ],
+      "StatFormat": "number",
+      "SubstatFormat": "number",
+      "StatDecimals": 0,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/87/season/16520/red_card.json",
+      "Order": 42,
+      "Category": "Discipline",
+      "LocalizedCategoryId": "discipline"
+    },
+    {
+      "StatName": "rating_team",
+      "Title": "FotMob rating",
+      "LocalizedTitleId": "rating_team_title",
+      "StatList": [
+        {
+          "ParticipantName": "Real Madrid",
+          "ParticiantId": 0,
+          "TeamId": 8633,
+          "TeamColor": "#085098",
+          "StatValue": 7.29,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 38,
+          "Rank": 1,
+          "ParticipantCountryCode": "ESP"
+        },
+        {
+          "ParticipantName": "Barcelona",
+          "ParticiantId": 0,
+          "TeamId": 8634,
+          "TeamColor": "#971e48",
+          "StatValue": 7.11,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 38,
+          "Rank": 2,
+          "ParticipantCountryCode": "ESP"
+        },
+        {
+          "ParticipantName": "Real Betis",
+          "ParticiantId": 0,
+          "TeamId": 8603,
+          "TeamColor": "#009048",
+          "StatValue": 6.97,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 38,
+          "Rank": 3,
+          "ParticipantCountryCode": "ESP"
+        }
+      ],
+      "StatFormat": "fraction",
+      "StatDecimals": 2,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/87/season/16520/rating_team.json",
+      "Order": 43,
+      "Category": "Top Stat",
+      "LocalizedCategoryId": "top_stats"
+    },
+    {
+      "StatName": "goals_team_match",
+      "Title": "Goals per match",
+      "Subtitle": "Total goals scored",
+      "LocalizedTitleId": "goals_team_match_title",
+      "LocalizedSubtitleId": "goals_team_match_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "Real Madrid",
+          "ParticiantId": 0,
+          "TeamId": 8633,
+          "TeamColor": "#085098",
+          "StatValue": 2.1,
+          "SubStatValue": 80.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 30,
+          "Rank": 1,
+          "ParticipantCountryCode": "ESP"
+        },
+        {
+          "ParticipantName": "Barcelona",
+          "ParticiantId": 0,
+          "TeamId": 8634,
+          "TeamColor": "#971e48",
+          "StatValue": 1.8,
+          "SubStatValue": 68.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 30,
+          "Rank": 2,
+          "ParticipantCountryCode": "ESP"
+        },
+        {
+          "ParticipantName": "Atletico Madrid",
+          "ParticiantId": 0,
+          "TeamId": 9906,
+          "TeamColor": "#C63527",
+          "StatValue": 1.7,
+          "SubStatValue": 65.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 31,
+          "Rank": 3,
+          "ParticipantCountryCode": "ESP"
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/87/season/16520/goals_team_match.json",
+      "Order": 44,
+      "Category": "Top Stat",
+      "LocalizedCategoryId": "top_stats"
+    },
+    {
+      "StatName": "goals_conceded_team_match",
+      "Title": "Goals conceded per match",
+      "Subtitle": "Total goals conceded",
+      "LocalizedTitleId": "goals_conceded_team_match_title",
+      "LocalizedSubtitleId": "goals_conceded_team_match_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "Sevilla",
+          "ParticiantId": 0,
+          "TeamId": 8302,
+          "TeamColor": "#C90F20",
+          "StatValue": 0.8,
+          "SubStatValue": 30.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 21,
+          "Rank": 1,
+          "ParticipantCountryCode": "ESP"
+        },
+        {
+          "ParticipantName": "Real Madrid",
+          "ParticiantId": 0,
+          "TeamId": 8633,
+          "TeamColor": "#085098",
+          "StatValue": 0.8,
+          "SubStatValue": 31.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 22,
+          "Rank": 2,
+          "ParticipantCountryCode": "ESP"
+        },
+        {
+          "ParticipantName": "Athletic Club",
+          "ParticiantId": 0,
+          "TeamId": 8315,
+          "TeamColor": "#E2001A",
+          "StatValue": 0.9,
+          "SubStatValue": 36.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 25,
+          "Rank": 3,
+          "ParticipantCountryCode": "ESP"
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/87/season/16520/goals_conceded_team_match.json",
+      "Order": 45,
+      "Category": "Top Stat",
+      "LocalizedCategoryId": "top_stats"
+    },
+    {
+      "StatName": "possession_percentage_team",
+      "Title": "Average possession",
+      "Subtitle": "Total goals scored",
+      "LocalizedTitleId": "possession_percentage_title",
+      "LocalizedSubtitleId": "goals_team_match_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "Barcelona",
+          "ParticiantId": 0,
+          "TeamId": 8634,
+          "TeamColor": "#971e48",
+          "StatValue": 64.6,
+          "SubStatValue": 68.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 38,
+          "Rank": 1,
+          "ParticipantCountryCode": "ESP"
+        },
+        {
+          "ParticipantName": "Real Madrid",
+          "ParticiantId": 0,
+          "TeamId": 8633,
+          "TeamColor": "#085098",
+          "StatValue": 60.2,
+          "SubStatValue": 80.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 38,
+          "Rank": 2,
+          "ParticipantCountryCode": "ESP"
+        },
+        {
+          "ParticipantName": "Sevilla",
+          "ParticiantId": 0,
+          "TeamId": 8302,
+          "TeamColor": "#C90F20",
+          "StatValue": 59.8,
+          "SubStatValue": 53.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 38,
+          "Rank": 3,
+          "ParticipantCountryCode": "ESP"
+        }
+      ],
+      "StatFormat": "percent",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/87/season/16520/possession_percentage_team.json",
+      "Order": 46,
+      "Category": "Top Stat",
+      "LocalizedCategoryId": "top_stats"
+    },
+    {
+      "StatName": "clean_sheet_team",
+      "Title": "Clean sheets",
+      "Subtitle": "Total matches",
+      "LocalizedTitleId": "clean_sheet_team_title",
+      "LocalizedSubtitleId": "clean_sheet_team_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "Real Sociedad",
+          "ParticiantId": 0,
+          "TeamId": 8560,
+          "TeamColor": "#0056B3",
+          "StatValue": 20.0,
+          "SubStatValue": 38.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 20,
+          "Rank": 1,
+          "ParticipantCountryCode": "ESP"
+        },
+        {
+          "ParticipantName": "Sevilla",
+          "ParticiantId": 0,
+          "TeamId": 8302,
+          "TeamColor": "#C90F20",
+          "StatValue": 17.0,
+          "SubStatValue": 38.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 17,
+          "Rank": 2,
+          "ParticipantCountryCode": "ESP"
+        },
+        {
+          "ParticipantName": "Real Madrid",
+          "ParticiantId": 0,
+          "TeamId": 8633,
+          "TeamColor": "#085098",
+          "StatValue": 16.0,
+          "SubStatValue": 38.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 16,
+          "Rank": 3,
+          "ParticipantCountryCode": "ESP"
+        }
+      ],
+      "StatFormat": "number",
+      "SubstatFormat": "number",
+      "StatDecimals": 0,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/87/season/16520/clean_sheet_team.json",
+      "Order": 48,
+      "Category": "Top Stat",
+      "LocalizedCategoryId": "top_stats"
+    },
+    {
+      "StatName": "home_attendance_team",
+      "Title": "Attendance",
+      "LocalizedTitleId": "Attendance",
+      "StatList": [
+        {
+          "ParticipantName": "Barcelona",
+          "ParticiantId": 0,
+          "TeamId": 8634,
+          "TeamColor": "#971e48",
+          "StatValue": 53982.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 19,
+          "Rank": 1,
+          "ParticipantCountryCode": "ESP"
+        },
+        {
+          "ParticipantName": "Atletico Madrid",
+          "ParticiantId": 0,
+          "TeamId": 9906,
+          "TeamColor": "#C63527",
+          "StatValue": 48039.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 19,
+          "Rank": 2,
+          "ParticipantCountryCode": "ESP"
+        },
+        {
+          "ParticipantName": "Real Betis",
+          "ParticiantId": 0,
+          "TeamId": 8603,
+          "TeamColor": "#009048",
+          "StatValue": 41749.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 19,
+          "Rank": 3,
+          "ParticipantCountryCode": "ESP"
+        }
+      ],
+      "StatFormat": "number",
+      "StatDecimals": 0,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/87/season/16520/home_attendance_team.json",
+      "Order": 49,
+      "Category": "Top Stat",
+      "LocalizedCategoryId": "top_stats"
+    },
+    {
+      "StatName": "expected_goals_team",
+      "Title": "Expected goals",
+      "Subtitle": "Goals",
+      "LocalizedTitleId": "expected_goals",
+      "LocalizedSubtitleId": "goals",
+      "StatList": [
+        {
+          "ParticipantName": "Real Madrid",
+          "ParticiantId": 0,
+          "TeamId": 8633,
+          "TeamColor": "#085098",
+          "StatValue": 73.6,
+          "SubStatValue": 80.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 38,
+          "Rank": 1,
+          "ParticipantCountryCode": "ESP"
+        },
+        {
+          "ParticipantName": "Villarreal",
+          "ParticiantId": 0,
+          "TeamId": 10205,
+          "TeamColor": "#e19d00",
+          "StatValue": 65.8,
+          "SubStatValue": 63.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 38,
+          "Rank": 2,
+          "ParticipantCountryCode": "ESP"
+        },
+        {
+          "ParticipantName": "Barcelona",
+          "ParticiantId": 0,
+          "TeamId": 8634,
+          "TeamColor": "#971e48",
+          "StatValue": 63.8,
+          "SubStatValue": 68.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 38,
+          "Rank": 3,
+          "ParticipantCountryCode": "ESP"
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/87/season/16520/expected_goals_team.json",
+      "Order": 50,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "_xg_diff_team",
+      "Title": "xG difference",
+      "Subtitle": "Goal difference",
+      "LocalizedTitleId": "xg_diff_title",
+      "LocalizedSubtitleId": "goal_diff_title",
+      "StatList": [
+        {
+          "ParticipantName": "Real Madrid",
+          "ParticiantId": 0,
+          "TeamId": 8633,
+          "TeamColor": "#085098",
+          "StatValue": 29.4,
+          "SubStatValue": 49.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 1,
+          "Rank": 1,
+          "ParticipantCountryCode": "ESP"
+        },
+        {
+          "ParticipantName": "Barcelona",
+          "ParticiantId": 0,
+          "TeamId": 8634,
+          "TeamColor": "#971e48",
+          "StatValue": 29.0,
+          "SubStatValue": 30.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 1,
+          "Rank": 2,
+          "ParticipantCountryCode": "ESP"
+        },
+        {
+          "ParticipantName": "Atletico Madrid",
+          "ParticiantId": 0,
+          "TeamId": 9906,
+          "TeamColor": "#C63527",
+          "StatValue": 20.6,
+          "SubStatValue": 22.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 1,
+          "Rank": 3,
+          "ParticipantCountryCode": "ESP"
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/87/season/16520/_xg_diff_team.json",
+      "Order": 51,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "ontarget_scoring_att_team",
+      "Title": "Shots on target per match",
+      "Subtitle": "Shot conversion rate",
+      "LocalizedTitleId": "ontarget_scoring_att_team_title",
+      "LocalizedSubtitleId": "shot_conversion_rate",
+      "StatList": [
+        {
+          "ParticipantName": "Real Madrid",
+          "ParticiantId": 0,
+          "TeamId": 8633,
+          "TeamColor": "#085098",
+          "StatValue": 6.8,
+          "SubStatValue": 12.2,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 38,
+          "Rank": 1,
+          "ParticipantCountryCode": "ESP"
+        },
+        {
+          "ParticipantName": "Real Betis",
+          "ParticiantId": 0,
+          "TeamId": 8603,
+          "TeamColor": "#009048",
+          "StatValue": 5.0,
+          "SubStatValue": 12.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 37,
+          "Rank": 2,
+          "ParticipantCountryCode": "ESP"
+        },
+        {
+          "ParticipantName": "Barcelona",
+          "ParticiantId": 0,
+          "TeamId": 8634,
+          "TeamColor": "#971e48",
+          "StatValue": 4.9,
+          "SubStatValue": 13.1,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 38,
+          "Rank": 3,
+          "ParticipantCountryCode": "ESP"
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "percent",
+      "StatDecimals": 1,
+      "SubstatDecimals": 1,
+      "StatLocation": "https://data.fotmob.com/stats/87/season/16520/ontarget_scoring_att_team.json",
+      "Order": 52,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "big_chance_team",
+      "Title": "Big chances",
+      "Subtitle": "Total goals",
+      "LocalizedTitleId": "big_chance",
+      "LocalizedSubtitleId": "goals_team_match_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "Real Madrid",
+          "ParticiantId": 0,
+          "TeamId": 8633,
+          "TeamColor": "#085098",
+          "StatValue": 117.0,
+          "SubStatValue": 80.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 1,
+          "Rank": 1,
+          "ParticipantCountryCode": "ESP"
+        },
+        {
+          "ParticipantName": "Barcelona",
+          "ParticiantId": 0,
+          "TeamId": 8634,
+          "TeamColor": "#971e48",
+          "StatValue": 103.0,
+          "SubStatValue": 68.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 1,
+          "Rank": 2,
+          "ParticipantCountryCode": "ESP"
+        },
+        {
+          "ParticipantName": "Villarreal",
+          "ParticiantId": 0,
+          "TeamId": 10205,
+          "TeamColor": "#e19d00",
+          "StatValue": 95.0,
+          "SubStatValue": 63.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 1,
+          "Rank": 3,
+          "ParticipantCountryCode": "ESP"
+        }
+      ],
+      "StatFormat": "number",
+      "SubstatFormat": "number",
+      "StatDecimals": 0,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/87/season/16520/big_chance_team.json",
+      "Order": 53,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "big_chance_missed_team",
+      "Title": "Big chances missed",
+      "Subtitle": "Total goals",
+      "LocalizedTitleId": "big_chance_missed_team_title",
+      "LocalizedSubtitleId": "big_chance_missed_team_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "Real Madrid",
+          "ParticiantId": 0,
+          "TeamId": 8633,
+          "TeamColor": "#085098",
+          "StatValue": 66.0,
+          "SubStatValue": 80.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 29,
+          "Rank": 1,
+          "ParticipantCountryCode": "ESP"
+        },
+        {
+          "ParticipantName": "Barcelona",
+          "ParticiantId": 0,
+          "TeamId": 8634,
+          "TeamColor": "#971e48",
+          "StatValue": 62.0,
+          "SubStatValue": 68.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 30,
+          "Rank": 2,
+          "ParticipantCountryCode": "ESP"
+        },
+        {
+          "ParticipantName": "Villarreal",
+          "ParticiantId": 0,
+          "TeamId": 10205,
+          "TeamColor": "#e19d00",
+          "StatValue": 54.0,
+          "SubStatValue": 63.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 26,
+          "Rank": 3,
+          "ParticipantCountryCode": "ESP"
+        }
+      ],
+      "StatFormat": "number",
+      "SubstatFormat": "number",
+      "StatDecimals": 0,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/87/season/16520/big_chance_missed_team.json",
+      "Order": 54,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "accurate_pass_team",
+      "Title": "Accurate passes per match",
+      "Subtitle": "Pass success",
+      "LocalizedTitleId": "accurate_pass_team_title",
+      "LocalizedSubtitleId": "accurate_pass_team_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "Barcelona",
+          "ParticiantId": 0,
+          "TeamId": 8634,
+          "TeamColor": "#971e48",
+          "StatValue": 539.7,
+          "SubStatValue": 88.3,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 38,
+          "Rank": 1,
+          "ParticipantCountryCode": "ESP"
+        },
+        {
+          "ParticipantName": "Real Madrid",
+          "ParticiantId": 0,
+          "TeamId": 8633,
+          "TeamColor": "#085098",
+          "StatValue": 538.0,
+          "SubStatValue": 89.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 38,
+          "Rank": 2,
+          "ParticipantCountryCode": "ESP"
+        },
+        {
+          "ParticipantName": "Sevilla",
+          "ParticiantId": 0,
+          "TeamId": 8302,
+          "TeamColor": "#C90F20",
+          "StatValue": 454.3,
+          "SubStatValue": 84.7,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 38,
+          "Rank": 3,
+          "ParticipantCountryCode": "ESP"
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "percent",
+      "StatDecimals": 1,
+      "SubstatDecimals": 1,
+      "StatLocation": "https://data.fotmob.com/stats/87/season/16520/accurate_pass_team.json",
+      "Order": 55,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "accurate_long_balls_team",
+      "Title": "Accurate long balls per match",
+      "Subtitle": "Successful long balls",
+      "LocalizedTitleId": "accurate_long_balls_team_title",
+      "LocalizedSubtitleId": "accurate_long_balls_team_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "Sevilla",
+          "ParticiantId": 0,
+          "TeamId": 8302,
+          "TeamColor": "#C90F20",
+          "StatValue": 38.2,
+          "SubStatValue": 55.3,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 38,
+          "Rank": 1,
+          "ParticipantCountryCode": "ESP"
+        },
+        {
+          "ParticipantName": "Celta Vigo",
+          "ParticiantId": 0,
+          "TeamId": 9910,
+          "TeamColor": "#67ade0",
+          "StatValue": 33.5,
+          "SubStatValue": 48.8,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 38,
+          "Rank": 2,
+          "ParticipantCountryCode": "ESP"
+        },
+        {
+          "ParticipantName": "Barcelona",
+          "ParticiantId": 0,
+          "TeamId": 8634,
+          "TeamColor": "#971e48",
+          "StatValue": 32.8,
+          "SubStatValue": 63.8,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 38,
+          "Rank": 3,
+          "ParticipantCountryCode": "ESP"
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "percent",
+      "StatDecimals": 1,
+      "SubstatDecimals": 1,
+      "StatLocation": "https://data.fotmob.com/stats/87/season/16520/accurate_long_balls_team.json",
+      "Order": 56,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "accurate_cross_team",
+      "Title": "Accurate crosses per match",
+      "Subtitle": "Cross success",
+      "LocalizedTitleId": "accurate_cross_team_title",
+      "LocalizedSubtitleId": "accurate_cross_team_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "Rayo Vallecano",
+          "ParticiantId": 0,
+          "TeamId": 8370,
+          "TeamColor": "#EB3A32",
+          "StatValue": 5.9,
+          "SubStatValue": 26.1,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 38,
+          "Rank": 1,
+          "ParticipantCountryCode": "ESP"
+        },
+        {
+          "ParticipantName": "Osasuna",
+          "ParticiantId": 0,
+          "TeamId": 8371,
+          "TeamColor": "#af1428",
+          "StatValue": 5.8,
+          "SubStatValue": 25.5,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 38,
+          "Rank": 2,
+          "ParticipantCountryCode": "ESP"
+        },
+        {
+          "ParticipantName": "Sevilla",
+          "ParticiantId": 0,
+          "TeamId": 8302,
+          "TeamColor": "#C90F20",
+          "StatValue": 5.3,
+          "SubStatValue": 25.7,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 38,
+          "Rank": 3,
+          "ParticipantCountryCode": "ESP"
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "percent",
+      "StatDecimals": 1,
+      "SubstatDecimals": 1,
+      "StatLocation": "https://data.fotmob.com/stats/87/season/16520/accurate_cross_team.json",
+      "Order": 57,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "penalty_won_team",
+      "Title": "Penalties awarded",
+      "Subtitle": "Conversion rate",
+      "LocalizedTitleId": "penalty_won_team_title",
+      "LocalizedSubtitleId": "penalty_conversion_rate",
+      "StatList": [
+        {
+          "ParticipantName": "Levante",
+          "ParticiantId": 0,
+          "TeamId": 8581,
+          "TeamColor": "#335686",
+          "StatValue": 13.0,
+          "SubStatValue": 61.5,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 9,
+          "Rank": 1,
+          "ParticipantCountryCode": "ESP"
+        },
+        {
+          "ParticipantName": "Real Madrid",
+          "ParticiantId": 0,
+          "TeamId": 8633,
+          "TeamColor": "#085098",
+          "StatValue": 12.0,
+          "SubStatValue": 66.7,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 8,
+          "Rank": 2,
+          "ParticipantCountryCode": "ESP"
+        },
+        {
+          "ParticipantName": "Real Sociedad",
+          "ParticiantId": 0,
+          "TeamId": 8560,
+          "TeamColor": "#0056B3",
+          "StatValue": 11.0,
+          "SubStatValue": 81.8,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 10,
+          "Rank": 3,
+          "ParticipantCountryCode": "ESP"
+        }
+      ],
+      "StatFormat": "number",
+      "SubstatFormat": "percent",
+      "StatDecimals": 0,
+      "SubstatDecimals": 1,
+      "StatLocation": "https://data.fotmob.com/stats/87/season/16520/penalty_won_team.json",
+      "Order": 58,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "touches_in_opp_box_team",
+      "Title": "Touches in opposition box",
+      "LocalizedTitleId": "touches_opp_box",
+      "StatList": [
+        {
+          "ParticipantName": "Real Madrid",
+          "ParticiantId": 0,
+          "TeamId": 8633,
+          "TeamColor": "#085098",
+          "StatValue": 1288.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 38,
+          "Rank": 1,
+          "ParticipantCountryCode": "ESP"
+        },
+        {
+          "ParticipantName": "Barcelona",
+          "ParticiantId": 0,
+          "TeamId": 8634,
+          "TeamColor": "#971e48",
+          "StatValue": 1127.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 38,
+          "Rank": 2,
+          "ParticipantCountryCode": "ESP"
+        },
+        {
+          "ParticipantName": "Villarreal",
+          "ParticiantId": 0,
+          "TeamId": 10205,
+          "TeamColor": "#e19d00",
+          "StatValue": 1054.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 38,
+          "Rank": 3,
+          "ParticipantCountryCode": "ESP"
+        }
+      ],
+      "StatFormat": "number",
+      "StatDecimals": 0,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/87/season/16520/touches_in_opp_box_team.json",
+      "Order": 59,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "corner_taken_team",
+      "Title": "Corners",
+      "LocalizedTitleId": "corners",
+      "StatList": [
+        {
+          "ParticipantName": "Athletic Club",
+          "ParticiantId": 0,
+          "TeamId": 8315,
+          "TeamColor": "#E2001A",
+          "StatValue": 224.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 36,
+          "Rank": 1,
+          "ParticipantCountryCode": "ESP"
+        },
+        {
+          "ParticipantName": "Barcelona",
+          "ParticiantId": 0,
+          "TeamId": 8634,
+          "TeamColor": "#971e48",
+          "StatValue": 219.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 38,
+          "Rank": 2,
+          "ParticipantCountryCode": "ESP"
+        },
+        {
+          "ParticipantName": "Real Madrid",
+          "ParticiantId": 0,
+          "TeamId": 8633,
+          "TeamColor": "#085098",
+          "StatValue": 218.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 36,
+          "Rank": 3,
+          "ParticipantCountryCode": "ESP"
+        }
+      ],
+      "StatFormat": "number",
+      "StatDecimals": 0,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/87/season/16520/corner_taken_team.json",
+      "Order": 60,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "_set_piece_goals_team",
+      "Title": "Set piece goals",
+      "Subtitle": "xG set play",
+      "LocalizedTitleId": "set_piece_goals",
+      "LocalizedSubtitleId": "expected_goals_set_play",
+      "StatList": [
+        {
+          "ParticipantName": "Sevilla",
+          "ParticiantId": 0,
+          "TeamId": 8302,
+          "TeamColor": "#C90F20",
+          "StatValue": 16.0,
+          "SubStatValue": 8.4,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 1,
+          "Rank": 1,
+          "ParticipantCountryCode": "ESP"
+        },
+        {
+          "ParticipantName": "Granada",
+          "ParticiantId": 0,
+          "TeamId": 7878,
+          "TeamColor": "#D5001C",
+          "StatValue": 13.0,
+          "SubStatValue": 10.2,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 1,
+          "Rank": 2,
+          "ParticipantCountryCode": "ESP"
+        },
+        {
+          "ParticipantName": "Villarreal",
+          "ParticiantId": 0,
+          "TeamId": 10205,
+          "TeamColor": "#e19d00",
+          "StatValue": 13.0,
+          "SubStatValue": 12.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 1,
+          "Rank": 3,
+          "ParticipantCountryCode": "ESP"
+        }
+      ],
+      "StatFormat": "number",
+      "SubstatFormat": "fraction",
+      "StatDecimals": 0,
+      "SubstatDecimals": 1,
+      "StatLocation": "https://data.fotmob.com/stats/87/season/16520/_set_piece_goals_team.json",
+      "Order": 61,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "expected_goals_conceded_team",
+      "Title": "xG conceded",
+      "Subtitle": "Goals conceded",
+      "LocalizedTitleId": "expected_goals_conceded",
+      "LocalizedSubtitleId": "goals_conceded",
+      "StatList": [
+        {
+          "ParticipantName": "Atletico Madrid",
+          "ParticiantId": 0,
+          "TeamId": 9906,
+          "TeamColor": "#C63527",
+          "StatValue": 34.1,
+          "SubStatValue": 43.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 38,
+          "Rank": 1,
+          "ParticipantCountryCode": "ESP"
+        },
+        {
+          "ParticipantName": "Barcelona",
+          "ParticiantId": 0,
+          "TeamId": 8634,
+          "TeamColor": "#971e48",
+          "StatValue": 34.9,
+          "SubStatValue": 38.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 38,
+          "Rank": 2,
+          "ParticipantCountryCode": "ESP"
+        },
+        {
+          "ParticipantName": "Sevilla",
+          "ParticiantId": 0,
+          "TeamId": 8302,
+          "TeamColor": "#C90F20",
+          "StatValue": 38.8,
+          "SubStatValue": 30.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 38,
+          "Rank": 3,
+          "ParticipantCountryCode": "ESP"
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/87/season/16520/expected_goals_conceded_team.json",
+      "Order": 62,
+      "Category": "Defending",
+      "LocalizedCategoryId": "defense"
+    },
+    {
+      "StatName": "interception_team",
+      "Title": "Interceptions per match",
+      "Subtitle": "Total interceptions",
+      "LocalizedTitleId": "interception_team_title",
+      "LocalizedSubtitleId": "total_interception",
+      "StatList": [
+        {
+          "ParticipantName": "Cadiz",
+          "ParticiantId": 0,
+          "TeamId": 8385,
+          "TeamColor": "#1868B0",
+          "StatValue": 10.9,
+          "SubStatValue": 413.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 38,
+          "Rank": 1,
+          "ParticipantCountryCode": "ESP"
+        },
+        {
+          "ParticipantName": "Getafe",
+          "ParticiantId": 0,
+          "TeamId": 8305,
+          "TeamColor": "#084888",
+          "StatValue": 10.6,
+          "SubStatValue": 401.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 38,
+          "Rank": 2,
+          "ParticipantCountryCode": "ESP"
+        },
+        {
+          "ParticipantName": "Levante",
+          "ParticiantId": 0,
+          "TeamId": 8581,
+          "TeamColor": "#335686",
+          "StatValue": 9.9,
+          "SubStatValue": 377.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 38,
+          "Rank": 3,
+          "ParticipantCountryCode": "ESP"
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/87/season/16520/interception_team.json",
+      "Order": 63,
+      "Category": "Defending",
+      "LocalizedCategoryId": "defense"
+    },
+    {
+      "StatName": "total_tackle_team",
+      "Title": "Tackles per match",
+      "Subtitle": "Total tackles",
+      "LocalizedTitleId": "tackle_title",
+      "LocalizedSubtitleId": "matchstats.headers.tackles",
+      "StatList": [
+        {
+          "ParticipantName": "Celta Vigo",
+          "ParticiantId": 0,
+          "TeamId": 9910,
+          "TeamColor": "#67ade0",
+          "StatValue": 18.3,
+          "SubStatValue": 697.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 38,
+          "Rank": 1,
+          "ParticipantCountryCode": "ESP"
+        },
+        {
+          "ParticipantName": "Real Betis",
+          "ParticiantId": 0,
+          "TeamId": 8603,
+          "TeamColor": "#009048",
+          "StatValue": 17.4,
+          "SubStatValue": 662.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 38,
+          "Rank": 2,
+          "ParticipantCountryCode": "ESP"
+        },
+        {
+          "ParticipantName": "Cadiz",
+          "ParticiantId": 0,
+          "TeamId": 8385,
+          "TeamColor": "#1868B0",
+          "StatValue": 17.0,
+          "SubStatValue": 647.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 38,
+          "Rank": 3,
+          "ParticipantCountryCode": "ESP"
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/87/season/16520/total_tackle_team.json",
+      "Order": 64,
+      "Category": "Defending",
+      "LocalizedCategoryId": "defense"
+    },
+    {
+      "StatName": "effective_clearance_team",
+      "Title": "Clearances per match",
+      "Subtitle": "Total clearances",
+      "LocalizedTitleId": "effective_clearance_team_title",
+      "LocalizedSubtitleId": "effective_clearance_team_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "Deportivo Alaves",
+          "ParticiantId": 0,
+          "TeamId": 9866,
+          "TeamColor": "#0351A3",
+          "StatValue": 22.2,
+          "SubStatValue": 843.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 38,
+          "Rank": 1,
+          "ParticipantCountryCode": "ESP"
+        },
+        {
+          "ParticipantName": "Espanyol",
+          "ParticiantId": 0,
+          "TeamId": 8558,
+          "TeamColor": "#1954B2",
+          "StatValue": 22.1,
+          "SubStatValue": 840.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 38,
+          "Rank": 2,
+          "ParticipantCountryCode": "ESP"
+        },
+        {
+          "ParticipantName": "Mallorca",
+          "ParticiantId": 0,
+          "TeamId": 8661,
+          "TeamColor": "#c2071f",
+          "StatValue": 20.6,
+          "SubStatValue": 783.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 38,
+          "Rank": 3,
+          "ParticipantCountryCode": "ESP"
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/87/season/16520/effective_clearance_team.json",
+      "Order": 65,
+      "Category": "Defending",
+      "LocalizedCategoryId": "defense"
+    },
+    {
+      "StatName": "poss_won_att_3rd_team",
+      "Title": "Possession won final 3rd per match",
+      "Subtitle": "Possession won midfield",
+      "LocalizedTitleId": "poss_won_att_3rd_title",
+      "LocalizedSubtitleId": "poss_won_att_3rd_team_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "Barcelona",
+          "ParticiantId": 0,
+          "TeamId": 8634,
+          "TeamColor": "#971e48",
+          "StatValue": 5.5,
+          "SubStatValue": 958.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 38,
+          "Rank": 1,
+          "ParticipantCountryCode": "ESP"
+        },
+        {
+          "ParticipantName": "Osasuna",
+          "ParticiantId": 0,
+          "TeamId": 8371,
+          "TeamColor": "#af1428",
+          "StatValue": 5.2,
+          "SubStatValue": 924.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 38,
+          "Rank": 2,
+          "ParticipantCountryCode": "ESP"
+        },
+        {
+          "ParticipantName": "Villarreal",
+          "ParticiantId": 0,
+          "TeamId": 10205,
+          "TeamColor": "#e19d00",
+          "StatValue": 5.1,
+          "SubStatValue": 811.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 38,
+          "Rank": 3,
+          "ParticipantCountryCode": "ESP"
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/87/season/16520/poss_won_att_3rd_team.json",
+      "Order": 66,
+      "Category": "Defending",
+      "LocalizedCategoryId": "defense"
+    },
+    {
+      "StatName": "_set_piece_goals_conceded_team",
+      "Title": "Set piece goals conceded",
+      "Subtitle": "Set piece xG conceded",
+      "LocalizedTitleId": "set_piece_goals_conceded",
+      "LocalizedSubtitleId": "expected_goals_set_play_conceded",
+      "StatList": [
+        {
+          "ParticipantName": "Celta Vigo",
+          "ParticiantId": 0,
+          "TeamId": 9910,
+          "TeamColor": "#67ade0",
+          "StatValue": 3.0,
+          "SubStatValue": 5.1,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 24,
+          "Rank": 1,
+          "ParticipantCountryCode": "ESP"
+        },
+        {
+          "ParticipantName": "Real Betis",
+          "ParticiantId": 0,
+          "TeamId": 8603,
+          "TeamColor": "#009048",
+          "StatValue": 4.0,
+          "SubStatValue": 5.1,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 25,
+          "Rank": 2,
+          "ParticipantCountryCode": "ESP"
+        },
+        {
+          "ParticipantName": "Villarreal",
+          "ParticiantId": 0,
+          "TeamId": 10205,
+          "TeamColor": "#e19d00",
+          "StatValue": 4.0,
+          "SubStatValue": 4.8,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 24,
+          "Rank": 3,
+          "ParticipantCountryCode": "ESP"
+        }
+      ],
+      "StatFormat": "number",
+      "SubstatFormat": "fraction",
+      "StatDecimals": 0,
+      "SubstatDecimals": 1,
+      "StatLocation": "https://data.fotmob.com/stats/87/season/16520/_set_piece_goals_conceded_team.json",
+      "Order": 67,
+      "Category": "Defending",
+      "LocalizedCategoryId": "defense"
+    },
+    {
+      "StatName": "penalty_conceded_team",
+      "Title": "Penalties conceded",
+      "Subtitle": "Penalty goals conceded",
+      "LocalizedTitleId": "penalty_conceded_team_title",
+      "LocalizedSubtitleId": "penalty_goals_conceded",
+      "StatList": [
+        {
+          "ParticipantName": "Cadiz",
+          "ParticiantId": 0,
+          "TeamId": 8385,
+          "TeamColor": "#1868B0",
+          "StatValue": 13.0,
+          "SubStatValue": 11.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 10,
+          "Rank": 1,
+          "ParticipantCountryCode": "ESP"
+        },
+        {
+          "ParticipantName": "Elche",
+          "ParticiantId": 0,
+          "TeamId": 10268,
+          "TeamColor": "#00662D",
+          "StatValue": 10.0,
+          "SubStatValue": 7.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 9,
+          "Rank": 2,
+          "ParticipantCountryCode": "ESP"
+        },
+        {
+          "ParticipantName": "Granada",
+          "ParticiantId": 0,
+          "TeamId": 7878,
+          "TeamColor": "#D5001C",
+          "StatValue": 9.0,
+          "SubStatValue": 7.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 8,
+          "Rank": 3,
+          "ParticipantCountryCode": "ESP"
+        }
+      ],
+      "StatFormat": "number",
+      "SubstatFormat": "number",
+      "StatDecimals": 0,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/87/season/16520/penalty_conceded_team.json",
+      "Order": 68,
+      "Category": "Defending",
+      "LocalizedCategoryId": "defense"
+    },
+    {
+      "StatName": "saves_team",
+      "Title": "Saves per match",
+      "Subtitle": "Total saves",
+      "LocalizedTitleId": "saves_title",
+      "LocalizedSubtitleId": "saves_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "Granada",
+          "ParticiantId": 0,
+          "TeamId": 7878,
+          "TeamColor": "#D5001C",
+          "StatValue": 3.6,
+          "SubStatValue": 137.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 36,
+          "Rank": 1,
+          "ParticipantCountryCode": "ESP"
+        },
+        {
+          "ParticipantName": "Levante",
+          "ParticiantId": 0,
+          "TeamId": 8581,
+          "TeamColor": "#335686",
+          "StatValue": 3.3,
+          "SubStatValue": 127.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 34,
+          "Rank": 2,
+          "ParticipantCountryCode": "ESP"
+        },
+        {
+          "ParticipantName": "Espanyol",
+          "ParticiantId": 0,
+          "TeamId": 8558,
+          "TeamColor": "#1954B2",
+          "StatValue": 3.2,
+          "SubStatValue": 123.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 35,
+          "Rank": 3,
+          "ParticipantCountryCode": "ESP"
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/87/season/16520/saves_team.json",
+      "Order": 69,
+      "Category": "Defending",
+      "LocalizedCategoryId": "defense"
+    },
+    {
+      "StatName": "fk_foul_lost_team",
+      "Title": "Fouls per match",
+      "Subtitle": "Yellow cards",
+      "LocalizedTitleId": "fouls_per_match",
+      "LocalizedSubtitleId": "yellow_cards",
+      "StatList": [
+        {
+          "ParticipantName": "Valencia",
+          "ParticiantId": 0,
+          "TeamId": 10267,
+          "TeamColor": "#ff671f",
+          "StatValue": 16.9,
+          "SubStatValue": 123.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 38,
+          "Rank": 1,
+          "ParticipantCountryCode": "ESP"
+        },
+        {
+          "ParticipantName": "Getafe",
+          "ParticiantId": 0,
+          "TeamId": 8305,
+          "TeamColor": "#084888",
+          "StatValue": 14.7,
+          "SubStatValue": 120.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 38,
+          "Rank": 2,
+          "ParticipantCountryCode": "ESP"
+        },
+        {
+          "ParticipantName": "Mallorca",
+          "ParticiantId": 0,
+          "TeamId": 8661,
+          "TeamColor": "#c2071f",
+          "StatValue": 14.6,
+          "SubStatValue": 105.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 38,
+          "Rank": 3,
+          "ParticipantCountryCode": "ESP"
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/87/season/16520/fk_foul_lost_team.json",
+      "Order": 70,
+      "Category": "Discipline",
+      "LocalizedCategoryId": "discipline"
+    },
+    {
+      "StatName": "total_yel_card_team",
+      "Title": "Yellow cards",
+      "Subtitle": "Red cards",
+      "LocalizedTitleId": "yellow_cards",
+      "LocalizedSubtitleId": "red_cards",
+      "StatList": [
+        {
+          "ParticipantName": "Valencia",
+          "ParticiantId": 0,
+          "TeamId": 10267,
+          "TeamColor": "#ff671f",
+          "StatValue": 123.0,
+          "SubStatValue": 8.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 38,
+          "Rank": 1,
+          "ParticipantCountryCode": "ESP"
+        },
+        {
+          "ParticipantName": "Getafe",
+          "ParticiantId": 0,
+          "TeamId": 8305,
+          "TeamColor": "#084888",
+          "StatValue": 120.0,
+          "SubStatValue": 7.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 37,
+          "Rank": 2,
+          "ParticipantCountryCode": "ESP"
+        },
+        {
+          "ParticipantName": "Atletico Madrid",
+          "ParticiantId": 0,
+          "TeamId": 9906,
+          "TeamColor": "#C63527",
+          "StatValue": 105.0,
+          "SubStatValue": 7.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 35,
+          "Rank": 3,
+          "ParticipantCountryCode": "ESP"
+        }
+      ],
+      "StatFormat": "number",
+      "SubstatFormat": "number",
+      "StatDecimals": 0,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/87/season/16520/total_yel_card_team.json",
+      "Order": 71,
+      "Category": "Discipline",
+      "LocalizedCategoryId": "discipline"
+    },
+    {
+      "StatName": "total_red_card_team",
+      "Title": "Red cards",
+      "Subtitle": "Yellow cards",
+      "LocalizedTitleId": "red_cards",
+      "LocalizedSubtitleId": "yellow_cards",
+      "StatList": [
+        {
+          "ParticipantName": "Valencia",
+          "ParticiantId": 0,
+          "TeamId": 10267,
+          "TeamColor": "#ff671f",
+          "StatValue": 8.0,
+          "SubStatValue": 123.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 8,
+          "Rank": 1,
+          "ParticipantCountryCode": "ESP"
+        },
+        {
+          "ParticipantName": "Getafe",
+          "ParticiantId": 0,
+          "TeamId": 8305,
+          "TeamColor": "#084888",
+          "StatValue": 7.0,
+          "SubStatValue": 120.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 5,
+          "Rank": 2,
+          "ParticipantCountryCode": "ESP"
+        },
+        {
+          "ParticipantName": "Atletico Madrid",
+          "ParticiantId": 0,
+          "TeamId": 9906,
+          "TeamColor": "#C63527",
+          "StatValue": 7.0,
+          "SubStatValue": 105.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 7,
+          "Rank": 3,
+          "ParticipantCountryCode": "ESP"
+        }
+      ],
+      "StatFormat": "number",
+      "SubstatFormat": "number",
+      "StatDecimals": 0,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/87/season/16520/total_red_card_team.json",
+      "Order": 72,
+      "Category": "Discipline",
+      "LocalizedCategoryId": "discipline"
+    }
+  ],
+  "LeagueName": "LaLiga"
+}

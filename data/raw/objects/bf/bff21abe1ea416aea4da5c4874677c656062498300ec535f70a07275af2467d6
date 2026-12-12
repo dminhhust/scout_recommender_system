@@ -1,0 +1,4218 @@
+{
+  "TopLists": [
+    {
+      "StatName": "goals",
+      "Title": "Top scorer",
+      "Subtitle": "Penalty goals",
+      "LocalizedTitleId": "goals_title",
+      "LocalizedSubtitleId": "goals_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "Lautaro Martínez",
+          "ParticiantId": 690230,
+          "TeamId": 8636,
+          "TeamColor": "#010E80",
+          "StatValue": 24.0,
+          "SubStatValue": 2.0,
+          "MinutesPlayed": 2668,
+          "MatchesPlayed": 33,
+          "StatValueCount": 17,
+          "Rank": 1,
+          "ParticipantCountryCode": "ARG",
+          "TeamName": "Internazionale",
+          "Positions": [
+            106
+          ]
+        },
+        {
+          "ParticipantName": "Dusan Vlahovic",
+          "ParticiantId": 737857,
+          "TeamId": 9885,
+          "TeamColor": "#000001",
+          "StatValue": 16.0,
+          "SubStatValue": 2.0,
+          "MinutesPlayed": 2317,
+          "MatchesPlayed": 33,
+          "StatValueCount": 12,
+          "Rank": 2,
+          "ParticipantCountryCode": "SRB",
+          "TeamName": "Juventus",
+          "Positions": [
+            105
+          ]
+        },
+        {
+          "ParticipantName": "Victor Osimhen",
+          "ParticiantId": 687681,
+          "TeamId": 9875,
+          "TeamColor": "#12A0D7",
+          "StatValue": 15.0,
+          "SubStatValue": 3.0,
+          "MinutesPlayed": 1990,
+          "MatchesPlayed": 25,
+          "StatValueCount": 12,
+          "Rank": 3,
+          "ParticipantCountryCode": "NGA",
+          "TeamName": "Napoli",
+          "Positions": [
+            115
+          ]
+        }
+      ],
+      "StatFormat": "number",
+      "SubstatFormat": "number",
+      "StatDecimals": 0,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/55/season/20956/goals.json",
+      "Order": 1,
+      "Category": "Top Stat",
+      "LocalizedCategoryId": "top_stats"
+    },
+    {
+      "StatName": "goal_assist",
+      "Title": "Assists",
+      "Subtitle": "Expected assist (xA)",
+      "LocalizedTitleId": "goal_assist_title",
+      "LocalizedSubtitleId": "expected_assists",
+      "StatList": [
+        {
+          "ParticipantName": "Rafael Leão",
+          "ParticiantId": 848844,
+          "TeamId": 8564,
+          "TeamColor": "#CF2C27",
+          "StatValue": 9.0,
+          "SubStatValue": 8.1,
+          "MinutesPlayed": 2523,
+          "MatchesPlayed": 34,
+          "StatValueCount": 8,
+          "Rank": 1,
+          "ParticipantCountryCode": "POR",
+          "TeamName": "Milan",
+          "Positions": [
+            106,
+            107
+          ]
+        },
+        {
+          "ParticipantName": "Paulo Dybala",
+          "ParticiantId": 325916,
+          "TeamId": 8686,
+          "TeamColor": "#96092B",
+          "StatValue": 9.0,
+          "SubStatValue": 4.0,
+          "MinutesPlayed": 1973,
+          "MatchesPlayed": 28,
+          "StatValueCount": 8,
+          "Rank": 2,
+          "ParticipantCountryCode": "ARG",
+          "TeamName": "Roma",
+          "Positions": [
+            105,
+            84,
+            103
+          ]
+        },
+        {
+          "ParticipantName": "Christian Pulisic",
+          "ParticiantId": 688295,
+          "TeamId": 8564,
+          "TeamColor": "#CF2C27",
+          "StatValue": 8.0,
+          "SubStatValue": 4.5,
+          "MinutesPlayed": 2620,
+          "MatchesPlayed": 36,
+          "StatValueCount": 8,
+          "Rank": 3,
+          "ParticipantCountryCode": "USA",
+          "TeamName": "Milan",
+          "Positions": [
+            104,
+            107,
+            84,
+            103
+          ]
+        }
+      ],
+      "StatFormat": "number",
+      "SubstatFormat": "fraction",
+      "StatDecimals": 0,
+      "SubstatDecimals": 1,
+      "StatLocation": "https://data.fotmob.com/stats/55/season/20956/goal_assist.json",
+      "Order": 2,
+      "Category": "Top Stat",
+      "LocalizedCategoryId": "top_stats"
+    },
+    {
+      "StatName": "_goals_and_goal_assist",
+      "Title": "Goals + Assists",
+      "Subtitle": "xG + xA",
+      "LocalizedTitleId": "goals_and_assists",
+      "LocalizedSubtitleId": "xg_and_xa",
+      "StatList": [
+        {
+          "ParticipantName": "Lautaro Martínez",
+          "ParticiantId": 690230,
+          "TeamId": 8636,
+          "TeamColor": "#010E80",
+          "StatValue": 27.0,
+          "SubStatValue": 19.6,
+          "MinutesPlayed": 2668,
+          "MatchesPlayed": 33,
+          "StatValueCount": 1,
+          "Rank": 1,
+          "ParticipantCountryCode": "ARG",
+          "TeamName": "Internazionale",
+          "Positions": [
+            106
+          ]
+        },
+        {
+          "ParticipantName": "Olivier Giroud",
+          "ParticiantId": 46469,
+          "TeamId": 8564,
+          "TeamColor": "#CF2C27",
+          "StatValue": 23.0,
+          "SubStatValue": 16.5,
+          "MinutesPlayed": 2372,
+          "MatchesPlayed": 35,
+          "StatValueCount": 1,
+          "Rank": 2,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Milan",
+          "Positions": [
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Paulo Dybala",
+          "ParticiantId": 325916,
+          "TeamId": 8686,
+          "TeamColor": "#96092B",
+          "StatValue": 22.0,
+          "SubStatValue": 14.6,
+          "MinutesPlayed": 1973,
+          "MatchesPlayed": 28,
+          "StatValueCount": 1,
+          "Rank": 3,
+          "ParticipantCountryCode": "ARG",
+          "TeamName": "Roma",
+          "Positions": [
+            105,
+            84,
+            103
+          ]
+        }
+      ],
+      "StatFormat": "number",
+      "SubstatFormat": "fraction",
+      "StatDecimals": 0,
+      "SubstatDecimals": 1,
+      "StatLocation": "https://data.fotmob.com/stats/55/season/20956/_goals_and_goal_assist.json",
+      "Order": 3,
+      "Category": "Top Stat",
+      "LocalizedCategoryId": "top_stats"
+    },
+    {
+      "StatName": "rating",
+      "Title": "FotMob rating",
+      "Subtitle": "Player of the Match",
+      "LocalizedTitleId": "rating_title",
+      "LocalizedSubtitleId": "rating_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "Hakan Çalhanoglu",
+          "ParticiantId": 304733,
+          "TeamId": 8636,
+          "TeamColor": "#010E80",
+          "StatValue": 7.88,
+          "SubStatValue": 11.0,
+          "MinutesPlayed": 2576,
+          "MatchesPlayed": 32,
+          "StatValueCount": 32,
+          "Rank": 1,
+          "ParticipantCountryCode": "TUR",
+          "TeamName": "Internazionale",
+          "Positions": [
+            75,
+            64
+          ]
+        },
+        {
+          "ParticipantName": "Lautaro Martínez",
+          "ParticiantId": 690230,
+          "TeamId": 8636,
+          "TeamColor": "#010E80",
+          "StatValue": 7.69,
+          "SubStatValue": 9.0,
+          "MinutesPlayed": 2668,
+          "MatchesPlayed": 33,
+          "StatValueCount": 33,
+          "Rank": 2,
+          "ParticipantCountryCode": "ARG",
+          "TeamName": "Internazionale",
+          "Positions": [
+            106
+          ]
+        },
+        {
+          "ParticipantName": "Khvicha Kvaratskhelia",
+          "ParticiantId": 900433,
+          "TeamId": 9875,
+          "TeamColor": "#12A0D7",
+          "StatValue": 7.58,
+          "SubStatValue": 6.0,
+          "MinutesPlayed": 2750,
+          "MatchesPlayed": 34,
+          "StatValueCount": 34,
+          "Rank": 3,
+          "ParticipantCountryCode": "GEO",
+          "TeamName": "Napoli",
+          "Positions": [
+            107,
+            103,
+            106
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 2,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/55/season/20956/rating.json",
+      "Order": 4,
+      "Category": "Top Stat",
+      "LocalizedCategoryId": "top_stats"
+    },
+    {
+      "StatName": "mins_played",
+      "Title": "Minutes played",
+      "Subtitle": "Total matches",
+      "LocalizedTitleId": "minutes_played",
+      "LocalizedSubtitleId": "penalty_conceded_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "Wladimiro Falcone",
+          "ParticiantId": 362200,
+          "TeamId": 9888,
+          "TeamColor": "#e12300",
+          "StatValue": 3420.0,
+          "SubStatValue": 38.0,
+          "MinutesPlayed": 3420,
+          "MatchesPlayed": 38,
+          "StatValueCount": 38,
+          "Rank": 1,
+          "ParticipantCountryCode": "ITA",
+          "TeamName": "Lecce",
+          "Positions": [
+            11
+          ]
+        },
+        {
+          "ParticipantName": "Sebastiano Luperto",
+          "ParticiantId": 604330,
+          "TeamId": 8534,
+          "TeamColor": "#005098",
+          "StatValue": 3407.0,
+          "SubStatValue": 38.0,
+          "MinutesPlayed": 3407,
+          "MatchesPlayed": 38,
+          "StatValueCount": 38,
+          "Rank": 2,
+          "ParticipantCountryCode": "ITA",
+          "TeamName": "Empoli",
+          "Positions": [
+            37
+          ]
+        },
+        {
+          "ParticipantName": "Lorenzo Montipò",
+          "ParticiantId": 491784,
+          "TeamId": 9876,
+          "TeamColor": "#002F6C",
+          "StatValue": 3330.0,
+          "SubStatValue": 37.0,
+          "MinutesPlayed": 3330,
+          "MatchesPlayed": 37,
+          "StatValueCount": 37,
+          "Rank": 3,
+          "ParticipantCountryCode": "ITA",
+          "TeamName": "Verona",
+          "Positions": [
+            11
+          ]
+        }
+      ],
+      "StatFormat": "number",
+      "SubstatFormat": "number",
+      "StatDecimals": 0,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/55/season/20956/mins_played.json",
+      "Order": 5,
+      "Category": "Top Stat",
+      "LocalizedCategoryId": "top_stats"
+    },
+    {
+      "StatName": "goals_per_90",
+      "Title": "Goals per 90",
+      "Subtitle": "Goals",
+      "LocalizedTitleId": "goals_per_90_title",
+      "LocalizedSubtitleId": "goals",
+      "StatList": [
+        {
+          "ParticipantName": "Lautaro Martínez",
+          "ParticiantId": 690230,
+          "TeamId": 8636,
+          "TeamColor": "#010E80",
+          "StatValue": 0.81,
+          "SubStatValue": 24.0,
+          "MinutesPlayed": 2668,
+          "MatchesPlayed": 33,
+          "StatValueCount": 17,
+          "Rank": 1,
+          "ParticipantCountryCode": "ARG",
+          "TeamName": "Internazionale",
+          "Positions": [
+            106
+          ]
+        },
+        {
+          "ParticipantName": "Gianluca Scamacca",
+          "ParticiantId": 721089,
+          "TeamId": 8524,
+          "TeamColor": "#004ca6",
+          "StatValue": 0.74,
+          "SubStatValue": 12.0,
+          "MinutesPlayed": 1459,
+          "MatchesPlayed": 29,
+          "StatValueCount": 10,
+          "Rank": 2,
+          "ParticipantCountryCode": "ITA",
+          "TeamName": "Atalanta",
+          "Positions": [
+            105
+          ]
+        },
+        {
+          "ParticipantName": "Victor Osimhen",
+          "ParticiantId": 687681,
+          "TeamId": 9875,
+          "TeamColor": "#12A0D7",
+          "StatValue": 0.68,
+          "SubStatValue": 15.0,
+          "MinutesPlayed": 1990,
+          "MatchesPlayed": 25,
+          "StatValueCount": 12,
+          "Rank": 3,
+          "ParticipantCountryCode": "NGA",
+          "TeamName": "Napoli",
+          "Positions": [
+            115
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 2,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/55/season/20956/goals_per_90.json",
+      "Order": 11,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "expected_goals",
+      "Title": "Expected goals (xG)",
+      "Subtitle": "Goals",
+      "LocalizedTitleId": "expected_goals",
+      "LocalizedSubtitleId": "goals",
+      "StatList": [
+        {
+          "ParticipantName": "Lautaro Martínez",
+          "ParticiantId": 690230,
+          "TeamId": 8636,
+          "TeamColor": "#010E80",
+          "StatValue": 17.6,
+          "SubStatValue": 24.0,
+          "MinutesPlayed": 2668,
+          "MatchesPlayed": 33,
+          "StatValueCount": 32,
+          "Rank": 1,
+          "ParticipantCountryCode": "ARG",
+          "TeamName": "Internazionale",
+          "Positions": [
+            106
+          ]
+        },
+        {
+          "ParticipantName": "Dusan Vlahovic",
+          "ParticiantId": 737857,
+          "TeamId": 9885,
+          "TeamColor": "#000001",
+          "StatValue": 16.7,
+          "SubStatValue": 16.0,
+          "MinutesPlayed": 2317,
+          "MatchesPlayed": 33,
+          "StatValueCount": 30,
+          "Rank": 2,
+          "ParticipantCountryCode": "SRB",
+          "TeamName": "Juventus",
+          "Positions": [
+            105
+          ]
+        },
+        {
+          "ParticipantName": "Victor Osimhen",
+          "ParticiantId": 687681,
+          "TeamId": 9875,
+          "TeamColor": "#12A0D7",
+          "StatValue": 15.4,
+          "SubStatValue": 15.0,
+          "MinutesPlayed": 1990,
+          "MatchesPlayed": 25,
+          "StatValueCount": 24,
+          "Rank": 3,
+          "ParticipantCountryCode": "NGA",
+          "TeamName": "Napoli",
+          "Positions": [
+            115
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/55/season/20956/expected_goals.json",
+      "Order": 12,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "expected_goals_per_90",
+      "Title": "Expected goals (xG) per 90",
+      "Subtitle": "Goals per 90",
+      "LocalizedTitleId": "expected_goals_per_90",
+      "LocalizedSubtitleId": "goals_per_90_title",
+      "StatList": [
+        {
+          "ParticipantName": "Victor Osimhen",
+          "ParticiantId": 687681,
+          "TeamId": 9875,
+          "TeamColor": "#12A0D7",
+          "StatValue": 0.7,
+          "SubStatValue": 0.68,
+          "MinutesPlayed": 1990,
+          "MatchesPlayed": 25,
+          "StatValueCount": 24,
+          "Rank": 1,
+          "ParticipantCountryCode": "NGA",
+          "TeamName": "Napoli",
+          "Positions": [
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Davide Frattesi",
+          "ParticiantId": 815431,
+          "TeamId": 8636,
+          "TeamColor": "#010E80",
+          "StatValue": 0.69,
+          "SubStatValue": 0.58,
+          "MinutesPlayed": 934,
+          "MatchesPlayed": 32,
+          "StatValueCount": 18,
+          "Rank": 2,
+          "ParticipantCountryCode": "ITA",
+          "TeamName": "Internazionale",
+          "Positions": [
+            73,
+            84
+          ]
+        },
+        {
+          "ParticipantName": "Dusan Vlahovic",
+          "ParticiantId": 737857,
+          "TeamId": 9885,
+          "TeamColor": "#000001",
+          "StatValue": 0.65,
+          "SubStatValue": 0.62,
+          "MinutesPlayed": 2317,
+          "MatchesPlayed": 33,
+          "StatValueCount": 30,
+          "Rank": 3,
+          "ParticipantCountryCode": "SRB",
+          "TeamName": "Juventus",
+          "Positions": [
+            105
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "fraction",
+      "StatDecimals": 2,
+      "SubstatDecimals": 2,
+      "StatLocation": "https://data.fotmob.com/stats/55/season/20956/expected_goals_per_90.json",
+      "Order": 13,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "expected_goalsontarget",
+      "Title": "Expected goals on target (xGOT)",
+      "Subtitle": "Goals",
+      "LocalizedTitleId": "expected_goals_on_target_variant",
+      "LocalizedSubtitleId": "goals",
+      "StatList": [
+        {
+          "ParticipantName": "Lautaro Martínez",
+          "ParticiantId": 690230,
+          "TeamId": 8636,
+          "TeamColor": "#010E80",
+          "StatValue": 18.3,
+          "SubStatValue": 24.0,
+          "MinutesPlayed": 2668,
+          "MatchesPlayed": 33,
+          "StatValueCount": 27,
+          "Rank": 1,
+          "ParticipantCountryCode": "ARG",
+          "TeamName": "Internazionale",
+          "Positions": [
+            106
+          ]
+        },
+        {
+          "ParticipantName": "Victor Osimhen",
+          "ParticiantId": 687681,
+          "TeamId": 9875,
+          "TeamColor": "#12A0D7",
+          "StatValue": 17.5,
+          "SubStatValue": 15.0,
+          "MinutesPlayed": 1990,
+          "MatchesPlayed": 25,
+          "StatValueCount": 18,
+          "Rank": 2,
+          "ParticipantCountryCode": "NGA",
+          "TeamName": "Napoli",
+          "Positions": [
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Olivier Giroud",
+          "ParticiantId": 46469,
+          "TeamId": 8564,
+          "TeamColor": "#CF2C27",
+          "StatValue": 14.3,
+          "SubStatValue": 15.0,
+          "MinutesPlayed": 2372,
+          "MatchesPlayed": 35,
+          "StatValueCount": 21,
+          "Rank": 3,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Milan",
+          "Positions": [
+            115
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/55/season/20956/expected_goalsontarget.json",
+      "Order": 14,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "ontarget_scoring_att",
+      "Title": "Shots on target per 90",
+      "Subtitle": "Shots on target",
+      "LocalizedTitleId": "shots_on_target_per_90",
+      "LocalizedSubtitleId": "ShotsOnTarget",
+      "StatList": [
+        {
+          "ParticipantName": "Victor Osimhen",
+          "ParticiantId": 687681,
+          "TeamId": 9875,
+          "TeamColor": "#12A0D7",
+          "StatValue": 1.9,
+          "SubStatValue": 45.6,
+          "MinutesPlayed": 1990,
+          "MatchesPlayed": 25,
+          "StatValueCount": 19,
+          "Rank": 1,
+          "ParticipantCountryCode": "NGA",
+          "TeamName": "Napoli",
+          "Positions": [
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Aleksey Miranchuk",
+          "ParticiantId": 442581,
+          "TeamId": 8524,
+          "TeamColor": "#004ca6",
+          "StatValue": 1.7,
+          "SubStatValue": 59.5,
+          "MinutesPlayed": 1170,
+          "MatchesPlayed": 27,
+          "StatValueCount": 12,
+          "Rank": 2,
+          "ParticipantCountryCode": "RUS",
+          "TeamName": "Atalanta",
+          "Positions": [
+            85,
+            103,
+            73,
+            104,
+            78
+          ]
+        },
+        {
+          "ParticipantName": "Lautaro Martínez",
+          "ParticiantId": 690230,
+          "TeamId": 8636,
+          "TeamColor": "#010E80",
+          "StatValue": 1.6,
+          "SubStatValue": 43.5,
+          "MinutesPlayed": 2668,
+          "MatchesPlayed": 33,
+          "StatValueCount": 26,
+          "Rank": 3,
+          "ParticipantCountryCode": "ARG",
+          "TeamName": "Internazionale",
+          "Positions": [
+            106
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "percent",
+      "StatDecimals": 1,
+      "SubstatDecimals": 1,
+      "StatLocation": "https://data.fotmob.com/stats/55/season/20956/ontarget_scoring_att.json",
+      "Order": 15,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "total_scoring_att",
+      "Title": "Shots per 90",
+      "Subtitle": "Shot conversion rate",
+      "LocalizedTitleId": "shots_per_90",
+      "LocalizedSubtitleId": "shot_conversion_rate",
+      "StatList": [
+        {
+          "ParticipantName": "Dusan Vlahovic",
+          "ParticiantId": 737857,
+          "TeamId": 9885,
+          "TeamColor": "#000001",
+          "StatValue": 4.3,
+          "SubStatValue": 14.6,
+          "MinutesPlayed": 2317,
+          "MatchesPlayed": 33,
+          "StatValueCount": 30,
+          "Rank": 1,
+          "ParticipantCountryCode": "SRB",
+          "TeamName": "Juventus",
+          "Positions": [
+            105
+          ]
+        },
+        {
+          "ParticipantName": "Khvicha Kvaratskhelia",
+          "ParticiantId": 900433,
+          "TeamId": 9875,
+          "TeamColor": "#12A0D7",
+          "StatValue": 4.2,
+          "SubStatValue": 8.6,
+          "MinutesPlayed": 2750,
+          "MatchesPlayed": 34,
+          "StatValueCount": 33,
+          "Rank": 2,
+          "ParticipantCountryCode": "GEO",
+          "TeamName": "Napoli",
+          "Positions": [
+            107,
+            103,
+            106
+          ]
+        },
+        {
+          "ParticipantName": "Victor Osimhen",
+          "ParticiantId": 687681,
+          "TeamId": 9875,
+          "TeamColor": "#12A0D7",
+          "StatValue": 4.1,
+          "SubStatValue": 16.7,
+          "MinutesPlayed": 1990,
+          "MatchesPlayed": 25,
+          "StatValueCount": 24,
+          "Rank": 3,
+          "ParticipantCountryCode": "NGA",
+          "TeamName": "Napoli",
+          "Positions": [
+            115
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "percent",
+      "StatDecimals": 1,
+      "SubstatDecimals": 1,
+      "StatLocation": "https://data.fotmob.com/stats/55/season/20956/total_scoring_att.json",
+      "Order": 16,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "accurate_pass",
+      "Title": "Accurate passes per 90",
+      "Subtitle": "Pass success",
+      "LocalizedTitleId": "accurate_pass_per_90",
+      "LocalizedSubtitleId": "accurate_pass_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "Kristjan Asllani",
+          "ParticiantId": 1208969,
+          "TeamId": 8636,
+          "TeamColor": "#010E80",
+          "StatValue": 76.6,
+          "SubStatValue": 93.0,
+          "MinutesPlayed": 771,
+          "MatchesPlayed": 23,
+          "StatValueCount": 23,
+          "Rank": 1,
+          "ParticipantCountryCode": "ALB",
+          "TeamName": "Internazionale",
+          "Positions": [
+            75,
+            66,
+            84
+          ]
+        },
+        {
+          "ParticipantName": "Yacine Adli",
+          "ParticiantId": 846002,
+          "TeamId": 8564,
+          "TeamColor": "#CF2C27",
+          "StatValue": 70.2,
+          "SubStatValue": 88.8,
+          "MinutesPlayed": 1412,
+          "MatchesPlayed": 24,
+          "StatValueCount": 24,
+          "Rank": 2,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Milan",
+          "Positions": [
+            77,
+            85,
+            64
+          ]
+        },
+        {
+          "ParticipantName": "Jhon Lucumí",
+          "ParticiantId": 860913,
+          "TeamId": 9857,
+          "TeamColor": "#102880",
+          "StatValue": 70.0,
+          "SubStatValue": 93.6,
+          "MinutesPlayed": 2214,
+          "MatchesPlayed": 29,
+          "StatValueCount": 29,
+          "Rank": 3,
+          "ParticipantCountryCode": "COL",
+          "TeamName": "Bologna",
+          "Positions": [
+            36
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "percent",
+      "StatDecimals": 1,
+      "SubstatDecimals": 1,
+      "StatLocation": "https://data.fotmob.com/stats/55/season/20956/accurate_pass.json",
+      "Order": 17,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "big_chance_created",
+      "Title": "Big chances created",
+      "Subtitle": "Total assists",
+      "LocalizedTitleId": "big_chance_created_team_title",
+      "LocalizedSubtitleId": "big_chance_created_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "Rafael Leão",
+          "ParticiantId": 848844,
+          "TeamId": 8564,
+          "TeamColor": "#CF2C27",
+          "StatValue": 18.0,
+          "SubStatValue": 9.0,
+          "MinutesPlayed": 2523,
+          "MatchesPlayed": 34,
+          "StatValueCount": 14,
+          "Rank": 1,
+          "ParticipantCountryCode": "POR",
+          "TeamName": "Milan",
+          "Positions": [
+            106,
+            107
+          ]
+        },
+        {
+          "ParticipantName": "Matteo Politano",
+          "ParticiantId": 415539,
+          "TeamId": 9875,
+          "TeamColor": "#12A0D7",
+          "StatValue": 14.0,
+          "SubStatValue": 7.0,
+          "MinutesPlayed": 2384,
+          "MatchesPlayed": 37,
+          "StatValueCount": 11,
+          "Rank": 2,
+          "ParticipantCountryCode": "ITA",
+          "TeamName": "Napoli",
+          "Positions": [
+            103,
+            62,
+            72,
+            84
+          ]
+        },
+        {
+          "ParticipantName": "Federico Dimarco",
+          "ParticiantId": 605224,
+          "TeamId": 8636,
+          "TeamColor": "#010E80",
+          "StatValue": 14.0,
+          "SubStatValue": 6.0,
+          "MinutesPlayed": 2105,
+          "MatchesPlayed": 30,
+          "StatValueCount": 11,
+          "Rank": 3,
+          "ParticipantCountryCode": "ITA",
+          "TeamName": "Internazionale",
+          "Positions": [
+            79,
+            38
+          ]
+        }
+      ],
+      "StatFormat": "number",
+      "SubstatFormat": "number",
+      "StatDecimals": 0,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/55/season/20956/big_chance_created.json",
+      "Order": 18,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "total_att_assist",
+      "Title": "Chances created",
+      "Subtitle": "Chances created per 90",
+      "LocalizedTitleId": "chances_created",
+      "LocalizedSubtitleId": "chances_created_per_90",
+      "StatList": [
+        {
+          "ParticipantName": "Matias Soulé",
+          "ParticiantId": 1280082,
+          "TeamId": 9891,
+          "TeamColor": "#d5a300",
+          "StatValue": 82.0,
+          "SubStatValue": 2.4,
+          "MinutesPlayed": 3136,
+          "MatchesPlayed": 36,
+          "StatValueCount": 32,
+          "Rank": 1,
+          "ParticipantCountryCode": "ARG",
+          "TeamName": "Frosinone",
+          "Positions": [
+            84,
+            104,
+            103,
+            71
+          ]
+        },
+        {
+          "ParticipantName": "Albert Gudmundsson",
+          "ParticiantId": 665188,
+          "TeamId": 10233,
+          "TeamColor": "#CB1111",
+          "StatValue": 81.0,
+          "SubStatValue": 2.4,
+          "MinutesPlayed": 3022,
+          "MatchesPlayed": 35,
+          "StatValueCount": 33,
+          "Rank": 2,
+          "ParticipantCountryCode": "ISL",
+          "TeamName": "Genoa",
+          "Positions": [
+            107,
+            104,
+            85,
+            77,
+            103,
+            78
+          ]
+        },
+        {
+          "ParticipantName": "Matteo Politano",
+          "ParticiantId": 415539,
+          "TeamId": 9875,
+          "TeamColor": "#12A0D7",
+          "StatValue": 71.0,
+          "SubStatValue": 2.7,
+          "MinutesPlayed": 2384,
+          "MatchesPlayed": 37,
+          "StatValueCount": 31,
+          "Rank": 3,
+          "ParticipantCountryCode": "ITA",
+          "TeamName": "Napoli",
+          "Positions": [
+            103,
+            62,
+            72,
+            84
+          ]
+        }
+      ],
+      "StatFormat": "number",
+      "SubstatFormat": "fraction",
+      "StatDecimals": 0,
+      "SubstatDecimals": 1,
+      "StatLocation": "https://data.fotmob.com/stats/55/season/20956/total_att_assist.json",
+      "Order": 19,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "accurate_long_balls",
+      "Title": "Accurate long balls per 90",
+      "Subtitle": "Successful long balls %",
+      "LocalizedTitleId": "accurate_long_balls_title",
+      "LocalizedSubtitleId": "accurate_long_balls_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "Amir Rrahmani",
+          "ParticiantId": 544693,
+          "TeamId": 9875,
+          "TeamColor": "#12A0D7",
+          "StatValue": 6.1,
+          "SubStatValue": 61.3,
+          "MinutesPlayed": 2602,
+          "MatchesPlayed": 30,
+          "StatValueCount": 30,
+          "Rank": 1,
+          "ParticipantCountryCode": "KVX",
+          "TeamName": "Napoli",
+          "Positions": [
+            35
+          ]
+        },
+        {
+          "ParticipantName": "Alessandro Bastoni",
+          "ParticiantId": 805451,
+          "TeamId": 8636,
+          "TeamColor": "#010E80",
+          "StatValue": 5.6,
+          "SubStatValue": 64.4,
+          "MinutesPlayed": 2283,
+          "MatchesPlayed": 28,
+          "StatValueCount": 28,
+          "Rank": 2,
+          "ParticipantCountryCode": "ITA",
+          "TeamName": "Internazionale",
+          "Positions": [
+            37
+          ]
+        },
+        {
+          "ParticipantName": "Patric",
+          "ParticiantId": 358149,
+          "TeamId": 8543,
+          "TeamColor": "#75acd4",
+          "StatValue": 5.5,
+          "SubStatValue": 56.9,
+          "MinutesPlayed": 1610,
+          "MatchesPlayed": 20,
+          "StatValueCount": 19,
+          "Rank": 3,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Lazio",
+          "Positions": [
+            75
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "percent",
+      "StatDecimals": 1,
+      "SubstatDecimals": 1,
+      "StatLocation": "https://data.fotmob.com/stats/55/season/20956/accurate_long_balls.json",
+      "Order": 20,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "expected_assists",
+      "Title": "Expected assist (xA)",
+      "Subtitle": "Assists",
+      "LocalizedTitleId": "expected_assists",
+      "LocalizedSubtitleId": "goal_assist_title",
+      "StatList": [
+        {
+          "ParticipantName": "Rafael Leão",
+          "ParticiantId": 848844,
+          "TeamId": 8564,
+          "TeamColor": "#CF2C27",
+          "StatValue": 8.1,
+          "SubStatValue": 9.0,
+          "MinutesPlayed": 2523,
+          "MatchesPlayed": 34,
+          "StatValueCount": 34,
+          "Rank": 1,
+          "ParticipantCountryCode": "POR",
+          "TeamName": "Milan",
+          "Positions": [
+            106,
+            107
+          ]
+        },
+        {
+          "ParticipantName": "Federico Dimarco",
+          "ParticiantId": 605224,
+          "TeamId": 8636,
+          "TeamColor": "#010E80",
+          "StatValue": 7.5,
+          "SubStatValue": 6.0,
+          "MinutesPlayed": 2105,
+          "MatchesPlayed": 30,
+          "StatValueCount": 30,
+          "Rank": 2,
+          "ParticipantCountryCode": "ITA",
+          "TeamName": "Internazionale",
+          "Positions": [
+            79,
+            38
+          ]
+        },
+        {
+          "ParticipantName": "Albert Gudmundsson",
+          "ParticiantId": 665188,
+          "TeamId": 10233,
+          "TeamColor": "#CB1111",
+          "StatValue": 6.5,
+          "SubStatValue": 4.0,
+          "MinutesPlayed": 3022,
+          "MatchesPlayed": 35,
+          "StatValueCount": 35,
+          "Rank": 3,
+          "ParticipantCountryCode": "ISL",
+          "TeamName": "Genoa",
+          "Positions": [
+            107,
+            104,
+            85,
+            77,
+            103,
+            78
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/55/season/20956/expected_assists.json",
+      "Order": 21,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "expected_assists_per_90",
+      "Title": "Expected assist (xA) per 90",
+      "Subtitle": "Assists per 90",
+      "LocalizedTitleId": "expected_assists_per_90",
+      "LocalizedSubtitleId": "assists_per_90",
+      "StatList": [
+        {
+          "ParticipantName": "Aleksey Miranchuk",
+          "ParticiantId": 442581,
+          "TeamId": 8524,
+          "TeamColor": "#004ca6",
+          "StatValue": 0.35,
+          "SubStatValue": 0.4,
+          "MinutesPlayed": 1170,
+          "MatchesPlayed": 27,
+          "StatValueCount": 26,
+          "Rank": 1,
+          "ParticipantCountryCode": "RUS",
+          "TeamName": "Atalanta",
+          "Positions": [
+            85,
+            103,
+            73,
+            104,
+            78
+          ]
+        },
+        {
+          "ParticipantName": "Alexis Sánchez",
+          "ParticiantId": 50047,
+          "TeamId": 8636,
+          "TeamColor": "#010E80",
+          "StatValue": 0.34,
+          "SubStatValue": 0.6,
+          "MinutesPlayed": 751,
+          "MatchesPlayed": 23,
+          "StatValueCount": 23,
+          "Rank": 2,
+          "ParticipantCountryCode": "CHI",
+          "TeamName": "Internazionale",
+          "Positions": [
+            106,
+            83,
+            85
+          ]
+        },
+        {
+          "ParticipantName": "Federico Dimarco",
+          "ParticiantId": 605224,
+          "TeamId": 8636,
+          "TeamColor": "#010E80",
+          "StatValue": 0.32,
+          "SubStatValue": 0.3,
+          "MinutesPlayed": 2105,
+          "MatchesPlayed": 30,
+          "StatValueCount": 30,
+          "Rank": 3,
+          "ParticipantCountryCode": "ITA",
+          "TeamName": "Internazionale",
+          "Positions": [
+            79,
+            38
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "fraction",
+      "StatDecimals": 2,
+      "SubstatDecimals": 1,
+      "StatLocation": "https://data.fotmob.com/stats/55/season/20956/expected_assists_per_90.json",
+      "Order": 22,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "_expected_goals_and_expected_assists_per_90",
+      "Title": "xG + xA per 90",
+      "Subtitle": "Goals + Assists per 90",
+      "LocalizedTitleId": "xg_and_xa_per_90",
+      "LocalizedSubtitleId": "goals_and_assists_per_90",
+      "StatList": [
+        {
+          "ParticipantName": "Davide Frattesi",
+          "ParticiantId": 815431,
+          "TeamId": 8636,
+          "TeamColor": "#010E80",
+          "StatValue": 0.88,
+          "SubStatValue": 0.87,
+          "MinutesPlayed": 934,
+          "MatchesPlayed": 32,
+          "StatValueCount": 1,
+          "Rank": 1,
+          "ParticipantCountryCode": "ITA",
+          "TeamName": "Internazionale",
+          "Positions": [
+            73,
+            84
+          ]
+        },
+        {
+          "ParticipantName": "Marko Arnautovic",
+          "ParticiantId": 110148,
+          "TeamId": 8636,
+          "TeamColor": "#010E80",
+          "StatValue": 0.82,
+          "SubStatValue": 0.92,
+          "MinutesPlayed": 779,
+          "MatchesPlayed": 27,
+          "StatValueCount": 1,
+          "Rank": 2,
+          "ParticipantCountryCode": "AUT",
+          "TeamName": "Internazionale",
+          "Positions": [
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Aleksey Miranchuk",
+          "ParticiantId": 442581,
+          "TeamId": 8524,
+          "TeamColor": "#004ca6",
+          "StatValue": 0.76,
+          "SubStatValue": 0.62,
+          "MinutesPlayed": 1170,
+          "MatchesPlayed": 27,
+          "StatValueCount": 1,
+          "Rank": 3,
+          "ParticipantCountryCode": "RUS",
+          "TeamName": "Atalanta",
+          "Positions": [
+            85,
+            103,
+            73,
+            104,
+            78
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "fraction",
+      "StatDecimals": 2,
+      "SubstatDecimals": 2,
+      "StatLocation": "https://data.fotmob.com/stats/55/season/20956/_expected_goals_and_expected_assists_per_90.json",
+      "Order": 23,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "won_contest",
+      "Title": "Successful dribbles per 90",
+      "Subtitle": "Dribble percentage",
+      "LocalizedTitleId": "won_contest_per_90",
+      "LocalizedSubtitleId": "won_contest_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "Cristian Volpato",
+          "ParticiantId": 1308909,
+          "TeamId": 7943,
+          "TeamColor": "#009A44",
+          "StatValue": 3.6,
+          "SubStatValue": 54.3,
+          "MinutesPlayed": 632,
+          "MatchesPlayed": 22,
+          "StatValueCount": 14,
+          "Rank": 1,
+          "ParticipantCountryCode": "ITA",
+          "TeamName": "Sassuolo",
+          "Positions": [
+            103
+          ]
+        },
+        {
+          "ParticipantName": "Khvicha Kvaratskhelia",
+          "ParticiantId": 900433,
+          "TeamId": 9875,
+          "TeamColor": "#12A0D7",
+          "StatValue": 3.3,
+          "SubStatValue": 50.8,
+          "MinutesPlayed": 2750,
+          "MatchesPlayed": 34,
+          "StatValueCount": 32,
+          "Rank": 2,
+          "ParticipantCountryCode": "GEO",
+          "TeamName": "Napoli",
+          "Positions": [
+            107,
+            103,
+            106
+          ]
+        },
+        {
+          "ParticipantName": "Matias Soulé",
+          "ParticiantId": 1280082,
+          "TeamId": 9891,
+          "TeamColor": "#d5a300",
+          "StatValue": 2.9,
+          "SubStatValue": 50.2,
+          "MinutesPlayed": 3136,
+          "MatchesPlayed": 36,
+          "StatValueCount": 35,
+          "Rank": 3,
+          "ParticipantCountryCode": "ARG",
+          "TeamName": "Frosinone",
+          "Positions": [
+            84,
+            104,
+            103,
+            71
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "percent",
+      "StatDecimals": 1,
+      "SubstatDecimals": 1,
+      "StatLocation": "https://data.fotmob.com/stats/55/season/20956/won_contest.json",
+      "Order": 24,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "big_chance_missed",
+      "Title": "Big chances missed",
+      "Subtitle": "Shot conversion rate",
+      "LocalizedTitleId": "big_chance_missed_title",
+      "LocalizedSubtitleId": "shot_conversion_rate",
+      "StatList": [
+        {
+          "ParticipantName": "Dusan Vlahovic",
+          "ParticiantId": 737857,
+          "TeamId": 9885,
+          "TeamColor": "#000001",
+          "StatValue": 19.0,
+          "SubStatValue": 14.6,
+          "MinutesPlayed": 2317,
+          "MatchesPlayed": 33,
+          "StatValueCount": 14,
+          "Rank": 1,
+          "ParticipantCountryCode": "SRB",
+          "TeamName": "Juventus",
+          "Positions": [
+            105
+          ]
+        },
+        {
+          "ParticipantName": "Victor Osimhen",
+          "ParticiantId": 687681,
+          "TeamId": 9875,
+          "TeamColor": "#12A0D7",
+          "StatValue": 15.0,
+          "SubStatValue": 16.7,
+          "MinutesPlayed": 1990,
+          "MatchesPlayed": 25,
+          "StatValueCount": 10,
+          "Rank": 2,
+          "ParticipantCountryCode": "NGA",
+          "TeamName": "Napoli",
+          "Positions": [
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Khvicha Kvaratskhelia",
+          "ParticiantId": 900433,
+          "TeamId": 9875,
+          "TeamColor": "#12A0D7",
+          "StatValue": 14.0,
+          "SubStatValue": 8.6,
+          "MinutesPlayed": 2750,
+          "MatchesPlayed": 34,
+          "StatValueCount": 13,
+          "Rank": 3,
+          "ParticipantCountryCode": "GEO",
+          "TeamName": "Napoli",
+          "Positions": [
+            107,
+            103,
+            106
+          ]
+        }
+      ],
+      "StatFormat": "number",
+      "SubstatFormat": "percent",
+      "StatDecimals": 0,
+      "SubstatDecimals": 1,
+      "StatLocation": "https://data.fotmob.com/stats/55/season/20956/big_chance_missed.json",
+      "Order": 25,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "penalty_won",
+      "Title": "Penalties won",
+      "Subtitle": "Fouled per 90",
+      "LocalizedTitleId": "penalty_won_title",
+      "LocalizedSubtitleId": "was_fouled_per_90",
+      "StatList": [
+        {
+          "ParticipantName": "Marcus Thuram",
+          "ParticiantId": 621562,
+          "TeamId": 8636,
+          "TeamColor": "#010E80",
+          "StatValue": 5.0,
+          "SubStatValue": 1.5,
+          "MinutesPlayed": 2707,
+          "MatchesPlayed": 35,
+          "StatValueCount": 5,
+          "Rank": 1,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Internazionale",
+          "Positions": [
+            104
+          ]
+        },
+        {
+          "ParticipantName": "Victor Osimhen",
+          "ParticiantId": 687681,
+          "TeamId": 9875,
+          "TeamColor": "#12A0D7",
+          "StatValue": 3.0,
+          "SubStatValue": 1.4,
+          "MinutesPlayed": 1990,
+          "MatchesPlayed": 25,
+          "StatValueCount": 3,
+          "Rank": 2,
+          "ParticipantCountryCode": "NGA",
+          "TeamName": "Napoli",
+          "Positions": [
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Nicolò Cambiaghi",
+          "ParticiantId": 1044029,
+          "TeamId": 8534,
+          "TeamColor": "#005098",
+          "StatValue": 2.0,
+          "SubStatValue": 2.7,
+          "MinutesPlayed": 2562,
+          "MatchesPlayed": 37,
+          "StatValueCount": 2,
+          "Rank": 3,
+          "ParticipantCountryCode": "ITA",
+          "TeamName": "Empoli",
+          "Positions": [
+            87
+          ]
+        }
+      ],
+      "StatFormat": "number",
+      "SubstatFormat": "fraction",
+      "StatDecimals": 0,
+      "SubstatDecimals": 1,
+      "StatLocation": "https://data.fotmob.com/stats/55/season/20956/penalty_won.json",
+      "Order": 26,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "defensive_contributions",
+      "Title": "Defensive actions per 90",
+      "Subtitle": "Total defensive actions",
+      "LocalizedTitleId": "defensive_actions_per_90",
+      "LocalizedSubtitleId": "defensive_actions",
+      "StatList": [
+        {
+          "ParticipantName": "Alessandro Buongiorno",
+          "ParticiantId": 823018,
+          "TeamId": 9804,
+          "TeamColor": "#80110B",
+          "StatValue": 10.0,
+          "SubStatValue": 281.0,
+          "MinutesPlayed": 2530,
+          "MatchesPlayed": 29,
+          "StatValueCount": 1,
+          "Rank": 1,
+          "ParticipantCountryCode": "ITA",
+          "TeamName": "Torino",
+          "Positions": [
+            37
+          ]
+        },
+        {
+          "ParticipantName": "Jaka Bijol",
+          "ParticiantId": 861805,
+          "TeamId": 8600,
+          "TeamColor": "#101010",
+          "StatValue": 9.7,
+          "SubStatValue": 224.0,
+          "MinutesPlayed": 2083,
+          "MatchesPlayed": 24,
+          "StatValueCount": 1,
+          "Rank": 2,
+          "ParticipantCountryCode": "SVN",
+          "TeamName": "Udinese",
+          "Positions": [
+            35
+          ]
+        },
+        {
+          "ParticipantName": "Sebastian Walukiewicz",
+          "ParticiantId": 860592,
+          "TeamId": 8534,
+          "TeamColor": "#005098",
+          "StatValue": 9.0,
+          "SubStatValue": 205.0,
+          "MinutesPlayed": 2054,
+          "MatchesPlayed": 27,
+          "StatValueCount": 1,
+          "Rank": 3,
+          "ParticipantCountryCode": "POL",
+          "TeamName": "Empoli",
+          "Positions": [
+            32
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/55/season/20956/defensive_contributions.json",
+      "Order": 27,
+      "Category": "Defending",
+      "LocalizedCategoryId": "defense"
+    },
+    {
+      "StatName": "total_tackle",
+      "Title": "Tackles per 90",
+      "Subtitle": "Total tackles",
+      "LocalizedTitleId": "tackle_per_90",
+      "LocalizedSubtitleId": "matchstats.headers.tackles",
+      "StatList": [
+        {
+          "ParticipantName": "Morten Frendrup",
+          "ParticiantId": 921543,
+          "TeamId": 10233,
+          "TeamColor": "#CB1111",
+          "StatValue": 3.8,
+          "SubStatValue": 133.0,
+          "MinutesPlayed": 3146,
+          "MatchesPlayed": 37,
+          "StatValueCount": 33,
+          "Rank": 1,
+          "ParticipantCountryCode": "DEN",
+          "TeamName": "Genoa",
+          "Positions": [
+            75,
+            66
+          ]
+        },
+        {
+          "ParticipantName": "Jacopo Fazzini",
+          "ParticiantId": 1329487,
+          "TeamId": 8534,
+          "TeamColor": "#005098",
+          "StatValue": 3.6,
+          "SubStatValue": 49.0,
+          "MinutesPlayed": 1226,
+          "MatchesPlayed": 31,
+          "StatValueCount": 20,
+          "Rank": 2,
+          "ParticipantCountryCode": "ITA",
+          "TeamName": "Empoli",
+          "Positions": [
+            84,
+            107,
+            77,
+            78
+          ]
+        },
+        {
+          "ParticipantName": "Danilo D'Ambrosio",
+          "ParticiantId": 130155,
+          "TeamId": 6504,
+          "TeamColor": "#e10032",
+          "StatValue": 3.3,
+          "SubStatValue": 57.0,
+          "MinutesPlayed": 1534,
+          "MatchesPlayed": 24,
+          "StatValueCount": 19,
+          "Rank": 3,
+          "ParticipantCountryCode": "ITA",
+          "TeamName": "Monza",
+          "Positions": [
+            37
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/55/season/20956/total_tackle.json",
+      "Order": 28,
+      "Category": "Defending",
+      "LocalizedCategoryId": "defense"
+    },
+    {
+      "StatName": "interception",
+      "Title": "Interceptions per 90",
+      "Subtitle": "Total interceptions",
+      "LocalizedTitleId": "interception_title",
+      "LocalizedSubtitleId": "total_interception",
+      "StatList": [
+        {
+          "ParticipantName": "Alessandro Buongiorno",
+          "ParticiantId": 823018,
+          "TeamId": 9804,
+          "TeamColor": "#80110B",
+          "StatValue": 2.5,
+          "SubStatValue": 69.0,
+          "MinutesPlayed": 2530,
+          "MatchesPlayed": 29,
+          "StatValueCount": 27,
+          "Rank": 1,
+          "ParticipantCountryCode": "ITA",
+          "TeamName": "Torino",
+          "Positions": [
+            37
+          ]
+        },
+        {
+          "ParticipantName": "Alessandro Vogliacco",
+          "ParticiantId": 958401,
+          "TeamId": 10233,
+          "TeamColor": "#CB1111",
+          "StatValue": 2.3,
+          "SubStatValue": 30.0,
+          "MinutesPlayed": 1171,
+          "MatchesPlayed": 20,
+          "StatValueCount": 13,
+          "Rank": 2,
+          "ParticipantCountryCode": "ITA",
+          "TeamName": "Genoa",
+          "Positions": [
+            34
+          ]
+        },
+        {
+          "ParticipantName": "Giorgio Scalvini",
+          "ParticiantId": 1202358,
+          "TeamId": 8524,
+          "TeamColor": "#004ca6",
+          "StatValue": 2.1,
+          "SubStatValue": 59.0,
+          "MinutesPlayed": 2553,
+          "MatchesPlayed": 33,
+          "StatValueCount": 25,
+          "Rank": 3,
+          "ParticipantCountryCode": "ITA",
+          "TeamName": "Atalanta",
+          "Positions": [
+            33
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/55/season/20956/interception.json",
+      "Order": 29,
+      "Category": "Defending",
+      "LocalizedCategoryId": "defense"
+    },
+    {
+      "StatName": "effective_clearance",
+      "Title": "Clearances per 90",
+      "Subtitle": "Total clearances",
+      "LocalizedTitleId": "effective_clearance_per_90",
+      "LocalizedSubtitleId": "effective_clearance_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "Jaka Bijol",
+          "ParticiantId": 861805,
+          "TeamId": 8600,
+          "TeamColor": "#101010",
+          "StatValue": 5.9,
+          "SubStatValue": 137.0,
+          "MinutesPlayed": 2083,
+          "MatchesPlayed": 24,
+          "StatValueCount": 24,
+          "Rank": 1,
+          "ParticipantCountryCode": "SVN",
+          "TeamName": "Udinese",
+          "Positions": [
+            35
+          ]
+        },
+        {
+          "ParticipantName": "Sebastian Walukiewicz",
+          "ParticiantId": 860592,
+          "TeamId": 8534,
+          "TeamColor": "#005098",
+          "StatValue": 5.3,
+          "SubStatValue": 120.0,
+          "MinutesPlayed": 2054,
+          "MatchesPlayed": 27,
+          "StatValueCount": 25,
+          "Rank": 2,
+          "ParticipantCountryCode": "POL",
+          "TeamName": "Empoli",
+          "Positions": [
+            32
+          ]
+        },
+        {
+          "ParticipantName": "Ardian Ismajli",
+          "ParticiantId": 750880,
+          "TeamId": 8534,
+          "TeamColor": "#005098",
+          "StatValue": 5.2,
+          "SubStatValue": 119.0,
+          "MinutesPlayed": 2046,
+          "MatchesPlayed": 26,
+          "StatValueCount": 26,
+          "Rank": 3,
+          "ParticipantCountryCode": "ALB",
+          "TeamName": "Empoli",
+          "Positions": [
+            35
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/55/season/20956/effective_clearance.json",
+      "Order": 30,
+      "Category": "Defending",
+      "LocalizedCategoryId": "defense"
+    },
+    {
+      "StatName": "outfielder_block",
+      "Title": "Blocks per 90",
+      "Subtitle": "Total blocks",
+      "LocalizedTitleId": "outfielder_block_title",
+      "LocalizedSubtitleId": "outfielder_block_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "Sebastian Walukiewicz",
+          "ParticiantId": 860592,
+          "TeamId": 8534,
+          "TeamColor": "#005098",
+          "StatValue": 1.4,
+          "SubStatValue": 31.0,
+          "MinutesPlayed": 2054,
+          "MatchesPlayed": 27,
+          "StatValueCount": 17,
+          "Rank": 1,
+          "ParticipantCountryCode": "POL",
+          "TeamName": "Empoli",
+          "Positions": [
+            32
+          ]
+        },
+        {
+          "ParticipantName": "Lorenzo Pirola",
+          "ParticiantId": 1050165,
+          "TeamId": 6480,
+          "TeamColor": "#821C1B",
+          "StatValue": 1.4,
+          "SubStatValue": 30.0,
+          "MinutesPlayed": 1991,
+          "MatchesPlayed": 27,
+          "StatValueCount": 16,
+          "Rank": 2,
+          "ParticipantCountryCode": "ITA",
+          "TeamName": "Salernitana",
+          "Positions": [
+            36
+          ]
+        },
+        {
+          "ParticipantName": "Simone Romagnoli",
+          "ParticiantId": 111739,
+          "TeamId": 9891,
+          "TeamColor": "#d5a300",
+          "StatValue": 1.2,
+          "SubStatValue": 36.0,
+          "MinutesPlayed": 2716,
+          "MatchesPlayed": 33,
+          "StatValueCount": 19,
+          "Rank": 3,
+          "ParticipantCountryCode": "ITA",
+          "TeamName": "Frosinone",
+          "Positions": [
+            34
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/55/season/20956/outfielder_block.json",
+      "Order": 31,
+      "Category": "Defending",
+      "LocalizedCategoryId": "defense"
+    },
+    {
+      "StatName": "ball_recovery",
+      "Title": "Recoveries per 90",
+      "Subtitle": "Total recoveries",
+      "LocalizedTitleId": "recoveries_per_90",
+      "LocalizedSubtitleId": "recoveries",
+      "StatList": [
+        {
+          "ParticipantName": "Mike Maignan",
+          "ParticiantId": 466439,
+          "TeamId": 8564,
+          "TeamColor": "#CF2C27",
+          "StatValue": 9.5,
+          "SubStatValue": 274.0,
+          "MinutesPlayed": 2609,
+          "MatchesPlayed": 29,
+          "StatValueCount": 29,
+          "Rank": 1,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Milan",
+          "Positions": [
+            11
+          ]
+        },
+        {
+          "ParticipantName": "Vanja Milinkovic-Savic",
+          "ParticiantId": 543021,
+          "TeamId": 9804,
+          "TeamColor": "#80110B",
+          "StatValue": 9.4,
+          "SubStatValue": 339.0,
+          "MinutesPlayed": 3240,
+          "MatchesPlayed": 36,
+          "StatValueCount": 36,
+          "Rank": 2,
+          "ParticipantCountryCode": "SRB",
+          "TeamName": "Torino",
+          "Positions": [
+            11
+          ]
+        },
+        {
+          "ParticipantName": "Michele Di Gregorio",
+          "ParticiantId": 766062,
+          "TeamId": 6504,
+          "TeamColor": "#e10032",
+          "StatValue": 9.1,
+          "SubStatValue": 291.0,
+          "MinutesPlayed": 2874,
+          "MatchesPlayed": 33,
+          "StatValueCount": 33,
+          "Rank": 3,
+          "ParticipantCountryCode": "ITA",
+          "TeamName": "Monza",
+          "Positions": [
+            11
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/55/season/20956/ball_recovery.json",
+      "Order": 32,
+      "Category": "Defending",
+      "LocalizedCategoryId": "defense"
+    },
+    {
+      "StatName": "penalty_conceded",
+      "Title": "Penalties conceded",
+      "Subtitle": "Total matches",
+      "LocalizedTitleId": "penalty_conceded_title",
+      "LocalizedSubtitleId": "penalty_conceded_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "Fabiano Parisi",
+          "ParticiantId": 1093285,
+          "TeamId": 8535,
+          "TeamColor": "#5F259F",
+          "StatValue": 3.0,
+          "SubStatValue": 21.0,
+          "MinutesPlayed": 1452,
+          "MatchesPlayed": 21,
+          "StatValueCount": 3,
+          "Rank": 1,
+          "ParticipantCountryCode": "ITA",
+          "TeamName": "Fiorentina",
+          "Positions": [
+            79,
+            103,
+            38,
+            71
+          ]
+        },
+        {
+          "ParticipantName": "Matteo Lovato",
+          "ParticiantId": 1047570,
+          "TeamId": 9804,
+          "TeamColor": "#80110B",
+          "StatValue": 3.0,
+          "SubStatValue": 26.0,
+          "MinutesPlayed": 1490,
+          "MatchesPlayed": 26,
+          "StatValueCount": 3,
+          "Rank": 2,
+          "ParticipantCountryCode": "ITA",
+          "TeamName": "Torino",
+          "Positions": [
+            33
+          ]
+        },
+        {
+          "ParticipantName": "Festy Ebosele",
+          "ParticiantId": 1060654,
+          "TeamId": 8600,
+          "TeamColor": "#101010",
+          "StatValue": 3.0,
+          "SubStatValue": 31.0,
+          "MinutesPlayed": 1705,
+          "MatchesPlayed": 31,
+          "StatValueCount": 3,
+          "Rank": 3,
+          "ParticipantCountryCode": "IRL",
+          "TeamName": "Udinese",
+          "Positions": [
+            32,
+            84,
+            38
+          ]
+        }
+      ],
+      "StatFormat": "number",
+      "SubstatFormat": "number",
+      "StatDecimals": 0,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/55/season/20956/penalty_conceded.json",
+      "Order": 33,
+      "Category": "Defending",
+      "LocalizedCategoryId": "defense"
+    },
+    {
+      "StatName": "poss_won_att_3rd",
+      "Title": "Possession won final 3rd per 90",
+      "Subtitle": "Possession won midfield per 90",
+      "LocalizedTitleId": "poss_won_att_3rd_per_90",
+      "LocalizedSubtitleId": "poss_won_mid_3rd_per_90",
+      "StatList": [
+        {
+          "ParticipantName": "Antonín Barák",
+          "ParticiantId": 451966,
+          "TeamId": 8535,
+          "TeamColor": "#5F259F",
+          "StatValue": 1.6,
+          "SubStatValue": 1.5,
+          "MinutesPlayed": 802,
+          "MatchesPlayed": 21,
+          "StatValueCount": 9,
+          "Rank": 1,
+          "ParticipantCountryCode": "CZE",
+          "TeamName": "Fiorentina",
+          "Positions": [
+            85,
+            77
+          ]
+        },
+        {
+          "ParticipantName": "Cristian Volpato",
+          "ParticiantId": 1308909,
+          "TeamId": 7943,
+          "TeamColor": "#009A44",
+          "StatValue": 1.4,
+          "SubStatValue": 2.6,
+          "MinutesPlayed": 632,
+          "MatchesPlayed": 22,
+          "StatValueCount": 8,
+          "Rank": 2,
+          "ParticipantCountryCode": "ITA",
+          "TeamName": "Sassuolo",
+          "Positions": [
+            103
+          ]
+        },
+        {
+          "ParticipantName": "Gianluca Gaetano",
+          "ParticiantId": 1012842,
+          "TeamId": 8529,
+          "TeamColor": "#B51F2B",
+          "StatValue": 1.2,
+          "SubStatValue": 3.3,
+          "MinutesPlayed": 905,
+          "MatchesPlayed": 20,
+          "StatValueCount": 9,
+          "Rank": 3,
+          "ParticipantCountryCode": "ITA",
+          "TeamName": "Cagliari",
+          "Positions": [
+            75,
+            84
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "fraction",
+      "StatDecimals": 1,
+      "SubstatDecimals": 1,
+      "StatLocation": "https://data.fotmob.com/stats/55/season/20956/poss_won_att_3rd.json",
+      "Order": 34,
+      "Category": "Defending",
+      "LocalizedCategoryId": "defense"
+    },
+    {
+      "StatName": "clean_sheet",
+      "Title": "Clean sheets",
+      "Subtitle": "Goals conceded",
+      "LocalizedTitleId": "clean_sheet_title",
+      "LocalizedSubtitleId": "goals_conceded",
+      "StatList": [
+        {
+          "ParticipantName": "Yann Sommer",
+          "ParticiantId": 41618,
+          "TeamId": 8636,
+          "TeamColor": "#010E80",
+          "StatValue": 19.0,
+          "SubStatValue": 19.0,
+          "MinutesPlayed": 3060,
+          "MatchesPlayed": 34,
+          "StatValueCount": 19,
+          "Rank": 1,
+          "ParticipantCountryCode": "SUI",
+          "TeamName": "Internazionale",
+          "Positions": [
+            11
+          ]
+        },
+        {
+          "ParticipantName": "Vanja Milinkovic-Savic",
+          "ParticiantId": 543021,
+          "TeamId": 9804,
+          "TeamColor": "#80110B",
+          "StatValue": 18.0,
+          "SubStatValue": 31.0,
+          "MinutesPlayed": 3240,
+          "MatchesPlayed": 36,
+          "StatValueCount": 18,
+          "Rank": 2,
+          "ParticipantCountryCode": "SRB",
+          "TeamName": "Torino",
+          "Positions": [
+            11
+          ]
+        },
+        {
+          "ParticipantName": "Wojciech Szczesny",
+          "ParticiantId": 169718,
+          "TeamId": 9885,
+          "TeamColor": "#000001",
+          "StatValue": 15.0,
+          "SubStatValue": 30.0,
+          "MinutesPlayed": 3150,
+          "MatchesPlayed": 35,
+          "StatValueCount": 15,
+          "Rank": 3,
+          "ParticipantCountryCode": "POL",
+          "TeamName": "Juventus",
+          "Positions": [
+            11
+          ]
+        }
+      ],
+      "StatFormat": "number",
+      "SubstatFormat": "number",
+      "StatDecimals": 0,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/55/season/20956/clean_sheet.json",
+      "Order": 35,
+      "Category": "Goalkeeping",
+      "LocalizedCategoryId": "goalkeeping"
+    },
+    {
+      "StatName": "_save_percentage",
+      "Title": "Save percentage",
+      "Subtitle": "Goals conceded",
+      "LocalizedTitleId": "save_percentage",
+      "LocalizedSubtitleId": "goals_conceded",
+      "StatList": [
+        {
+          "ParticipantName": "Yann Sommer",
+          "ParticiantId": 41618,
+          "TeamId": 8636,
+          "TeamColor": "#010E80",
+          "StatValue": 80.8,
+          "SubStatValue": 19.0,
+          "MinutesPlayed": 3060,
+          "MatchesPlayed": 34,
+          "StatValueCount": 1,
+          "Rank": 1,
+          "ParticipantCountryCode": "SUI",
+          "TeamName": "Internazionale",
+          "Positions": [
+            11
+          ]
+        },
+        {
+          "ParticipantName": "Michele Di Gregorio",
+          "ParticiantId": 766062,
+          "TeamId": 6504,
+          "TeamColor": "#e10032",
+          "StatValue": 78.4,
+          "SubStatValue": 35.0,
+          "MinutesPlayed": 2874,
+          "MatchesPlayed": 33,
+          "StatValueCount": 1,
+          "Rank": 2,
+          "ParticipantCountryCode": "ITA",
+          "TeamName": "Monza",
+          "Positions": [
+            11
+          ]
+        },
+        {
+          "ParticipantName": "Vanja Milinkovic-Savic",
+          "ParticiantId": 543021,
+          "TeamId": 9804,
+          "TeamColor": "#80110B",
+          "StatValue": 76.9,
+          "SubStatValue": 31.0,
+          "MinutesPlayed": 3240,
+          "MatchesPlayed": 36,
+          "StatValueCount": 1,
+          "Rank": 3,
+          "ParticipantCountryCode": "SRB",
+          "TeamName": "Torino",
+          "Positions": [
+            11
+          ]
+        }
+      ],
+      "StatFormat": "percent",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/55/season/20956/_save_percentage.json",
+      "Order": 36,
+      "Category": "Goalkeeping",
+      "LocalizedCategoryId": "goalkeeping"
+    },
+    {
+      "StatName": "saves",
+      "Title": "Saves per 90",
+      "Subtitle": "Total saves",
+      "LocalizedTitleId": "saves_per_90",
+      "LocalizedSubtitleId": "saves_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "Michele Di Gregorio",
+          "ParticiantId": 766062,
+          "TeamId": 6504,
+          "TeamColor": "#e10032",
+          "StatValue": 4.0,
+          "SubStatValue": 127.0,
+          "MinutesPlayed": 2874,
+          "MatchesPlayed": 33,
+          "StatValueCount": 31,
+          "Rank": 1,
+          "ParticipantCountryCode": "ITA",
+          "TeamName": "Monza",
+          "Positions": [
+            11
+          ]
+        },
+        {
+          "ParticipantName": "Guillermo Ochoa",
+          "ParticiantId": 31047,
+          "TeamId": 6480,
+          "TeamColor": "#821C1B",
+          "StatValue": 3.6,
+          "SubStatValue": 75.0,
+          "MinutesPlayed": 1890,
+          "MatchesPlayed": 21,
+          "StatValueCount": 19,
+          "Rank": 2,
+          "ParticipantCountryCode": "MEX",
+          "TeamName": "Salernitana",
+          "Positions": [
+            11
+          ]
+        },
+        {
+          "ParticipantName": "Elia Caprile",
+          "ParticiantId": 958422,
+          "TeamId": 8534,
+          "TeamColor": "#005098",
+          "StatValue": 3.5,
+          "SubStatValue": 80.0,
+          "MinutesPlayed": 2070,
+          "MatchesPlayed": 23,
+          "StatValueCount": 23,
+          "Rank": 3,
+          "ParticipantCountryCode": "ITA",
+          "TeamName": "Empoli",
+          "Positions": [
+            11
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/55/season/20956/saves.json",
+      "Order": 37,
+      "Category": "Goalkeeping",
+      "LocalizedCategoryId": "goalkeeping"
+    },
+    {
+      "StatName": "_goals_prevented",
+      "Title": "Goals prevented",
+      "Subtitle": "Goals conceded",
+      "LocalizedTitleId": "goals_prevented",
+      "LocalizedSubtitleId": "goals_conceded",
+      "StatList": [
+        {
+          "ParticipantName": "Michele Di Gregorio",
+          "ParticiantId": 766062,
+          "TeamId": 6504,
+          "TeamColor": "#e10032",
+          "StatValue": 12.3,
+          "SubStatValue": 35.0,
+          "MinutesPlayed": 2874,
+          "MatchesPlayed": 33,
+          "StatValueCount": 1,
+          "Rank": 1,
+          "ParticipantCountryCode": "ITA",
+          "TeamName": "Monza",
+          "Positions": [
+            11
+          ]
+        },
+        {
+          "ParticipantName": "Yann Sommer",
+          "ParticiantId": 41618,
+          "TeamId": 8636,
+          "TeamColor": "#010E80",
+          "StatValue": 6.6,
+          "SubStatValue": 19.0,
+          "MinutesPlayed": 3060,
+          "MatchesPlayed": 34,
+          "StatValueCount": 1,
+          "Rank": 2,
+          "ParticipantCountryCode": "SUI",
+          "TeamName": "Internazionale",
+          "Positions": [
+            11
+          ]
+        },
+        {
+          "ParticipantName": "Pietro Terracciano",
+          "ParticiantId": 281762,
+          "TeamId": 8535,
+          "TeamColor": "#5F259F",
+          "StatValue": 5.9,
+          "SubStatValue": 35.0,
+          "MinutesPlayed": 2970,
+          "MatchesPlayed": 33,
+          "StatValueCount": 1,
+          "Rank": 3,
+          "ParticipantCountryCode": "ITA",
+          "TeamName": "Fiorentina",
+          "Positions": [
+            11
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/55/season/20956/_goals_prevented.json",
+      "Order": 38,
+      "Category": "Goalkeeping",
+      "LocalizedCategoryId": "goalkeeping"
+    },
+    {
+      "StatName": "goals_conceded",
+      "Title": "Goals conceded per 90",
+      "Subtitle": "Goals conceded",
+      "LocalizedTitleId": "goals_conceded_per_90",
+      "LocalizedSubtitleId": "goals_conceded",
+      "StatList": [
+        {
+          "ParticipantName": "Guillermo Ochoa",
+          "ParticiantId": 31047,
+          "TeamId": 6480,
+          "TeamColor": "#821C1B",
+          "StatValue": 2.1,
+          "SubStatValue": 44.0,
+          "MinutesPlayed": 1890,
+          "MatchesPlayed": 21,
+          "StatValueCount": 20,
+          "Rank": 1,
+          "ParticipantCountryCode": "MEX",
+          "TeamName": "Salernitana",
+          "Positions": [
+            11
+          ]
+        },
+        {
+          "ParticipantName": "Andrea Consigli",
+          "ParticiantId": 39170,
+          "TeamId": 7943,
+          "TeamColor": "#009A44",
+          "StatValue": 1.9,
+          "SubStatValue": 68.0,
+          "MinutesPlayed": 3150,
+          "MatchesPlayed": 35,
+          "StatValueCount": 32,
+          "Rank": 2,
+          "ParticipantCountryCode": "ITA",
+          "TeamName": "Sassuolo",
+          "Positions": [
+            11
+          ]
+        },
+        {
+          "ParticipantName": "Stefano Turati",
+          "ParticiantId": 869054,
+          "TeamId": 9891,
+          "TeamColor": "#d5a300",
+          "StatValue": 1.9,
+          "SubStatValue": 58.0,
+          "MinutesPlayed": 2745,
+          "MatchesPlayed": 31,
+          "StatValueCount": 26,
+          "Rank": 3,
+          "ParticipantCountryCode": "ITA",
+          "TeamName": "Frosinone",
+          "Positions": [
+            11
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/55/season/20956/goals_conceded.json",
+      "Order": 39,
+      "Category": "Goalkeeping",
+      "LocalizedCategoryId": "goalkeeping"
+    },
+    {
+      "StatName": "fouls",
+      "Title": "Fouls committed per 90",
+      "Subtitle": "Yellow cards",
+      "LocalizedTitleId": "fouls_committed_per_90",
+      "LocalizedSubtitleId": "yellow_cards",
+      "StatList": [
+        {
+          "ParticipantName": "Chukwubuikem Ikwuemesi",
+          "ParticiantId": 1297995,
+          "TeamId": 6480,
+          "TeamColor": "#821C1B",
+          "StatValue": 3.0,
+          "SubStatValue": 2.0,
+          "MinutesPlayed": 1058,
+          "MatchesPlayed": 25,
+          "StatValueCount": 20,
+          "Rank": 1,
+          "ParticipantCountryCode": "NGA",
+          "TeamName": "Salernitana",
+          "Positions": [
+            105
+          ]
+        },
+        {
+          "ParticipantName": "Gaetano Oristanio",
+          "ParticiantId": 1110045,
+          "TeamId": 8529,
+          "TeamColor": "#B51F2B",
+          "StatValue": 3.0,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 1102,
+          "MatchesPlayed": 25,
+          "StatValueCount": 21,
+          "Rank": 2,
+          "ParticipantCountryCode": "ITA",
+          "TeamName": "Cagliari",
+          "Positions": [
+            104,
+            85,
+            103
+          ]
+        },
+        {
+          "ParticipantName": "Isaac Success",
+          "ParticiantId": 534484,
+          "TeamId": 8600,
+          "TeamColor": "#101010",
+          "StatValue": 2.8,
+          "SubStatValue": 4.0,
+          "MinutesPlayed": 872,
+          "MatchesPlayed": 27,
+          "StatValueCount": 15,
+          "Rank": 3,
+          "ParticipantCountryCode": "NGA",
+          "TeamName": "Udinese",
+          "Positions": [
+            115
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/55/season/20956/fouls.json",
+      "Order": 40,
+      "Category": "Discipline",
+      "LocalizedCategoryId": "discipline"
+    },
+    {
+      "StatName": "yellow_card",
+      "Title": "Yellow cards",
+      "Subtitle": "Red cards",
+      "LocalizedTitleId": "yellow_cards",
+      "LocalizedSubtitleId": "red_cards",
+      "StatList": [
+        {
+          "ParticipantName": "Leandro Paredes",
+          "ParticiantId": 237606,
+          "TeamId": 8686,
+          "TeamColor": "#96092B",
+          "StatValue": 15.0,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 2644,
+          "MatchesPlayed": 34,
+          "StatValueCount": 15,
+          "Rank": 1,
+          "ParticipantCountryCode": "ARG",
+          "TeamName": "Roma",
+          "Positions": [
+            76,
+            65
+          ]
+        },
+        {
+          "ParticipantName": "Luca Ranieri",
+          "ParticiantId": 935406,
+          "TeamId": 8535,
+          "TeamColor": "#5F259F",
+          "StatValue": 14.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2067,
+          "MatchesPlayed": 26,
+          "StatValueCount": 14,
+          "Rank": 2,
+          "ParticipantCountryCode": "ITA",
+          "TeamName": "Fiorentina",
+          "Positions": [
+            37
+          ]
+        },
+        {
+          "ParticipantName": "Ylber Ramadani",
+          "ParticiantId": 762028,
+          "TeamId": 9888,
+          "TeamColor": "#e12300",
+          "StatValue": 13.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2976,
+          "MatchesPlayed": 34,
+          "StatValueCount": 13,
+          "Rank": 3,
+          "ParticipantCountryCode": "ALB",
+          "TeamName": "Lecce",
+          "Positions": [
+            64,
+            75
+          ]
+        }
+      ],
+      "StatFormat": "number",
+      "SubstatFormat": "number",
+      "StatDecimals": 0,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/55/season/20956/yellow_card.json",
+      "Order": 41,
+      "Category": "Discipline",
+      "LocalizedCategoryId": "discipline"
+    },
+    {
+      "StatName": "red_card",
+      "Title": "Red cards",
+      "Subtitle": "Yellow cards",
+      "LocalizedTitleId": "red_cards",
+      "LocalizedSubtitleId": "yellow_cards",
+      "StatList": [
+        {
+          "ParticipantName": "Ondrej Duda",
+          "ParticiantId": 350634,
+          "TeamId": 9876,
+          "TeamColor": "#002F6C",
+          "StatValue": 2.0,
+          "SubStatValue": 10.0,
+          "MinutesPlayed": 2463,
+          "MatchesPlayed": 32,
+          "StatValueCount": 2,
+          "Rank": 1,
+          "ParticipantCountryCode": "SVK",
+          "TeamName": "Verona",
+          "Positions": [
+            75,
+            66
+          ]
+        },
+        {
+          "ParticipantName": "Antoine Makoumbou",
+          "ParticiantId": 915238,
+          "TeamId": 8529,
+          "TeamColor": "#B51F2B",
+          "StatValue": 2.0,
+          "SubStatValue": 3.0,
+          "MinutesPlayed": 2707,
+          "MatchesPlayed": 32,
+          "StatValueCount": 2,
+          "Rank": 2,
+          "ParticipantCountryCode": "CGO",
+          "TeamName": "Cagliari",
+          "Positions": [
+            65,
+            75,
+            84
+          ]
+        },
+        {
+          "ParticipantName": "Davide Calabria",
+          "ParticiantId": 612755,
+          "TeamId": 8564,
+          "TeamColor": "#CF2C27",
+          "StatValue": 2.0,
+          "SubStatValue": 3.0,
+          "MinutesPlayed": 2191,
+          "MatchesPlayed": 29,
+          "StatValueCount": 2,
+          "Rank": 2,
+          "ParticipantCountryCode": "ITA",
+          "TeamName": "Milan",
+          "Positions": [
+            32,
+            62,
+            72,
+            38
+          ]
+        }
+      ],
+      "StatFormat": "number",
+      "SubstatFormat": "number",
+      "StatDecimals": 0,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/55/season/20956/red_card.json",
+      "Order": 42,
+      "Category": "Discipline",
+      "LocalizedCategoryId": "discipline"
+    },
+    {
+      "StatName": "rating_team",
+      "Title": "FotMob rating",
+      "LocalizedTitleId": "rating_team_title",
+      "StatList": [
+        {
+          "ParticipantName": "Inter",
+          "ParticiantId": 0,
+          "TeamId": 8636,
+          "TeamColor": "#010E80",
+          "StatValue": 7.13,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 38,
+          "Rank": 1,
+          "ParticipantCountryCode": "ITA"
+        },
+        {
+          "ParticipantName": "Atalanta",
+          "ParticiantId": 0,
+          "TeamId": 8524,
+          "TeamColor": "#004ca6",
+          "StatValue": 6.99,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 38,
+          "Rank": 2,
+          "ParticipantCountryCode": "ITA"
+        },
+        {
+          "ParticipantName": "Milan",
+          "ParticiantId": 0,
+          "TeamId": 8564,
+          "TeamColor": "#CF2C27",
+          "StatValue": 6.98,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 38,
+          "Rank": 3,
+          "ParticipantCountryCode": "ITA"
+        }
+      ],
+      "StatFormat": "fraction",
+      "StatDecimals": 2,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/55/season/20956/rating_team.json",
+      "Order": 43,
+      "Category": "Top Stat",
+      "LocalizedCategoryId": "top_stats"
+    },
+    {
+      "StatName": "goals_team_match",
+      "Title": "Goals per match",
+      "Subtitle": "Total goals scored",
+      "LocalizedTitleId": "goals_team_match_title",
+      "LocalizedSubtitleId": "goals_team_match_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "Inter",
+          "ParticiantId": 0,
+          "TeamId": 8636,
+          "TeamColor": "#010E80",
+          "StatValue": 2.3,
+          "SubStatValue": 89.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 37,
+          "Rank": 1,
+          "ParticipantCountryCode": "ITA"
+        },
+        {
+          "ParticipantName": "Milan",
+          "ParticiantId": 0,
+          "TeamId": 8564,
+          "TeamColor": "#CF2C27",
+          "StatValue": 2.0,
+          "SubStatValue": 76.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 35,
+          "Rank": 2,
+          "ParticipantCountryCode": "ITA"
+        },
+        {
+          "ParticipantName": "Atalanta",
+          "ParticiantId": 0,
+          "TeamId": 8524,
+          "TeamColor": "#004ca6",
+          "StatValue": 1.9,
+          "SubStatValue": 72.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 34,
+          "Rank": 3,
+          "ParticipantCountryCode": "ITA"
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/55/season/20956/goals_team_match.json",
+      "Order": 44,
+      "Category": "Top Stat",
+      "LocalizedCategoryId": "top_stats"
+    },
+    {
+      "StatName": "goals_conceded_team_match",
+      "Title": "Goals conceded per match",
+      "Subtitle": "Total goals conceded",
+      "LocalizedTitleId": "goals_conceded_team_match_title",
+      "LocalizedSubtitleId": "goals_conceded_team_match_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "Inter",
+          "ParticiantId": 0,
+          "TeamId": 8636,
+          "TeamColor": "#010E80",
+          "StatValue": 0.6,
+          "SubStatValue": 22.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 17,
+          "Rank": 1,
+          "ParticipantCountryCode": "ITA"
+        },
+        {
+          "ParticipantName": "Juventus",
+          "ParticiantId": 0,
+          "TeamId": 9885,
+          "TeamColor": "#000001",
+          "StatValue": 0.8,
+          "SubStatValue": 31.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 21,
+          "Rank": 2,
+          "ParticipantCountryCode": "ITA"
+        },
+        {
+          "ParticipantName": "Bologna",
+          "ParticiantId": 0,
+          "TeamId": 9857,
+          "TeamColor": "#102880",
+          "StatValue": 0.8,
+          "SubStatValue": 32.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 21,
+          "Rank": 3,
+          "ParticipantCountryCode": "ITA"
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/55/season/20956/goals_conceded_team_match.json",
+      "Order": 45,
+      "Category": "Top Stat",
+      "LocalizedCategoryId": "top_stats"
+    },
+    {
+      "StatName": "possession_percentage_team",
+      "Title": "Average possession",
+      "Subtitle": "Total goals scored",
+      "LocalizedTitleId": "possession_percentage_title",
+      "LocalizedSubtitleId": "goals_team_match_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "Napoli",
+          "ParticiantId": 0,
+          "TeamId": 9875,
+          "TeamColor": "#12A0D7",
+          "StatValue": 61.1,
+          "SubStatValue": 55.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 38,
+          "Rank": 1,
+          "ParticipantCountryCode": "ITA"
+        },
+        {
+          "ParticipantName": "Bologna",
+          "ParticiantId": 0,
+          "TeamId": 9857,
+          "TeamColor": "#102880",
+          "StatValue": 58.4,
+          "SubStatValue": 54.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 38,
+          "Rank": 2,
+          "ParticipantCountryCode": "ITA"
+        },
+        {
+          "ParticipantName": "Fiorentina",
+          "ParticiantId": 0,
+          "TeamId": 8535,
+          "TeamColor": "#5F259F",
+          "StatValue": 57.7,
+          "SubStatValue": 61.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 38,
+          "Rank": 3,
+          "ParticipantCountryCode": "ITA"
+        }
+      ],
+      "StatFormat": "percent",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/55/season/20956/possession_percentage_team.json",
+      "Order": 46,
+      "Category": "Top Stat",
+      "LocalizedCategoryId": "top_stats"
+    },
+    {
+      "StatName": "clean_sheet_team",
+      "Title": "Clean sheets",
+      "Subtitle": "Total matches",
+      "LocalizedTitleId": "clean_sheet_team_title",
+      "LocalizedSubtitleId": "clean_sheet_team_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "Inter",
+          "ParticiantId": 0,
+          "TeamId": 8636,
+          "TeamColor": "#010E80",
+          "StatValue": 21.0,
+          "SubStatValue": 38.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 21,
+          "Rank": 1,
+          "ParticipantCountryCode": "ITA"
+        },
+        {
+          "ParticipantName": "Torino",
+          "ParticiantId": 0,
+          "TeamId": 9804,
+          "TeamColor": "#80110B",
+          "StatValue": 18.0,
+          "SubStatValue": 38.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 18,
+          "Rank": 2,
+          "ParticipantCountryCode": "ITA"
+        },
+        {
+          "ParticipantName": "Bologna",
+          "ParticiantId": 0,
+          "TeamId": 9857,
+          "TeamColor": "#102880",
+          "StatValue": 17.0,
+          "SubStatValue": 38.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 17,
+          "Rank": 3,
+          "ParticipantCountryCode": "ITA"
+        }
+      ],
+      "StatFormat": "number",
+      "SubstatFormat": "number",
+      "StatDecimals": 0,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/55/season/20956/clean_sheet_team.json",
+      "Order": 48,
+      "Category": "Top Stat",
+      "LocalizedCategoryId": "top_stats"
+    },
+    {
+      "StatName": "home_attendance_team",
+      "Title": "Attendance",
+      "LocalizedTitleId": "Attendance",
+      "StatList": [
+        {
+          "ParticipantName": "Inter",
+          "ParticiantId": 0,
+          "TeamId": 8636,
+          "TeamColor": "#010E80",
+          "StatValue": 72838.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 19,
+          "Rank": 1,
+          "ParticipantCountryCode": "ITA"
+        },
+        {
+          "ParticipantName": "Milan",
+          "ParticiantId": 0,
+          "TeamId": 8564,
+          "TeamColor": "#CF2C27",
+          "StatValue": 69461.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 19,
+          "Rank": 2,
+          "ParticipantCountryCode": "ITA"
+        },
+        {
+          "ParticipantName": "Roma",
+          "ParticiantId": 0,
+          "TeamId": 8686,
+          "TeamColor": "#96092B",
+          "StatValue": 62970.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 19,
+          "Rank": 3,
+          "ParticipantCountryCode": "ITA"
+        }
+      ],
+      "StatFormat": "number",
+      "StatDecimals": 0,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/55/season/20956/home_attendance_team.json",
+      "Order": 49,
+      "Category": "Top Stat",
+      "LocalizedCategoryId": "top_stats"
+    },
+    {
+      "StatName": "expected_goals_team",
+      "Title": "Expected goals",
+      "Subtitle": "Goals",
+      "LocalizedTitleId": "expected_goals",
+      "LocalizedSubtitleId": "goals",
+      "StatList": [
+        {
+          "ParticipantName": "Inter",
+          "ParticiantId": 0,
+          "TeamId": 8636,
+          "TeamColor": "#010E80",
+          "StatValue": 79.2,
+          "SubStatValue": 89.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 38,
+          "Rank": 1,
+          "ParticipantCountryCode": "ITA"
+        },
+        {
+          "ParticipantName": "Milan",
+          "ParticiantId": 0,
+          "TeamId": 8564,
+          "TeamColor": "#CF2C27",
+          "StatValue": 67.0,
+          "SubStatValue": 76.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 38,
+          "Rank": 2,
+          "ParticipantCountryCode": "ITA"
+        },
+        {
+          "ParticipantName": "Napoli",
+          "ParticiantId": 0,
+          "TeamId": 9875,
+          "TeamColor": "#12A0D7",
+          "StatValue": 62.4,
+          "SubStatValue": 55.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 38,
+          "Rank": 3,
+          "ParticipantCountryCode": "ITA"
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/55/season/20956/expected_goals_team.json",
+      "Order": 50,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "_xg_diff_team",
+      "Title": "xG difference",
+      "Subtitle": "Goal difference",
+      "LocalizedTitleId": "xg_diff_title",
+      "LocalizedSubtitleId": "goal_diff_title",
+      "StatList": [
+        {
+          "ParticipantName": "Inter",
+          "ParticiantId": 0,
+          "TeamId": 8636,
+          "TeamColor": "#010E80",
+          "StatValue": 47.7,
+          "SubStatValue": 67.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 1,
+          "Rank": 1,
+          "ParticipantCountryCode": "ITA"
+        },
+        {
+          "ParticipantName": "Juventus",
+          "ParticiantId": 0,
+          "TeamId": 9885,
+          "TeamColor": "#000001",
+          "StatValue": 25.5,
+          "SubStatValue": 23.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 1,
+          "Rank": 2,
+          "ParticipantCountryCode": "ITA"
+        },
+        {
+          "ParticipantName": "Napoli",
+          "ParticiantId": 0,
+          "TeamId": 9875,
+          "TeamColor": "#12A0D7",
+          "StatValue": 23.2,
+          "SubStatValue": 7.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 1,
+          "Rank": 3,
+          "ParticipantCountryCode": "ITA"
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/55/season/20956/_xg_diff_team.json",
+      "Order": 51,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "ontarget_scoring_att_team",
+      "Title": "Shots on target per match",
+      "Subtitle": "Shot conversion rate",
+      "LocalizedTitleId": "ontarget_scoring_att_team_title",
+      "LocalizedSubtitleId": "shot_conversion_rate",
+      "StatList": [
+        {
+          "ParticipantName": "Inter",
+          "ParticiantId": 0,
+          "TeamId": 8636,
+          "TeamColor": "#010E80",
+          "StatValue": 5.6,
+          "SubStatValue": 15.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 38,
+          "Rank": 1,
+          "ParticipantCountryCode": "ITA"
+        },
+        {
+          "ParticipantName": "Milan",
+          "ParticiantId": 0,
+          "TeamId": 8564,
+          "TeamColor": "#CF2C27",
+          "StatValue": 5.6,
+          "SubStatValue": 13.5,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 37,
+          "Rank": 2,
+          "ParticipantCountryCode": "ITA"
+        },
+        {
+          "ParticipantName": "Atalanta",
+          "ParticiantId": 0,
+          "TeamId": 8524,
+          "TeamColor": "#004ca6",
+          "StatValue": 5.4,
+          "SubStatValue": 13.2,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 38,
+          "Rank": 3,
+          "ParticipantCountryCode": "ITA"
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "percent",
+      "StatDecimals": 1,
+      "SubstatDecimals": 1,
+      "StatLocation": "https://data.fotmob.com/stats/55/season/20956/ontarget_scoring_att_team.json",
+      "Order": 52,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "big_chance_team",
+      "Title": "Big chances",
+      "Subtitle": "Total goals",
+      "LocalizedTitleId": "big_chance",
+      "LocalizedSubtitleId": "goals_team_match_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "Inter",
+          "ParticiantId": 0,
+          "TeamId": 8636,
+          "TeamColor": "#010E80",
+          "StatValue": 121.0,
+          "SubStatValue": 89.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 1,
+          "Rank": 1,
+          "ParticipantCountryCode": "ITA"
+        },
+        {
+          "ParticipantName": "Atalanta",
+          "ParticiantId": 0,
+          "TeamId": 8524,
+          "TeamColor": "#004ca6",
+          "StatValue": 100.0,
+          "SubStatValue": 72.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 1,
+          "Rank": 2,
+          "ParticipantCountryCode": "ITA"
+        },
+        {
+          "ParticipantName": "Milan",
+          "ParticiantId": 0,
+          "TeamId": 8564,
+          "TeamColor": "#CF2C27",
+          "StatValue": 98.0,
+          "SubStatValue": 76.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 1,
+          "Rank": 3,
+          "ParticipantCountryCode": "ITA"
+        }
+      ],
+      "StatFormat": "number",
+      "SubstatFormat": "number",
+      "StatDecimals": 0,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/55/season/20956/big_chance_team.json",
+      "Order": 53,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "big_chance_missed_team",
+      "Title": "Big chances missed",
+      "Subtitle": "Total goals",
+      "LocalizedTitleId": "big_chance_missed_team_title",
+      "LocalizedSubtitleId": "big_chance_missed_team_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "Juventus",
+          "ParticiantId": 0,
+          "TeamId": 9885,
+          "TeamColor": "#000001",
+          "StatValue": 63.0,
+          "SubStatValue": 54.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 29,
+          "Rank": 1,
+          "ParticipantCountryCode": "ITA"
+        },
+        {
+          "ParticipantName": "Inter",
+          "ParticiantId": 0,
+          "TeamId": 8636,
+          "TeamColor": "#010E80",
+          "StatValue": 61.0,
+          "SubStatValue": 89.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 29,
+          "Rank": 2,
+          "ParticipantCountryCode": "ITA"
+        },
+        {
+          "ParticipantName": "Atalanta",
+          "ParticiantId": 0,
+          "TeamId": 8524,
+          "TeamColor": "#004ca6",
+          "StatValue": 59.0,
+          "SubStatValue": 72.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 26,
+          "Rank": 3,
+          "ParticipantCountryCode": "ITA"
+        }
+      ],
+      "StatFormat": "number",
+      "SubstatFormat": "number",
+      "StatDecimals": 0,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/55/season/20956/big_chance_missed_team.json",
+      "Order": 54,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "accurate_pass_team",
+      "Title": "Accurate passes per match",
+      "Subtitle": "Pass success",
+      "LocalizedTitleId": "accurate_pass_team_title",
+      "LocalizedSubtitleId": "accurate_pass_team_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "Napoli",
+          "ParticiantId": 0,
+          "TeamId": 9875,
+          "TeamColor": "#12A0D7",
+          "StatValue": 485.2,
+          "SubStatValue": 87.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 38,
+          "Rank": 1,
+          "ParticipantCountryCode": "ITA"
+        },
+        {
+          "ParticipantName": "Inter",
+          "ParticiantId": 0,
+          "TeamId": 8636,
+          "TeamColor": "#010E80",
+          "StatValue": 479.4,
+          "SubStatValue": 87.8,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 38,
+          "Rank": 2,
+          "ParticipantCountryCode": "ITA"
+        },
+        {
+          "ParticipantName": "Bologna",
+          "ParticiantId": 0,
+          "TeamId": 9857,
+          "TeamColor": "#102880",
+          "StatValue": 478.6,
+          "SubStatValue": 86.5,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 38,
+          "Rank": 3,
+          "ParticipantCountryCode": "ITA"
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "percent",
+      "StatDecimals": 1,
+      "SubstatDecimals": 1,
+      "StatLocation": "https://data.fotmob.com/stats/55/season/20956/accurate_pass_team.json",
+      "Order": 55,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "accurate_long_balls_team",
+      "Title": "Accurate long balls per match",
+      "Subtitle": "Successful long balls",
+      "LocalizedTitleId": "accurate_long_balls_team_title",
+      "LocalizedSubtitleId": "accurate_long_balls_team_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "Fiorentina",
+          "ParticiantId": 0,
+          "TeamId": 8535,
+          "TeamColor": "#5F259F",
+          "StatValue": 33.3,
+          "SubStatValue": 53.4,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 38,
+          "Rank": 1,
+          "ParticipantCountryCode": "ITA"
+        },
+        {
+          "ParticipantName": "Hellas Verona",
+          "ParticiantId": 0,
+          "TeamId": 9876,
+          "TeamColor": "#002F6C",
+          "StatValue": 29.8,
+          "SubStatValue": 45.9,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 38,
+          "Rank": 2,
+          "ParticipantCountryCode": "ITA"
+        },
+        {
+          "ParticipantName": "Inter",
+          "ParticiantId": 0,
+          "TeamId": 8636,
+          "TeamColor": "#010E80",
+          "StatValue": 29.4,
+          "SubStatValue": 61.6,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 38,
+          "Rank": 3,
+          "ParticipantCountryCode": "ITA"
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "percent",
+      "StatDecimals": 1,
+      "SubstatDecimals": 1,
+      "StatLocation": "https://data.fotmob.com/stats/55/season/20956/accurate_long_balls_team.json",
+      "Order": 56,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "accurate_cross_team",
+      "Title": "Accurate crosses per match",
+      "Subtitle": "Cross success",
+      "LocalizedTitleId": "accurate_cross_team_title",
+      "LocalizedSubtitleId": "accurate_cross_team_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "Atalanta",
+          "ParticiantId": 0,
+          "TeamId": 8524,
+          "TeamColor": "#004ca6",
+          "StatValue": 5.9,
+          "SubStatValue": 31.7,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 38,
+          "Rank": 1,
+          "ParticipantCountryCode": "ITA"
+        },
+        {
+          "ParticipantName": "Cagliari",
+          "ParticiantId": 0,
+          "TeamId": 8529,
+          "TeamColor": "#B51F2B",
+          "StatValue": 5.9,
+          "SubStatValue": 26.2,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 38,
+          "Rank": 2,
+          "ParticipantCountryCode": "ITA"
+        },
+        {
+          "ParticipantName": "Inter",
+          "ParticiantId": 0,
+          "TeamId": 8636,
+          "TeamColor": "#010E80",
+          "StatValue": 5.7,
+          "SubStatValue": 26.7,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 38,
+          "Rank": 3,
+          "ParticipantCountryCode": "ITA"
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "percent",
+      "StatDecimals": 1,
+      "SubstatDecimals": 1,
+      "StatLocation": "https://data.fotmob.com/stats/55/season/20956/accurate_cross_team.json",
+      "Order": 57,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "penalty_won_team",
+      "Title": "Penalties awarded",
+      "Subtitle": "Conversion rate",
+      "LocalizedTitleId": "penalty_won_team_title",
+      "LocalizedSubtitleId": "penalty_conversion_rate",
+      "StatList": [
+        {
+          "ParticipantName": "Inter",
+          "ParticiantId": 0,
+          "TeamId": 8636,
+          "TeamColor": "#010E80",
+          "StatValue": 14.0,
+          "SubStatValue": 92.9,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 13,
+          "Rank": 1,
+          "ParticipantCountryCode": "ITA"
+        },
+        {
+          "ParticipantName": "Roma",
+          "ParticiantId": 0,
+          "TeamId": 8686,
+          "TeamColor": "#96092B",
+          "StatValue": 12.0,
+          "SubStatValue": 91.7,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 12,
+          "Rank": 2,
+          "ParticipantCountryCode": "ITA"
+        },
+        {
+          "ParticipantName": "Frosinone",
+          "ParticiantId": 0,
+          "TeamId": 9891,
+          "TeamColor": "#d5a300",
+          "StatValue": 10.0,
+          "SubStatValue": 80.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 10,
+          "Rank": 3,
+          "ParticipantCountryCode": "ITA"
+        }
+      ],
+      "StatFormat": "number",
+      "SubstatFormat": "percent",
+      "StatDecimals": 0,
+      "SubstatDecimals": 1,
+      "StatLocation": "https://data.fotmob.com/stats/55/season/20956/penalty_won_team.json",
+      "Order": 58,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "touches_in_opp_box_team",
+      "Title": "Touches in opposition box",
+      "LocalizedTitleId": "touches_opp_box",
+      "StatList": [
+        {
+          "ParticipantName": "Napoli",
+          "ParticiantId": 0,
+          "TeamId": 9875,
+          "TeamColor": "#12A0D7",
+          "StatValue": 1115.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 38,
+          "Rank": 1,
+          "ParticipantCountryCode": "ITA"
+        },
+        {
+          "ParticipantName": "Inter",
+          "ParticiantId": 0,
+          "TeamId": 8636,
+          "TeamColor": "#010E80",
+          "StatValue": 1072.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 38,
+          "Rank": 2,
+          "ParticipantCountryCode": "ITA"
+        },
+        {
+          "ParticipantName": "Milan",
+          "ParticiantId": 0,
+          "TeamId": 8564,
+          "TeamColor": "#CF2C27",
+          "StatValue": 1011.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 38,
+          "Rank": 3,
+          "ParticipantCountryCode": "ITA"
+        }
+      ],
+      "StatFormat": "number",
+      "StatDecimals": 0,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/55/season/20956/touches_in_opp_box_team.json",
+      "Order": 59,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "corner_taken_team",
+      "Title": "Corners",
+      "LocalizedTitleId": "corners",
+      "StatList": [
+        {
+          "ParticipantName": "Napoli",
+          "ParticiantId": 0,
+          "TeamId": 9875,
+          "TeamColor": "#12A0D7",
+          "StatValue": 240.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 37,
+          "Rank": 1,
+          "ParticipantCountryCode": "ITA"
+        },
+        {
+          "ParticipantName": "Inter",
+          "ParticiantId": 0,
+          "TeamId": 8636,
+          "TeamColor": "#010E80",
+          "StatValue": 228.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 37,
+          "Rank": 2,
+          "ParticipantCountryCode": "ITA"
+        },
+        {
+          "ParticipantName": "Frosinone",
+          "ParticiantId": 0,
+          "TeamId": 9891,
+          "TeamColor": "#d5a300",
+          "StatValue": 213.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 38,
+          "Rank": 3,
+          "ParticipantCountryCode": "ITA"
+        }
+      ],
+      "StatFormat": "number",
+      "StatDecimals": 0,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/55/season/20956/corner_taken_team.json",
+      "Order": 60,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "_set_piece_goals_team",
+      "Title": "Set piece goals",
+      "Subtitle": "xG set play",
+      "LocalizedTitleId": "set_piece_goals",
+      "LocalizedSubtitleId": "expected_goals_set_play",
+      "StatList": [
+        {
+          "ParticipantName": "Juventus",
+          "ParticiantId": 0,
+          "TeamId": 9885,
+          "TeamColor": "#000001",
+          "StatValue": 16.0,
+          "SubStatValue": 16.1,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 1,
+          "Rank": 1,
+          "ParticipantCountryCode": "ITA"
+        },
+        {
+          "ParticipantName": "Milan",
+          "ParticiantId": 0,
+          "TeamId": 8564,
+          "TeamColor": "#CF2C27",
+          "StatValue": 15.0,
+          "SubStatValue": 12.9,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 1,
+          "Rank": 2,
+          "ParticipantCountryCode": "ITA"
+        },
+        {
+          "ParticipantName": "Inter",
+          "ParticiantId": 0,
+          "TeamId": 8636,
+          "TeamColor": "#010E80",
+          "StatValue": 14.0,
+          "SubStatValue": 13.2,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 1,
+          "Rank": 3,
+          "ParticipantCountryCode": "ITA"
+        }
+      ],
+      "StatFormat": "number",
+      "SubstatFormat": "fraction",
+      "StatDecimals": 0,
+      "SubstatDecimals": 1,
+      "StatLocation": "https://data.fotmob.com/stats/55/season/20956/_set_piece_goals_team.json",
+      "Order": 61,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "expected_goals_conceded_team",
+      "Title": "xG conceded",
+      "Subtitle": "Goals conceded",
+      "LocalizedTitleId": "expected_goals_conceded",
+      "LocalizedSubtitleId": "goals_conceded",
+      "StatList": [
+        {
+          "ParticipantName": "Juventus",
+          "ParticiantId": 0,
+          "TeamId": 9885,
+          "TeamColor": "#000001",
+          "StatValue": 30.4,
+          "SubStatValue": 31.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 38,
+          "Rank": 1,
+          "ParticipantCountryCode": "ITA"
+        },
+        {
+          "ParticipantName": "Inter",
+          "ParticiantId": 0,
+          "TeamId": 8636,
+          "TeamColor": "#010E80",
+          "StatValue": 31.4,
+          "SubStatValue": 22.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 38,
+          "Rank": 2,
+          "ParticipantCountryCode": "ITA"
+        },
+        {
+          "ParticipantName": "Bologna",
+          "ParticiantId": 0,
+          "TeamId": 9857,
+          "TeamColor": "#102880",
+          "StatValue": 37.4,
+          "SubStatValue": 32.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 38,
+          "Rank": 3,
+          "ParticipantCountryCode": "ITA"
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/55/season/20956/expected_goals_conceded_team.json",
+      "Order": 62,
+      "Category": "Defending",
+      "LocalizedCategoryId": "defense"
+    },
+    {
+      "StatName": "interception_team",
+      "Title": "Interceptions per match",
+      "Subtitle": "Total interceptions",
+      "LocalizedTitleId": "interception_team_title",
+      "LocalizedSubtitleId": "total_interception",
+      "StatList": [
+        {
+          "ParticipantName": "Atalanta",
+          "ParticiantId": 0,
+          "TeamId": 8524,
+          "TeamColor": "#004ca6",
+          "StatValue": 8.9,
+          "SubStatValue": 340.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 38,
+          "Rank": 1,
+          "ParticipantCountryCode": "ITA"
+        },
+        {
+          "ParticipantName": "Genoa",
+          "ParticiantId": 0,
+          "TeamId": 10233,
+          "TeamColor": "#CB1111",
+          "StatValue": 8.7,
+          "SubStatValue": 332.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 38,
+          "Rank": 2,
+          "ParticipantCountryCode": "ITA"
+        },
+        {
+          "ParticipantName": "Torino",
+          "ParticiantId": 0,
+          "TeamId": 9804,
+          "TeamColor": "#80110B",
+          "StatValue": 8.7,
+          "SubStatValue": 329.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 38,
+          "Rank": 3,
+          "ParticipantCountryCode": "ITA"
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/55/season/20956/interception_team.json",
+      "Order": 63,
+      "Category": "Defending",
+      "LocalizedCategoryId": "defense"
+    },
+    {
+      "StatName": "total_tackle_team",
+      "Title": "Tackles per match",
+      "Subtitle": "Total tackles",
+      "LocalizedTitleId": "tackle_title",
+      "LocalizedSubtitleId": "matchstats.headers.tackles",
+      "StatList": [
+        {
+          "ParticipantName": "Bologna",
+          "ParticiantId": 0,
+          "TeamId": 9857,
+          "TeamColor": "#102880",
+          "StatValue": 16.7,
+          "SubStatValue": 633.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 38,
+          "Rank": 1,
+          "ParticipantCountryCode": "ITA"
+        },
+        {
+          "ParticipantName": "Genoa",
+          "ParticiantId": 0,
+          "TeamId": 10233,
+          "TeamColor": "#CB1111",
+          "StatValue": 16.4,
+          "SubStatValue": 625.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 38,
+          "Rank": 2,
+          "ParticipantCountryCode": "ITA"
+        },
+        {
+          "ParticipantName": "Hellas Verona",
+          "ParticiantId": 0,
+          "TeamId": 9876,
+          "TeamColor": "#002F6C",
+          "StatValue": 16.3,
+          "SubStatValue": 621.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 38,
+          "Rank": 3,
+          "ParticipantCountryCode": "ITA"
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/55/season/20956/total_tackle_team.json",
+      "Order": 64,
+      "Category": "Defending",
+      "LocalizedCategoryId": "defense"
+    },
+    {
+      "StatName": "effective_clearance_team",
+      "Title": "Clearances per match",
+      "Subtitle": "Total clearances",
+      "LocalizedTitleId": "effective_clearance_team_title",
+      "LocalizedSubtitleId": "effective_clearance_team_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "Udinese",
+          "ParticiantId": 0,
+          "TeamId": 8600,
+          "TeamColor": "#101010",
+          "StatValue": 24.3,
+          "SubStatValue": 925.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 38,
+          "Rank": 1,
+          "ParticipantCountryCode": "ITA"
+        },
+        {
+          "ParticipantName": "Empoli",
+          "ParticiantId": 0,
+          "TeamId": 8534,
+          "TeamColor": "#005098",
+          "StatValue": 20.8,
+          "SubStatValue": 792.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 38,
+          "Rank": 2,
+          "ParticipantCountryCode": "ITA"
+        },
+        {
+          "ParticipantName": "Genoa",
+          "ParticiantId": 0,
+          "TeamId": 10233,
+          "TeamColor": "#CB1111",
+          "StatValue": 20.3,
+          "SubStatValue": 770.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 38,
+          "Rank": 3,
+          "ParticipantCountryCode": "ITA"
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/55/season/20956/effective_clearance_team.json",
+      "Order": 65,
+      "Category": "Defending",
+      "LocalizedCategoryId": "defense"
+    },
+    {
+      "StatName": "poss_won_att_3rd_team",
+      "Title": "Possession won final 3rd per match",
+      "Subtitle": "Possession won midfield",
+      "LocalizedTitleId": "poss_won_att_3rd_title",
+      "LocalizedSubtitleId": "poss_won_att_3rd_team_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "Fiorentina",
+          "ParticiantId": 0,
+          "TeamId": 8535,
+          "TeamColor": "#5F259F",
+          "StatValue": 5.2,
+          "SubStatValue": 817.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 38,
+          "Rank": 1,
+          "ParticipantCountryCode": "ITA"
+        },
+        {
+          "ParticipantName": "Atalanta",
+          "ParticiantId": 0,
+          "TeamId": 8524,
+          "TeamColor": "#004ca6",
+          "StatValue": 5.1,
+          "SubStatValue": 944.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 38,
+          "Rank": 2,
+          "ParticipantCountryCode": "ITA"
+        },
+        {
+          "ParticipantName": "Frosinone",
+          "ParticiantId": 0,
+          "TeamId": 9891,
+          "TeamColor": "#d5a300",
+          "StatValue": 4.6,
+          "SubStatValue": 858.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 37,
+          "Rank": 3,
+          "ParticipantCountryCode": "ITA"
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/55/season/20956/poss_won_att_3rd_team.json",
+      "Order": 66,
+      "Category": "Defending",
+      "LocalizedCategoryId": "defense"
+    },
+    {
+      "StatName": "_set_piece_goals_conceded_team",
+      "Title": "Set piece goals conceded",
+      "Subtitle": "Set piece xG conceded",
+      "LocalizedTitleId": "set_piece_goals_conceded",
+      "LocalizedSubtitleId": "expected_goals_set_play_conceded",
+      "StatList": [
+        {
+          "ParticipantName": "Inter",
+          "ParticiantId": 0,
+          "TeamId": 8636,
+          "TeamColor": "#010E80",
+          "StatValue": 4.0,
+          "SubStatValue": 4.4,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 17,
+          "Rank": 1,
+          "ParticipantCountryCode": "ITA"
+        },
+        {
+          "ParticipantName": "Torino",
+          "ParticiantId": 0,
+          "TeamId": 9804,
+          "TeamColor": "#80110B",
+          "StatValue": 4.0,
+          "SubStatValue": 5.5,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 20,
+          "Rank": 2,
+          "ParticipantCountryCode": "ITA"
+        },
+        {
+          "ParticipantName": "Bologna",
+          "ParticiantId": 0,
+          "TeamId": 9857,
+          "TeamColor": "#102880",
+          "StatValue": 5.0,
+          "SubStatValue": 5.3,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 21,
+          "Rank": 3,
+          "ParticipantCountryCode": "ITA"
+        }
+      ],
+      "StatFormat": "number",
+      "SubstatFormat": "fraction",
+      "StatDecimals": 0,
+      "SubstatDecimals": 1,
+      "StatLocation": "https://data.fotmob.com/stats/55/season/20956/_set_piece_goals_conceded_team.json",
+      "Order": 67,
+      "Category": "Defending",
+      "LocalizedCategoryId": "defense"
+    },
+    {
+      "StatName": "penalty_conceded_team",
+      "Title": "Penalties conceded",
+      "Subtitle": "Penalty goals conceded",
+      "LocalizedTitleId": "penalty_conceded_team_title",
+      "LocalizedSubtitleId": "penalty_goals_conceded",
+      "StatList": [
+        {
+          "ParticipantName": "Sassuolo",
+          "ParticiantId": 0,
+          "TeamId": 7943,
+          "TeamColor": "#009A44",
+          "StatValue": 11.0,
+          "SubStatValue": 8.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 10,
+          "Rank": 1,
+          "ParticipantCountryCode": "ITA"
+        },
+        {
+          "ParticipantName": "Salernitana",
+          "ParticiantId": 0,
+          "TeamId": 6480,
+          "TeamColor": "#821C1B",
+          "StatValue": 10.0,
+          "SubStatValue": 10.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 10,
+          "Rank": 2,
+          "ParticipantCountryCode": "ITA"
+        },
+        {
+          "ParticipantName": "Udinese",
+          "ParticiantId": 0,
+          "TeamId": 8600,
+          "TeamColor": "#101010",
+          "StatValue": 9.0,
+          "SubStatValue": 9.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 8,
+          "Rank": 3,
+          "ParticipantCountryCode": "ITA"
+        }
+      ],
+      "StatFormat": "number",
+      "SubstatFormat": "number",
+      "StatDecimals": 0,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/55/season/20956/penalty_conceded_team.json",
+      "Order": 68,
+      "Category": "Defending",
+      "LocalizedCategoryId": "defense"
+    },
+    {
+      "StatName": "saves_team",
+      "Title": "Saves per match",
+      "Subtitle": "Total saves",
+      "LocalizedTitleId": "saves_title",
+      "LocalizedSubtitleId": "saves_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "Monza",
+          "ParticiantId": 0,
+          "TeamId": 6504,
+          "TeamColor": "#e10032",
+          "StatValue": 3.8,
+          "SubStatValue": 143.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 36,
+          "Rank": 1,
+          "ParticipantCountryCode": "ITA"
+        },
+        {
+          "ParticipantName": "Empoli",
+          "ParticiantId": 0,
+          "TeamId": 8534,
+          "TeamColor": "#005098",
+          "StatValue": 3.5,
+          "SubStatValue": 133.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 37,
+          "Rank": 2,
+          "ParticipantCountryCode": "ITA"
+        },
+        {
+          "ParticipantName": "Salernitana",
+          "ParticiantId": 0,
+          "TeamId": 6480,
+          "TeamColor": "#821C1B",
+          "StatValue": 3.5,
+          "SubStatValue": 132.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 34,
+          "Rank": 3,
+          "ParticipantCountryCode": "ITA"
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/55/season/20956/saves_team.json",
+      "Order": 69,
+      "Category": "Defending",
+      "LocalizedCategoryId": "defense"
+    },
+    {
+      "StatName": "fk_foul_lost_team",
+      "Title": "Fouls per match",
+      "Subtitle": "Yellow cards",
+      "LocalizedTitleId": "fouls_per_match",
+      "LocalizedSubtitleId": "yellow_cards",
+      "StatList": [
+        {
+          "ParticipantName": "Hellas Verona",
+          "ParticiantId": 0,
+          "TeamId": 9876,
+          "TeamColor": "#002F6C",
+          "StatValue": 14.2,
+          "SubStatValue": 85.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 38,
+          "Rank": 1,
+          "ParticipantCountryCode": "ITA"
+        },
+        {
+          "ParticipantName": "Empoli",
+          "ParticiantId": 0,
+          "TeamId": 8534,
+          "TeamColor": "#005098",
+          "StatValue": 13.8,
+          "SubStatValue": 87.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 38,
+          "Rank": 2,
+          "ParticipantCountryCode": "ITA"
+        },
+        {
+          "ParticipantName": "Lecce",
+          "ParticiantId": 0,
+          "TeamId": 9888,
+          "TeamColor": "#e12300",
+          "StatValue": 13.3,
+          "SubStatValue": 85.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 38,
+          "Rank": 3,
+          "ParticipantCountryCode": "ITA"
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/55/season/20956/fk_foul_lost_team.json",
+      "Order": 70,
+      "Category": "Discipline",
+      "LocalizedCategoryId": "discipline"
+    },
+    {
+      "StatName": "total_yel_card_team",
+      "Title": "Yellow cards",
+      "Subtitle": "Red cards",
+      "LocalizedTitleId": "yellow_cards",
+      "LocalizedSubtitleId": "red_cards",
+      "StatList": [
+        {
+          "ParticipantName": "Lazio",
+          "ParticiantId": 0,
+          "TeamId": 8543,
+          "TeamColor": "#75acd4",
+          "StatValue": 97.0,
+          "SubStatValue": 5.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 35,
+          "Rank": 1,
+          "ParticipantCountryCode": "ITA"
+        },
+        {
+          "ParticipantName": "Roma",
+          "ParticiantId": 0,
+          "TeamId": 8686,
+          "TeamColor": "#96092B",
+          "StatValue": 93.0,
+          "SubStatValue": 3.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 36,
+          "Rank": 2,
+          "ParticipantCountryCode": "ITA"
+        },
+        {
+          "ParticipantName": "Salernitana",
+          "ParticiantId": 0,
+          "TeamId": 6480,
+          "TeamColor": "#821C1B",
+          "StatValue": 89.0,
+          "SubStatValue": 3.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 36,
+          "Rank": 3,
+          "ParticipantCountryCode": "ITA"
+        }
+      ],
+      "StatFormat": "number",
+      "SubstatFormat": "number",
+      "StatDecimals": 0,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/55/season/20956/total_yel_card_team.json",
+      "Order": 71,
+      "Category": "Discipline",
+      "LocalizedCategoryId": "discipline"
+    },
+    {
+      "StatName": "total_red_card_team",
+      "Title": "Red cards",
+      "Subtitle": "Yellow cards",
+      "LocalizedTitleId": "red_cards",
+      "LocalizedSubtitleId": "yellow_cards",
+      "StatList": [
+        {
+          "ParticipantName": "Milan",
+          "ParticiantId": 0,
+          "TeamId": 8564,
+          "TeamColor": "#CF2C27",
+          "StatValue": 8.0,
+          "SubStatValue": 78.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 7,
+          "Rank": 1,
+          "ParticipantCountryCode": "ITA"
+        },
+        {
+          "ParticipantName": "Hellas Verona",
+          "ParticiantId": 0,
+          "TeamId": 9876,
+          "TeamColor": "#002F6C",
+          "StatValue": 6.0,
+          "SubStatValue": 85.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 6,
+          "Rank": 2,
+          "ParticipantCountryCode": "ITA"
+        },
+        {
+          "ParticipantName": "Lazio",
+          "ParticiantId": 0,
+          "TeamId": 8543,
+          "TeamColor": "#75acd4",
+          "StatValue": 5.0,
+          "SubStatValue": 97.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 38,
+          "StatValueCount": 3,
+          "Rank": 3,
+          "ParticipantCountryCode": "ITA"
+        }
+      ],
+      "StatFormat": "number",
+      "SubstatFormat": "number",
+      "StatDecimals": 0,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/55/season/20956/total_red_card_team.json",
+      "Order": 72,
+      "Category": "Discipline",
+      "LocalizedCategoryId": "discipline"
+    }
+  ],
+  "LeagueName": "Serie A"
+}

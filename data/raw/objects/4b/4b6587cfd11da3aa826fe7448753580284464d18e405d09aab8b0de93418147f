@@ -1,0 +1,5356 @@
+{
+  "TopLists": [
+    {
+      "StatName": "expected_goals_per_90",
+      "Title": "Expected goals (xG) per 90",
+      "Subtitle": "Goals per 90",
+      "LocalizedTitleId": "expected_goals_per_90",
+      "LocalizedSubtitleId": "goals_per_90_title",
+      "StatList": [
+        {
+          "ParticipantName": "Erling Haaland",
+          "ParticiantId": 737066,
+          "TeamId": 8456,
+          "TeamColor": "#69A8D8",
+          "StatValue": 0.92,
+          "SubStatValue": 1.17,
+          "MinutesPlayed": 2776,
+          "MatchesPlayed": 35,
+          "StatValueCount": 34,
+          "Rank": 1,
+          "ParticipantCountryCode": "NOR",
+          "TeamName": "Manchester City",
+          "Positions": [
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Callum Wilson",
+          "ParticiantId": 184321,
+          "TeamId": 10261,
+          "TeamColor": "#141413",
+          "StatValue": 0.83,
+          "SubStatValue": 0.86,
+          "MinutesPlayed": 1885,
+          "MatchesPlayed": 31,
+          "StatValueCount": 24,
+          "Rank": 2,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Newcastle United",
+          "Positions": [
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Deniz Undav",
+          "ParticiantId": 661519,
+          "TeamId": 10204,
+          "TeamColor": "#0850A0",
+          "StatValue": 0.69,
+          "SubStatValue": 0.73,
+          "MinutesPlayed": 619,
+          "MatchesPlayed": 22,
+          "StatValueCount": 14,
+          "Rank": 3,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "Brighton and Hove Albion",
+          "Positions": [
+            115,
+            85
+          ]
+        },
+        {
+          "ParticipantName": "Edward Nketiah",
+          "ParticiantId": 860920,
+          "TeamId": 9825,
+          "TeamColor": "#bd0510",
+          "StatValue": 0.69,
+          "SubStatValue": 0.34,
+          "MinutesPlayed": 1070,
+          "MatchesPlayed": 30,
+          "StatValueCount": 17,
+          "Rank": 4,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Arsenal",
+          "Positions": [
+            105,
+            84
+          ]
+        },
+        {
+          "ParticipantName": "Aleksandar Mitrovic",
+          "ParticiantId": 351860,
+          "TeamId": 9879,
+          "TeamColor": "#000000",
+          "StatValue": 0.67,
+          "SubStatValue": 0.63,
+          "MinutesPlayed": 2011,
+          "MatchesPlayed": 24,
+          "StatValueCount": 23,
+          "Rank": 5,
+          "ParticipantCountryCode": "SRB",
+          "TeamName": "Fulham",
+          "Positions": [
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Darwin Núñez",
+          "ParticiantId": 950561,
+          "TeamId": 8650,
+          "TeamColor": "#911712",
+          "StatValue": 0.62,
+          "SubStatValue": 0.48,
+          "MinutesPlayed": 1699,
+          "MatchesPlayed": 29,
+          "StatValueCount": 26,
+          "Rank": 6,
+          "ParticipantCountryCode": "URU",
+          "TeamName": "Liverpool",
+          "Positions": [
+            105,
+            107,
+            86
+          ]
+        },
+        {
+          "ParticipantName": "Gabriel Jesus",
+          "ParticiantId": 576165,
+          "TeamId": 9825,
+          "TeamColor": "#bd0510",
+          "StatValue": 0.61,
+          "SubStatValue": 0.48,
+          "MinutesPlayed": 2074,
+          "MatchesPlayed": 26,
+          "StatValueCount": 25,
+          "Rank": 7,
+          "ParticipantCountryCode": "BRA",
+          "TeamName": "Arsenal",
+          "Positions": [
+            105
+          ]
+        },
+        {
+          "ParticipantName": "Mohamed Salah",
+          "ParticiantId": 292462,
+          "TeamId": 8650,
+          "TeamColor": "#911712",
+          "StatValue": 0.6,
+          "SubStatValue": 0.52,
+          "MinutesPlayed": 3294,
+          "MatchesPlayed": 38,
+          "StatValueCount": 37,
+          "Rank": 8,
+          "ParticipantCountryCode": "EGY",
+          "TeamName": "Liverpool",
+          "Positions": [
+            83,
+            104,
+            84
+          ]
+        },
+        {
+          "ParticipantName": "Anthony Martial",
+          "ParticiantId": 413557,
+          "TeamId": 10260,
+          "TeamColor": "#C70101",
+          "StatValue": 0.58,
+          "SubStatValue": 0.55,
+          "MinutesPlayed": 979,
+          "MatchesPlayed": 21,
+          "StatValueCount": 14,
+          "Rank": 9,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Manchester United",
+          "Positions": [
+            87,
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Ivan Toney",
+          "ParticiantId": 408987,
+          "TeamId": 9937,
+          "TeamColor": "#C00808",
+          "StatValue": 0.57,
+          "SubStatValue": 0.61,
+          "MinutesPlayed": 2953,
+          "MatchesPlayed": 33,
+          "StatValueCount": 33,
+          "Rank": 10,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Brentford",
+          "Positions": [
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Kelechi Iheanacho",
+          "ParticiantId": 643709,
+          "TeamId": 8197,
+          "TeamColor": "#0d47a1",
+          "StatValue": 0.57,
+          "SubStatValue": 0.4,
+          "MinutesPlayed": 1121,
+          "MatchesPlayed": 28,
+          "StatValueCount": 17,
+          "Rank": 11,
+          "ParticipantCountryCode": "NGA",
+          "TeamName": "Leicester City",
+          "Positions": [
+            105
+          ]
+        },
+        {
+          "ParticipantName": "Harry Kane",
+          "ParticiantId": 194165,
+          "TeamId": 8586,
+          "TeamColor": "#132257",
+          "StatValue": 0.56,
+          "SubStatValue": 0.79,
+          "MinutesPlayed": 3406,
+          "MatchesPlayed": 38,
+          "StatValueCount": 38,
+          "Rank": 12,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Tottenham Hotspur",
+          "Positions": [
+            115,
+            85
+          ]
+        },
+        {
+          "ParticipantName": "Diogo Jota",
+          "ParticiantId": 570461,
+          "TeamId": 8650,
+          "TeamColor": "#911712",
+          "StatValue": 0.52,
+          "SubStatValue": 0.56,
+          "MinutesPlayed": 1131,
+          "MatchesPlayed": 22,
+          "StatValueCount": 13,
+          "Rank": 13,
+          "ParticipantCountryCode": "POR",
+          "TeamName": "Liverpool",
+          "Positions": [
+            105
+          ]
+        },
+        {
+          "ParticipantName": "Sam Surridge",
+          "ParticiantId": 796747,
+          "TeamId": 10203,
+          "TeamColor": "#C8102E",
+          "StatValue": 0.52,
+          "SubStatValue": 0.29,
+          "MinutesPlayed": 307,
+          "MatchesPlayed": 20,
+          "StatValueCount": 6,
+          "Rank": 14,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Nottingham Forest",
+          "Positions": [
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Evan Ferguson",
+          "ParticiantId": 1068482,
+          "TeamId": 10204,
+          "TeamColor": "#0850A0",
+          "StatValue": 0.51,
+          "SubStatValue": 0.57,
+          "MinutesPlayed": 951,
+          "MatchesPlayed": 19,
+          "StatValueCount": 15,
+          "Rank": 15,
+          "ParticipantCountryCode": "IRL",
+          "TeamName": "Brighton and Hove Albion",
+          "Positions": [
+            105
+          ]
+        },
+        {
+          "ParticipantName": "Patrick Bamford",
+          "ParticiantId": 302241,
+          "TeamId": 8463,
+          "TeamColor": "#0060A0",
+          "StatValue": 0.5,
+          "SubStatValue": 0.24,
+          "MinutesPlayed": 1521,
+          "MatchesPlayed": 28,
+          "StatValueCount": 24,
+          "Rank": 16,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Leeds United",
+          "Positions": [
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Alexander Isak",
+          "ParticiantId": 690107,
+          "TeamId": 10261,
+          "TeamColor": "#141413",
+          "StatValue": 0.49,
+          "SubStatValue": 0.59,
+          "MinutesPlayed": 1524,
+          "MatchesPlayed": 22,
+          "StatValueCount": 21,
+          "Rank": 17,
+          "ParticipantCountryCode": "SWE",
+          "TeamName": "Newcastle United",
+          "Positions": [
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Alejandro Garnacho",
+          "ParticiantId": 1203665,
+          "TeamId": 10260,
+          "TeamColor": "#C70101",
+          "StatValue": 0.49,
+          "SubStatValue": 0.48,
+          "MinutesPlayed": 561,
+          "MatchesPlayed": 19,
+          "StatValueCount": 14,
+          "Rank": 18,
+          "ParticipantCountryCode": "ARG",
+          "TeamName": "Manchester United",
+          "Positions": [
+            87,
+            84
+          ]
+        },
+        {
+          "ParticipantName": "Marcus Rashford",
+          "ParticiantId": 696365,
+          "TeamId": 10260,
+          "TeamColor": "#C70101",
+          "StatValue": 0.48,
+          "SubStatValue": 0.53,
+          "MinutesPlayed": 2888,
+          "MatchesPlayed": 35,
+          "StatValueCount": 32,
+          "Rank": 19,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Manchester United",
+          "Positions": [
+            87,
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Danny Ings",
+          "ParticiantId": 214426,
+          "TeamId": 8654,
+          "TeamColor": "#7B2B3A",
+          "StatValue": 0.47,
+          "SubStatValue": 0.45,
+          "MinutesPlayed": 1589,
+          "MatchesPlayed": 35,
+          "StatValueCount": 21,
+          "Rank": 20,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "West Ham United",
+          "Positions": [
+            104
+          ]
+        },
+        {
+          "ParticipantName": "Ollie Watkins",
+          "ParticiantId": 540088,
+          "TeamId": 10252,
+          "TeamColor": "#7D1142",
+          "StatValue": 0.47,
+          "SubStatValue": 0.43,
+          "MinutesPlayed": 3134,
+          "MatchesPlayed": 37,
+          "StatValueCount": 30,
+          "Rank": 21,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Aston Villa",
+          "Positions": [
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Julián Álvarez",
+          "ParticiantId": 974753,
+          "TeamId": 8456,
+          "TeamColor": "#69A8D8",
+          "StatValue": 0.46,
+          "SubStatValue": 0.56,
+          "MinutesPlayed": 1453,
+          "MatchesPlayed": 31,
+          "StatValueCount": 19,
+          "Rank": 22,
+          "ParticipantCountryCode": "ARG",
+          "TeamName": "Manchester City",
+          "Positions": [
+            106
+          ]
+        },
+        {
+          "ParticipantName": "Danny Welbeck",
+          "ParticiantId": 113836,
+          "TeamId": 10204,
+          "TeamColor": "#0850A0",
+          "StatValue": 0.46,
+          "SubStatValue": 0.29,
+          "MinutesPlayed": 1856,
+          "MatchesPlayed": 31,
+          "StatValueCount": 27,
+          "Rank": 23,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Brighton and Hove Albion",
+          "Positions": [
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Julio Enciso",
+          "ParticiantId": 1073742,
+          "TeamId": 10204,
+          "TeamColor": "#0850A0",
+          "StatValue": 0.44,
+          "SubStatValue": 0.45,
+          "MinutesPlayed": 800,
+          "MatchesPlayed": 20,
+          "StatValueCount": 17,
+          "Rank": 24,
+          "ParticipantCountryCode": "PAR",
+          "TeamName": "Brighton and Hove Albion",
+          "Positions": [
+            85,
+            106,
+            87
+          ]
+        },
+        {
+          "ParticipantName": "Taiwo Awoniyi",
+          "ParticiantId": 643717,
+          "TeamId": 10203,
+          "TeamColor": "#C8102E",
+          "StatValue": 0.42,
+          "SubStatValue": 0.64,
+          "MinutesPlayed": 1411,
+          "MatchesPlayed": 27,
+          "StatValueCount": 18,
+          "Rank": 25,
+          "ParticipantCountryCode": "NGA",
+          "TeamName": "Nottingham Forest",
+          "Positions": [
+            106
+          ]
+        },
+        {
+          "ParticipantName": "Roberto Firmino",
+          "ParticiantId": 242709,
+          "TeamId": 8650,
+          "TeamColor": "#911712",
+          "StatValue": 0.41,
+          "SubStatValue": 0.82,
+          "MinutesPlayed": 1212,
+          "MatchesPlayed": 25,
+          "StatValueCount": 17,
+          "Rank": 26,
+          "ParticipantCountryCode": "BRA",
+          "TeamName": "Liverpool",
+          "Positions": [
+            85,
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Kai Havertz",
+          "ParticiantId": 749736,
+          "TeamId": 8455,
+          "TeamColor": "#064b95",
+          "StatValue": 0.41,
+          "SubStatValue": 0.24,
+          "MinutesPlayed": 2578,
+          "MatchesPlayed": 35,
+          "StatValueCount": 29,
+          "Rank": 27,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "Chelsea",
+          "Positions": [
+            115,
+            85
+          ]
+        },
+        {
+          "ParticipantName": "Jean-Philippe Mateta",
+          "ParticiantId": 706297,
+          "TeamId": 9826,
+          "TeamColor": "#0055A5",
+          "StatValue": 0.4,
+          "SubStatValue": 0.24,
+          "MinutesPlayed": 754,
+          "MatchesPlayed": 29,
+          "StatValueCount": 17,
+          "Rank": 28,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Crystal Palace",
+          "Positions": [
+            105
+          ]
+        },
+        {
+          "ParticipantName": "Neal Maupay",
+          "ParticiantId": 391064,
+          "TeamId": 8668,
+          "TeamColor": "#00359C",
+          "StatValue": 0.39,
+          "SubStatValue": 0.08,
+          "MinutesPlayed": 1115,
+          "MatchesPlayed": 27,
+          "StatValueCount": 14,
+          "Rank": 29,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Everton",
+          "Positions": [
+            104
+          ]
+        },
+        {
+          "ParticipantName": "Luis Sinisterra",
+          "ParticiantId": 846369,
+          "TeamId": 8463,
+          "TeamColor": "#0060A0",
+          "StatValue": 0.38,
+          "SubStatValue": 0.51,
+          "MinutesPlayed": 875,
+          "MatchesPlayed": 19,
+          "StatValueCount": 11,
+          "Rank": 30,
+          "ParticipantCountryCode": "COL",
+          "TeamName": "Leeds United",
+          "Positions": [
+            87
+          ]
+        },
+        {
+          "ParticipantName": "Cody Gakpo",
+          "ParticiantId": 806552,
+          "TeamId": 8650,
+          "TeamColor": "#911712",
+          "StatValue": 0.38,
+          "SubStatValue": 0.43,
+          "MinutesPlayed": 1465,
+          "MatchesPlayed": 21,
+          "StatValueCount": 19,
+          "Rank": 31,
+          "ParticipantCountryCode": "NED",
+          "TeamName": "Liverpool",
+          "Positions": [
+            87,
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Alexis Mac Allister",
+          "ParticiantId": 831489,
+          "TeamId": 10204,
+          "TeamColor": "#0850A0",
+          "StatValue": 0.38,
+          "SubStatValue": 0.31,
+          "MinutesPlayed": 2886,
+          "MatchesPlayed": 35,
+          "StatValueCount": 31,
+          "Rank": 32,
+          "ParticipantCountryCode": "ARG",
+          "TeamName": "Brighton and Hove Albion",
+          "Positions": [
+            66,
+            77,
+            85
+          ]
+        },
+        {
+          "ParticipantName": "Rodrigo",
+          "ParticiantId": 193869,
+          "TeamId": 8463,
+          "TeamColor": "#0060A0",
+          "StatValue": 0.37,
+          "SubStatValue": 0.6,
+          "MinutesPlayed": 1943,
+          "MatchesPlayed": 31,
+          "StatValueCount": 26,
+          "Rank": 33,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Leeds United",
+          "Positions": [
+            83,
+            84,
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Jamie Vardy",
+          "ParticiantId": 286119,
+          "TeamId": 8197,
+          "TeamColor": "#0d47a1",
+          "StatValue": 0.33,
+          "SubStatValue": 0.15,
+          "MinutesPlayed": 1851,
+          "MatchesPlayed": 37,
+          "StatValueCount": 16,
+          "Rank": 34,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Leicester City",
+          "Positions": [
+            106
+          ]
+        },
+        {
+          "ParticipantName": "Bukayo Saka",
+          "ParticiantId": 961995,
+          "TeamId": 9825,
+          "TeamColor": "#bd0510",
+          "StatValue": 0.32,
+          "SubStatValue": 0.39,
+          "MinutesPlayed": 3191,
+          "MatchesPlayed": 38,
+          "StatValueCount": 34,
+          "Rank": 35,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Arsenal",
+          "Positions": [
+            103,
+            85
+          ]
+        },
+        {
+          "ParticipantName": "Yoane Wissa",
+          "ParticiantId": 666857,
+          "TeamId": 9937,
+          "TeamColor": "#C00808",
+          "StatValue": 0.32,
+          "SubStatValue": 0.39,
+          "MinutesPlayed": 1599,
+          "MatchesPlayed": 38,
+          "StatValueCount": 22,
+          "Rank": 35,
+          "ParticipantCountryCode": "COD",
+          "TeamName": "Brentford",
+          "Positions": [
+            105,
+            107
+          ]
+        },
+        {
+          "ParticipantName": "Michail Antonio",
+          "ParticiantId": 158545,
+          "TeamId": 8654,
+          "TeamColor": "#7B2B3A",
+          "StatValue": 0.32,
+          "SubStatValue": 0.25,
+          "MinutesPlayed": 1835,
+          "MatchesPlayed": 33,
+          "StatValueCount": 23,
+          "Rank": 37,
+          "ParticipantCountryCode": "JAM",
+          "TeamName": "West Ham United",
+          "Positions": [
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Antony",
+          "ParticiantId": 967622,
+          "TeamId": 10260,
+          "TeamColor": "#C70101",
+          "StatValue": 0.32,
+          "SubStatValue": 0.2,
+          "MinutesPlayed": 1816,
+          "MatchesPlayed": 25,
+          "StatValueCount": 24,
+          "Rank": 38,
+          "ParticipantCountryCode": "BRA",
+          "TeamName": "Manchester United",
+          "Positions": [
+            83,
+            72
+          ]
+        },
+        {
+          "ParticipantName": "James Maddison",
+          "ParticiantId": 493165,
+          "TeamId": 8197,
+          "TeamColor": "#0d47a1",
+          "StatValue": 0.31,
+          "SubStatValue": 0.36,
+          "MinutesPlayed": 2484,
+          "MatchesPlayed": 30,
+          "StatValueCount": 27,
+          "Rank": 39,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Leicester City",
+          "Positions": [
+            77
+          ]
+        },
+        {
+          "ParticipantName": "Chris Wood",
+          "ParticiantId": 169719,
+          "TeamId": 10203,
+          "TeamColor": "#C8102E",
+          "StatValue": 0.31,
+          "SubStatValue": 0.33,
+          "MinutesPlayed": 816,
+          "MatchesPlayed": 25,
+          "StatValueCount": 9,
+          "Rank": 40,
+          "ParticipantCountryCode": "NZL",
+          "TeamName": "Nottingham Forest",
+          "Positions": [
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Heung-Min Son",
+          "ParticiantId": 212867,
+          "TeamId": 8586,
+          "TeamColor": "#132257",
+          "StatValue": 0.31,
+          "SubStatValue": 0.31,
+          "MinutesPlayed": 2899,
+          "MatchesPlayed": 36,
+          "StatValueCount": 31,
+          "Rank": 41,
+          "ParticipantCountryCode": "KOR",
+          "TeamName": "Tottenham Hotspur",
+          "Positions": [
+            115,
+            87,
+            85
+          ]
+        },
+        {
+          "ParticipantName": "Kieffer Moore",
+          "ParticiantId": 469202,
+          "TeamId": 8678,
+          "TeamColor": "#D71921",
+          "StatValue": 0.31,
+          "SubStatValue": 0.28,
+          "MinutesPlayed": 1275,
+          "MatchesPlayed": 27,
+          "StatValueCount": 13,
+          "Rank": 42,
+          "ParticipantCountryCode": "WAL",
+          "TeamName": "Bournemouth",
+          "Positions": [
+            105
+          ]
+        },
+        {
+          "ParticipantName": "Kaoru Mitoma",
+          "ParticiantId": 862608,
+          "TeamId": 10204,
+          "TeamColor": "#0850A0",
+          "StatValue": 0.31,
+          "SubStatValue": 0.27,
+          "MinutesPlayed": 2315,
+          "MatchesPlayed": 33,
+          "StatValueCount": 24,
+          "Rank": 43,
+          "ParticipantCountryCode": "JPN",
+          "TeamName": "Brighton and Hove Albion",
+          "Positions": [
+            87
+          ]
+        },
+        {
+          "ParticipantName": "Saïd Benrahma",
+          "ParticiantId": 491883,
+          "TeamId": 8654,
+          "TeamColor": "#7B2B3A",
+          "StatValue": 0.31,
+          "SubStatValue": 0.26,
+          "MinutesPlayed": 2070,
+          "MatchesPlayed": 35,
+          "StatValueCount": 30,
+          "Rank": 44,
+          "ParticipantCountryCode": "ALG",
+          "TeamName": "West Ham United",
+          "Positions": [
+            78,
+            87,
+            104
+          ]
+        },
+        {
+          "ParticipantName": "Harvey Barnes",
+          "ParticiantId": 760359,
+          "TeamId": 8197,
+          "TeamColor": "#0d47a1",
+          "StatValue": 0.3,
+          "SubStatValue": 0.43,
+          "MinutesPlayed": 2718,
+          "MatchesPlayed": 34,
+          "StatValueCount": 29,
+          "Rank": 45,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Leicester City",
+          "Positions": [
+            107,
+            103,
+            84
+          ]
+        },
+        {
+          "ParticipantName": "Ilkay Gündogan",
+          "ParticiantId": 178818,
+          "TeamId": 8456,
+          "TeamColor": "#69A8D8",
+          "StatValue": 0.3,
+          "SubStatValue": 0.31,
+          "MinutesPlayed": 2357,
+          "MatchesPlayed": 31,
+          "StatValueCount": 26,
+          "Rank": 46,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "Manchester City",
+          "Positions": [
+            66,
+            85,
+            74
+          ]
+        },
+        {
+          "ParticipantName": "Raheem Sterling",
+          "ParticiantId": 246575,
+          "TeamId": 8455,
+          "TeamColor": "#064b95",
+          "StatValue": 0.3,
+          "SubStatValue": 0.28,
+          "MinutesPlayed": 1904,
+          "MatchesPlayed": 28,
+          "StatValueCount": 19,
+          "Rank": 47,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Chelsea",
+          "Positions": [
+            107,
+            103
+          ]
+        },
+        {
+          "ParticipantName": "Ché Adams",
+          "ParticiantId": 599353,
+          "TeamId": 8466,
+          "TeamColor": "#d71920",
+          "StatValue": 0.3,
+          "SubStatValue": 0.23,
+          "MinutesPlayed": 1998,
+          "MatchesPlayed": 28,
+          "StatValueCount": 20,
+          "Rank": 48,
+          "ParticipantCountryCode": "SCO",
+          "TeamName": "Southampton",
+          "Positions": [
+            106
+          ]
+        },
+        {
+          "ParticipantName": "Richarlison",
+          "ParticiantId": 654908,
+          "TeamId": 8586,
+          "TeamColor": "#132257",
+          "StatValue": 0.3,
+          "SubStatValue": 0.09,
+          "MinutesPlayed": 1006,
+          "MatchesPlayed": 27,
+          "StatValueCount": 16,
+          "Rank": 49,
+          "ParticipantCountryCode": "BRA",
+          "TeamName": "Tottenham Hotspur",
+          "Positions": [
+            115,
+            87
+          ]
+        },
+        {
+          "ParticipantName": "Phil Foden",
+          "ParticiantId": 815006,
+          "TeamId": 8456,
+          "TeamColor": "#69A8D8",
+          "StatValue": 0.29,
+          "SubStatValue": 0.54,
+          "MinutesPlayed": 1843,
+          "MatchesPlayed": 32,
+          "StatValueCount": 19,
+          "Rank": 50,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Manchester City",
+          "Positions": [
+            86,
+            87,
+            103
+          ]
+        },
+        {
+          "ParticipantName": "Gabriel Martinelli",
+          "ParticiantId": 1021586,
+          "TeamId": 9825,
+          "TeamColor": "#bd0510",
+          "StatValue": 0.29,
+          "SubStatValue": 0.48,
+          "MinutesPlayed": 2805,
+          "MatchesPlayed": 36,
+          "StatValueCount": 31,
+          "Rank": 51,
+          "ParticipantCountryCode": "BRA",
+          "TeamName": "Arsenal",
+          "Positions": [
+            107
+          ]
+        },
+        {
+          "ParticipantName": "Martin Ødegaard",
+          "ParticiantId": 534670,
+          "TeamId": 9825,
+          "TeamColor": "#bd0510",
+          "StatValue": 0.29,
+          "SubStatValue": 0.43,
+          "MinutesPlayed": 3143,
+          "MatchesPlayed": 37,
+          "StatValueCount": 35,
+          "Rank": 52,
+          "ParticipantCountryCode": "NOR",
+          "TeamName": "Arsenal",
+          "Positions": [
+            73,
+            85
+          ]
+        },
+        {
+          "ParticipantName": "Miguel Almirón",
+          "ParticiantId": 442277,
+          "TeamId": 10261,
+          "TeamColor": "#141413",
+          "StatValue": 0.29,
+          "SubStatValue": 0.39,
+          "MinutesPlayed": 2507,
+          "MatchesPlayed": 34,
+          "StatValueCount": 28,
+          "Rank": 53,
+          "ParticipantCountryCode": "PAR",
+          "TeamName": "Newcastle United",
+          "Positions": [
+            87,
+            83,
+            104,
+            72,
+            78,
+            75
+          ]
+        },
+        {
+          "ParticipantName": "Bryan Mbeumo",
+          "ParticiantId": 923312,
+          "TeamId": 9937,
+          "TeamColor": "#C00808",
+          "StatValue": 0.29,
+          "SubStatValue": 0.28,
+          "MinutesPlayed": 2929,
+          "MatchesPlayed": 38,
+          "StatValueCount": 34,
+          "Rank": 54,
+          "ParticipantCountryCode": "CMR",
+          "TeamName": "Brentford",
+          "Positions": [
+            84,
+            83,
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Anthony Gordon",
+          "ParticiantId": 906937,
+          "TeamId": 10261,
+          "TeamColor": "#141413",
+          "StatValue": 0.29,
+          "SubStatValue": 0.23,
+          "MinutesPlayed": 1576,
+          "MatchesPlayed": 32,
+          "StatValueCount": 17,
+          "Rank": 55,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Newcastle United",
+          "Positions": [
+            107,
+            105,
+            86,
+            78
+          ]
+        },
+        {
+          "ParticipantName": "Dominic Solanke",
+          "ParticiantId": 591734,
+          "TeamId": 8678,
+          "TeamColor": "#D71921",
+          "StatValue": 0.29,
+          "SubStatValue": 0.19,
+          "MinutesPlayed": 2866,
+          "MatchesPlayed": 33,
+          "StatValueCount": 30,
+          "Rank": 56,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Bournemouth",
+          "Positions": [
+            105
+          ]
+        },
+        {
+          "ParticipantName": "Carlos Vinícius",
+          "ParticiantId": 866201,
+          "TeamId": 9879,
+          "TeamColor": "#000000",
+          "StatValue": 0.27,
+          "SubStatValue": 0.41,
+          "MinutesPlayed": 1101,
+          "MatchesPlayed": 28,
+          "StatValueCount": 11,
+          "Rank": 57,
+          "ParticipantCountryCode": "BRA",
+          "TeamName": "Fulham",
+          "Positions": [
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Patson Daka",
+          "ParticiantId": 644459,
+          "TeamId": 8197,
+          "TeamColor": "#0d47a1",
+          "StatValue": 0.27,
+          "SubStatValue": 0.31,
+          "MinutesPlayed": 1180,
+          "MatchesPlayed": 30,
+          "StatValueCount": 16,
+          "Rank": 58,
+          "ParticipantCountryCode": "ZAM",
+          "TeamName": "Leicester City",
+          "Positions": [
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Riyad Mahrez",
+          "ParticiantId": 278343,
+          "TeamId": 8456,
+          "TeamColor": "#69A8D8",
+          "StatValue": 0.27,
+          "SubStatValue": 0.23,
+          "MinutesPlayed": 1923,
+          "MatchesPlayed": 30,
+          "StatValueCount": 20,
+          "Rank": 59,
+          "ParticipantCountryCode": "ALG",
+          "TeamName": "Manchester City",
+          "Positions": [
+            83,
+            72
+          ]
+        },
+        {
+          "ParticipantName": "Wilfried Zaha",
+          "ParticiantId": 198510,
+          "TeamId": 9826,
+          "TeamColor": "#0055A5",
+          "StatValue": 0.26,
+          "SubStatValue": 0.27,
+          "MinutesPlayed": 2294,
+          "MatchesPlayed": 27,
+          "StatValueCount": 25,
+          "Rank": 60,
+          "ParticipantCountryCode": "CIV",
+          "TeamName": "Crystal Palace",
+          "Positions": [
+            107,
+            104
+          ]
+        },
+        {
+          "ParticipantName": "Brennan Johnson",
+          "ParticiantId": 1076756,
+          "TeamId": 10203,
+          "TeamColor": "#C8102E",
+          "StatValue": 0.26,
+          "SubStatValue": 0.24,
+          "MinutesPlayed": 2940,
+          "MatchesPlayed": 38,
+          "StatValueCount": 30,
+          "Rank": 61,
+          "ParticipantCountryCode": "WAL",
+          "TeamName": "Nottingham Forest",
+          "Positions": [
+            83,
+            84,
+            87,
+            62
+          ]
+        },
+        {
+          "ParticipantName": "Jarrod Bowen",
+          "ParticiantId": 523825,
+          "TeamId": 8654,
+          "TeamColor": "#7B2B3A",
+          "StatValue": 0.26,
+          "SubStatValue": 0.17,
+          "MinutesPlayed": 3236,
+          "MatchesPlayed": 38,
+          "StatValueCount": 34,
+          "Rank": 62,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "West Ham United",
+          "Positions": [
+            83,
+            104,
+            72,
+            84
+          ]
+        },
+        {
+          "ParticipantName": "Dango Ouattara",
+          "ParticiantId": 1250253,
+          "TeamId": 8678,
+          "TeamColor": "#D71921",
+          "StatValue": 0.26,
+          "SubStatValue": 0.07,
+          "MinutesPlayed": 1244,
+          "MatchesPlayed": 19,
+          "StatValueCount": 15,
+          "Rank": 63,
+          "ParticipantCountryCode": "BFA",
+          "TeamName": "Bournemouth",
+          "Positions": [
+            83,
+            87,
+            71,
+            104
+          ]
+        },
+        {
+          "ParticipantName": "Eberechi Eze",
+          "ParticiantId": 818975,
+          "TeamId": 9826,
+          "TeamColor": "#0055A5",
+          "StatValue": 0.25,
+          "SubStatValue": 0.34,
+          "MinutesPlayed": 2642,
+          "MatchesPlayed": 38,
+          "StatValueCount": 31,
+          "Rank": 64,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Crystal Palace",
+          "Positions": [
+            85,
+            107,
+            77
+          ]
+        },
+        {
+          "ParticipantName": "Leandro Trossard",
+          "ParticiantId": 318615,
+          "TeamId": 9825,
+          "TeamColor": "#bd0510",
+          "StatValue": 0.25,
+          "SubStatValue": 0.32,
+          "MinutesPlayed": 2254,
+          "MatchesPlayed": 36,
+          "StatValueCount": 25,
+          "Rank": 65,
+          "ParticipantCountryCode": "BEL",
+          "TeamName": "Arsenal",
+          "Positions": [
+            87,
+            105,
+            83
+          ]
+        },
+        {
+          "ParticipantName": "Bruno Fernandes",
+          "ParticiantId": 422685,
+          "TeamId": 10260,
+          "TeamColor": "#C70101",
+          "StatValue": 0.25,
+          "SubStatValue": 0.22,
+          "MinutesPlayed": 3318,
+          "MatchesPlayed": 37,
+          "StatValueCount": 33,
+          "Rank": 66,
+          "ParticipantCountryCode": "POR",
+          "TeamName": "Manchester United",
+          "Positions": [
+            85,
+            66
+          ]
+        },
+        {
+          "ParticipantName": "Joseph Willock",
+          "ParticiantId": 860975,
+          "TeamId": 10261,
+          "TeamColor": "#141413",
+          "StatValue": 0.25,
+          "SubStatValue": 0.1,
+          "MinutesPlayed": 2577,
+          "MatchesPlayed": 35,
+          "StatValueCount": 27,
+          "Rank": 67,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Newcastle United",
+          "Positions": [
+            77,
+            84,
+            107,
+            66
+          ]
+        },
+        {
+          "ParticipantName": "Jacob Murphy",
+          "ParticiantId": 521148,
+          "TeamId": 10261,
+          "TeamColor": "#141413",
+          "StatValue": 0.24,
+          "SubStatValue": 0.29,
+          "MinutesPlayed": 1243,
+          "MatchesPlayed": 36,
+          "StatValueCount": 16,
+          "Rank": 68,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Newcastle United",
+          "Positions": [
+            103,
+            62,
+            72
+          ]
+        },
+        {
+          "ParticipantName": "Hee-Chan Hwang",
+          "ParticiantId": 620026,
+          "TeamId": 8602,
+          "TeamColor": "#eb9504",
+          "StatValue": 0.24,
+          "SubStatValue": 0.24,
+          "MinutesPlayed": 1129,
+          "MatchesPlayed": 27,
+          "StatValueCount": 12,
+          "Rank": 69,
+          "ParticipantCountryCode": "KOR",
+          "TeamName": "Wolverhampton Wanderers",
+          "Positions": [
+            106,
+            107,
+            86
+          ]
+        },
+        {
+          "ParticipantName": "Solly March",
+          "ParticiantId": 416850,
+          "TeamId": 10204,
+          "TeamColor": "#0850A0",
+          "StatValue": 0.24,
+          "SubStatValue": 0.23,
+          "MinutesPlayed": 2724,
+          "MatchesPlayed": 33,
+          "StatValueCount": 31,
+          "Rank": 70,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Brighton and Hove Albion",
+          "Positions": [
+            83
+          ]
+        },
+        {
+          "ParticipantName": "Joelinton",
+          "ParticiantId": 535936,
+          "TeamId": 10261,
+          "TeamColor": "#141413",
+          "StatValue": 0.24,
+          "SubStatValue": 0.2,
+          "MinutesPlayed": 2662,
+          "MatchesPlayed": 32,
+          "StatValueCount": 22,
+          "Rank": 71,
+          "ParticipantCountryCode": "BRA",
+          "TeamName": "Newcastle United",
+          "Positions": [
+            77,
+            86
+          ]
+        },
+        {
+          "ParticipantName": "Emiliano Buendía",
+          "ParticiantId": 610184,
+          "TeamId": 10252,
+          "TeamColor": "#7D1142",
+          "StatValue": 0.24,
+          "SubStatValue": 0.19,
+          "MinutesPlayed": 2421,
+          "MatchesPlayed": 38,
+          "StatValueCount": 27,
+          "Rank": 72,
+          "ParticipantCountryCode": "ARG",
+          "TeamName": "Aston Villa",
+          "Positions": [
+            87,
+            85,
+            78
+          ]
+        },
+        {
+          "ParticipantName": "Leon Bailey",
+          "ParticiantId": 671331,
+          "TeamId": 10252,
+          "TeamColor": "#7D1142",
+          "StatValue": 0.24,
+          "SubStatValue": 0.18,
+          "MinutesPlayed": 1983,
+          "MatchesPlayed": 33,
+          "StatValueCount": 27,
+          "Rank": 73,
+          "ParticipantCountryCode": "JAM",
+          "TeamName": "Aston Villa",
+          "Positions": [
+            83,
+            95
+          ]
+        },
+        {
+          "ParticipantName": "Andreas Pereira",
+          "ParticiantId": 575779,
+          "TeamId": 9879,
+          "TeamColor": "#000000",
+          "StatValue": 0.24,
+          "SubStatValue": 0.13,
+          "MinutesPlayed": 2714,
+          "MatchesPlayed": 33,
+          "StatValueCount": 29,
+          "Rank": 74,
+          "ParticipantCountryCode": "BRA",
+          "TeamName": "Fulham",
+          "Positions": [
+            64,
+            74,
+            85,
+            83
+          ]
+        },
+        {
+          "ParticipantName": "Mikkel Damsgaard",
+          "ParticiantId": 888912,
+          "TeamId": 9937,
+          "TeamColor": "#C00808",
+          "StatValue": 0.24,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 981,
+          "MatchesPlayed": 26,
+          "StatValueCount": 8,
+          "Rank": 75,
+          "ParticipantCountryCode": "DEN",
+          "TeamName": "Brentford",
+          "Positions": [
+            85,
+            87,
+            78,
+            77
+          ]
+        },
+        {
+          "ParticipantName": "Jadon Sancho",
+          "ParticiantId": 846381,
+          "TeamId": 10260,
+          "TeamColor": "#C70101",
+          "StatValue": 0.23,
+          "SubStatValue": 0.32,
+          "MinutesPlayed": 1698,
+          "MatchesPlayed": 26,
+          "StatValueCount": 14,
+          "Rank": 76,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Manchester United",
+          "Positions": [
+            83,
+            87
+          ]
+        },
+        {
+          "ParticipantName": "Emmanuel Dennis",
+          "ParticiantId": 769673,
+          "TeamId": 10203,
+          "TeamColor": "#C8102E",
+          "StatValue": 0.23,
+          "SubStatValue": 0.25,
+          "MinutesPlayed": 715,
+          "MatchesPlayed": 19,
+          "StatValueCount": 13,
+          "Rank": 77,
+          "ParticipantCountryCode": "NGA",
+          "TeamName": "Nottingham Forest",
+          "Positions": [
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Diego Costa",
+          "ParticiantId": 19243,
+          "TeamId": 8602,
+          "TeamColor": "#eb9504",
+          "StatValue": 0.23,
+          "SubStatValue": 0.07,
+          "MinutesPlayed": 1245,
+          "MatchesPlayed": 23,
+          "StatValueCount": 14,
+          "Rank": 78,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Wolverhampton Wanderers",
+          "Positions": [
+            104
+          ]
+        },
+        {
+          "ParticipantName": "Elliot Anderson",
+          "ParticiantId": 1089691,
+          "TeamId": 10261,
+          "TeamColor": "#141413",
+          "StatValue": 0.23,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 396,
+          "MatchesPlayed": 22,
+          "StatValueCount": 8,
+          "Rank": 79,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Newcastle United",
+          "Positions": [
+            66,
+            75,
+            87
+          ]
+        },
+        {
+          "ParticipantName": "Daniel James",
+          "ParticiantId": 717176,
+          "TeamId": 9879,
+          "TeamColor": "#000000",
+          "StatValue": 0.22,
+          "SubStatValue": 0.22,
+          "MinutesPlayed": 809,
+          "MatchesPlayed": 24,
+          "StatValueCount": 9,
+          "Rank": 80,
+          "ParticipantCountryCode": "WAL",
+          "TeamName": "Fulham",
+          "Positions": [
+            103
+          ]
+        },
+        {
+          "ParticipantName": "Demarai Gray",
+          "ParticiantId": 492586,
+          "TeamId": 8668,
+          "TeamColor": "#00359C",
+          "StatValue": 0.22,
+          "SubStatValue": 0.14,
+          "MinutesPlayed": 2511,
+          "MatchesPlayed": 33,
+          "StatValueCount": 28,
+          "Rank": 81,
+          "ParticipantCountryCode": "JAM",
+          "TeamName": "Everton",
+          "Positions": [
+            87,
+            83,
+            78
+          ]
+        },
+        {
+          "ParticipantName": "Christian Eriksen",
+          "ParticiantId": 157723,
+          "TeamId": 10260,
+          "TeamColor": "#C70101",
+          "StatValue": 0.22,
+          "SubStatValue": 0.04,
+          "MinutesPlayed": 2061,
+          "MatchesPlayed": 28,
+          "StatValueCount": 21,
+          "Rank": 82,
+          "ParticipantCountryCode": "DEN",
+          "TeamName": "Manchester United",
+          "Positions": [
+            85,
+            83,
+            64,
+            77
+          ]
+        },
+        {
+          "ParticipantName": "Daniel Podence",
+          "ParticiantId": 524435,
+          "TeamId": 8602,
+          "TeamColor": "#eb9504",
+          "StatValue": 0.21,
+          "SubStatValue": 0.31,
+          "MinutesPlayed": 1770,
+          "MatchesPlayed": 32,
+          "StatValueCount": 22,
+          "Rank": 83,
+          "ParticipantCountryCode": "POR",
+          "TeamName": "Wolverhampton Wanderers",
+          "Positions": [
+            87,
+            106,
+            103
+          ]
+        },
+        {
+          "ParticipantName": "Kevin De Bruyne",
+          "ParticiantId": 169200,
+          "TeamId": 8456,
+          "TeamColor": "#69A8D8",
+          "StatValue": 0.21,
+          "SubStatValue": 0.26,
+          "MinutesPlayed": 2425,
+          "MatchesPlayed": 32,
+          "StatValueCount": 25,
+          "Rank": 84,
+          "ParticipantCountryCode": "BEL",
+          "TeamName": "Manchester City",
+          "Positions": [
+            85,
+            77
+          ]
+        },
+        {
+          "ParticipantName": "Odsonne Édouard",
+          "ParticiantId": 637746,
+          "TeamId": 9826,
+          "TeamColor": "#0055A5",
+          "StatValue": 0.21,
+          "SubStatValue": 0.25,
+          "MinutesPlayed": 1805,
+          "MatchesPlayed": 35,
+          "StatValueCount": 23,
+          "Rank": 85,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Crystal Palace",
+          "Positions": [
+            105
+          ]
+        },
+        {
+          "ParticipantName": "Manor Solomon",
+          "ParticiantId": 822237,
+          "TeamId": 9879,
+          "TeamColor": "#000000",
+          "StatValue": 0.2,
+          "SubStatValue": 0.64,
+          "MinutesPlayed": 562,
+          "MatchesPlayed": 19,
+          "StatValueCount": 10,
+          "Rank": 86,
+          "ParticipantCountryCode": "ISR",
+          "TeamName": "Fulham",
+          "Positions": [
+            87,
+            78,
+            103,
+            84
+          ]
+        },
+        {
+          "ParticipantName": "Jack Grealish",
+          "ParticiantId": 312765,
+          "TeamId": 8456,
+          "TeamColor": "#69A8D8",
+          "StatValue": 0.2,
+          "SubStatValue": 0.22,
+          "MinutesPlayed": 2063,
+          "MatchesPlayed": 28,
+          "StatValueCount": 23,
+          "Rank": 87,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Manchester City",
+          "Positions": [
+            87
+          ]
+        },
+        {
+          "ParticipantName": "Tom Davies",
+          "ParticiantId": 742405,
+          "TeamId": 8668,
+          "TeamColor": "#00359C",
+          "StatValue": 0.2,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 529,
+          "MatchesPlayed": 19,
+          "StatValueCount": 8,
+          "Rank": 88,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Everton",
+          "Positions": [
+            66
+          ]
+        },
+        {
+          "ParticipantName": "Morgan Gibbs-White",
+          "ParticiantId": 789502,
+          "TeamId": 10203,
+          "TeamColor": "#C8102E",
+          "StatValue": 0.19,
+          "SubStatValue": 0.14,
+          "MinutesPlayed": 3157,
+          "MatchesPlayed": 37,
+          "StatValueCount": 29,
+          "Rank": 89,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Nottingham Forest",
+          "Positions": [
+            85,
+            83,
+            76,
+            104
+          ]
+        },
+        {
+          "ParticipantName": "Crysencio Summerville",
+          "ParticiantId": 941213,
+          "TeamId": 8463,
+          "TeamColor": "#0060A0",
+          "StatValue": 0.18,
+          "SubStatValue": 0.25,
+          "MinutesPlayed": 1416,
+          "MatchesPlayed": 28,
+          "StatValueCount": 18,
+          "Rank": 90,
+          "ParticipantCountryCode": "NED",
+          "TeamName": "Leeds United",
+          "Positions": [
+            87,
+            78,
+            106
+          ]
+        },
+        {
+          "ParticipantName": "Jack Harrison",
+          "ParticiantId": 751649,
+          "TeamId": 8463,
+          "TeamColor": "#0060A0",
+          "StatValue": 0.18,
+          "SubStatValue": 0.17,
+          "MinutesPlayed": 2725,
+          "MatchesPlayed": 36,
+          "StatValueCount": 27,
+          "Rank": 91,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Leeds United",
+          "Positions": [
+            103,
+            87
+          ]
+        },
+        {
+          "ParticipantName": "Lucas Paquetá",
+          "ParticiantId": 766435,
+          "TeamId": 8654,
+          "TeamColor": "#7B2B3A",
+          "StatValue": 0.18,
+          "SubStatValue": 0.17,
+          "MinutesPlayed": 2168,
+          "MatchesPlayed": 28,
+          "StatValueCount": 24,
+          "Rank": 91,
+          "ParticipantCountryCode": "BRA",
+          "TeamName": "West Ham United",
+          "Positions": [
+            85,
+            66,
+            83,
+            77,
+            107,
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Theo Walcott",
+          "ParticiantId": 31013,
+          "TeamId": 8466,
+          "TeamColor": "#d71920",
+          "StatValue": 0.18,
+          "SubStatValue": 0.16,
+          "MinutesPlayed": 1134,
+          "MatchesPlayed": 20,
+          "StatValueCount": 12,
+          "Rank": 93,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Southampton",
+          "Positions": [
+            83
+          ]
+        },
+        {
+          "ParticipantName": "Christian Pulisic",
+          "ParticiantId": 688295,
+          "TeamId": 8455,
+          "TeamColor": "#064b95",
+          "StatValue": 0.18,
+          "SubStatValue": 0.11,
+          "MinutesPlayed": 813,
+          "MatchesPlayed": 24,
+          "StatValueCount": 12,
+          "Rank": 94,
+          "ParticipantCountryCode": "USA",
+          "TeamName": "Chelsea",
+          "Positions": [
+            104,
+            107,
+            84,
+            103
+          ]
+        },
+        {
+          "ParticipantName": "Jacob Ramsey",
+          "ParticiantId": 1021929,
+          "TeamId": 10252,
+          "TeamColor": "#7D1142",
+          "StatValue": 0.17,
+          "SubStatValue": 0.2,
+          "MinutesPlayed": 2644,
+          "MatchesPlayed": 35,
+          "StatValueCount": 20,
+          "Rank": 95,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Aston Villa",
+          "Positions": [
+            77,
+            66,
+            87
+          ]
+        },
+        {
+          "ParticipantName": "Sékou Mara",
+          "ParticiantId": 1177312,
+          "TeamId": 8466,
+          "TeamColor": "#d71920",
+          "StatValue": 0.17,
+          "SubStatValue": 0.17,
+          "MinutesPlayed": 541,
+          "MatchesPlayed": 22,
+          "StatValueCount": 13,
+          "Rank": 96,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Southampton",
+          "Positions": [
+            105
+          ]
+        },
+        {
+          "ParticipantName": "Harry Wilson",
+          "ParticiantId": 494417,
+          "TeamId": 9879,
+          "TeamColor": "#000000",
+          "StatValue": 0.17,
+          "SubStatValue": 0.16,
+          "MinutesPlayed": 1097,
+          "MatchesPlayed": 29,
+          "StatValueCount": 14,
+          "Rank": 97,
+          "ParticipantCountryCode": "WAL",
+          "TeamName": "Fulham",
+          "Positions": [
+            83,
+            85,
+            87,
+            76
+          ]
+        },
+        {
+          "ParticipantName": "Marcus Tavernier",
+          "ParticiantId": 789630,
+          "TeamId": 8678,
+          "TeamColor": "#D71921",
+          "StatValue": 0.16,
+          "SubStatValue": 0.26,
+          "MinutesPlayed": 1749,
+          "MatchesPlayed": 23,
+          "StatValueCount": 20,
+          "Rank": 98,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Bournemouth",
+          "Positions": [
+            85,
+            87,
+            83,
+            66
+          ]
+        },
+        {
+          "ParticipantName": "James Ward-Prowse",
+          "ParticiantId": 279490,
+          "TeamId": 8466,
+          "TeamColor": "#d71920",
+          "StatValue": 0.16,
+          "SubStatValue": 0.24,
+          "MinutesPlayed": 3372,
+          "MatchesPlayed": 38,
+          "StatValueCount": 24,
+          "Rank": 99,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Southampton",
+          "Positions": [
+            64,
+            76
+          ]
+        },
+        {
+          "ParticipantName": "Philip Billing",
+          "ParticiantId": 532743,
+          "TeamId": 8678,
+          "TeamColor": "#D71921",
+          "StatValue": 0.16,
+          "SubStatValue": 0.23,
+          "MinutesPlayed": 2783,
+          "MatchesPlayed": 36,
+          "StatValueCount": 23,
+          "Rank": 100,
+          "ParticipantCountryCode": "DEN",
+          "TeamName": "Bournemouth",
+          "Positions": [
+            66,
+            77
+          ]
+        },
+        {
+          "ParticipantName": "Jaidon Anthony",
+          "ParticiantId": 1171140,
+          "TeamId": 8678,
+          "TeamColor": "#D71921",
+          "StatValue": 0.16,
+          "SubStatValue": 0.22,
+          "MinutesPlayed": 1246,
+          "MatchesPlayed": 30,
+          "StatValueCount": 16,
+          "Rank": 101,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Bournemouth",
+          "Positions": [
+            87,
+            78,
+            86,
+            103
+          ]
+        },
+        {
+          "ParticipantName": "Philippe Coutinho",
+          "ParticiantId": 184536,
+          "TeamId": 10252,
+          "TeamColor": "#7D1142",
+          "StatValue": 0.16,
+          "SubStatValue": 0.11,
+          "MinutesPlayed": 783,
+          "MatchesPlayed": 20,
+          "StatValueCount": 11,
+          "Rank": 102,
+          "ParticipantCountryCode": "BRA",
+          "TeamName": "Aston Villa",
+          "Positions": [
+            85,
+            75
+          ]
+        },
+        {
+          "ParticipantName": "Pascal Groß",
+          "ParticiantId": 167008,
+          "TeamId": 10204,
+          "TeamColor": "#0850A0",
+          "StatValue": 0.15,
+          "SubStatValue": 0.25,
+          "MinutesPlayed": 3245,
+          "MatchesPlayed": 37,
+          "StatValueCount": 24,
+          "Rank": 103,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "Brighton and Hove Albion",
+          "Positions": [
+            66,
+            73
+          ]
+        },
+        {
+          "ParticipantName": "Fábio Vieira",
+          "ParticiantId": 1025462,
+          "TeamId": 9825,
+          "TeamColor": "#bd0510",
+          "StatValue": 0.15,
+          "SubStatValue": 0.18,
+          "MinutesPlayed": 499,
+          "MatchesPlayed": 22,
+          "StatValueCount": 9,
+          "Rank": 104,
+          "ParticipantCountryCode": "POR",
+          "TeamName": "Arsenal",
+          "Positions": [
+            76,
+            103,
+            85,
+            64
+          ]
+        },
+        {
+          "ParticipantName": "Rúben Neves",
+          "ParticiantId": 534684,
+          "TeamId": 8602,
+          "TeamColor": "#eb9504",
+          "StatValue": 0.15,
+          "SubStatValue": 0.18,
+          "MinutesPlayed": 3022,
+          "MatchesPlayed": 35,
+          "StatValueCount": 28,
+          "Rank": 104,
+          "ParticipantCountryCode": "POR",
+          "TeamName": "Wolverhampton Wanderers",
+          "Positions": [
+            65,
+            75,
+            35
+          ]
+        },
+        {
+          "ParticipantName": "Fred",
+          "ParticiantId": 322049,
+          "TeamId": 10260,
+          "TeamColor": "#C70101",
+          "StatValue": 0.15,
+          "SubStatValue": 0.15,
+          "MinutesPlayed": 1234,
+          "MatchesPlayed": 35,
+          "StatValueCount": 14,
+          "Rank": 106,
+          "ParticipantCountryCode": "BRA",
+          "TeamName": "Manchester United",
+          "Positions": [
+            66,
+            77,
+            86
+          ]
+        },
+        {
+          "ParticipantName": "Stuart Armstrong",
+          "ParticiantId": 237563,
+          "TeamId": 8466,
+          "TeamColor": "#d71920",
+          "StatValue": 0.15,
+          "SubStatValue": 0.13,
+          "MinutesPlayed": 1405,
+          "MatchesPlayed": 32,
+          "StatValueCount": 16,
+          "Rank": 107,
+          "ParticipantCountryCode": "SCO",
+          "TeamName": "Southampton",
+          "Positions": [
+            74,
+            64,
+            86,
+            103
+          ]
+        },
+        {
+          "ParticipantName": "Scott McTominay",
+          "ParticiantId": 843099,
+          "TeamId": 10260,
+          "TeamColor": "#C70101",
+          "StatValue": 0.15,
+          "SubStatValue": 0.08,
+          "MinutesPlayed": 1151,
+          "MatchesPlayed": 24,
+          "StatValueCount": 9,
+          "Rank": 108,
+          "ParticipantCountryCode": "SCO",
+          "TeamName": "Manchester United",
+          "Positions": [
+            66,
+            86,
+            77,
+            88,
+            78
+          ]
+        },
+        {
+          "ParticipantName": "Brenden Aaronson",
+          "ParticiantId": 952322,
+          "TeamId": 8463,
+          "TeamColor": "#0060A0",
+          "StatValue": 0.15,
+          "SubStatValue": 0.04,
+          "MinutesPlayed": 2384,
+          "MatchesPlayed": 36,
+          "StatValueCount": 29,
+          "Rank": 109,
+          "ParticipantCountryCode": "USA",
+          "TeamName": "Leeds United",
+          "Positions": [
+            85,
+            103,
+            106,
+            73,
+            78,
+            87
+          ]
+        },
+        {
+          "ParticipantName": "Mohamed Elyounoussi",
+          "ParticiantId": 261936,
+          "TeamId": 8466,
+          "TeamColor": "#d71920",
+          "StatValue": 0.15,
+          "SubStatValue": 0.04,
+          "MinutesPlayed": 2178,
+          "MatchesPlayed": 33,
+          "StatValueCount": 22,
+          "Rank": 109,
+          "ParticipantCountryCode": "NOR",
+          "TeamName": "Southampton",
+          "Positions": [
+            106,
+            85,
+            76,
+            83,
+            72,
+            107
+          ]
+        },
+        {
+          "ParticipantName": "Abdoulaye Doucouré",
+          "ParticiantId": 352887,
+          "TeamId": 8668,
+          "TeamColor": "#00359C",
+          "StatValue": 0.14,
+          "SubStatValue": 0.29,
+          "MinutesPlayed": 1528,
+          "MatchesPlayed": 25,
+          "StatValueCount": 12,
+          "Rank": 111,
+          "ParticipantCountryCode": "MLI",
+          "TeamName": "Everton",
+          "Positions": [
+            74,
+            85,
+            64
+          ]
+        },
+        {
+          "ParticipantName": "Granit Xhaka",
+          "ParticiantId": 207236,
+          "TeamId": 9825,
+          "TeamColor": "#bd0510",
+          "StatValue": 0.14,
+          "SubStatValue": 0.21,
+          "MinutesPlayed": 3004,
+          "MatchesPlayed": 37,
+          "StatValueCount": 24,
+          "Rank": 112,
+          "ParticipantCountryCode": "SUI",
+          "TeamName": "Arsenal",
+          "Positions": [
+            64,
+            74
+          ]
+        },
+        {
+          "ParticipantName": "Willian",
+          "ParticiantId": 94086,
+          "TeamId": 9879,
+          "TeamColor": "#000000",
+          "StatValue": 0.14,
+          "SubStatValue": 0.21,
+          "MinutesPlayed": 2142,
+          "MatchesPlayed": 27,
+          "StatValueCount": 20,
+          "Rank": 112,
+          "ParticipantCountryCode": "BRA",
+          "TeamName": "Fulham",
+          "Positions": [
+            85,
+            87
+          ]
+        },
+        {
+          "ParticipantName": "Tom Cairney",
+          "ParticiantId": 182962,
+          "TeamId": 9879,
+          "TeamColor": "#000000",
+          "StatValue": 0.14,
+          "SubStatValue": 0.19,
+          "MinutesPlayed": 971,
+          "MatchesPlayed": 33,
+          "StatValueCount": 14,
+          "Rank": 114,
+          "ParticipantCountryCode": "SCO",
+          "TeamName": "Fulham",
+          "Positions": [
+            66
+          ]
+        },
+        {
+          "ParticipantName": "Casemiro",
+          "ParticiantId": 208494,
+          "TeamId": 10260,
+          "TeamColor": "#C70101",
+          "StatValue": 0.14,
+          "SubStatValue": 0.17,
+          "MinutesPlayed": 2125,
+          "MatchesPlayed": 28,
+          "StatValueCount": 19,
+          "Rank": 115,
+          "ParticipantCountryCode": "BRA",
+          "TeamName": "Manchester United",
+          "Positions": [
+            64,
+            75
+          ]
+        },
+        {
+          "ParticipantName": "Conor Gallagher",
+          "ParticiantId": 966027,
+          "TeamId": 8455,
+          "TeamColor": "#064b95",
+          "StatValue": 0.14,
+          "SubStatValue": 0.17,
+          "MinutesPlayed": 1615,
+          "MatchesPlayed": 35,
+          "StatValueCount": 20,
+          "Rank": 115,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Chelsea",
+          "Positions": [
+            73,
+            64,
+            78,
+            84
+          ]
+        },
+        {
+          "ParticipantName": "Bobby Reid",
+          "ParticiantId": 262550,
+          "TeamId": 9879,
+          "TeamColor": "#000000",
+          "StatValue": 0.14,
+          "SubStatValue": 0.15,
+          "MinutesPlayed": 2480,
+          "MatchesPlayed": 36,
+          "StatValueCount": 21,
+          "Rank": 117,
+          "ParticipantCountryCode": "JAM",
+          "TeamName": "Fulham",
+          "Positions": [
+            85,
+            87,
+            66
+          ]
+        },
+        {
+          "ParticipantName": "Dennis Praet",
+          "ParticiantId": 282012,
+          "TeamId": 8197,
+          "TeamColor": "#0d47a1",
+          "StatValue": 0.14,
+          "SubStatValue": 0.14,
+          "MinutesPlayed": 639,
+          "MatchesPlayed": 22,
+          "StatValueCount": 5,
+          "Rank": 118,
+          "ParticipantCountryCode": "BEL",
+          "TeamName": "Leicester City",
+          "Positions": [
+            64,
+            75
+          ]
+        },
+        {
+          "ParticipantName": "Adam Armstrong",
+          "ParticiantId": 519835,
+          "TeamId": 8466,
+          "TeamColor": "#d71920",
+          "StatValue": 0.14,
+          "SubStatValue": 0.13,
+          "MinutesPlayed": 1334,
+          "MatchesPlayed": 30,
+          "StatValueCount": 16,
+          "Rank": 119,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Southampton",
+          "Positions": [
+            105,
+            87,
+            86,
+            72
+          ]
+        },
+        {
+          "ParticipantName": "Luke Ayling",
+          "ParticiantId": 190666,
+          "TeamId": 8463,
+          "TeamColor": "#0060A0",
+          "StatValue": 0.14,
+          "SubStatValue": 0.09,
+          "MinutesPlayed": 2049,
+          "MatchesPlayed": 29,
+          "StatValueCount": 16,
+          "Rank": 120,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Leeds United",
+          "Positions": [
+            34,
+            32,
+            38
+          ]
+        },
+        {
+          "ParticipantName": "Gabriel",
+          "ParticiantId": 795179,
+          "TeamId": 9825,
+          "TeamColor": "#bd0510",
+          "StatValue": 0.14,
+          "SubStatValue": 0.08,
+          "MinutesPlayed": 3411,
+          "MatchesPlayed": 38,
+          "StatValueCount": 24,
+          "Rank": 121,
+          "ParticipantCountryCode": "BRA",
+          "TeamName": "Arsenal",
+          "Positions": [
+            36
+          ]
+        },
+        {
+          "ParticipantName": "Rodri",
+          "ParticiantId": 675088,
+          "TeamId": 8456,
+          "TeamColor": "#69A8D8",
+          "StatValue": 0.14,
+          "SubStatValue": 0.06,
+          "MinutesPlayed": 2920,
+          "MatchesPlayed": 36,
+          "StatValueCount": 25,
+          "Rank": 122,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Manchester City",
+          "Positions": [
+            65
+          ]
+        },
+        {
+          "ParticipantName": "Ryan Christie",
+          "ParticiantId": 439369,
+          "TeamId": 8678,
+          "TeamColor": "#D71921",
+          "StatValue": 0.14,
+          "SubStatValue": 0.05,
+          "MinutesPlayed": 1841,
+          "MatchesPlayed": 32,
+          "StatValueCount": 19,
+          "Rank": 123,
+          "ParticipantCountryCode": "SCO",
+          "TeamName": "Bournemouth",
+          "Positions": [
+            66,
+            85
+          ]
+        },
+        {
+          "ParticipantName": "Fabian Schär",
+          "ParticiantId": 189982,
+          "TeamId": 10261,
+          "TeamColor": "#141413",
+          "StatValue": 0.14,
+          "SubStatValue": 0.03,
+          "MinutesPlayed": 3208,
+          "MatchesPlayed": 36,
+          "StatValueCount": 25,
+          "Rank": 124,
+          "ParticipantCountryCode": "SUI",
+          "TeamName": "Newcastle United",
+          "Positions": [
+            34
+          ]
+        },
+        {
+          "ParticipantName": "Dwight McNeil",
+          "ParticiantId": 939542,
+          "TeamId": 8668,
+          "TeamColor": "#00359C",
+          "StatValue": 0.13,
+          "SubStatValue": 0.25,
+          "MinutesPlayed": 2501,
+          "MatchesPlayed": 36,
+          "StatValueCount": 24,
+          "Rank": 125,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Everton",
+          "Positions": [
+            83,
+            87
+          ]
+        },
+        {
+          "ParticipantName": "Pablo Fornals",
+          "ParticiantId": 683450,
+          "TeamId": 8654,
+          "TeamColor": "#7B2B3A",
+          "StatValue": 0.13,
+          "SubStatValue": 0.18,
+          "MinutesPlayed": 1501,
+          "MatchesPlayed": 32,
+          "StatValueCount": 14,
+          "Rank": 126,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "West Ham United",
+          "Positions": [
+            66,
+            85,
+            73,
+            83
+          ]
+        },
+        {
+          "ParticipantName": "Allan Saint-Maximin",
+          "ParticiantId": 466482,
+          "TeamId": 10261,
+          "TeamColor": "#141413",
+          "StatValue": 0.13,
+          "SubStatValue": 0.08,
+          "MinutesPlayed": 1116,
+          "MatchesPlayed": 25,
+          "StatValueCount": 14,
+          "Rank": 127,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Newcastle United",
+          "Positions": [
+            87,
+            78,
+            86
+          ]
+        },
+        {
+          "ParticipantName": "Tomás Soucek",
+          "ParticiantId": 524437,
+          "TeamId": 8654,
+          "TeamColor": "#7B2B3A",
+          "StatValue": 0.13,
+          "SubStatValue": 0.06,
+          "MinutesPlayed": 2819,
+          "MatchesPlayed": 36,
+          "StatValueCount": 21,
+          "Rank": 128,
+          "ParticipantCountryCode": "CZE",
+          "TeamName": "West Ham United",
+          "Positions": [
+            74,
+            64,
+            85
+          ]
+        },
+        {
+          "ParticipantName": "Sean Longstaff",
+          "ParticiantId": 820024,
+          "TeamId": 10261,
+          "TeamColor": "#141413",
+          "StatValue": 0.13,
+          "SubStatValue": 0.04,
+          "MinutesPlayed": 2515,
+          "MatchesPlayed": 33,
+          "StatValueCount": 16,
+          "Rank": 129,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Newcastle United",
+          "Positions": [
+            73,
+            66,
+            84
+          ]
+        },
+        {
+          "ParticipantName": "Wilfried Gnonto",
+          "ParticiantId": 1107286,
+          "TeamId": 8463,
+          "TeamColor": "#0060A0",
+          "StatValue": 0.12,
+          "SubStatValue": 0.13,
+          "MinutesPlayed": 1348,
+          "MatchesPlayed": 24,
+          "StatValueCount": 11,
+          "Rank": 130,
+          "ParticipantCountryCode": "ITA",
+          "TeamName": "Leeds United",
+          "Positions": [
+            107,
+            83,
+            115,
+            62
+          ]
+        },
+        {
+          "ParticipantName": "Harvey Elliott",
+          "ParticiantId": 963964,
+          "TeamId": 8650,
+          "TeamColor": "#911712",
+          "StatValue": 0.12,
+          "SubStatValue": 0.06,
+          "MinutesPlayed": 1612,
+          "MatchesPlayed": 32,
+          "StatValueCount": 23,
+          "Rank": 131,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Liverpool",
+          "Positions": [
+            83,
+            73,
+            85
+          ]
+        },
+        {
+          "ParticipantName": "Mason Mount",
+          "ParticiantId": 750032,
+          "TeamId": 8455,
+          "TeamColor": "#064b95",
+          "StatValue": 0.11,
+          "SubStatValue": 0.16,
+          "MinutesPlayed": 1656,
+          "MatchesPlayed": 24,
+          "StatValueCount": 17,
+          "Rank": 132,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Chelsea",
+          "Positions": [
+            86,
+            105
+          ]
+        },
+        {
+          "ParticipantName": "Joe Aribo",
+          "ParticiantId": 798659,
+          "TeamId": 8466,
+          "TeamColor": "#d71920",
+          "StatValue": 0.11,
+          "SubStatValue": 0.15,
+          "MinutesPlayed": 1228,
+          "MatchesPlayed": 21,
+          "StatValueCount": 10,
+          "Rank": 133,
+          "ParticipantCountryCode": "NGA",
+          "TeamName": "Southampton",
+          "Positions": [
+            66
+          ]
+        },
+        {
+          "ParticipantName": "Jordan Ayew",
+          "ParticiantId": 154280,
+          "TeamId": 9826,
+          "TeamColor": "#0055A5",
+          "StatValue": 0.11,
+          "SubStatValue": 0.13,
+          "MinutesPlayed": 2720,
+          "MatchesPlayed": 38,
+          "StatValueCount": 19,
+          "Rank": 134,
+          "ParticipantCountryCode": "GHA",
+          "TeamName": "Crystal Palace",
+          "Positions": [
+            115,
+            87,
+            85
+          ]
+        },
+        {
+          "ParticipantName": "Jeffrey Schlupp",
+          "ParticiantId": 214570,
+          "TeamId": 9826,
+          "TeamColor": "#0055A5",
+          "StatValue": 0.11,
+          "SubStatValue": 0.11,
+          "MinutesPlayed": 2546,
+          "MatchesPlayed": 34,
+          "StatValueCount": 17,
+          "Rank": 135,
+          "ParticipantCountryCode": "GHA",
+          "TeamName": "Crystal Palace",
+          "Positions": [
+            38,
+            78
+          ]
+        },
+        {
+          "ParticipantName": "Dejan Kulusevski",
+          "ParticiantId": 935379,
+          "TeamId": 8586,
+          "TeamColor": "#132257",
+          "StatValue": 0.11,
+          "SubStatValue": 0.09,
+          "MinutesPlayed": 2076,
+          "MatchesPlayed": 30,
+          "StatValueCount": 23,
+          "Rank": 136,
+          "ParticipantCountryCode": "SWE",
+          "TeamName": "Tottenham Hotspur",
+          "Positions": [
+            73
+          ]
+        },
+        {
+          "ParticipantName": "Amadou Onana",
+          "ParticiantId": 1185748,
+          "TeamId": 8668,
+          "TeamColor": "#00359C",
+          "StatValue": 0.11,
+          "SubStatValue": 0.04,
+          "MinutesPlayed": 2496,
+          "MatchesPlayed": 33,
+          "StatValueCount": 25,
+          "Rank": 137,
+          "ParticipantCountryCode": "BEL",
+          "TeamName": "Everton",
+          "Positions": [
+            66
+          ]
+        },
+        {
+          "ParticipantName": "Ivan Perisic",
+          "ParticiantId": 163670,
+          "TeamId": 8586,
+          "TeamColor": "#132257",
+          "StatValue": 0.11,
+          "SubStatValue": 0.04,
+          "MinutesPlayed": 2109,
+          "MatchesPlayed": 34,
+          "StatValueCount": 18,
+          "Rank": 137,
+          "ParticipantCountryCode": "CRO",
+          "TeamName": "Tottenham Hotspur",
+          "Positions": [
+            87,
+            103,
+            78
+          ]
+        },
+        {
+          "ParticipantName": "Frank Onyeka",
+          "ParticiantId": 856685,
+          "TeamId": 9937,
+          "TeamColor": "#C00808",
+          "StatValue": 0.11,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 843,
+          "MatchesPlayed": 21,
+          "StatValueCount": 8,
+          "Rank": 139,
+          "ParticipantCountryCode": "NGA",
+          "TeamName": "Brentford",
+          "Positions": [
+            64,
+            73
+          ]
+        },
+        {
+          "ParticipantName": "Ryan Yates",
+          "ParticiantId": 775614,
+          "TeamId": 10203,
+          "TeamColor": "#C8102E",
+          "StatValue": 0.11,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1839,
+          "MatchesPlayed": 26,
+          "StatValueCount": 14,
+          "Rank": 139,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Nottingham Forest",
+          "Positions": [
+            64,
+            76
+          ]
+        },
+        {
+          "ParticipantName": "Joshua Dasilva",
+          "ParticiantId": 759566,
+          "TeamId": 9937,
+          "TeamColor": "#C00808",
+          "StatValue": 0.1,
+          "SubStatValue": 0.26,
+          "MinutesPlayed": 1381,
+          "MatchesPlayed": 36,
+          "StatValueCount": 12,
+          "Rank": 141,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Brentford",
+          "Positions": [
+            106
+          ]
+        },
+        {
+          "ParticipantName": "Vitaly Janelt",
+          "ParticiantId": 688273,
+          "TeamId": 9937,
+          "TeamColor": "#C00808",
+          "StatValue": 0.1,
+          "SubStatValue": 0.12,
+          "MinutesPlayed": 2207,
+          "MatchesPlayed": 35,
+          "StatValueCount": 9,
+          "Rank": 142,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "Brentford",
+          "Positions": [
+            66,
+            75
+          ]
+        },
+        {
+          "ParticipantName": "Youri Tielemans",
+          "ParticiantId": 465960,
+          "TeamId": 8197,
+          "TeamColor": "#0d47a1",
+          "StatValue": 0.1,
+          "SubStatValue": 0.11,
+          "MinutesPlayed": 2350,
+          "MatchesPlayed": 31,
+          "StatValueCount": 16,
+          "Rank": 143,
+          "ParticipantCountryCode": "BEL",
+          "TeamName": "Leicester City",
+          "Positions": [
+            66,
+            85,
+            76
+          ]
+        },
+        {
+          "ParticipantName": "Ethan Pinnock",
+          "ParticiantId": 711357,
+          "TeamId": 9937,
+          "TeamColor": "#C00808",
+          "StatValue": 0.1,
+          "SubStatValue": 0.1,
+          "MinutesPlayed": 2700,
+          "MatchesPlayed": 30,
+          "StatValueCount": 12,
+          "Rank": 144,
+          "ParticipantCountryCode": "JAM",
+          "TeamName": "Brentford",
+          "Positions": [
+            36
+          ]
+        },
+        {
+          "ParticipantName": "Kurt Zouma",
+          "ParticiantId": 281207,
+          "TeamId": 8654,
+          "TeamColor": "#7B2B3A",
+          "StatValue": 0.1,
+          "SubStatValue": 0.09,
+          "MinutesPlayed": 1990,
+          "MatchesPlayed": 25,
+          "StatValueCount": 12,
+          "Rank": 145,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "West Ham United",
+          "Positions": [
+            36
+          ]
+        },
+        {
+          "ParticipantName": "Michael Olise",
+          "ParticiantId": 1029063,
+          "TeamId": 9826,
+          "TeamColor": "#0055A5",
+          "StatValue": 0.1,
+          "SubStatValue": 0.07,
+          "MinutesPlayed": 2756,
+          "MatchesPlayed": 37,
+          "StatValueCount": 24,
+          "Rank": 146,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Crystal Palace",
+          "Positions": [
+            83,
+            85,
+            72
+          ]
+        },
+        {
+          "ParticipantName": "Diogo Dalot",
+          "ParticiantId": 751550,
+          "TeamId": 10260,
+          "TeamColor": "#C70101",
+          "StatValue": 0.1,
+          "SubStatValue": 0.04,
+          "MinutesPlayed": 2155,
+          "MatchesPlayed": 26,
+          "StatValueCount": 14,
+          "Rank": 147,
+          "ParticipantCountryCode": "POR",
+          "TeamName": "Manchester United",
+          "Positions": [
+            32,
+            68,
+            62
+          ]
+        },
+        {
+          "ParticipantName": "Douglas Luiz",
+          "ParticiantId": 787350,
+          "TeamId": 10252,
+          "TeamColor": "#7D1142",
+          "StatValue": 0.09,
+          "SubStatValue": 0.18,
+          "MinutesPlayed": 2933,
+          "MatchesPlayed": 37,
+          "StatValueCount": 19,
+          "Rank": 148,
+          "ParticipantCountryCode": "BRA",
+          "TeamName": "Aston Villa",
+          "Positions": [
+            66,
+            86,
+            73
+          ]
+        },
+        {
+          "ParticipantName": "Bernardo Silva",
+          "ParticiantId": 488139,
+          "TeamId": 8456,
+          "TeamColor": "#69A8D8",
+          "StatValue": 0.09,
+          "SubStatValue": 0.16,
+          "MinutesPlayed": 2203,
+          "MatchesPlayed": 34,
+          "StatValueCount": 17,
+          "Rank": 149,
+          "ParticipantCountryCode": "POR",
+          "TeamName": "Manchester City",
+          "Positions": [
+            84,
+            64,
+            82,
+            77
+          ]
+        },
+        {
+          "ParticipantName": "Ben Chilwell",
+          "ParticiantId": 672469,
+          "TeamId": 8455,
+          "TeamColor": "#064b95",
+          "StatValue": 0.09,
+          "SubStatValue": 0.13,
+          "MinutesPlayed": 1408,
+          "MatchesPlayed": 23,
+          "StatValueCount": 12,
+          "Rank": 150,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Chelsea",
+          "Positions": [
+            38,
+            37,
+            68
+          ]
+        },
+        {
+          "ParticipantName": "Bruno Guimarães",
+          "ParticiantId": 850354,
+          "TeamId": 10261,
+          "TeamColor": "#141413",
+          "StatValue": 0.09,
+          "SubStatValue": 0.13,
+          "MinutesPlayed": 2733,
+          "MatchesPlayed": 32,
+          "StatValueCount": 18,
+          "Rank": 150,
+          "ParticipantCountryCode": "BRA",
+          "TeamName": "Newcastle United",
+          "Positions": [
+            73,
+            64
+          ]
+        },
+        {
+          "ParticipantName": "Emerson Royal",
+          "ParticiantId": 797908,
+          "TeamId": 8586,
+          "TeamColor": "#132257",
+          "StatValue": 0.09,
+          "SubStatValue": 0.1,
+          "MinutesPlayed": 1736,
+          "MatchesPlayed": 26,
+          "StatValueCount": 10,
+          "Rank": 152,
+          "ParticipantCountryCode": "BRA",
+          "TeamName": "Tottenham Hotspur",
+          "Positions": [
+            32
+          ]
+        },
+        {
+          "ParticipantName": "Ben Mee",
+          "ParticiantId": 240538,
+          "TeamId": 9937,
+          "TeamColor": "#C00808",
+          "StatValue": 0.09,
+          "SubStatValue": 0.08,
+          "MinutesPlayed": 3272,
+          "MatchesPlayed": 37,
+          "StatValueCount": 19,
+          "Rank": 153,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Brentford",
+          "Positions": [
+            36
+          ]
+        },
+        {
+          "ParticipantName": "Kiernan Dewsbury-Hall",
+          "ParticiantId": 886016,
+          "TeamId": 8197,
+          "TeamColor": "#0d47a1",
+          "StatValue": 0.09,
+          "SubStatValue": 0.08,
+          "MinutesPlayed": 2315,
+          "MatchesPlayed": 31,
+          "StatValueCount": 15,
+          "Rank": 153,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Leicester City",
+          "Positions": [
+            85,
+            83,
+            66
+          ]
+        },
+        {
+          "ParticipantName": "Mateo Kovacic",
+          "ParticiantId": 239219,
+          "TeamId": 8455,
+          "TeamColor": "#064b95",
+          "StatValue": 0.09,
+          "SubStatValue": 0.05,
+          "MinutesPlayed": 1705,
+          "MatchesPlayed": 27,
+          "StatValueCount": 15,
+          "Rank": 155,
+          "ParticipantCountryCode": "CRO",
+          "TeamName": "Chelsea",
+          "Positions": [
+            66
+          ]
+        },
+        {
+          "ParticipantName": "Matheus Nunes",
+          "ParticiantId": 955529,
+          "TeamId": 8602,
+          "TeamColor": "#eb9504",
+          "StatValue": 0.09,
+          "SubStatValue": 0.04,
+          "MinutesPlayed": 2475,
+          "MatchesPlayed": 34,
+          "StatValueCount": 19,
+          "Rank": 156,
+          "ParticipantCountryCode": "POR",
+          "TeamName": "Wolverhampton Wanderers",
+          "Positions": [
+            32
+          ]
+        },
+        {
+          "ParticipantName": "Adama Traoré",
+          "ParticiantId": 493647,
+          "TeamId": 8602,
+          "TeamColor": "#eb9504",
+          "StatValue": 0.08,
+          "SubStatValue": 0.12,
+          "MinutesPlayed": 1486,
+          "MatchesPlayed": 34,
+          "StatValueCount": 15,
+          "Rank": 157,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Wolverhampton Wanderers",
+          "Positions": [
+            83,
+            87
+          ]
+        },
+        {
+          "ParticipantName": "Thomas Partey",
+          "ParticiantId": 434325,
+          "TeamId": 9825,
+          "TeamColor": "#bd0510",
+          "StatValue": 0.08,
+          "SubStatValue": 0.11,
+          "MinutesPlayed": 2485,
+          "MatchesPlayed": 33,
+          "StatValueCount": 16,
+          "Rank": 158,
+          "ParticipantCountryCode": "GHA",
+          "TeamName": "Arsenal",
+          "Positions": [
+            76,
+            64
+          ]
+        },
+        {
+          "ParticipantName": "Virgil van Dijk",
+          "ParticiantId": 209405,
+          "TeamId": 8650,
+          "TeamColor": "#911712",
+          "StatValue": 0.08,
+          "SubStatValue": 0.1,
+          "MinutesPlayed": 2835,
+          "MatchesPlayed": 32,
+          "StatValueCount": 17,
+          "Rank": 159,
+          "ParticipantCountryCode": "NED",
+          "TeamName": "Liverpool",
+          "Positions": [
+            36
+          ]
+        },
+        {
+          "ParticipantName": "João Palhinha",
+          "ParticiantId": 524434,
+          "TeamId": 9879,
+          "TeamColor": "#000000",
+          "StatValue": 0.08,
+          "SubStatValue": 0.09,
+          "MinutesPlayed": 3113,
+          "MatchesPlayed": 35,
+          "StatValueCount": 23,
+          "Rank": 160,
+          "ParticipantCountryCode": "POR",
+          "TeamName": "Fulham",
+          "Positions": [
+            64,
+            75,
+            33
+          ]
+        },
+        {
+          "ParticipantName": "Jorginho",
+          "ParticiantId": 282775,
+          "TeamId": 9825,
+          "TeamColor": "#bd0510",
+          "StatValue": 0.08,
+          "SubStatValue": 0.08,
+          "MinutesPlayed": 2133,
+          "MatchesPlayed": 32,
+          "StatValueCount": 10,
+          "Rank": 161,
+          "ParticipantCountryCode": "ITA",
+          "TeamName": "Arsenal",
+          "Positions": [
+            66
+          ]
+        },
+        {
+          "ParticipantName": "Christian Nørgaard",
+          "ParticiantId": 266520,
+          "TeamId": 9937,
+          "TeamColor": "#C00808",
+          "StatValue": 0.08,
+          "SubStatValue": 0.05,
+          "MinutesPlayed": 1770,
+          "MatchesPlayed": 22,
+          "StatValueCount": 13,
+          "Rank": 162,
+          "ParticipantCountryCode": "DEN",
+          "TeamName": "Brentford",
+          "Positions": [
+            64,
+            75,
+            34
+          ]
+        },
+        {
+          "ParticipantName": "Nathan Aké",
+          "ParticiantId": 417068,
+          "TeamId": 8456,
+          "TeamColor": "#69A8D8",
+          "StatValue": 0.08,
+          "SubStatValue": 0.05,
+          "MinutesPlayed": 1876,
+          "MatchesPlayed": 26,
+          "StatValueCount": 6,
+          "Rank": 162,
+          "ParticipantCountryCode": "NED",
+          "TeamName": "Manchester City",
+          "Positions": [
+            36,
+            38
+          ]
+        },
+        {
+          "ParticipantName": "Marc Roca",
+          "ParticiantId": 640220,
+          "TeamId": 8463,
+          "TeamColor": "#0060A0",
+          "StatValue": 0.08,
+          "SubStatValue": 0.04,
+          "MinutesPlayed": 2329,
+          "MatchesPlayed": 32,
+          "StatValueCount": 17,
+          "Rank": 164,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Leeds United",
+          "Positions": [
+            66,
+            75
+          ]
+        },
+        {
+          "ParticipantName": "James Tarkowski",
+          "ParticiantId": 243138,
+          "TeamId": 8668,
+          "TeamColor": "#00359C",
+          "StatValue": 0.08,
+          "SubStatValue": 0.03,
+          "MinutesPlayed": 3420,
+          "MatchesPlayed": 38,
+          "StatValueCount": 24,
+          "Rank": 165,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Everton",
+          "Positions": [
+            34
+          ]
+        },
+        {
+          "ParticipantName": "John McGinn",
+          "ParticiantId": 356406,
+          "TeamId": 10252,
+          "TeamColor": "#7D1142",
+          "StatValue": 0.08,
+          "SubStatValue": 0.03,
+          "MinutesPlayed": 2695,
+          "MatchesPlayed": 34,
+          "StatValueCount": 21,
+          "Rank": 165,
+          "ParticipantCountryCode": "SCO",
+          "TeamName": "Aston Villa",
+          "Positions": [
+            83,
+            64,
+            87,
+            85,
+            78,
+            76,
+            72
+          ]
+        },
+        {
+          "ParticipantName": "Adam Webster",
+          "ParticiantId": 303346,
+          "TeamId": 10204,
+          "TeamColor": "#0850A0",
+          "StatValue": 0.08,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1988,
+          "MatchesPlayed": 27,
+          "StatValueCount": 13,
+          "Rank": 167,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Brighton and Hove Albion",
+          "Positions": [
+            36
+          ]
+        },
+        {
+          "ParticipantName": "Leander Dendoncker",
+          "ParticiantId": 424129,
+          "TeamId": 10252,
+          "TeamColor": "#7D1142",
+          "StatValue": 0.08,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 901,
+          "MatchesPlayed": 24,
+          "StatValueCount": 3,
+          "Rank": 167,
+          "ParticipantCountryCode": "BEL",
+          "TeamName": "Aston Villa",
+          "Positions": [
+            74,
+            64
+          ]
+        },
+        {
+          "ParticipantName": "Mathias Jensen",
+          "ParticiantId": 650616,
+          "TeamId": 9937,
+          "TeamColor": "#C00808",
+          "StatValue": 0.07,
+          "SubStatValue": 0.16,
+          "MinutesPlayed": 2829,
+          "MatchesPlayed": 37,
+          "StatValueCount": 17,
+          "Rank": 169,
+          "ParticipantCountryCode": "DEN",
+          "TeamName": "Brentford",
+          "Positions": [
+            66,
+            85,
+            77,
+            83
+          ]
+        },
+        {
+          "ParticipantName": "Jefferson Lerma",
+          "ParticiantId": 466672,
+          "TeamId": 8678,
+          "TeamColor": "#D71921",
+          "StatValue": 0.07,
+          "SubStatValue": 0.14,
+          "MinutesPlayed": 3255,
+          "MatchesPlayed": 37,
+          "StatValueCount": 22,
+          "Rank": 170,
+          "ParticipantCountryCode": "COL",
+          "TeamName": "Bournemouth",
+          "Positions": [
+            66,
+            33,
+            76
+          ]
+        },
+        {
+          "ParticipantName": "Declan Rice",
+          "ParticiantId": 654096,
+          "TeamId": 8654,
+          "TeamColor": "#7B2B3A",
+          "StatValue": 0.07,
+          "SubStatValue": 0.11,
+          "MinutesPlayed": 3272,
+          "MatchesPlayed": 37,
+          "StatValueCount": 23,
+          "Rank": 171,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "West Ham United",
+          "Positions": [
+            66,
+            77
+          ]
+        },
+        {
+          "ParticipantName": "Trent Alexander-Arnold",
+          "ParticiantId": 760712,
+          "TeamId": 8650,
+          "TeamColor": "#911712",
+          "StatValue": 0.07,
+          "SubStatValue": 0.06,
+          "MinutesPlayed": 2931,
+          "MatchesPlayed": 37,
+          "StatValueCount": 22,
+          "Rank": 172,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Liverpool",
+          "Positions": [
+            32,
+            71
+          ]
+        },
+        {
+          "ParticipantName": "Alex Iwobi",
+          "ParticiantId": 604785,
+          "TeamId": 8668,
+          "TeamColor": "#00359C",
+          "StatValue": 0.07,
+          "SubStatValue": 0.05,
+          "MinutesPlayed": 3381,
+          "MatchesPlayed": 38,
+          "StatValueCount": 26,
+          "Rank": 173,
+          "ParticipantCountryCode": "NGA",
+          "TeamName": "Everton",
+          "Positions": [
+            66,
+            87,
+            86
+          ]
+        },
+        {
+          "ParticipantName": "Conor Coady",
+          "ParticiantId": 247761,
+          "TeamId": 8668,
+          "TeamColor": "#00359C",
+          "StatValue": 0.07,
+          "SubStatValue": 0.04,
+          "MinutesPlayed": 2096,
+          "MatchesPlayed": 24,
+          "StatValueCount": 4,
+          "Rank": 174,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Everton",
+          "Positions": [
+            35,
+            65,
+            75
+          ]
+        },
+        {
+          "ParticipantName": "Joël Veltman",
+          "ParticiantId": 304455,
+          "TeamId": 10204,
+          "TeamColor": "#0850A0",
+          "StatValue": 0.07,
+          "SubStatValue": 0.04,
+          "MinutesPlayed": 2194,
+          "MatchesPlayed": 31,
+          "StatValueCount": 11,
+          "Rank": 174,
+          "ParticipantCountryCode": "NED",
+          "TeamName": "Brighton and Hove Albion",
+          "Positions": [
+            32
+          ]
+        },
+        {
+          "ParticipantName": "Aaron Wan-Bissaka",
+          "ParticiantId": 760320,
+          "TeamId": 10260,
+          "TeamColor": "#C70101",
+          "StatValue": 0.07,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1436,
+          "MatchesPlayed": 19,
+          "StatValueCount": 8,
+          "Rank": 176,
+          "ParticipantCountryCode": "COD",
+          "TeamName": "Manchester United",
+          "Positions": [
+            32,
+            62,
+            72,
+            68
+          ]
+        },
+        {
+          "ParticipantName": "João Moutinho",
+          "ParticiantId": 37549,
+          "TeamId": 8602,
+          "TeamColor": "#eb9504",
+          "StatValue": 0.07,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1783,
+          "MatchesPlayed": 31,
+          "StatValueCount": 15,
+          "Rank": 176,
+          "ParticipantCountryCode": "POR",
+          "TeamName": "Wolverhampton Wanderers",
+          "Positions": [
+            74,
+            64
+          ]
+        },
+        {
+          "ParticipantName": "Mohammed Salisu",
+          "ParticiantId": 938247,
+          "TeamId": 8466,
+          "TeamColor": "#d71920",
+          "StatValue": 0.07,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1972,
+          "MatchesPlayed": 22,
+          "StatValueCount": 14,
+          "Rank": 176,
+          "ParticipantCountryCode": "GHA",
+          "TeamName": "Southampton",
+          "Positions": [
+            36
+          ]
+        },
+        {
+          "ParticipantName": "Sven Botman",
+          "ParticiantId": 956682,
+          "TeamId": 10261,
+          "TeamColor": "#141413",
+          "StatValue": 0.07,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 3129,
+          "MatchesPlayed": 36,
+          "StatValueCount": 17,
+          "Rank": 176,
+          "ParticipantCountryCode": "NED",
+          "TeamName": "Newcastle United",
+          "Positions": [
+            36
+          ]
+        },
+        {
+          "ParticipantName": "Pierre-Emile Højbjerg",
+          "ParticiantId": 266523,
+          "TeamId": 8586,
+          "TeamColor": "#132257",
+          "StatValue": 0.06,
+          "SubStatValue": 0.11,
+          "MinutesPlayed": 3133,
+          "MatchesPlayed": 35,
+          "StatValueCount": 22,
+          "Rank": 180,
+          "ParticipantCountryCode": "DEN",
+          "TeamName": "Tottenham Hotspur",
+          "Positions": [
+            66,
+            76
+          ]
+        },
+        {
+          "ParticipantName": "Kalidou Koulibaly",
+          "ParticiantId": 210428,
+          "TeamId": 8455,
+          "TeamColor": "#064b95",
+          "StatValue": 0.06,
+          "SubStatValue": 0.1,
+          "MinutesPlayed": 1800,
+          "MatchesPlayed": 23,
+          "StatValueCount": 9,
+          "Rank": 181,
+          "ParticipantCountryCode": "SEN",
+          "TeamName": "Chelsea",
+          "Positions": [
+            36
+          ]
+        },
+        {
+          "ParticipantName": "Romain Perraud",
+          "ParticiantId": 815465,
+          "TeamId": 8466,
+          "TeamColor": "#d71920",
+          "StatValue": 0.06,
+          "SubStatValue": 0.1,
+          "MinutesPlayed": 1837,
+          "MatchesPlayed": 29,
+          "StatValueCount": 18,
+          "Rank": 181,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Southampton",
+          "Positions": [
+            38,
+            59
+          ]
+        },
+        {
+          "ParticipantName": "Harrison Reed",
+          "ParticiantId": 502420,
+          "TeamId": 9879,
+          "TeamColor": "#000000",
+          "StatValue": 0.06,
+          "SubStatValue": 0.09,
+          "MinutesPlayed": 2875,
+          "MatchesPlayed": 37,
+          "StatValueCount": 14,
+          "Rank": 183,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Fulham",
+          "Positions": [
+            64
+          ]
+        },
+        {
+          "ParticipantName": "Pascal Struijk",
+          "ParticiantId": 796974,
+          "TeamId": 8463,
+          "TeamColor": "#0060A0",
+          "StatValue": 0.06,
+          "SubStatValue": 0.08,
+          "MinutesPlayed": 2205,
+          "MatchesPlayed": 29,
+          "StatValueCount": 15,
+          "Rank": 184,
+          "ParticipantCountryCode": "NED",
+          "TeamName": "Leeds United",
+          "Positions": [
+            37
+          ]
+        },
+        {
+          "ParticipantName": "Rayan Aït-Nouri",
+          "ParticiantId": 933845,
+          "TeamId": 8602,
+          "TeamColor": "#eb9504",
+          "StatValue": 0.06,
+          "SubStatValue": 0.08,
+          "MinutesPlayed": 1067,
+          "MatchesPlayed": 21,
+          "StatValueCount": 9,
+          "Rank": 184,
+          "ParticipantCountryCode": "ALG",
+          "TeamName": "Wolverhampton Wanderers",
+          "Positions": [
+            38,
+            68,
+            88
+          ]
+        },
+        {
+          "ParticipantName": "Marcos Senesi",
+          "ParticiantId": 785411,
+          "TeamId": 8678,
+          "TeamColor": "#D71921",
+          "StatValue": 0.06,
+          "SubStatValue": 0.07,
+          "MinutesPlayed": 2495,
+          "MatchesPlayed": 31,
+          "StatValueCount": 8,
+          "Rank": 186,
+          "ParticipantCountryCode": "ARG",
+          "TeamName": "Bournemouth",
+          "Positions": [
+            36
+          ]
+        },
+        {
+          "ParticipantName": "Timothy Castagne",
+          "ParticiantId": 465750,
+          "TeamId": 8197,
+          "TeamColor": "#0d47a1",
+          "StatValue": 0.06,
+          "SubStatValue": 0.06,
+          "MinutesPlayed": 3256,
+          "MatchesPlayed": 37,
+          "StatValueCount": 17,
+          "Rank": 187,
+          "ParticipantCountryCode": "BEL",
+          "TeamName": "Leicester City",
+          "Positions": [
+            32,
+            62,
+            83,
+            38
+          ]
+        },
+        {
+          "ParticipantName": "Neco Williams",
+          "ParticiantId": 1078788,
+          "TeamId": 10203,
+          "TeamColor": "#C8102E",
+          "StatValue": 0.06,
+          "SubStatValue": 0.05,
+          "MinutesPlayed": 1874,
+          "MatchesPlayed": 31,
+          "StatValueCount": 15,
+          "Rank": 188,
+          "ParticipantCountryCode": "WAL",
+          "TeamName": "Nottingham Forest",
+          "Positions": [
+            38,
+            32,
+            59,
+            79
+          ]
+        },
+        {
+          "ParticipantName": "Craig Dawson",
+          "ParticiantId": 169162,
+          "TeamId": 8602,
+          "TeamColor": "#eb9504",
+          "StatValue": 0.06,
+          "SubStatValue": 0.04,
+          "MinutesPlayed": 2135,
+          "MatchesPlayed": 25,
+          "StatValueCount": 11,
+          "Rank": 189,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Wolverhampton Wanderers",
+          "Positions": [
+            37
+          ]
+        },
+        {
+          "ParticipantName": "Oleksandr Zinchenko",
+          "ParticiantId": 623621,
+          "TeamId": 9825,
+          "TeamColor": "#bd0510",
+          "StatValue": 0.06,
+          "SubStatValue": 0.04,
+          "MinutesPlayed": 2132,
+          "MatchesPlayed": 27,
+          "StatValueCount": 17,
+          "Rank": 189,
+          "ParticipantCountryCode": "UKR",
+          "TeamName": "Arsenal",
+          "Positions": [
+            38
+          ]
+        },
+        {
+          "ParticipantName": "Daniel Burn",
+          "ParticiantId": 188058,
+          "TeamId": 10261,
+          "TeamColor": "#141413",
+          "StatValue": 0.06,
+          "SubStatValue": 0.03,
+          "MinutesPlayed": 3115,
+          "MatchesPlayed": 38,
+          "StatValueCount": 14,
+          "Rank": 191,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Newcastle United",
+          "Positions": [
+            36,
+            38
+          ]
+        },
+        {
+          "ParticipantName": "Joachim Andersen",
+          "ParticiantId": 503659,
+          "TeamId": 9826,
+          "TeamColor": "#0055A5",
+          "StatValue": 0.06,
+          "SubStatValue": 0.03,
+          "MinutesPlayed": 2783,
+          "MatchesPlayed": 32,
+          "StatValueCount": 16,
+          "Rank": 191,
+          "ParticipantCountryCode": "DEN",
+          "TeamName": "Crystal Palace",
+          "Positions": [
+            34
+          ]
+        },
+        {
+          "ParticipantName": "Pervis Estupinán",
+          "ParticiantId": 688278,
+          "TeamId": 10204,
+          "TeamColor": "#0850A0",
+          "StatValue": 0.06,
+          "SubStatValue": 0.03,
+          "MinutesPlayed": 2682,
+          "MatchesPlayed": 35,
+          "StatValueCount": 22,
+          "Rank": 191,
+          "ParticipantCountryCode": "ECU",
+          "TeamName": "Brighton and Hove Albion",
+          "Positions": [
+            79,
+            38,
+            68
+          ]
+        },
+        {
+          "ParticipantName": "Cristian Romero",
+          "ParticiantId": 789066,
+          "TeamId": 8586,
+          "TeamColor": "#132257",
+          "StatValue": 0.06,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2365,
+          "MatchesPlayed": 27,
+          "StatValueCount": 8,
+          "Rank": 194,
+          "ParticipantCountryCode": "ARG",
+          "TeamName": "Tottenham Hotspur",
+          "Positions": [
+            34
+          ]
+        },
+        {
+          "ParticipantName": "Daniel Amartey",
+          "ParticiantId": 436036,
+          "TeamId": 8197,
+          "TeamColor": "#0d47a1",
+          "StatValue": 0.06,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1610,
+          "MatchesPlayed": 20,
+          "StatValueCount": 6,
+          "Rank": 194,
+          "ParticipantCountryCode": "GHA",
+          "TeamName": "Leicester City",
+          "Positions": [
+            64
+          ]
+        },
+        {
+          "ParticipantName": "Jordan Henderson",
+          "ParticiantId": 156008,
+          "TeamId": 8650,
+          "TeamColor": "#911712",
+          "StatValue": 0.06,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2075,
+          "MatchesPlayed": 35,
+          "StatValueCount": 15,
+          "Rank": 194,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Liverpool",
+          "Positions": [
+            64,
+            75
+          ]
+        },
+        {
+          "ParticipantName": "Rúben Dias",
+          "ParticiantId": 614006,
+          "TeamId": 8456,
+          "TeamColor": "#69A8D8",
+          "StatValue": 0.06,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1997,
+          "MatchesPlayed": 26,
+          "StatValueCount": 8,
+          "Rank": 194,
+          "ParticipantCountryCode": "POR",
+          "TeamName": "Manchester City",
+          "Positions": [
+            34
+          ]
+        },
+        {
+          "ParticipantName": "Thiago Silva",
+          "ParticiantId": 80562,
+          "TeamId": 8455,
+          "TeamColor": "#064b95",
+          "StatValue": 0.06,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2352,
+          "MatchesPlayed": 27,
+          "StatValueCount": 14,
+          "Rank": 194,
+          "ParticipantCountryCode": "BRA",
+          "TeamName": "Chelsea",
+          "Positions": [
+            34
+          ]
+        },
+        {
+          "ParticipantName": "John Stones",
+          "ParticiantId": 263653,
+          "TeamId": 8456,
+          "TeamColor": "#69A8D8",
+          "StatValue": 0.05,
+          "SubStatValue": 0.1,
+          "MinutesPlayed": 1848,
+          "MatchesPlayed": 23,
+          "StatValueCount": 8,
+          "Rank": 199,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Manchester City",
+          "Positions": [
+            34
+          ]
+        },
+        {
+          "ParticipantName": "Emerson",
+          "ParticiantId": 267371,
+          "TeamId": 8654,
+          "TeamColor": "#7B2B3A",
+          "StatValue": 0.05,
+          "SubStatValue": 0.07,
+          "MinutesPlayed": 1321,
+          "MatchesPlayed": 22,
+          "StatValueCount": 9,
+          "Rank": 200,
+          "ParticipantCountryCode": "ITA",
+          "TeamName": "West Ham United",
+          "Positions": [
+            38,
+            68,
+            37
+          ]
+        },
+        {
+          "ParticipantName": "Eric Dier",
+          "ParticiantId": 361315,
+          "TeamId": 8586,
+          "TeamColor": "#132257",
+          "StatValue": 0.05,
+          "SubStatValue": 0.06,
+          "MinutesPlayed": 2817,
+          "MatchesPlayed": 33,
+          "StatValueCount": 13,
+          "Rank": 201,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Tottenham Hotspur",
+          "Positions": [
+            34
+          ]
+        },
+        {
+          "ParticipantName": "Joel Ward",
+          "ParticiantId": 146830,
+          "TeamId": 9826,
+          "TeamColor": "#0055A5",
+          "StatValue": 0.05,
+          "SubStatValue": 0.04,
+          "MinutesPlayed": 2255,
+          "MatchesPlayed": 28,
+          "StatValueCount": 8,
+          "Rank": 202,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Crystal Palace",
+          "Positions": [
+            32
+          ]
+        },
+        {
+          "ParticipantName": "Lewis Dunk",
+          "ParticiantId": 201690,
+          "TeamId": 10204,
+          "TeamColor": "#0850A0",
+          "StatValue": 0.05,
+          "SubStatValue": 0.03,
+          "MinutesPlayed": 3239,
+          "MatchesPlayed": 36,
+          "StatValueCount": 18,
+          "Rank": 203,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Brighton and Hove Albion",
+          "Positions": [
+            36
+          ]
+        },
+        {
+          "ParticipantName": "Moisés Caicedo",
+          "ParticiantId": 1137668,
+          "TeamId": 10204,
+          "TeamColor": "#0850A0",
+          "StatValue": 0.05,
+          "SubStatValue": 0.03,
+          "MinutesPlayed": 3140,
+          "MatchesPlayed": 37,
+          "StatValueCount": 22,
+          "Rank": 203,
+          "ParticipantCountryCode": "ECU",
+          "TeamName": "Brighton and Hove Albion",
+          "Positions": [
+            66,
+            74,
+            32
+          ]
+        },
+        {
+          "ParticipantName": "Andrew Robertson",
+          "ParticiantId": 357880,
+          "TeamId": 8650,
+          "TeamColor": "#911712",
+          "StatValue": 0.05,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2588,
+          "MatchesPlayed": 34,
+          "StatValueCount": 10,
+          "Rank": 205,
+          "ParticipantCountryCode": "SCO",
+          "TeamName": "Liverpool",
+          "Positions": [
+            38,
+            36
+          ]
+        },
+        {
+          "ParticipantName": "Armel Bella-Kotchap",
+          "ParticiantId": 951765,
+          "TeamId": 8466,
+          "TeamColor": "#d71920",
+          "StatValue": 0.05,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1885,
+          "MatchesPlayed": 24,
+          "StatValueCount": 10,
+          "Rank": 205,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "Southampton",
+          "Positions": [
+            33
+          ]
+        },
+        {
+          "ParticipantName": "Cheick Oumar Doucouré",
+          "ParticiantId": 951954,
+          "TeamId": 9826,
+          "TeamColor": "#0055A5",
+          "StatValue": 0.05,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2784,
+          "MatchesPlayed": 34,
+          "StatValueCount": 22,
+          "Rank": 205,
+          "ParticipantCountryCode": "MLI",
+          "TeamName": "Crystal Palace",
+          "Positions": [
+            66
+          ]
+        },
+        {
+          "ParticipantName": "Flynn Downes",
+          "ParticiantId": 844943,
+          "TeamId": 8654,
+          "TeamColor": "#7B2B3A",
+          "StatValue": 0.05,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 758,
+          "MatchesPlayed": 21,
+          "StatValueCount": 4,
+          "Rank": 205,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "West Ham United",
+          "Positions": [
+            64,
+            74
+          ]
+        },
+        {
+          "ParticipantName": "Manuel Akanji",
+          "ParticiantId": 521318,
+          "TeamId": 8456,
+          "TeamColor": "#69A8D8",
+          "StatValue": 0.05,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2287,
+          "MatchesPlayed": 29,
+          "StatValueCount": 9,
+          "Rank": 205,
+          "ParticipantCountryCode": "SUI",
+          "TeamName": "Manchester City",
+          "Positions": [
+            33,
+            32
+          ]
+        },
+        {
+          "ParticipantName": "Robin Koch",
+          "ParticiantId": 628201,
+          "TeamId": 8463,
+          "TeamColor": "#0060A0",
+          "StatValue": 0.05,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 3177,
+          "MatchesPlayed": 36,
+          "StatValueCount": 13,
+          "Rank": 205,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "Leeds United",
+          "Positions": [
+            35
+          ]
+        },
+        {
+          "ParticipantName": "Ruben Loftus-Cheek",
+          "ParticiantId": 604982,
+          "TeamId": 8455,
+          "TeamColor": "#064b95",
+          "StatValue": 0.05,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1542,
+          "MatchesPlayed": 25,
+          "StatValueCount": 7,
+          "Rank": 205,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Chelsea",
+          "Positions": [
+            73,
+            95,
+            64,
+            104
+          ]
+        },
+        {
+          "ParticipantName": "Shandon Baptiste",
+          "ParticiantId": 865131,
+          "TeamId": 9937,
+          "TeamColor": "#C00808",
+          "StatValue": 0.05,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 603,
+          "MatchesPlayed": 23,
+          "StatValueCount": 4,
+          "Rank": 205,
+          "ParticipantCountryCode": "GRN",
+          "TeamName": "Brentford",
+          "Positions": [
+            83
+          ]
+        },
+        {
+          "ParticipantName": "Trevoh Chalobah",
+          "ParticiantId": 793907,
+          "TeamId": 8455,
+          "TeamColor": "#064b95",
+          "StatValue": 0.05,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1603,
+          "MatchesPlayed": 25,
+          "StatValueCount": 6,
+          "Rank": 205,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Chelsea",
+          "Positions": [
+            34
+          ]
+        },
+        {
+          "ParticipantName": "Weston McKennie",
+          "ParticiantId": 848266,
+          "TeamId": 8463,
+          "TeamColor": "#0060A0",
+          "StatValue": 0.05,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1439,
+          "MatchesPlayed": 19,
+          "StatValueCount": 10,
+          "Rank": 205,
+          "ParticipantCountryCode": "USA",
+          "TeamName": "Leeds United",
+          "Positions": [
+            62,
+            84,
+            64,
+            103,
+            73,
+            68
+          ]
+        },
+        {
+          "ParticipantName": "Rasmus Kristensen",
+          "ParticiantId": 722207,
+          "TeamId": 8463,
+          "TeamColor": "#0060A0",
+          "StatValue": 0.04,
+          "SubStatValue": 0.14,
+          "MinutesPlayed": 1961,
+          "MatchesPlayed": 26,
+          "StatValueCount": 10,
+          "Rank": 215,
+          "ParticipantCountryCode": "DEN",
+          "TeamName": "Leeds United",
+          "Positions": [
+            32,
+            62,
+            33,
+            72
+          ]
+        },
+        {
+          "ParticipantName": "Will Hughes",
+          "ParticiantId": 295067,
+          "TeamId": 9826,
+          "TeamColor": "#0055A5",
+          "StatValue": 0.04,
+          "SubStatValue": 0.11,
+          "MinutesPlayed": 827,
+          "MatchesPlayed": 27,
+          "StatValueCount": 5,
+          "Rank": 216,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Crystal Palace",
+          "Positions": [
+            66,
+            76
+          ]
+        },
+        {
+          "ParticipantName": "Cheikhou Kouyaté",
+          "ParticiantId": 148302,
+          "TeamId": 10203,
+          "TeamColor": "#C8102E",
+          "StatValue": 0.04,
+          "SubStatValue": 0.1,
+          "MinutesPlayed": 878,
+          "MatchesPlayed": 21,
+          "StatValueCount": 5,
+          "Rank": 217,
+          "ParticipantCountryCode": "SEN",
+          "TeamName": "Nottingham Forest",
+          "Positions": [
+            37
+          ]
+        },
+        {
+          "ParticipantName": "Ben Davies",
+          "ParticiantId": 276121,
+          "TeamId": 8586,
+          "TeamColor": "#132257",
+          "StatValue": 0.04,
+          "SubStatValue": 0.08,
+          "MinutesPlayed": 2289,
+          "MatchesPlayed": 31,
+          "StatValueCount": 11,
+          "Rank": 218,
+          "ParticipantCountryCode": "WAL",
+          "TeamName": "Tottenham Hotspur",
+          "Positions": [
+            36,
+            38
+          ]
+        },
+        {
+          "ParticipantName": "Lyanco",
+          "ParticiantId": 654045,
+          "TeamId": 8466,
+          "TeamColor": "#d71920",
+          "StatValue": 0.04,
+          "SubStatValue": 0.08,
+          "MinutesPlayed": 1175,
+          "MatchesPlayed": 21,
+          "StatValueCount": 8,
+          "Rank": 218,
+          "ParticipantCountryCode": "BRA",
+          "TeamName": "Southampton",
+          "Positions": [
+            34
+          ]
+        },
+        {
+          "ParticipantName": "Ben White",
+          "ParticiantId": 776151,
+          "TeamId": 9825,
+          "TeamColor": "#bd0510",
+          "StatValue": 0.04,
+          "SubStatValue": 0.06,
+          "MinutesPlayed": 3067,
+          "MatchesPlayed": 38,
+          "StatValueCount": 8,
+          "Rank": 220,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Arsenal",
+          "Positions": [
+            32
+          ]
+        },
+        {
+          "ParticipantName": "Sèrge Aurier",
+          "ParticiantId": 195299,
+          "TeamId": 10203,
+          "TeamColor": "#C8102E",
+          "StatValue": 0.04,
+          "SubStatValue": 0.05,
+          "MinutesPlayed": 1949,
+          "MatchesPlayed": 24,
+          "StatValueCount": 7,
+          "Rank": 221,
+          "ParticipantCountryCode": "CIV",
+          "TeamName": "Nottingham Forest",
+          "Positions": [
+            32
+          ]
+        },
+        {
+          "ParticipantName": "Luke Shaw",
+          "ParticiantId": 362694,
+          "TeamId": 10260,
+          "TeamColor": "#C70101",
+          "StatValue": 0.04,
+          "SubStatValue": 0.04,
+          "MinutesPlayed": 2555,
+          "MatchesPlayed": 31,
+          "StatValueCount": 12,
+          "Rank": 222,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Manchester United",
+          "Positions": [
+            37,
+            38
+          ]
+        },
+        {
+          "ParticipantName": "Marc Guéhi",
+          "ParticiantId": 844425,
+          "TeamId": 9826,
+          "TeamColor": "#0055A5",
+          "StatValue": 0.04,
+          "SubStatValue": 0.03,
+          "MinutesPlayed": 3329,
+          "MatchesPlayed": 37,
+          "StatValueCount": 14,
+          "Rank": 223,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Crystal Palace",
+          "Positions": [
+            37
+          ]
+        },
+        {
+          "ParticipantName": "Wout Faes",
+          "ParticiantId": 693678,
+          "TeamId": 8197,
+          "TeamColor": "#0d47a1",
+          "StatValue": 0.04,
+          "SubStatValue": 0.03,
+          "MinutesPlayed": 2787,
+          "MatchesPlayed": 31,
+          "StatValueCount": 11,
+          "Rank": 223,
+          "ParticipantCountryCode": "BEL",
+          "TeamName": "Leicester City",
+          "Positions": [
+            34
+          ]
+        },
+        {
+          "ParticipantName": "Álex Moreno",
+          "ParticiantId": 477588,
+          "TeamId": 10252,
+          "TeamColor": "#7D1142",
+          "StatValue": 0.04,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1335,
+          "MatchesPlayed": 19,
+          "StatValueCount": 8,
+          "Rank": 225,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Aston Villa",
+          "Positions": [
+            38,
+            79
+          ]
+        },
+        {
+          "ParticipantName": "Clément Lenglet",
+          "ParticiantId": 488412,
+          "TeamId": 8586,
+          "TeamColor": "#132257",
+          "StatValue": 0.04,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2026,
+          "MatchesPlayed": 26,
+          "StatValueCount": 11,
+          "Rank": 225,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Tottenham Hotspur",
+          "Positions": [
+            36
+          ]
+        },
+        {
+          "ParticipantName": "James Milner",
+          "ParticiantId": 38807,
+          "TeamId": 8650,
+          "TeamColor": "#911712",
+          "StatValue": 0.04,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 893,
+          "MatchesPlayed": 31,
+          "StatValueCount": 6,
+          "Rank": 225,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Liverpool",
+          "Positions": [
+            64
+          ]
+        },
+        {
+          "ParticipantName": "Kieran Tierney",
+          "ParticiantId": 582499,
+          "TeamId": 9825,
+          "TeamColor": "#bd0510",
+          "StatValue": 0.04,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 778,
+          "MatchesPlayed": 27,
+          "StatValueCount": 6,
+          "Rank": 225,
+          "ParticipantCountryCode": "SCO",
+          "TeamName": "Arsenal",
+          "Positions": [
+            38,
+            37
+          ]
+        },
+        {
+          "ParticipantName": "Konstantinos Tsimikas",
+          "ParticiantId": 671529,
+          "TeamId": 8650,
+          "TeamColor": "#911712",
+          "StatValue": 0.04,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 768,
+          "MatchesPlayed": 20,
+          "StatValueCount": 4,
+          "Rank": 225,
+          "ParticipantCountryCode": "GRE",
+          "TeamName": "Liverpool",
+          "Positions": [
+            38,
+            68,
+            79
+          ]
+        },
+        {
+          "ParticipantName": "Max Kilman",
+          "ParticiantId": 865931,
+          "TeamId": 8602,
+          "TeamColor": "#eb9504",
+          "StatValue": 0.04,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 3308,
+          "MatchesPlayed": 37,
+          "StatValueCount": 13,
+          "Rank": 225,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Wolverhampton Wanderers",
+          "Positions": [
+            36
+          ]
+        },
+        {
+          "ParticipantName": "Renan Lodi",
+          "ParticiantId": 793876,
+          "TeamId": 10203,
+          "TeamColor": "#C8102E",
+          "StatValue": 0.04,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2221,
+          "MatchesPlayed": 28,
+          "StatValueCount": 11,
+          "Rank": 225,
+          "ParticipantCountryCode": "BRA",
+          "TeamName": "Nottingham Forest",
+          "Positions": [
+            38,
+            37,
+            68
+          ]
+        },
+        {
+          "ParticipantName": "Rico Henry",
+          "ParticiantId": 562892,
+          "TeamId": 9937,
+          "TeamColor": "#C00808",
+          "StatValue": 0.04,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 3242,
+          "MatchesPlayed": 37,
+          "StatValueCount": 18,
+          "Rank": 225,
+          "ParticipantCountryCode": "JAM",
+          "TeamName": "Brentford",
+          "Positions": [
+            38,
+            59
+          ]
+        },
+        {
+          "ParticipantName": "Tariq Lamptey",
+          "ParticiantId": 955139,
+          "TeamId": 10204,
+          "TeamColor": "#0850A0",
+          "StatValue": 0.04,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 441,
+          "MatchesPlayed": 20,
+          "StatValueCount": 4,
+          "Rank": 225,
+          "ParticipantCountryCode": "GHA",
+          "TeamName": "Brighton and Hove Albion",
+          "Positions": [
+            83
+          ]
+        },
+        {
+          "ParticipantName": "Thilo Kehrer",
+          "ParticiantId": 604088,
+          "TeamId": 8654,
+          "TeamColor": "#7B2B3A",
+          "StatValue": 0.04,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2230,
+          "MatchesPlayed": 27,
+          "StatValueCount": 10,
+          "Rank": 225,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "West Ham United",
+          "Positions": [
+            33
+          ]
+        },
+        {
+          "ParticipantName": "William Saliba",
+          "ParticiantId": 955406,
+          "TeamId": 9825,
+          "TeamColor": "#bd0510",
+          "StatValue": 0.03,
+          "SubStatValue": 0.07,
+          "MinutesPlayed": 2416,
+          "MatchesPlayed": 27,
+          "StatValueCount": 6,
+          "Rank": 235,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Arsenal",
+          "Positions": [
+            34
+          ]
+        },
+        {
+          "ParticipantName": "Orel Mangala",
+          "ParticiantId": 765693,
+          "TeamId": 10203,
+          "TeamColor": "#C8102E",
+          "StatValue": 0.03,
+          "SubStatValue": 0.06,
+          "MinutesPlayed": 1555,
+          "MatchesPlayed": 27,
+          "StatValueCount": 7,
+          "Rank": 236,
+          "ParticipantCountryCode": "BEL",
+          "TeamName": "Nottingham Forest",
+          "Positions": [
+            65
+          ]
+        },
+        {
+          "ParticipantName": "Issa Diop",
+          "ParticiantId": 696443,
+          "TeamId": 9879,
+          "TeamColor": "#000000",
+          "StatValue": 0.03,
+          "SubStatValue": 0.04,
+          "MinutesPlayed": 2009,
+          "MatchesPlayed": 25,
+          "StatValueCount": 4,
+          "Rank": 237,
+          "ParticipantCountryCode": "MAR",
+          "TeamName": "Fulham",
+          "Positions": [
+            34
+          ]
+        },
+        {
+          "ParticipantName": "Joe Worrall",
+          "ParticiantId": 716687,
+          "TeamId": 10203,
+          "TeamColor": "#C8102E",
+          "StatValue": 0.03,
+          "SubStatValue": 0.04,
+          "MinutesPlayed": 2216,
+          "MatchesPlayed": 30,
+          "StatValueCount": 7,
+          "Rank": 237,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Nottingham Forest",
+          "Positions": [
+            35
+          ]
+        },
+        {
+          "ParticipantName": "Lisandro Martínez",
+          "ParticiantId": 847983,
+          "TeamId": 10260,
+          "TeamColor": "#C70101",
+          "StatValue": 0.03,
+          "SubStatValue": 0.04,
+          "MinutesPlayed": 2115,
+          "MatchesPlayed": 27,
+          "StatValueCount": 6,
+          "Rank": 237,
+          "ParticipantCountryCode": "ARG",
+          "TeamName": "Manchester United",
+          "Positions": [
+            36
+          ]
+        },
+        {
+          "ParticipantName": "Tosin Adarabioyo",
+          "ParticiantId": 683402,
+          "TeamId": 9879,
+          "TeamColor": "#000000",
+          "StatValue": 0.03,
+          "SubStatValue": 0.04,
+          "MinutesPlayed": 2084,
+          "MatchesPlayed": 25,
+          "StatValueCount": 11,
+          "Rank": 237,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Fulham",
+          "Positions": [
+            34
+          ]
+        },
+        {
+          "ParticipantName": "Kyle Walker-Peters",
+          "ParticiantId": 734042,
+          "TeamId": 8466,
+          "TeamColor": "#d71920",
+          "StatValue": 0.03,
+          "SubStatValue": 0.03,
+          "MinutesPlayed": 2652,
+          "MatchesPlayed": 31,
+          "StatValueCount": 11,
+          "Rank": 241,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Southampton",
+          "Positions": [
+            32,
+            72,
+            62
+          ]
+        },
+        {
+          "ParticipantName": "Tyrone Mings",
+          "ParticiantId": 419664,
+          "TeamId": 10252,
+          "TeamColor": "#7D1142",
+          "StatValue": 0.03,
+          "SubStatValue": 0.03,
+          "MinutesPlayed": 3150,
+          "MatchesPlayed": 35,
+          "StatValueCount": 6,
+          "Rank": 241,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Aston Villa",
+          "Positions": [
+            36
+          ]
+        },
+        {
+          "ParticipantName": "Chris Mepham",
+          "ParticiantId": 819762,
+          "TeamId": 8678,
+          "TeamColor": "#D71921",
+          "StatValue": 0.03,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2198,
+          "MatchesPlayed": 26,
+          "StatValueCount": 8,
+          "Rank": 243,
+          "ParticipantCountryCode": "WAL",
+          "TeamName": "Bournemouth",
+          "Positions": [
+            36
+          ]
+        },
+        {
+          "ParticipantName": "Ezri Konsa",
+          "ParticiantId": 710159,
+          "TeamId": 10252,
+          "TeamColor": "#7D1142",
+          "StatValue": 0.03,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 3323,
+          "MatchesPlayed": 38,
+          "StatValueCount": 8,
+          "Rank": 243,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Aston Villa",
+          "Positions": [
+            34,
+            32
+          ]
+        },
+        {
+          "ParticipantName": "Harry Toffolo",
+          "ParticiantId": 575804,
+          "TeamId": 10203,
+          "TeamColor": "#C8102E",
+          "StatValue": 0.03,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 935,
+          "MatchesPlayed": 19,
+          "StatValueCount": 7,
+          "Rank": 243,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Nottingham Forest",
+          "Positions": [
+            38
+          ]
+        },
+        {
+          "ParticipantName": "Idrissa Gana Gueye",
+          "ParticiantId": 179410,
+          "TeamId": 8668,
+          "TeamColor": "#00359C",
+          "StatValue": 0.03,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2592,
+          "MatchesPlayed": 33,
+          "StatValueCount": 13,
+          "Rank": 243,
+          "ParticipantCountryCode": "SEN",
+          "TeamName": "Everton",
+          "Positions": [
+            66,
+            75
+          ]
+        },
+        {
+          "ParticipantName": "Nathan Patterson",
+          "ParticiantId": 1112684,
+          "TeamId": 8668,
+          "TeamColor": "#00359C",
+          "StatValue": 0.03,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1277,
+          "MatchesPlayed": 19,
+          "StatValueCount": 5,
+          "Rank": 243,
+          "ParticipantCountryCode": "SCO",
+          "TeamName": "Everton",
+          "Positions": [
+            32
+          ]
+        },
+        {
+          "ParticipantName": "Raphaël Varane",
+          "ParticiantId": 230982,
+          "TeamId": 10260,
+          "TeamColor": "#C70101",
+          "StatValue": 0.03,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1916,
+          "MatchesPlayed": 24,
+          "StatValueCount": 5,
+          "Rank": 243,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Manchester United",
+          "Positions": [
+            34
+          ]
+        },
+        {
+          "ParticipantName": "Takehiro Tomiyasu",
+          "ParticiantId": 664444,
+          "TeamId": 9825,
+          "TeamColor": "#bd0510",
+          "StatValue": 0.03,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 653,
+          "MatchesPlayed": 21,
+          "StatValueCount": 3,
+          "Rank": 243,
+          "ParticipantCountryCode": "JPN",
+          "TeamName": "Arsenal",
+          "Positions": [
+            38
+          ]
+        },
+        {
+          "ParticipantName": "Nampalys Mendy",
+          "ParticiantId": 210128,
+          "TeamId": 8197,
+          "TeamColor": "#0d47a1",
+          "StatValue": 0.02,
+          "SubStatValue": 0.12,
+          "MinutesPlayed": 751,
+          "MatchesPlayed": 19,
+          "StatValueCount": 2,
+          "Rank": 250,
+          "ParticipantCountryCode": "SEN",
+          "TeamName": "Leicester City",
+          "Positions": [
+            74,
+            64
+          ]
+        },
+        {
+          "ParticipantName": "Lucas Digne",
+          "ParticiantId": 210111,
+          "TeamId": 10252,
+          "TeamColor": "#7D1142",
+          "StatValue": 0.02,
+          "SubStatValue": 0.06,
+          "MinutesPlayed": 1499,
+          "MatchesPlayed": 28,
+          "StatValueCount": 7,
+          "Rank": 251,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Aston Villa",
+          "Positions": [
+            38
+          ]
+        },
+        {
+          "ParticipantName": "Oliver Skipp",
+          "ParticiantId": 873014,
+          "TeamId": 8586,
+          "TeamColor": "#132257",
+          "StatValue": 0.02,
+          "SubStatValue": 0.06,
+          "MinutesPlayed": 1494,
+          "MatchesPlayed": 23,
+          "StatValueCount": 6,
+          "Rank": 251,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Tottenham Hotspur",
+          "Positions": [
+            66
+          ]
+        },
+        {
+          "ParticipantName": "Séamus Coleman",
+          "ParticiantId": 77690,
+          "TeamId": 8668,
+          "TeamColor": "#00359C",
+          "StatValue": 0.02,
+          "SubStatValue": 0.05,
+          "MinutesPlayed": 1662,
+          "MatchesPlayed": 23,
+          "StatValueCount": 8,
+          "Rank": 253,
+          "ParticipantCountryCode": "IRL",
+          "TeamName": "Everton",
+          "Positions": [
+            62,
+            32
+          ]
+        },
+        {
+          "ParticipantName": "Ashley Young",
+          "ParticiantId": 23354,
+          "TeamId": 10252,
+          "TeamColor": "#7D1142",
+          "StatValue": 0.02,
+          "SubStatValue": 0.04,
+          "MinutesPlayed": 2038,
+          "MatchesPlayed": 29,
+          "StatValueCount": 11,
+          "Rank": 254,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Aston Villa",
+          "Positions": [
+            32
+          ]
+        },
+        {
+          "ParticipantName": "Roméo Lavia",
+          "ParticiantId": 1190867,
+          "TeamId": 8466,
+          "TeamColor": "#d71920",
+          "StatValue": 0.02,
+          "SubStatValue": 0.04,
+          "MinutesPlayed": 2230,
+          "MatchesPlayed": 29,
+          "StatValueCount": 11,
+          "Rank": 254,
+          "ParticipantCountryCode": "BEL",
+          "TeamName": "Southampton",
+          "Positions": [
+            64,
+            74
+          ]
+        },
+        {
+          "ParticipantName": "Kenny Tete",
+          "ParticiantId": 469804,
+          "TeamId": 9879,
+          "TeamColor": "#000000",
+          "StatValue": 0.02,
+          "SubStatValue": 0.03,
+          "MinutesPlayed": 2573,
+          "MatchesPlayed": 31,
+          "StatValueCount": 12,
+          "Rank": 256,
+          "ParticipantCountryCode": "NED",
+          "TeamName": "Fulham",
+          "Positions": [
+            32
+          ]
+        },
+        {
+          "ParticipantName": "Kieran Trippier",
+          "ParticiantId": 191869,
+          "TeamId": 10261,
+          "TeamColor": "#141413",
+          "StatValue": 0.02,
+          "SubStatValue": 0.03,
+          "MinutesPlayed": 3347,
+          "MatchesPlayed": 38,
+          "StatValueCount": 12,
+          "Rank": 256,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Newcastle United",
+          "Positions": [
+            32,
+            51
+          ]
+        },
+        {
+          "ParticipantName": "Aaron Hickey",
+          "ParticiantId": 1002039,
+          "TeamId": 9937,
+          "TeamColor": "#C00808",
+          "StatValue": 0.02,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1929,
+          "MatchesPlayed": 26,
+          "StatValueCount": 10,
+          "Rank": 258,
+          "ParticipantCountryCode": "SCO",
+          "TeamName": "Brentford",
+          "Positions": [
+            32,
+            38
+          ]
+        },
+        {
+          "ParticipantName": "Adam Smith",
+          "ParticiantId": 160447,
+          "TeamId": 8678,
+          "TeamColor": "#D71921",
+          "StatValue": 0.02,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2948,
+          "MatchesPlayed": 37,
+          "StatValueCount": 5,
+          "Rank": 258,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Bournemouth",
+          "Positions": [
+            32
+          ]
+        },
+        {
+          "ParticipantName": "César Azpilicueta",
+          "ParticiantId": 72541,
+          "TeamId": 8455,
+          "TeamColor": "#064b95",
+          "StatValue": 0.02,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1522,
+          "MatchesPlayed": 25,
+          "StatValueCount": 7,
+          "Rank": 258,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Chelsea",
+          "Positions": [
+            33,
+            32
+          ]
+        },
+        {
+          "ParticipantName": "Fabinho",
+          "ParticiantId": 359188,
+          "TeamId": 8650,
+          "TeamColor": "#911712",
+          "StatValue": 0.02,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2677,
+          "MatchesPlayed": 36,
+          "StatValueCount": 14,
+          "Rank": 258,
+          "ParticipantCountryCode": "BRA",
+          "TeamName": "Liverpool",
+          "Positions": [
+            66,
+            75,
+            36
+          ]
+        },
+        {
+          "ParticipantName": "Jan Bednarek",
+          "ParticiantId": 490868,
+          "TeamId": 8466,
+          "TeamColor": "#d71920",
+          "StatValue": 0.02,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1772,
+          "MatchesPlayed": 23,
+          "StatValueCount": 6,
+          "Rank": 258,
+          "ParticipantCountryCode": "POL",
+          "TeamName": "Southampton",
+          "Positions": [
+            34
+          ]
+        },
+        {
+          "ParticipantName": "Jordan Zemura",
+          "ParticiantId": 982633,
+          "TeamId": 8678,
+          "TeamColor": "#D71921",
+          "StatValue": 0.02,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1456,
+          "MatchesPlayed": 19,
+          "StatValueCount": 2,
+          "Rank": 258,
+          "ParticipantCountryCode": "ZIM",
+          "TeamName": "Bournemouth",
+          "Positions": [
+            79,
+            38,
+            68,
+            77
+          ]
+        },
+        {
+          "ParticipantName": "Kyle Walker",
+          "ParticiantId": 159833,
+          "TeamId": 8456,
+          "TeamColor": "#69A8D8",
+          "StatValue": 0.02,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1956,
+          "MatchesPlayed": 27,
+          "StatValueCount": 6,
+          "Rank": 258,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Manchester City",
+          "Positions": [
+            32,
+            51,
+            72,
+            33
+          ]
+        },
+        {
+          "ParticipantName": "Mads Roerslev",
+          "ParticiantId": 803343,
+          "TeamId": 9937,
+          "TeamColor": "#C00808",
+          "StatValue": 0.02,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1102,
+          "MatchesPlayed": 20,
+          "StatValueCount": 3,
+          "Rank": 258,
+          "ParticipantCountryCode": "DEN",
+          "TeamName": "Brentford",
+          "Positions": [
+            72,
+            32
+          ]
+        },
+        {
+          "ParticipantName": "Marc Cucurella",
+          "ParticiantId": 873289,
+          "TeamId": 8455,
+          "TeamColor": "#064b95",
+          "StatValue": 0.02,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1676,
+          "MatchesPlayed": 24,
+          "StatValueCount": 5,
+          "Rank": 258,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Chelsea",
+          "Positions": [
+            38,
+            79
+          ]
+        },
+        {
+          "ParticipantName": "Mario Lemina",
+          "ParticiantId": 421786,
+          "TeamId": 8602,
+          "TeamColor": "#eb9504",
+          "StatValue": 0.02,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1303,
+          "MatchesPlayed": 19,
+          "StatValueCount": 7,
+          "Rank": 258,
+          "ParticipantCountryCode": "GAB",
+          "TeamName": "Wolverhampton Wanderers",
+          "Positions": [
+            66,
+            76,
+            34
+          ]
+        },
+        {
+          "ParticipantName": "Nélson Semedo",
+          "ParticiantId": 470834,
+          "TeamId": 8602,
+          "TeamColor": "#eb9504",
+          "StatValue": 0.02,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2635,
+          "MatchesPlayed": 36,
+          "StatValueCount": 9,
+          "Rank": 258,
+          "ParticipantCountryCode": "POR",
+          "TeamName": "Wolverhampton Wanderers",
+          "Positions": [
+            32,
+            62,
+            82,
+            38
+          ]
+        },
+        {
+          "ParticipantName": "Remo Freuler",
+          "ParticiantId": 201704,
+          "TeamId": 10203,
+          "TeamColor": "#C8102E",
+          "StatValue": 0.02,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2166,
+          "MatchesPlayed": 28,
+          "StatValueCount": 7,
+          "Rank": 258,
+          "ParticipantCountryCode": "SUI",
+          "TeamName": "Nottingham Forest",
+          "Positions": [
+            64,
+            75
+          ]
+        },
+        {
+          "ParticipantName": "Scott McKenna",
+          "ParticiantId": 551805,
+          "TeamId": 10203,
+          "TeamColor": "#C8102E",
+          "StatValue": 0.02,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1573,
+          "MatchesPlayed": 20,
+          "StatValueCount": 3,
+          "Rank": 258,
+          "ParticipantCountryCode": "SCO",
+          "TeamName": "Nottingham Forest",
+          "Positions": [
+            36
+          ]
+        },
+        {
+          "ParticipantName": "Tyrell Malacia",
+          "ParticiantId": 865118,
+          "TeamId": 10260,
+          "TeamColor": "#C70101",
+          "StatValue": 0.02,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1393,
+          "MatchesPlayed": 22,
+          "StatValueCount": 3,
+          "Rank": 258,
+          "ParticipantCountryCode": "NED",
+          "TeamName": "Manchester United",
+          "Positions": [
+            38
+          ]
+        },
+        {
+          "ParticipantName": "Tyrick Mitchell",
+          "ParticiantId": 1120224,
+          "TeamId": 9826,
+          "TeamColor": "#0055A5",
+          "StatValue": 0.02,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2896,
+          "MatchesPlayed": 36,
+          "StatValueCount": 4,
+          "Rank": 258,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Crystal Palace",
+          "Positions": [
+            68,
+            78
+          ]
+        },
+        {
+          "ParticipantName": "Victor Nilsson Lindelöf",
+          "ParticiantId": 258269,
+          "TeamId": 10260,
+          "TeamColor": "#C70101",
+          "StatValue": 0.02,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1360,
+          "MatchesPlayed": 20,
+          "StatValueCount": 3,
+          "Rank": 258,
+          "ParticipantCountryCode": "SWE",
+          "TeamName": "Manchester United",
+          "Positions": [
+            36,
+            32
+          ]
+        },
+        {
+          "ParticipantName": "Vitaliy Mykolenko",
+          "ParticiantId": 874025,
+          "TeamId": 8668,
+          "TeamColor": "#00359C",
+          "StatValue": 0.02,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2656,
+          "MatchesPlayed": 34,
+          "StatValueCount": 10,
+          "Rank": 258,
+          "ParticipantCountryCode": "UKR",
+          "TeamName": "Everton",
+          "Positions": [
+            38
+          ]
+        },
+        {
+          "ParticipantName": "Yves Bissouma",
+          "ParticiantId": 724306,
+          "TeamId": 8586,
+          "TeamColor": "#132257",
+          "StatValue": 0.02,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1004,
+          "MatchesPlayed": 23,
+          "StatValueCount": 6,
+          "Rank": 258,
+          "ParticipantCountryCode": "MLI",
+          "TeamName": "Tottenham Hotspur",
+          "Positions": [
+            66,
+            75
+          ]
+        },
+        {
+          "ParticipantName": "Junior Firpo",
+          "ParticiantId": 743192,
+          "TeamId": 8463,
+          "TeamColor": "#0060A0",
+          "StatValue": 0.01,
+          "SubStatValue": 0.07,
+          "MinutesPlayed": 1367,
+          "MatchesPlayed": 19,
+          "StatValueCount": 3,
+          "Rank": 276,
+          "ParticipantCountryCode": "DOM",
+          "TeamName": "Leeds United",
+          "Positions": [
+            38
+          ]
+        },
+        {
+          "ParticipantName": "Tim Ream",
+          "ParticiantId": 198444,
+          "TeamId": 9879,
+          "TeamColor": "#000000",
+          "StatValue": 0.01,
+          "SubStatValue": 0.03,
+          "MinutesPlayed": 2899,
+          "MatchesPlayed": 33,
+          "StatValueCount": 3,
+          "Rank": 277,
+          "ParticipantCountryCode": "USA",
+          "TeamName": "Fulham",
+          "Positions": [
+            36,
+            38
+          ]
+        },
+        {
+          "ParticipantName": "Aaron Cresswell",
+          "ParticiantId": 155782,
+          "TeamId": 8654,
+          "TeamColor": "#7B2B3A",
+          "StatValue": 0.01,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2235,
+          "MatchesPlayed": 28,
+          "StatValueCount": 9,
+          "Rank": 278,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "West Ham United",
+          "Positions": [
+            38,
+            37
+          ]
+        },
+        {
+          "ParticipantName": "Boubacar Kamara",
+          "ParticiantId": 816325,
+          "TeamId": 10252,
+          "TeamColor": "#7D1142",
+          "StatValue": 0.01,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1778,
+          "MatchesPlayed": 24,
+          "StatValueCount": 4,
+          "Rank": 278,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Aston Villa",
+          "Positions": [
+            64,
+            74
+          ]
+        },
+        {
+          "ParticipantName": "Hugo Bueno",
+          "ParticiantId": 1116391,
+          "TeamId": 8602,
+          "TeamColor": "#eb9504",
+          "StatValue": 0.01,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1315,
+          "MatchesPlayed": 21,
+          "StatValueCount": 4,
+          "Rank": 278,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Wolverhampton Wanderers",
+          "Positions": [
+            68,
+            38,
+            79
+          ]
+        },
+        {
+          "ParticipantName": "Joe Rothwell",
+          "ParticiantId": 613182,
+          "TeamId": 8678,
+          "TeamColor": "#D71921",
+          "StatValue": 0.01,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1018,
+          "MatchesPlayed": 20,
+          "StatValueCount": 3,
+          "Rank": 278,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Bournemouth",
+          "Positions": [
+            75,
+            66
+          ]
+        },
+        {
+          "ParticipantName": "Joseph Gomez",
+          "ParticiantId": 568571,
+          "TeamId": 8650,
+          "TeamColor": "#911712",
+          "StatValue": 0.01,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1461,
+          "MatchesPlayed": 21,
+          "StatValueCount": 5,
+          "Rank": 278,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Liverpool",
+          "Positions": [
+            34,
+            32
+          ]
+        },
+        {
+          "ParticipantName": "Lewis Cook",
+          "ParticiantId": 562724,
+          "TeamId": 8678,
+          "TeamColor": "#D71921",
+          "StatValue": 0.01,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1713,
+          "MatchesPlayed": 28,
+          "StatValueCount": 6,
+          "Rank": 278,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Bournemouth",
+          "Positions": [
+            66
+          ]
+        },
+        {
+          "ParticipantName": "Lloyd Kelly",
+          "ParticiantId": 819215,
+          "TeamId": 8678,
+          "TeamColor": "#D71921",
+          "StatValue": 0.01,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2041,
+          "MatchesPlayed": 23,
+          "StatValueCount": 3,
+          "Rank": 278,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Bournemouth",
+          "Positions": [
+            37
+          ]
+        },
+        {
+          "ParticipantName": "Matty Cash",
+          "ParticiantId": 729731,
+          "TeamId": 10252,
+          "TeamColor": "#7D1142",
+          "StatValue": 0.01,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1820,
+          "MatchesPlayed": 26,
+          "StatValueCount": 6,
+          "Rank": 278,
+          "ParticipantCountryCode": "POL",
+          "TeamName": "Aston Villa",
+          "Positions": [
+            32,
+            71,
+            62
+          ]
+        },
+        {
+          "ParticipantName": "Nathan Collins",
+          "ParticiantId": 961306,
+          "TeamId": 8602,
+          "TeamColor": "#eb9504",
+          "StatValue": 0.01,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1812,
+          "MatchesPlayed": 26,
+          "StatValueCount": 3,
+          "Rank": 278,
+          "ParticipantCountryCode": "IRL",
+          "TeamName": "Wolverhampton Wanderers",
+          "Positions": [
+            34
+          ]
+        },
+        {
+          "ParticipantName": "Tyler Adams",
+          "ParticiantId": 729769,
+          "TeamId": 8463,
+          "TeamColor": "#0060A0",
+          "StatValue": 0.01,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2157,
+          "MatchesPlayed": 24,
+          "StatValueCount": 5,
+          "Rank": 278,
+          "ParticipantCountryCode": "USA",
+          "TeamName": "Leeds United",
+          "Positions": [
+            64
+          ]
+        },
+        {
+          "ParticipantName": "Vladimír Coufal",
+          "ParticiantId": 307317,
+          "TeamId": 8654,
+          "TeamColor": "#7B2B3A",
+          "StatValue": 0.01,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2137,
+          "MatchesPlayed": 27,
+          "StatValueCount": 4,
+          "Rank": 278,
+          "ParticipantCountryCode": "CZE",
+          "TeamName": "West Ham United",
+          "Positions": [
+            32,
+            62,
+            71
+          ]
+        },
+        {
+          "ParticipantName": "Wilfred Ndidi",
+          "ParticiantId": 533228,
+          "TeamId": 8197,
+          "TeamColor": "#0d47a1",
+          "StatValue": 0.01,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1681,
+          "MatchesPlayed": 27,
+          "StatValueCount": 6,
+          "Rank": 278,
+          "ParticipantCountryCode": "NGA",
+          "TeamName": "Leicester City",
+          "Positions": [
+            64,
+            75
+          ]
+        },
+        {
+          "ParticipantName": "Ainsley Maitland-Niles",
+          "ParticiantId": 604089,
+          "TeamId": 8466,
+          "TeamColor": "#d71920",
+          "StatValue": 0.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1403,
+          "MatchesPlayed": 22,
+          "StatValueCount": 1,
+          "Rank": 290,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Southampton",
+          "Positions": [
+            32,
+            62,
+            83
+          ]
+        },
+        {
+          "ParticipantName": "Antonee Robinson",
+          "ParticiantId": 662428,
+          "TeamId": 9879,
+          "TeamColor": "#000000",
+          "StatValue": 0.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 3089,
+          "MatchesPlayed": 35,
+          "StatValueCount": 4,
+          "Rank": 290,
+          "ParticipantCountryCode": "USA",
+          "TeamName": "Fulham",
+          "Positions": [
+            38,
+            68
+          ]
+        },
+        {
+          "ParticipantName": "Boubakary Soumaré",
+          "ParticiantId": 882401,
+          "TeamId": 8197,
+          "TeamColor": "#0d47a1",
+          "StatValue": 0.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1635,
+          "MatchesPlayed": 26,
+          "StatValueCount": 1,
+          "Rank": 290,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Leicester City",
+          "Positions": [
+            66,
+            77,
+            86
+          ]
+        },
+        {
+          "ParticipantName": "David Raya",
+          "ParticiantId": 562727,
+          "TeamId": 9937,
+          "TeamColor": "#C00808",
+          "StatValue": 0.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 3420,
+          "MatchesPlayed": 38,
+          "StatValueCount": 1,
+          "Rank": 290,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Brentford",
+          "Positions": [
+            11
+          ]
+        },
+        {
+          "ParticipantName": "Illan Meslier",
+          "ParticiantId": 952029,
+          "TeamId": 8463,
+          "TeamColor": "#0060A0",
+          "StatValue": 0.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 3060,
+          "MatchesPlayed": 34,
+          "StatValueCount": 1,
+          "Rank": 290,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Leeds United",
+          "Positions": [
+            11
+          ]
+        },
+        {
+          "ParticipantName": "José Sá",
+          "ParticiantId": 416175,
+          "TeamId": 8602,
+          "TeamColor": "#eb9504",
+          "StatValue": 0.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 3240,
+          "MatchesPlayed": 36,
+          "StatValueCount": 1,
+          "Rank": 290,
+          "ParticipantCountryCode": "POR",
+          "TeamName": "Wolverhampton Wanderers",
+          "Positions": [
+            11
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "fraction",
+      "StatDecimals": 2,
+      "SubstatDecimals": 2,
+      "Order": 13,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    }
+  ],
+  "LeagueName": "Premier League"
+}

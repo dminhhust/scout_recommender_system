@@ -1,0 +1,243 @@
+{
+  "TopLists": [
+    {
+      "StatName": "red_card",
+      "Title": "Red cards",
+      "Subtitle": "Yellow cards",
+      "LocalizedTitleId": "red_cards",
+      "LocalizedSubtitleId": "yellow_cards",
+      "StatList": [
+        {
+          "ParticipantName": "Ayumu Seko",
+          "ParticiantId": 857120,
+          "TeamId": 9746,
+          "TeamColor": "#6fb0d8",
+          "StatValue": 1.0,
+          "SubStatValue": 2.0,
+          "MinutesPlayed": 691,
+          "MatchesPlayed": 8,
+          "StatValueCount": 1,
+          "Rank": 1,
+          "ParticipantCountryCode": "JPN",
+          "TeamName": "Le Havre",
+          "Positions": [
+            34,
+            65,
+            75
+          ]
+        },
+        {
+          "ParticipantName": "Christ Makosso",
+          "ParticiantId": 1474555,
+          "TeamId": 8583,
+          "TeamColor": "#055DC6",
+          "StatValue": 1.0,
+          "SubStatValue": 2.0,
+          "MinutesPlayed": 548,
+          "MatchesPlayed": 7,
+          "StatValueCount": 1,
+          "Rank": 1,
+          "ParticipantCountryCode": "CGO",
+          "TeamName": "Auxerre",
+          "Positions": [
+            34
+          ]
+        },
+        {
+          "ParticipantName": "Djibril Sidibé",
+          "ParticiantId": 242156,
+          "TeamId": 8682,
+          "TeamColor": "#D60000",
+          "StatValue": 1.0,
+          "SubStatValue": 2.0,
+          "MinutesPlayed": 279,
+          "MatchesPlayed": 5,
+          "StatValueCount": 1,
+          "Rank": 1,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Le Mans",
+          "Positions": [
+            33,
+            62,
+            78,
+            72
+          ]
+        },
+        {
+          "ParticipantName": "Jordan Lefort",
+          "ParticiantId": 492116,
+          "TeamId": 8121,
+          "TeamColor": "#000000",
+          "StatValue": 1.0,
+          "SubStatValue": 2.0,
+          "MinutesPlayed": 779,
+          "MatchesPlayed": 9,
+          "StatValueCount": 1,
+          "Rank": 1,
+          "ParticipantCountryCode": "MTN",
+          "TeamName": "Angers",
+          "Positions": [
+            36
+          ]
+        },
+        {
+          "ParticipantName": "Lamfia Dioubate",
+          "ParticiantId": 1988951,
+          "TeamId": 8583,
+          "TeamColor": "#055DC6",
+          "StatValue": 1.0,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 45,
+          "MatchesPlayed": 4,
+          "StatValueCount": 1,
+          "Rank": 5,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Auxerre",
+          "Positions": [
+            2
+          ]
+        },
+        {
+          "ParticipantName": "Timothy Weah",
+          "ParticiantId": 889536,
+          "TeamId": 8592,
+          "TeamColor": "#0A60A8",
+          "StatValue": 1.0,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 797,
+          "MatchesPlayed": 9,
+          "StatValueCount": 1,
+          "Rank": 5,
+          "ParticipantCountryCode": "USA",
+          "TeamName": "Marseille",
+          "Positions": [
+            32,
+            62,
+            87,
+            72,
+            103
+          ]
+        },
+        {
+          "ParticipantName": "Junior Mwanga",
+          "ParticiantId": 1362622,
+          "TeamId": 9746,
+          "TeamColor": "#6fb0d8",
+          "StatValue": 1.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 620,
+          "MatchesPlayed": 9,
+          "StatValueCount": 1,
+          "Rank": 7,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Le Havre",
+          "Positions": [
+            76,
+            35,
+            32,
+            66
+          ]
+        },
+        {
+          "ParticipantName": "Keito Nakamura",
+          "ParticiantId": 887704,
+          "TeamId": 9748,
+          "TeamColor": "#0160A0",
+          "StatValue": 1.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 233,
+          "MatchesPlayed": 6,
+          "StatValueCount": 1,
+          "Rank": 7,
+          "ParticipantCountryCode": "JPN",
+          "TeamName": "Lyon",
+          "Positions": [
+            87,
+            68,
+            115,
+            78
+          ]
+        },
+        {
+          "ParticipantName": "Matthieu Udol",
+          "ParticiantId": 660326,
+          "TeamId": 8588,
+          "TeamColor": "#d89f00",
+          "StatValue": 1.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 738,
+          "MatchesPlayed": 9,
+          "StatValueCount": 1,
+          "Rank": 7,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Lens",
+          "Positions": [
+            68,
+            78,
+            37
+          ]
+        },
+        {
+          "ParticipantName": "Samir El Mourabet",
+          "ParticiantId": 1598170,
+          "TeamId": 9848,
+          "TeamColor": "#294A92",
+          "StatValue": 1.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 367,
+          "MatchesPlayed": 8,
+          "StatValueCount": 1,
+          "Rank": 7,
+          "ParticipantCountryCode": "MAR",
+          "TeamName": "Strasbourg",
+          "Positions": [
+            64,
+            74
+          ]
+        },
+        {
+          "ParticipantName": "Souleymane Sagnan",
+          "ParticiantId": 1727044,
+          "TeamId": 8588,
+          "TeamColor": "#d89f00",
+          "StatValue": 1.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 246,
+          "MatchesPlayed": 3,
+          "StatValueCount": 1,
+          "Rank": 7,
+          "ParticipantCountryCode": "MLI",
+          "TeamName": "Lens",
+          "Positions": [
+            37
+          ]
+        },
+        {
+          "ParticipantName": "Tanguy Nianzou",
+          "ParticiantId": 1070617,
+          "TeamId": 8639,
+          "TeamColor": "#E01D13",
+          "StatValue": 1.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 336,
+          "MatchesPlayed": 4,
+          "StatValueCount": 1,
+          "Rank": 7,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Lille",
+          "Positions": [
+            34
+          ]
+        }
+      ],
+      "StatFormat": "number",
+      "SubstatFormat": "number",
+      "StatDecimals": 0,
+      "SubstatDecimals": 0,
+      "Order": 46,
+      "Category": "Discipline",
+      "LocalizedCategoryId": "discipline"
+    }
+  ],
+  "LeagueName": "Ligue 1"
+}

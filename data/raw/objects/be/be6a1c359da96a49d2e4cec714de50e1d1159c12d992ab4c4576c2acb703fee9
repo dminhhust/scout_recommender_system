@@ -1,0 +1,4647 @@
+{
+  "TopLists": [
+    {
+      "StatName": "goals",
+      "Title": "Top scorer",
+      "Subtitle": "Penalty goals",
+      "LocalizedTitleId": "goals_title",
+      "LocalizedSubtitleId": "goals_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "Harry Kane",
+          "ParticiantId": 194165,
+          "TeamId": 9823,
+          "TeamColor": "#C60428",
+          "StatValue": 26.0,
+          "SubStatValue": 9.0,
+          "MinutesPlayed": 2389,
+          "MatchesPlayed": 31,
+          "StatValueCount": 17,
+          "Rank": 1,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Bayern München",
+          "Positions": [
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Patrik Schick",
+          "ParticiantId": 540097,
+          "TeamId": 8178,
+          "TeamColor": "#cf1e1e",
+          "StatValue": 21.0,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 1686,
+          "MatchesPlayed": 31,
+          "StatValueCount": 14,
+          "Rank": 2,
+          "ParticipantCountryCode": "CZE",
+          "TeamName": "Bayer 04 Leverkusen",
+          "Positions": [
+            105,
+            85
+          ]
+        },
+        {
+          "ParticipantName": "Serhou Guirassy",
+          "ParticiantId": 448540,
+          "TeamId": 9789,
+          "TeamColor": "#d8a000",
+          "StatValue": 21.0,
+          "SubStatValue": 3.0,
+          "MinutesPlayed": 2601,
+          "MatchesPlayed": 30,
+          "StatValueCount": 16,
+          "Rank": 3,
+          "ParticipantCountryCode": "GUI",
+          "TeamName": "Borussia Dortmund",
+          "Positions": [
+            105
+          ]
+        },
+        {
+          "ParticipantName": "Jonathan Burkardt",
+          "ParticiantId": 947901,
+          "TeamId": 9905,
+          "TeamColor": "#B8121C",
+          "StatValue": 18.0,
+          "SubStatValue": 2.0,
+          "MinutesPlayed": 2120,
+          "MatchesPlayed": 29,
+          "StatValueCount": 14,
+          "Rank": 4,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "1. FSV Mainz 05",
+          "Positions": [
+            105
+          ]
+        },
+        {
+          "ParticipantName": "Tim Kleindienst",
+          "ParticiantId": 442728,
+          "TeamId": 9788,
+          "TeamColor": "#417E37",
+          "StatValue": 16.0,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 2741,
+          "MatchesPlayed": 31,
+          "StatValueCount": 15,
+          "Rank": 5,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "Borussia Mönchengladbach",
+          "Positions": [
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Ermedin Demirović",
+          "ParticiantId": 840241,
+          "TeamId": 10269,
+          "TeamColor": "#D30029",
+          "StatValue": 15.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1854,
+          "MatchesPlayed": 34,
+          "StatValueCount": 11,
+          "Rank": 6,
+          "ParticipantCountryCode": "BIH",
+          "TeamName": "VfB Stuttgart",
+          "Positions": [
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Hugo Ekitiké",
+          "ParticiantId": 1197030,
+          "TeamId": 9810,
+          "TeamColor": "#000000",
+          "StatValue": 15.0,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 2578,
+          "MatchesPlayed": 33,
+          "StatValueCount": 13,
+          "Rank": 7,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Eintracht Frankfurt",
+          "Positions": [
+            115,
+            87
+          ]
+        },
+        {
+          "ParticipantName": "Omar Marmoush",
+          "ParticiantId": 839204,
+          "TeamId": 9810,
+          "TeamColor": "#000000",
+          "StatValue": 15.0,
+          "SubStatValue": 2.0,
+          "MinutesPlayed": 1454,
+          "MatchesPlayed": 17,
+          "StatValueCount": 11,
+          "Rank": 8,
+          "ParticipantCountryCode": "EGY",
+          "TeamName": "Eintracht Frankfurt",
+          "Positions": [
+            115,
+            87
+          ]
+        },
+        {
+          "ParticipantName": "Benjamin Šeško",
+          "ParticiantId": 1073977,
+          "TeamId": 178475,
+          "TeamColor": "#DD0741",
+          "StatValue": 13.0,
+          "SubStatValue": 2.0,
+          "MinutesPlayed": 2399,
+          "MatchesPlayed": 33,
+          "StatValueCount": 12,
+          "Rank": 9,
+          "ParticipantCountryCode": "SVN",
+          "TeamName": "RB Leipzig",
+          "Positions": [
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Jamal Musiala",
+          "ParticiantId": 1156141,
+          "TeamId": 9823,
+          "TeamColor": "#C60428",
+          "StatValue": 12.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1804,
+          "MatchesPlayed": 25,
+          "StatValueCount": 11,
+          "Rank": 10,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "Bayern München",
+          "Positions": [
+            85,
+            87
+          ]
+        },
+        {
+          "ParticipantName": "Michael Olise",
+          "ParticiantId": 1029063,
+          "TeamId": 9823,
+          "TeamColor": "#C60428",
+          "StatValue": 12.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2346,
+          "MatchesPlayed": 34,
+          "StatValueCount": 11,
+          "Rank": 10,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Bayern München",
+          "Positions": [
+            83,
+            85
+          ]
+        },
+        {
+          "ParticipantName": "Nick Woltemade",
+          "ParticiantId": 1106563,
+          "TeamId": 10269,
+          "TeamColor": "#D30029",
+          "StatValue": 12.0,
+          "SubStatValue": 2.0,
+          "MinutesPlayed": 1620,
+          "MatchesPlayed": 28,
+          "StatValueCount": 11,
+          "Rank": 12,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "VfB Stuttgart",
+          "Positions": [
+            105,
+            85
+          ]
+        },
+        {
+          "ParticipantName": "Leroy Sané",
+          "ParticiantId": 530859,
+          "TeamId": 9823,
+          "TeamColor": "#C60428",
+          "StatValue": 11.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1633,
+          "MatchesPlayed": 30,
+          "StatValueCount": 9,
+          "Rank": 13,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "Bayern München",
+          "Positions": [
+            83,
+            72
+          ]
+        },
+        {
+          "ParticipantName": "Alassane Pléa",
+          "ParticiantId": 294859,
+          "TeamId": 9788,
+          "TeamColor": "#417E37",
+          "StatValue": 11.0,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 1913,
+          "MatchesPlayed": 30,
+          "StatValueCount": 8,
+          "Rank": 14,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Borussia Mönchengladbach",
+          "Positions": [
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Shuto Machino",
+          "ParticiantId": 915111,
+          "TeamId": 8150,
+          "TeamColor": "#085080",
+          "StatValue": 11.0,
+          "SubStatValue": 2.0,
+          "MinutesPlayed": 1962,
+          "MatchesPlayed": 32,
+          "StatValueCount": 8,
+          "Rank": 15,
+          "ParticipantCountryCode": "JPN",
+          "TeamName": "Holstein Kiel",
+          "Positions": [
+            105,
+            84
+          ]
+        },
+        {
+          "ParticipantName": "Andrej Kramarić",
+          "ParticiantId": 173461,
+          "TeamId": 8226,
+          "TeamColor": "#005098",
+          "StatValue": 11.0,
+          "SubStatValue": 3.0,
+          "MinutesPlayed": 2779,
+          "MatchesPlayed": 32,
+          "StatValueCount": 8,
+          "Rank": 16,
+          "ParticipantCountryCode": "CRO",
+          "TeamName": "TSG 1899 Hoffenheim",
+          "Positions": [
+            83,
+            85,
+            72,
+            73
+          ]
+        },
+        {
+          "ParticipantName": "Jens Stage",
+          "ParticiantId": 528811,
+          "TeamId": 8697,
+          "TeamColor": "#007642",
+          "StatValue": 10.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2212,
+          "MatchesPlayed": 28,
+          "StatValueCount": 7,
+          "Rank": 17,
+          "ParticipantCountryCode": "DEN",
+          "TeamName": "SV Werder Bremen",
+          "Positions": [
+            64,
+            73,
+            84
+          ]
+        },
+        {
+          "ParticipantName": "Paul Nebel",
+          "ParticiantId": 1175939,
+          "TeamId": 9905,
+          "TeamColor": "#B8121C",
+          "StatValue": 10.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2346,
+          "MatchesPlayed": 31,
+          "StatValueCount": 8,
+          "Rank": 17,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "1. FSV Mainz 05",
+          "Positions": [
+            73,
+            84
+          ]
+        },
+        {
+          "ParticipantName": "Ritsu Doan",
+          "ParticiantId": 629805,
+          "TeamId": 8358,
+          "TeamColor": "#BD1C2C",
+          "StatValue": 10.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2874,
+          "MatchesPlayed": 34,
+          "StatValueCount": 9,
+          "Rank": 17,
+          "ParticipantCountryCode": "JPN",
+          "TeamName": "Sport-Club Freiburg",
+          "Positions": [
+            83,
+            62,
+            84,
+            72,
+            73
+          ]
+        },
+        {
+          "ParticipantName": "Xavi Simons",
+          "ParticiantId": 1173787,
+          "TeamId": 178475,
+          "TeamColor": "#DD0741",
+          "StatValue": 10.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2157,
+          "MatchesPlayed": 25,
+          "StatValueCount": 8,
+          "Rank": 17,
+          "ParticipantCountryCode": "NED",
+          "TeamName": "RB Leipzig",
+          "Positions": [
+            85,
+            87,
+            83
+          ]
+        },
+        {
+          "ParticipantName": "Florian Wirtz",
+          "ParticiantId": 1152455,
+          "TeamId": 8178,
+          "TeamColor": "#cf1e1e",
+          "StatValue": 10.0,
+          "SubStatValue": 2.0,
+          "MinutesPlayed": 2355,
+          "MatchesPlayed": 31,
+          "StatValueCount": 8,
+          "Rank": 21,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "Bayer 04 Leverkusen",
+          "Positions": [
+            85,
+            87,
+            104
+          ]
+        },
+        {
+          "ParticipantName": "Mohamed Amoura",
+          "ParticiantId": 1134206,
+          "TeamId": 8721,
+          "TeamColor": "#65B32E",
+          "StatValue": 10.0,
+          "SubStatValue": 2.0,
+          "MinutesPlayed": 2481,
+          "MatchesPlayed": 31,
+          "StatValueCount": 8,
+          "Rank": 21,
+          "ParticipantCountryCode": "ALG",
+          "TeamName": "VfL Wolfsburg",
+          "Positions": [
+            115,
+            87,
+            86
+          ]
+        },
+        {
+          "ParticipantName": "Alexis Claude-Maurice",
+          "ParticiantId": 689065,
+          "TeamId": 8406,
+          "TeamColor": "#B93733",
+          "StatValue": 9.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2125,
+          "MatchesPlayed": 28,
+          "StatValueCount": 5,
+          "Rank": 23,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "FC Augsburg",
+          "Positions": [
+            86,
+            105,
+            107
+          ]
+        },
+        {
+          "ParticipantName": "Benedict Hollerbach",
+          "ParticiantId": 1185568,
+          "TeamId": 8149,
+          "TeamColor": "#E30613",
+          "StatValue": 9.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2554,
+          "MatchesPlayed": 34,
+          "StatValueCount": 8,
+          "Rank": 23,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "1. FC Union Berlin",
+          "Positions": [
+            106,
+            86
+          ]
+        },
+        {
+          "ParticipantName": "Deniz Undav",
+          "ParticiantId": 661519,
+          "TeamId": 10269,
+          "TeamColor": "#D30029",
+          "StatValue": 9.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1728,
+          "MatchesPlayed": 27,
+          "StatValueCount": 8,
+          "Rank": 23,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "VfB Stuttgart",
+          "Positions": [
+            115,
+            85
+          ]
+        },
+        {
+          "ParticipantName": "Loïs Openda",
+          "ParticiantId": 747767,
+          "TeamId": 178475,
+          "TeamColor": "#DD0741",
+          "StatValue": 9.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2463,
+          "MatchesPlayed": 33,
+          "StatValueCount": 8,
+          "Rank": 23,
+          "ParticipantCountryCode": "BEL",
+          "TeamName": "RB Leipzig",
+          "Positions": [
+            105,
+            107
+          ]
+        },
+        {
+          "ParticipantName": "Jonas Wind",
+          "ParticiantId": 889785,
+          "TeamId": 8721,
+          "TeamColor": "#65B32E",
+          "StatValue": 9.0,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 1971,
+          "MatchesPlayed": 31,
+          "StatValueCount": 7,
+          "Rank": 27,
+          "ParticipantCountryCode": "DEN",
+          "TeamName": "VfL Wolfsburg",
+          "Positions": [
+            105
+          ]
+        },
+        {
+          "ParticipantName": "Myron Boadu",
+          "ParticiantId": 866517,
+          "TeamId": 9911,
+          "TeamColor": "#0868B0",
+          "StatValue": 9.0,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 1043,
+          "MatchesPlayed": 19,
+          "StatValueCount": 5,
+          "Rank": 27,
+          "ParticipantCountryCode": "NED",
+          "TeamName": "VfL Bochum 1848",
+          "Positions": [
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Adam Hložek",
+          "ParticiantId": 969870,
+          "TeamId": 8226,
+          "TeamColor": "#005098",
+          "StatValue": 8.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1874,
+          "MatchesPlayed": 27,
+          "StatValueCount": 6,
+          "Rank": 29,
+          "ParticipantCountryCode": "CZE",
+          "TeamName": "TSG 1899 Hoffenheim",
+          "Positions": [
+            115,
+            85,
+            87
+          ]
+        },
+        {
+          "ParticipantName": "Jamie Gittens",
+          "ParticiantId": 1113692,
+          "TeamId": 9789,
+          "TeamColor": "#d8a000",
+          "StatValue": 8.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1785,
+          "MatchesPlayed": 32,
+          "StatValueCount": 7,
+          "Rank": 29,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Borussia Dortmund",
+          "Positions": [
+            87,
+            78,
+            82
+          ]
+        },
+        {
+          "ParticipantName": "Maximilian Beier",
+          "ParticiantId": 1047667,
+          "TeamId": 9789,
+          "TeamColor": "#d8a000",
+          "StatValue": 8.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1590,
+          "MatchesPlayed": 29,
+          "StatValueCount": 7,
+          "Rank": 29,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "Borussia Dortmund",
+          "Positions": [
+            84,
+            68,
+            106,
+            78
+          ]
+        },
+        {
+          "ParticipantName": "Phil Harres",
+          "ParticiantId": 1275291,
+          "TeamId": 8150,
+          "TeamColor": "#085080",
+          "StatValue": 8.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1544,
+          "MatchesPlayed": 26,
+          "StatValueCount": 6,
+          "Rank": 29,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "Holstein Kiel",
+          "Positions": [
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Victor Okoh Boniface",
+          "ParticiantId": 1035208,
+          "TeamId": 8178,
+          "TeamColor": "#cf1e1e",
+          "StatValue": 8.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1010,
+          "MatchesPlayed": 19,
+          "StatValueCount": 7,
+          "Rank": 29,
+          "ParticipantCountryCode": "NGA",
+          "TeamName": "Bayer 04 Leverkusen",
+          "Positions": [
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Vincenzo Grifo",
+          "ParticiantId": 400625,
+          "TeamId": 8358,
+          "TeamColor": "#BD1C2C",
+          "StatValue": 8.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2452,
+          "MatchesPlayed": 34,
+          "StatValueCount": 6,
+          "Rank": 29,
+          "ParticipantCountryCode": "ITA",
+          "TeamName": "Sport-Club Freiburg",
+          "Positions": [
+            87
+          ]
+        },
+        {
+          "ParticipantName": "Marvin Ducksch",
+          "ParticiantId": 343757,
+          "TeamId": 8697,
+          "TeamColor": "#007642",
+          "StatValue": 8.0,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 2433,
+          "MatchesPlayed": 32,
+          "StatValueCount": 8,
+          "Rank": 35,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "SV Werder Bremen",
+          "Positions": [
+            115,
+            85
+          ]
+        },
+        {
+          "ParticipantName": "Alexander Bernhardsson",
+          "ParticiantId": 1014688,
+          "TeamId": 8150,
+          "TeamColor": "#085080",
+          "StatValue": 7.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1271,
+          "MatchesPlayed": 19,
+          "StatValueCount": 6,
+          "Rank": 36,
+          "ParticipantCountryCode": "SWE",
+          "TeamName": "Holstein Kiel",
+          "Positions": [
+            83,
+            84,
+            72,
+            62,
+            88
+          ]
+        },
+        {
+          "ParticipantName": "Jae-Sung Lee",
+          "ParticiantId": 523749,
+          "TeamId": 9905,
+          "TeamColor": "#B8121C",
+          "StatValue": 7.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2661,
+          "MatchesPlayed": 33,
+          "StatValueCount": 6,
+          "Rank": 36,
+          "ParticipantCountryCode": "KOR",
+          "TeamName": "1. FSV Mainz 05",
+          "Positions": [
+            77,
+            86,
+            82,
+            105,
+            66
+          ]
+        },
+        {
+          "ParticipantName": "Karim Adeyemi",
+          "ParticiantId": 959594,
+          "TeamId": 9789,
+          "TeamColor": "#d8a000",
+          "StatValue": 7.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1438,
+          "MatchesPlayed": 25,
+          "StatValueCount": 5,
+          "Rank": 36,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "Borussia Dortmund",
+          "Positions": [
+            84,
+            103,
+            87,
+            104
+          ]
+        },
+        {
+          "ParticipantName": "Marius Bülter",
+          "ParticiantId": 626890,
+          "TeamId": 8226,
+          "TeamColor": "#005098",
+          "StatValue": 7.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1739,
+          "MatchesPlayed": 25,
+          "StatValueCount": 6,
+          "Rank": 36,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "TSG 1899 Hoffenheim",
+          "Positions": [
+            104,
+            87,
+            86
+          ]
+        },
+        {
+          "ParticipantName": "Samuel Essende",
+          "ParticiantId": 958232,
+          "TeamId": 8406,
+          "TeamColor": "#B93733",
+          "StatValue": 7.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1647,
+          "MatchesPlayed": 30,
+          "StatValueCount": 6,
+          "Rank": 36,
+          "ParticipantCountryCode": "COD",
+          "TeamName": "FC Augsburg",
+          "Positions": [
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Serge Gnabry",
+          "ParticiantId": 385437,
+          "TeamId": 9823,
+          "TeamColor": "#C60428",
+          "StatValue": 7.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1235,
+          "MatchesPlayed": 27,
+          "StatValueCount": 7,
+          "Rank": 36,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "Bayern München",
+          "Positions": [
+            85,
+            87
+          ]
+        },
+        {
+          "ParticipantName": "Andrej Ilić",
+          "ParticiantId": 1047670,
+          "TeamId": 8149,
+          "TeamColor": "#E30613",
+          "StatValue": 7.0,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 943,
+          "MatchesPlayed": 16,
+          "StatValueCount": 5,
+          "Rank": 42,
+          "ParticipantCountryCode": "SRB",
+          "TeamName": "1. FC Union Berlin",
+          "Positions": [
+            105
+          ]
+        },
+        {
+          "ParticipantName": "Phillip Tietz",
+          "ParticiantId": 686315,
+          "TeamId": 8406,
+          "TeamColor": "#B93733",
+          "StatValue": 7.0,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 1684,
+          "MatchesPlayed": 34,
+          "StatValueCount": 7,
+          "Rank": 42,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "FC Augsburg",
+          "Positions": [
+            104
+          ]
+        },
+        {
+          "ParticipantName": "Nadiem Amiri",
+          "ParticiantId": 614449,
+          "TeamId": 9905,
+          "TeamColor": "#B8121C",
+          "StatValue": 7.0,
+          "SubStatValue": 2.0,
+          "MinutesPlayed": 2481,
+          "MatchesPlayed": 30,
+          "StatValueCount": 7,
+          "Rank": 44,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "1. FSV Mainz 05",
+          "Positions": [
+            77,
+            95,
+            64
+          ]
+        },
+        {
+          "ParticipantName": "Marvin Pieringer",
+          "ParticiantId": 956913,
+          "TeamId": 94937,
+          "TeamColor": "#E20613",
+          "StatValue": 7.0,
+          "SubStatValue": 3.0,
+          "MinutesPlayed": 2223,
+          "MatchesPlayed": 31,
+          "StatValueCount": 7,
+          "Rank": 45,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "1. FC Heidenheim 1846",
+          "Positions": [
+            104,
+            95,
+            103
+          ]
+        },
+        {
+          "ParticipantName": "Enzo Millot",
+          "ParticiantId": 1050859,
+          "TeamId": 10269,
+          "TeamColor": "#D30029",
+          "StatValue": 6.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1850,
+          "MatchesPlayed": 29,
+          "StatValueCount": 6,
+          "Rank": 46,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "VfB Stuttgart",
+          "Positions": [
+            85,
+            77,
+            66,
+            104
+          ]
+        },
+        {
+          "ParticipantName": "Lucas Höler",
+          "ParticiantId": 556524,
+          "TeamId": 8358,
+          "TeamColor": "#BD1C2C",
+          "StatValue": 6.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1870,
+          "MatchesPlayed": 31,
+          "StatValueCount": 4,
+          "Rank": 46,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "Sport-Club Freiburg",
+          "Positions": [
+            115,
+            85
+          ]
+        },
+        {
+          "ParticipantName": "Marco Grüll",
+          "ParticiantId": 1024292,
+          "TeamId": 8697,
+          "TeamColor": "#007642",
+          "StatValue": 6.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1178,
+          "MatchesPlayed": 30,
+          "StatValueCount": 4,
+          "Rank": 46,
+          "ParticipantCountryCode": "AUT",
+          "TeamName": "SV Werder Bremen",
+          "Positions": [
+            87,
+            83,
+            106,
+            86
+          ]
+        },
+        {
+          "ParticipantName": "Morgan Guilavogui",
+          "ParticiantId": 1092680,
+          "TeamId": 8152,
+          "TeamColor": "#604734",
+          "StatValue": 6.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1813,
+          "MatchesPlayed": 25,
+          "StatValueCount": 5,
+          "Rank": 46,
+          "ParticipantCountryCode": "GUI",
+          "TeamName": "FC St. Pauli",
+          "Positions": [
+            86,
+            107,
+            78,
+            103
+          ]
+        },
+        {
+          "ParticipantName": "Tiago Tomás",
+          "ParticiantId": 1164506,
+          "TeamId": 8721,
+          "TeamColor": "#65B32E",
+          "StatValue": 6.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1892,
+          "MatchesPlayed": 32,
+          "StatValueCount": 6,
+          "Rank": 46,
+          "ParticipantCountryCode": "POR",
+          "TeamName": "VfL Wolfsburg",
+          "Positions": [
+            105,
+            83,
+            85
+          ]
+        },
+        {
+          "ParticipantName": "Steven Skrzybski",
+          "ParticiantId": 212982,
+          "TeamId": 8150,
+          "TeamColor": "#085080",
+          "StatValue": 6.0,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 1326,
+          "MatchesPlayed": 24,
+          "StatValueCount": 4,
+          "Rank": 51,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "Holstein Kiel",
+          "Positions": [
+            85,
+            73
+          ]
+        },
+        {
+          "ParticipantName": "Armin Gigović",
+          "ParticiantId": 1057426,
+          "TeamId": 8150,
+          "TeamColor": "#085080",
+          "StatValue": 5.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1906,
+          "MatchesPlayed": 31,
+          "StatValueCount": 5,
+          "Rank": 52,
+          "ParticipantCountryCode": "BIH",
+          "TeamName": "Holstein Kiel",
+          "Positions": [
+            64,
+            74,
+            85
+          ]
+        },
+        {
+          "ParticipantName": "Jeremie Frimpong",
+          "ParticiantId": 966018,
+          "TeamId": 8178,
+          "TeamColor": "#cf1e1e",
+          "StatValue": 5.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2322,
+          "MatchesPlayed": 33,
+          "StatValueCount": 5,
+          "Rank": 52,
+          "ParticipantCountryCode": "NED",
+          "TeamName": "Bayer 04 Leverkusen",
+          "Positions": [
+            32,
+            83
+          ]
+        },
+        {
+          "ParticipantName": "Julian Brandt",
+          "ParticiantId": 516846,
+          "TeamId": 9789,
+          "TeamColor": "#d8a000",
+          "StatValue": 5.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2318,
+          "MatchesPlayed": 30,
+          "StatValueCount": 5,
+          "Rank": 52,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "Borussia Dortmund",
+          "Positions": [
+            86,
+            77,
+            103
+          ]
+        },
+        {
+          "ParticipantName": "Kingsley Coman",
+          "ParticiantId": 429265,
+          "TeamId": 9823,
+          "TeamColor": "#C60428",
+          "StatValue": 5.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1281,
+          "MatchesPlayed": 28,
+          "StatValueCount": 5,
+          "Rank": 52,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Bayern München",
+          "Positions": [
+            72,
+            83,
+            78
+          ]
+        },
+        {
+          "ParticipantName": "Lukas Kübler",
+          "ParticiantId": 307209,
+          "TeamId": 8358,
+          "TeamColor": "#BD1C2C",
+          "StatValue": 5.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1849,
+          "MatchesPlayed": 28,
+          "StatValueCount": 3,
+          "Rank": 52,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "Sport-Club Freiburg",
+          "Positions": [
+            32
+          ]
+        },
+        {
+          "ParticipantName": "Mathias Honsak",
+          "ParticiantId": 557805,
+          "TeamId": 94937,
+          "TeamColor": "#E20613",
+          "StatValue": 5.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1177,
+          "MatchesPlayed": 22,
+          "StatValueCount": 5,
+          "Rank": 52,
+          "ParticipantCountryCode": "AUT",
+          "TeamName": "1. FC Heidenheim 1846",
+          "Positions": [
+            106,
+            87,
+            78,
+            84
+          ]
+        },
+        {
+          "ParticipantName": "Matús Bero",
+          "ParticiantId": 464981,
+          "TeamId": 9911,
+          "TeamColor": "#0868B0",
+          "StatValue": 5.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2569,
+          "MatchesPlayed": 30,
+          "StatValueCount": 5,
+          "Rank": 52,
+          "ParticipantCountryCode": "SVK",
+          "TeamName": "VfL Bochum 1848",
+          "Positions": [
+            64,
+            73,
+            86
+          ]
+        },
+        {
+          "ParticipantName": "Mitchell Weiser",
+          "ParticiantId": 298823,
+          "TeamId": 8697,
+          "TeamColor": "#007642",
+          "StatValue": 5.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2870,
+          "MatchesPlayed": 32,
+          "StatValueCount": 5,
+          "Rank": 52,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "SV Werder Bremen",
+          "Positions": [
+            53
+          ]
+        },
+        {
+          "ParticipantName": "Oliver Burke",
+          "ParticiantId": 609504,
+          "TeamId": 8697,
+          "TeamColor": "#007642",
+          "StatValue": 5.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 899,
+          "MatchesPlayed": 25,
+          "StatValueCount": 4,
+          "Rank": 52,
+          "ParticipantCountryCode": "SCO",
+          "TeamName": "SV Werder Bremen",
+          "Positions": [
+            104,
+            84,
+            83
+          ]
+        },
+        {
+          "ParticipantName": "Rasmus Kristensen",
+          "ParticiantId": 722207,
+          "TeamId": 9810,
+          "TeamColor": "#000000",
+          "StatValue": 5.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2515,
+          "MatchesPlayed": 30,
+          "StatValueCount": 5,
+          "Rank": 52,
+          "ParticipantCountryCode": "DEN",
+          "TeamName": "Eintracht Frankfurt",
+          "Positions": [
+            33,
+            32,
+            62
+          ]
+        },
+        {
+          "ParticipantName": "Tom Bischof",
+          "ParticiantId": 1286183,
+          "TeamId": 8226,
+          "TeamColor": "#005098",
+          "StatValue": 5.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2567,
+          "MatchesPlayed": 31,
+          "StatValueCount": 5,
+          "Rank": 52,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "TSG 1899 Hoffenheim",
+          "Positions": [
+            38,
+            66,
+            73,
+            32
+          ]
+        },
+        {
+          "ParticipantName": "Willi Orbán",
+          "ParticiantId": 278856,
+          "TeamId": 178475,
+          "TeamColor": "#DD0741",
+          "StatValue": 5.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2224,
+          "MatchesPlayed": 25,
+          "StatValueCount": 5,
+          "Rank": 52,
+          "ParticipantCountryCode": "HUN",
+          "TeamName": "RB Leipzig",
+          "Positions": [
+            34
+          ]
+        },
+        {
+          "ParticipantName": "Romano Schmid",
+          "ParticiantId": 749488,
+          "TeamId": 8697,
+          "TeamColor": "#007642",
+          "StatValue": 5.0,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 2839,
+          "MatchesPlayed": 32,
+          "StatValueCount": 5,
+          "Rank": 64,
+          "ParticipantCountryCode": "AUT",
+          "TeamName": "SV Werder Bremen",
+          "Positions": [
+            85,
+            88,
+            83,
+            73
+          ]
+        },
+        {
+          "ParticipantName": "Adrian Beck",
+          "ParticiantId": 794393,
+          "TeamId": 94937,
+          "TeamColor": "#E20613",
+          "StatValue": 4.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1594,
+          "MatchesPlayed": 32,
+          "StatValueCount": 3,
+          "Rank": 65,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "1. FC Heidenheim 1846",
+          "Positions": [
+            86,
+            74
+          ]
+        },
+        {
+          "ParticipantName": "Ansgar Knauff",
+          "ParticiantId": 1175708,
+          "TeamId": 9810,
+          "TeamColor": "#000000",
+          "StatValue": 4.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1602,
+          "MatchesPlayed": 30,
+          "StatValueCount": 3,
+          "Rank": 65,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "Eintracht Frankfurt",
+          "Positions": [
+            115,
+            103,
+            86,
+            87
+          ]
+        },
+        {
+          "ParticipantName": "Can Uzun",
+          "ParticiantId": 1367924,
+          "TeamId": 9810,
+          "TeamColor": "#000000",
+          "StatValue": 4.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 669,
+          "MatchesPlayed": 20,
+          "StatValueCount": 4,
+          "Rank": 65,
+          "ParticipantCountryCode": "TUR",
+          "TeamName": "Eintracht Frankfurt",
+          "Positions": [
+            86,
+            78,
+            107,
+            76
+          ]
+        },
+        {
+          "ParticipantName": "Felix Nmecha",
+          "ParticiantId": 966019,
+          "TeamId": 9789,
+          "TeamColor": "#d8a000",
+          "StatValue": 4.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1511,
+          "MatchesPlayed": 26,
+          "StatValueCount": 4,
+          "Rank": 65,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "Borussia Dortmund",
+          "Positions": [
+            66,
+            76
+          ]
+        },
+        {
+          "ParticipantName": "Franck Honorat",
+          "ParticiantId": 501543,
+          "TeamId": 9788,
+          "TeamColor": "#417E37",
+          "StatValue": 4.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1452,
+          "MatchesPlayed": 19,
+          "StatValueCount": 4,
+          "Rank": 65,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Borussia Mönchengladbach",
+          "Positions": [
+            83,
+            84,
+            104,
+            72
+          ]
+        },
+        {
+          "ParticipantName": "Gift Orban",
+          "ParticiantId": 1368557,
+          "TeamId": 8226,
+          "TeamColor": "#005098",
+          "StatValue": 4.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 690,
+          "MatchesPlayed": 13,
+          "StatValueCount": 4,
+          "Rank": 65,
+          "ParticipantCountryCode": "NGA",
+          "TeamName": "TSG 1899 Hoffenheim",
+          "Positions": [
+            106
+          ]
+        },
+        {
+          "ParticipantName": "Jan Schöppner",
+          "ParticiantId": 1002673,
+          "TeamId": 94937,
+          "TeamColor": "#E20613",
+          "StatValue": 4.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2686,
+          "MatchesPlayed": 33,
+          "StatValueCount": 4,
+          "Rank": 65,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "1. FC Heidenheim 1846",
+          "Positions": [
+            74,
+            64,
+            95
+          ]
+        },
+        {
+          "ParticipantName": "Leon Goretzka",
+          "ParticiantId": 343748,
+          "TeamId": 9823,
+          "TeamColor": "#C60428",
+          "StatValue": 4.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1316,
+          "MatchesPlayed": 26,
+          "StatValueCount": 3,
+          "Rank": 65,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "Bayern München",
+          "Positions": [
+            66,
+            85
+          ]
+        },
+        {
+          "ParticipantName": "Raphaël Guerreiro",
+          "ParticiantId": 352994,
+          "TeamId": 9823,
+          "TeamColor": "#C60428",
+          "StatValue": 4.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1581,
+          "MatchesPlayed": 23,
+          "StatValueCount": 3,
+          "Rank": 65,
+          "ParticipantCountryCode": "POR",
+          "TeamName": "Bayern München",
+          "Positions": [
+            85,
+            32,
+            83
+          ]
+        },
+        {
+          "ParticipantName": "Ridle Baku",
+          "ParticiantId": 883087,
+          "TeamId": 178475,
+          "TeamColor": "#DD0741",
+          "StatValue": 4.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2452,
+          "MatchesPlayed": 34,
+          "StatValueCount": 4,
+          "Rank": 65,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "RB Leipzig",
+          "Positions": [
+            32
+          ]
+        },
+        {
+          "ParticipantName": "Robin Hack",
+          "ParticiantId": 884919,
+          "TeamId": 9788,
+          "TeamColor": "#417E37",
+          "StatValue": 4.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2188,
+          "MatchesPlayed": 33,
+          "StatValueCount": 3,
+          "Rank": 65,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "Borussia Mönchengladbach",
+          "Positions": [
+            87
+          ]
+        },
+        {
+          "ParticipantName": "Aleix García",
+          "ParticiantId": 642551,
+          "TeamId": 8178,
+          "TeamColor": "#cf1e1e",
+          "StatValue": 3.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1451,
+          "MatchesPlayed": 28,
+          "StatValueCount": 3,
+          "Rank": 76,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Bayer 04 Leverkusen",
+          "Positions": [
+            66,
+            74
+          ]
+        },
+        {
+          "ParticipantName": "Antonio Nusa",
+          "ParticiantId": 1248482,
+          "TeamId": 178475,
+          "TeamColor": "#DD0741",
+          "StatValue": 3.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1557,
+          "MatchesPlayed": 25,
+          "StatValueCount": 3,
+          "Rank": 76,
+          "ParticipantCountryCode": "NOR",
+          "TeamName": "RB Leipzig",
+          "Positions": [
+            107,
+            78
+          ]
+        },
+        {
+          "ParticipantName": "Donyell Malen",
+          "ParticiantId": 660301,
+          "TeamId": 9789,
+          "TeamColor": "#d8a000",
+          "StatValue": 3.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 610,
+          "MatchesPlayed": 14,
+          "StatValueCount": 3,
+          "Rank": 76,
+          "ParticipantCountryCode": "NED",
+          "TeamName": "Borussia Dortmund",
+          "Positions": [
+            105,
+            103
+          ]
+        },
+        {
+          "ParticipantName": "Elias Saad",
+          "ParticiantId": 1285773,
+          "TeamId": 8152,
+          "TeamColor": "#604734",
+          "StatValue": 3.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 901,
+          "MatchesPlayed": 18,
+          "StatValueCount": 2,
+          "Rank": 76,
+          "ParticipantCountryCode": "TUN",
+          "TeamName": "FC St. Pauli",
+          "Positions": [
+            107,
+            104,
+            78,
+            86
+          ]
+        },
+        {
+          "ParticipantName": "Felix Agu",
+          "ParticiantId": 937368,
+          "TeamId": 8697,
+          "TeamColor": "#007642",
+          "StatValue": 3.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1762,
+          "MatchesPlayed": 22,
+          "StatValueCount": 3,
+          "Rank": 76,
+          "ParticipantCountryCode": "NGA",
+          "TeamName": "SV Werder Bremen",
+          "Positions": [
+            68
+          ]
+        },
+        {
+          "ParticipantName": "Haris Tabaković",
+          "ParticiantId": 388903,
+          "TeamId": 8226,
+          "TeamColor": "#005098",
+          "StatValue": 3.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 810,
+          "MatchesPlayed": 22,
+          "StatValueCount": 3,
+          "Rank": 76,
+          "ParticipantCountryCode": "BIH",
+          "TeamName": "TSG 1899 Hoffenheim",
+          "Positions": [
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Hugo Larsson",
+          "ParticiantId": 1339269,
+          "TeamId": 9810,
+          "TeamColor": "#000000",
+          "StatValue": 3.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2403,
+          "MatchesPlayed": 33,
+          "StatValueCount": 3,
+          "Rank": 76,
+          "ParticipantCountryCode": "SWE",
+          "TeamName": "Eintracht Frankfurt",
+          "Positions": [
+            66,
+            74
+          ]
+        },
+        {
+          "ParticipantName": "Jacob Bruun Larsen",
+          "ParticiantId": 655575,
+          "TeamId": 10269,
+          "TeamColor": "#D30029",
+          "StatValue": 3.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 801,
+          "MatchesPlayed": 27,
+          "StatValueCount": 3,
+          "Rank": 76,
+          "ParticipantCountryCode": "DEN",
+          "TeamName": "VfB Stuttgart",
+          "Positions": [
+            87,
+            83
+          ]
+        },
+        {
+          "ParticipantName": "Jeff Chabot",
+          "ParticiantId": 867080,
+          "TeamId": 10269,
+          "TeamColor": "#D30029",
+          "StatValue": 3.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2274,
+          "MatchesPlayed": 31,
+          "StatValueCount": 3,
+          "Rank": 76,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "VfB Stuttgart",
+          "Positions": [
+            36
+          ]
+        },
+        {
+          "ParticipantName": "Joakim Mæhle",
+          "ParticiantId": 759097,
+          "TeamId": 8721,
+          "TeamColor": "#65B32E",
+          "StatValue": 3.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2190,
+          "MatchesPlayed": 28,
+          "StatValueCount": 3,
+          "Rank": 76,
+          "ParticipantCountryCode": "DEN",
+          "TeamName": "VfL Wolfsburg",
+          "Positions": [
+            38,
+            79,
+            68,
+            62,
+            88
+          ]
+        },
+        {
+          "ParticipantName": "Jonathan Tah",
+          "ParticiantId": 469700,
+          "TeamId": 8178,
+          "TeamColor": "#cf1e1e",
+          "StatValue": 3.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2970,
+          "MatchesPlayed": 33,
+          "StatValueCount": 3,
+          "Rank": 76,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "Bayer 04 Leverkusen",
+          "Positions": [
+            36
+          ]
+        },
+        {
+          "ParticipantName": "Joshua Kimmich",
+          "ParticiantId": 460632,
+          "TeamId": 9823,
+          "TeamColor": "#C60428",
+          "StatValue": 3.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2847,
+          "MatchesPlayed": 33,
+          "StatValueCount": 3,
+          "Rank": 76,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "Bayern München",
+          "Positions": [
+            64,
+            32,
+            74
+          ]
+        },
+        {
+          "ParticipantName": "Justin Njinmah",
+          "ParticiantId": 1137364,
+          "TeamId": 8697,
+          "TeamColor": "#007642",
+          "StatValue": 3.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 945,
+          "MatchesPlayed": 26,
+          "StatValueCount": 3,
+          "Rank": 76,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "SV Werder Bremen",
+          "Positions": [
+            115,
+            82,
+            62
+          ]
+        },
+        {
+          "ParticipantName": "Keven Schlotterbeck",
+          "ParticiantId": 900523,
+          "TeamId": 8406,
+          "TeamColor": "#B93733",
+          "StatValue": 3.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1297,
+          "MatchesPlayed": 18,
+          "StatValueCount": 3,
+          "Rank": 76,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "FC Augsburg",
+          "Positions": [
+            35
+          ]
+        },
+        {
+          "ParticipantName": "Ko Itakura",
+          "ParticiantId": 620917,
+          "TeamId": 9788,
+          "TeamColor": "#417E37",
+          "StatValue": 3.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2790,
+          "MatchesPlayed": 31,
+          "StatValueCount": 3,
+          "Rank": 76,
+          "ParticipantCountryCode": "JPN",
+          "TeamName": "Borussia Mönchengladbach",
+          "Positions": [
+            34,
+            75
+          ]
+        },
+        {
+          "ParticipantName": "Léo Scienza",
+          "ParticiantId": 1202769,
+          "TeamId": 94937,
+          "TeamColor": "#E20613",
+          "StatValue": 3.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1153,
+          "MatchesPlayed": 25,
+          "StatValueCount": 3,
+          "Rank": 76,
+          "ParticipantCountryCode": "BRA",
+          "TeamName": "1. FC Heidenheim 1846",
+          "Positions": [
+            87,
+            86
+          ]
+        },
+        {
+          "ParticipantName": "Lukas Nmecha",
+          "ParticiantId": 861197,
+          "TeamId": 8721,
+          "TeamColor": "#65B32E",
+          "StatValue": 3.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 456,
+          "MatchesPlayed": 19,
+          "StatValueCount": 2,
+          "Rank": 76,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "VfL Wolfsburg",
+          "Positions": [
+            105
+          ]
+        },
+        {
+          "ParticipantName": "Mario Götze",
+          "ParticiantId": 177714,
+          "TeamId": 9810,
+          "TeamColor": "#000000",
+          "StatValue": 3.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1546,
+          "MatchesPlayed": 24,
+          "StatValueCount": 3,
+          "Rank": 76,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "Eintracht Frankfurt",
+          "Positions": [
+            84,
+            74
+          ]
+        },
+        {
+          "ParticipantName": "Mattias Svanberg",
+          "ParticiantId": 647900,
+          "TeamId": 8721,
+          "TeamColor": "#65B32E",
+          "StatValue": 3.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1221,
+          "MatchesPlayed": 20,
+          "StatValueCount": 3,
+          "Rank": 76,
+          "ParticipantCountryCode": "SWE",
+          "TeamName": "VfL Wolfsburg",
+          "Positions": [
+            64,
+            76,
+            87
+          ]
+        },
+        {
+          "ParticipantName": "Maximilian Arnold",
+          "ParticiantId": 298915,
+          "TeamId": 8721,
+          "TeamColor": "#65B32E",
+          "StatValue": 3.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2359,
+          "MatchesPlayed": 28,
+          "StatValueCount": 3,
+          "Rank": 76,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "VfL Wolfsburg",
+          "Positions": [
+            66
+          ]
+        },
+        {
+          "ParticipantName": "Michy Batshuayi",
+          "ParticiantId": 248689,
+          "TeamId": 9810,
+          "TeamColor": "#000000",
+          "StatValue": 3.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 298,
+          "MatchesPlayed": 10,
+          "StatValueCount": 3,
+          "Rank": 76,
+          "ParticipantCountryCode": "BEL",
+          "TeamName": "Eintracht Frankfurt",
+          "Positions": [
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Nathaniel Brown",
+          "ParticiantId": 1395447,
+          "TeamId": 9810,
+          "TeamColor": "#000000",
+          "StatValue": 3.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1953,
+          "MatchesPlayed": 26,
+          "StatValueCount": 3,
+          "Rank": 76,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "Eintracht Frankfurt",
+          "Positions": [
+            38,
+            68,
+            78,
+            85,
+            32
+          ]
+        },
+        {
+          "ParticipantName": "Nelson Weiper",
+          "ParticiantId": 1367614,
+          "TeamId": 9905,
+          "TeamColor": "#B8121C",
+          "StatValue": 3.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 697,
+          "MatchesPlayed": 23,
+          "StatValueCount": 3,
+          "Rank": 76,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "1. FSV Mainz 05",
+          "Positions": [
+            106
+          ]
+        },
+        {
+          "ParticipantName": "Oladapo Afolayan",
+          "ParticiantId": 823592,
+          "TeamId": 8152,
+          "TeamColor": "#604734",
+          "StatValue": 3.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1635,
+          "MatchesPlayed": 32,
+          "StatValueCount": 3,
+          "Rank": 76,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "FC St. Pauli",
+          "Positions": [
+            87,
+            104
+          ]
+        },
+        {
+          "ParticipantName": "Patrick Wimmer",
+          "ParticiantId": 1073498,
+          "TeamId": 8721,
+          "TeamColor": "#65B32E",
+          "StatValue": 3.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1781,
+          "MatchesPlayed": 29,
+          "StatValueCount": 2,
+          "Rank": 76,
+          "ParticipantCountryCode": "AUT",
+          "TeamName": "VfL Wolfsburg",
+          "Positions": [
+            83,
+            87,
+            72,
+            84,
+            73
+          ]
+        },
+        {
+          "ParticipantName": "Philipp Hofmann",
+          "ParticiantId": 290201,
+          "TeamId": 9911,
+          "TeamColor": "#0868B0",
+          "StatValue": 3.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2285,
+          "MatchesPlayed": 32,
+          "StatValueCount": 3,
+          "Rank": 76,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "VfL Bochum 1848",
+          "Positions": [
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Robin Koch",
+          "ParticiantId": 628201,
+          "TeamId": 9810,
+          "TeamColor": "#000000",
+          "StatValue": 3.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2589,
+          "MatchesPlayed": 30,
+          "StatValueCount": 3,
+          "Rank": 76,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "Eintracht Frankfurt",
+          "Positions": [
+            35
+          ]
+        },
+        {
+          "ParticipantName": "Tom Rothe",
+          "ParticiantId": 1282582,
+          "TeamId": 8149,
+          "TeamColor": "#E30613",
+          "StatValue": 3.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1671,
+          "MatchesPlayed": 26,
+          "StatValueCount": 3,
+          "Rank": 76,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "1. FC Union Berlin",
+          "Positions": [
+            38,
+            79,
+            68
+          ]
+        },
+        {
+          "ParticipantName": "Woo-Yeong Jeong",
+          "ParticiantId": 949673,
+          "TeamId": 8149,
+          "TeamColor": "#E30613",
+          "StatValue": 3.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1271,
+          "MatchesPlayed": 23,
+          "StatValueCount": 3,
+          "Rank": 76,
+          "ParticipantCountryCode": "KOR",
+          "TeamName": "1. FC Union Berlin",
+          "Positions": [
+            84,
+            104,
+            83
+          ]
+        },
+        {
+          "ParticipantName": "Johannes Eggestein",
+          "ParticiantId": 638127,
+          "TeamId": 8152,
+          "TeamColor": "#604734",
+          "StatValue": 3.0,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 1865,
+          "MatchesPlayed": 27,
+          "StatValueCount": 3,
+          "Rank": 105,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "FC St. Pauli",
+          "Positions": [
+            105
+          ]
+        },
+        {
+          "ParticipantName": "Paul Wanner",
+          "ParticiantId": 1327149,
+          "TeamId": 94937,
+          "TeamColor": "#E20613",
+          "StatValue": 3.0,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 1781,
+          "MatchesPlayed": 29,
+          "StatValueCount": 3,
+          "Rank": 105,
+          "ParticipantCountryCode": "AUT",
+          "TeamName": "1. FC Heidenheim 1846",
+          "Positions": [
+            64,
+            77,
+            85
+          ]
+        },
+        {
+          "ParticipantName": "Emre Can",
+          "ParticiantId": 307021,
+          "TeamId": 9789,
+          "TeamColor": "#d8a000",
+          "StatValue": 3.0,
+          "SubStatValue": 2.0,
+          "MinutesPlayed": 2102,
+          "MatchesPlayed": 31,
+          "StatValueCount": 3,
+          "Rank": 107,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "Borussia Dortmund",
+          "Positions": [
+            35
+          ]
+        },
+        {
+          "ParticipantName": "Kevin Stöger",
+          "ParticiantId": 276739,
+          "TeamId": 9788,
+          "TeamColor": "#417E37",
+          "StatValue": 3.0,
+          "SubStatValue": 2.0,
+          "MinutesPlayed": 1544,
+          "MatchesPlayed": 31,
+          "StatValueCount": 3,
+          "Rank": 107,
+          "ParticipantCountryCode": "AUT",
+          "TeamName": "Borussia Mönchengladbach",
+          "Positions": [
+            73,
+            64,
+            86,
+            87
+          ]
+        },
+        {
+          "ParticipantName": "Alejandro Grimaldo",
+          "ParticiantId": 288406,
+          "TeamId": 8178,
+          "TeamColor": "#cf1e1e",
+          "StatValue": 2.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2643,
+          "MatchesPlayed": 32,
+          "StatValueCount": 2,
+          "Rank": 109,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Bayer 04 Leverkusen",
+          "Positions": [
+            68,
+            38,
+            78
+          ]
+        },
+        {
+          "ParticipantName": "Amine Adli",
+          "ParticiantId": 1079557,
+          "TeamId": 8178,
+          "TeamColor": "#cf1e1e",
+          "StatValue": 2.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 759,
+          "MatchesPlayed": 20,
+          "StatValueCount": 2,
+          "Rank": 109,
+          "ParticipantCountryCode": "MAR",
+          "TeamName": "Bayer 04 Leverkusen",
+          "Positions": [
+            87,
+            83
+          ]
+        },
+        {
+          "ParticipantName": "Armindo Sieb",
+          "ParticiantId": 1191741,
+          "TeamId": 9905,
+          "TeamColor": "#B8121C",
+          "StatValue": 2.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 753,
+          "MatchesPlayed": 27,
+          "StatValueCount": 2,
+          "Rank": 109,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "1. FSV Mainz 05",
+          "Positions": [
+            103,
+            105
+          ]
+        },
+        {
+          "ParticipantName": "Atakan Karazor",
+          "ParticiantId": 684983,
+          "TeamId": 10269,
+          "TeamColor": "#D30029",
+          "StatValue": 2.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2626,
+          "MatchesPlayed": 32,
+          "StatValueCount": 2,
+          "Rank": 109,
+          "ParticipantCountryCode": "TUR",
+          "TeamName": "VfB Stuttgart",
+          "Positions": [
+            64,
+            74
+          ]
+        },
+        {
+          "ParticipantName": "Budu Zivzivadze",
+          "ParticiantId": 674242,
+          "TeamId": 94937,
+          "TeamColor": "#E20613",
+          "StatValue": 2.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 955,
+          "MatchesPlayed": 15,
+          "StatValueCount": 2,
+          "Rank": 109,
+          "ParticipantCountryCode": "GEO",
+          "TeamName": "1. FC Heidenheim 1846",
+          "Positions": [
+            106
+          ]
+        },
+        {
+          "ParticipantName": "Carlo Boukhalfa",
+          "ParticiantId": 1093255,
+          "TeamId": 8152,
+          "TeamColor": "#604734",
+          "StatValue": 2.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1655,
+          "MatchesPlayed": 25,
+          "StatValueCount": 2,
+          "Rank": 109,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "FC St. Pauli",
+          "Positions": [
+            86,
+            77,
+            106
+          ]
+        },
+        {
+          "ParticipantName": "Chris Führich",
+          "ParticiantId": 892679,
+          "TeamId": 10269,
+          "TeamColor": "#D30029",
+          "StatValue": 2.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1986,
+          "MatchesPlayed": 33,
+          "StatValueCount": 2,
+          "Rank": 109,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "VfB Stuttgart",
+          "Positions": [
+            87,
+            68,
+            86,
+            78
+          ]
+        },
+        {
+          "ParticipantName": "Christian Günter",
+          "ParticiantId": 355358,
+          "TeamId": 8358,
+          "TeamColor": "#BD1C2C",
+          "StatValue": 2.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2323,
+          "MatchesPlayed": 29,
+          "StatValueCount": 2,
+          "Rank": 109,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "Sport-Club Freiburg",
+          "Positions": [
+            38
+          ]
+        },
+        {
+          "ParticipantName": "Christoph Baumgartner",
+          "ParticiantId": 747718,
+          "TeamId": 178475,
+          "TeamColor": "#DD0741",
+          "StatValue": 2.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1606,
+          "MatchesPlayed": 31,
+          "StatValueCount": 2,
+          "Rank": 109,
+          "ParticipantCountryCode": "AUT",
+          "TeamName": "RB Leipzig",
+          "Positions": [
+            77,
+            85
+          ]
+        },
+        {
+          "ParticipantName": "Chukwubuike Adamu",
+          "ParticiantId": 882163,
+          "TeamId": 8358,
+          "TeamColor": "#BD1C2C",
+          "StatValue": 2.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1551,
+          "MatchesPlayed": 25,
+          "StatValueCount": 1,
+          "Rank": 109,
+          "ParticipantCountryCode": "AUT",
+          "TeamName": "Sport-Club Freiburg",
+          "Positions": [
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Danel Sinani",
+          "ParticiantId": 675023,
+          "TeamId": 8152,
+          "TeamColor": "#604734",
+          "StatValue": 2.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1249,
+          "MatchesPlayed": 26,
+          "StatValueCount": 2,
+          "Rank": 109,
+          "ParticipantCountryCode": "LUX",
+          "TeamName": "FC St. Pauli",
+          "Positions": [
+            84,
+            105,
+            103
+          ]
+        },
+        {
+          "ParticipantName": "Dani de Wit",
+          "ParticiantId": 813428,
+          "TeamId": 9911,
+          "TeamColor": "#0868B0",
+          "StatValue": 2.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1144,
+          "MatchesPlayed": 28,
+          "StatValueCount": 2,
+          "Rank": 109,
+          "ParticipantCountryCode": "NED",
+          "TeamName": "VfL Bochum 1848",
+          "Positions": [
+            85,
+            73,
+            115
+          ]
+        },
+        {
+          "ParticipantName": "David Zec",
+          "ParticiantId": 861541,
+          "TeamId": 8150,
+          "TeamColor": "#085080",
+          "StatValue": 2.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1545,
+          "MatchesPlayed": 18,
+          "StatValueCount": 2,
+          "Rank": 109,
+          "ParticipantCountryCode": "SVN",
+          "TeamName": "Holstein Kiel",
+          "Positions": [
+            36
+          ]
+        },
+        {
+          "ParticipantName": "Dayot Upamecano",
+          "ParticiantId": 658554,
+          "TeamId": 9823,
+          "TeamColor": "#C60428",
+          "StatValue": 2.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1761,
+          "MatchesPlayed": 20,
+          "StatValueCount": 2,
+          "Rank": 109,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Bayern München",
+          "Positions": [
+            34
+          ]
+        },
+        {
+          "ParticipantName": "Denis Vavro",
+          "ParticiantId": 442602,
+          "TeamId": 8721,
+          "TeamColor": "#65B32E",
+          "StatValue": 2.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2462,
+          "MatchesPlayed": 29,
+          "StatValueCount": 2,
+          "Rank": 109,
+          "ParticipantCountryCode": "SVK",
+          "TeamName": "VfL Wolfsburg",
+          "Positions": [
+            34
+          ]
+        },
+        {
+          "ParticipantName": "Derrick Köhn",
+          "ParticiantId": 860260,
+          "TeamId": 8697,
+          "TeamColor": "#007642",
+          "StatValue": 2.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1345,
+          "MatchesPlayed": 27,
+          "StatValueCount": 2,
+          "Rank": 109,
+          "ParticipantCountryCode": "GHA",
+          "TeamName": "SV Werder Bremen",
+          "Positions": [
+            68,
+            79,
+            38
+          ]
+        },
+        {
+          "ParticipantName": "Dominik Kohr",
+          "ParticiantId": 303905,
+          "TeamId": 9905,
+          "TeamColor": "#B8121C",
+          "StatValue": 2.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2304,
+          "MatchesPlayed": 28,
+          "StatValueCount": 2,
+          "Rank": 109,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "1. FSV Mainz 05",
+          "Positions": [
+            37
+          ]
+        },
+        {
+          "ParticipantName": "El Bilal Touré",
+          "ParticiantId": 1054114,
+          "TeamId": 10269,
+          "TeamColor": "#D30029",
+          "StatValue": 2.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 350,
+          "MatchesPlayed": 12,
+          "StatValueCount": 2,
+          "Rank": 109,
+          "ParticipantCountryCode": "MLI",
+          "TeamName": "VfB Stuttgart",
+          "Positions": [
+            88,
+            115,
+            86
+          ]
+        },
+        {
+          "ParticipantName": "Emiliano Buendía",
+          "ParticiantId": 610184,
+          "TeamId": 8178,
+          "TeamColor": "#cf1e1e",
+          "StatValue": 2.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 253,
+          "MatchesPlayed": 11,
+          "StatValueCount": 2,
+          "Rank": 109,
+          "ParticipantCountryCode": "ARG",
+          "TeamName": "Bayer 04 Leverkusen",
+          "Positions": [
+            87,
+            85,
+            78
+          ]
+        },
+        {
+          "ParticipantName": "Eric Dier",
+          "ParticiantId": 361315,
+          "TeamId": 9823,
+          "TeamColor": "#C60428",
+          "StatValue": 2.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1461,
+          "MatchesPlayed": 21,
+          "StatValueCount": 2,
+          "Rank": 109,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Bayern München",
+          "Positions": [
+            36
+          ]
+        },
+        {
+          "ParticipantName": "Finn Porath",
+          "ParticiantId": 721091,
+          "TeamId": 8150,
+          "TeamColor": "#085080",
+          "StatValue": 2.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1971,
+          "MatchesPlayed": 31,
+          "StatValueCount": 2,
+          "Rank": 109,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "Holstein Kiel",
+          "Positions": [
+            78,
+            62
+          ]
+        },
+        {
+          "ParticipantName": "Gerrit Holtmann",
+          "ParticiantId": 625091,
+          "TeamId": 9911,
+          "TeamColor": "#0868B0",
+          "StatValue": 2.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1137,
+          "MatchesPlayed": 23,
+          "StatValueCount": 2,
+          "Rank": 109,
+          "ParticipantCountryCode": "PHI",
+          "TeamName": "VfL Bochum 1848",
+          "Positions": [
+            87
+          ]
+        },
+        {
+          "ParticipantName": "Giorgos Masouras",
+          "ParticiantId": 575227,
+          "TeamId": 9911,
+          "TeamColor": "#0868B0",
+          "StatValue": 2.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1063,
+          "MatchesPlayed": 14,
+          "StatValueCount": 1,
+          "Rank": 109,
+          "ParticipantCountryCode": "GRE",
+          "TeamName": "VfL Bochum 1848",
+          "Positions": [
+            78,
+            72,
+            87,
+            104,
+            86,
+            83
+          ]
+        },
+        {
+          "ParticipantName": "Giovanni Reyna",
+          "ParticiantId": 1071179,
+          "TeamId": 9789,
+          "TeamColor": "#d8a000",
+          "StatValue": 2.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 342,
+          "MatchesPlayed": 16,
+          "StatValueCount": 2,
+          "Rank": 109,
+          "ParticipantCountryCode": "USA",
+          "TeamName": "Borussia Dortmund",
+          "Positions": [
+            85,
+            77
+          ]
+        },
+        {
+          "ParticipantName": "Granit Xhaka",
+          "ParticiantId": 207236,
+          "TeamId": 8178,
+          "TeamColor": "#cf1e1e",
+          "StatValue": 2.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2891,
+          "MatchesPlayed": 33,
+          "StatValueCount": 2,
+          "Rank": 109,
+          "ParticipantCountryCode": "SUI",
+          "TeamName": "Bayer 04 Leverkusen",
+          "Positions": [
+            64,
+            74
+          ]
+        },
+        {
+          "ParticipantName": "Ibrahima Sissoko",
+          "ParticiantId": 660327,
+          "TeamId": 9911,
+          "TeamColor": "#0868B0",
+          "StatValue": 2.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2624,
+          "MatchesPlayed": 32,
+          "StatValueCount": 2,
+          "Rank": 109,
+          "ParticipantCountryCode": "MLI",
+          "TeamName": "VfL Bochum 1848",
+          "Positions": [
+            75,
+            65,
+            35
+          ]
+        },
+        {
+          "ParticipantName": "Jamie Leweling",
+          "ParticiantId": 1074968,
+          "TeamId": 10269,
+          "TeamColor": "#D30029",
+          "StatValue": 2.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1675,
+          "MatchesPlayed": 27,
+          "StatValueCount": 2,
+          "Rank": 109,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "VfB Stuttgart",
+          "Positions": [
+            83,
+            87,
+            62,
+            84
+          ]
+        },
+        {
+          "ParticipantName": "Jean-Mattéo Bahoya",
+          "ParticiantId": 1393672,
+          "TeamId": 9810,
+          "TeamColor": "#000000",
+          "StatValue": 2.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 921,
+          "MatchesPlayed": 24,
+          "StatValueCount": 2,
+          "Rank": 109,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Eintracht Frankfurt",
+          "Positions": [
+            107,
+            86
+          ]
+        },
+        {
+          "ParticipantName": "Johan Manzambi",
+          "ParticiantId": 1520063,
+          "TeamId": 8358,
+          "TeamColor": "#BD1C2C",
+          "StatValue": 2.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 332,
+          "MatchesPlayed": 11,
+          "StatValueCount": 2,
+          "Rank": 109,
+          "ParticipantCountryCode": "SUI",
+          "TeamName": "Sport-Club Freiburg",
+          "Positions": [
+            66,
+            85,
+            87
+          ]
+        },
+        {
+          "ParticipantName": "Jonas Hofmann",
+          "ParticiantId": 331542,
+          "TeamId": 8178,
+          "TeamColor": "#cf1e1e",
+          "StatValue": 2.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 351,
+          "MatchesPlayed": 11,
+          "StatValueCount": 2,
+          "Rank": 109,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "Bayer 04 Leverkusen",
+          "Positions": [
+            84,
+            62
+          ]
+        },
+        {
+          "ParticipantName": "Julian Ryerson",
+          "ParticiantId": 659272,
+          "TeamId": 9789,
+          "TeamColor": "#d8a000",
+          "StatValue": 2.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2270,
+          "MatchesPlayed": 29,
+          "StatValueCount": 2,
+          "Rank": 109,
+          "ParticipantCountryCode": "NOR",
+          "TeamName": "Borussia Dortmund",
+          "Positions": [
+            62,
+            32,
+            71,
+            68
+          ]
+        },
+        {
+          "ParticipantName": "Keke Topp",
+          "ParticiantId": 1319717,
+          "TeamId": 8697,
+          "TeamColor": "#007642",
+          "StatValue": 2.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 238,
+          "MatchesPlayed": 19,
+          "StatValueCount": 2,
+          "Rank": 109,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "SV Werder Bremen",
+          "Positions": [
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Kilian Sildillia",
+          "ParticiantId": 1124533,
+          "TeamId": 8358,
+          "TeamColor": "#BD1C2C",
+          "StatValue": 2.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 792,
+          "MatchesPlayed": 21,
+          "StatValueCount": 2,
+          "Rank": 109,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Sport-Club Freiburg",
+          "Positions": [
+            32
+          ]
+        },
+        {
+          "ParticipantName": "Konrad Laimer",
+          "ParticiantId": 526827,
+          "TeamId": 9823,
+          "TeamColor": "#C60428",
+          "StatValue": 2.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1697,
+          "MatchesPlayed": 29,
+          "StatValueCount": 2,
+          "Rank": 109,
+          "ParticipantCountryCode": "AUT",
+          "TeamName": "Bayern München",
+          "Positions": [
+            32,
+            38,
+            83
+          ]
+        },
+        {
+          "ParticipantName": "Lasse Rosenboom",
+          "ParticiantId": 1368049,
+          "TeamId": 8150,
+          "TeamColor": "#085080",
+          "StatValue": 2.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1738,
+          "MatchesPlayed": 26,
+          "StatValueCount": 2,
+          "Rank": 109,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "Holstein Kiel",
+          "Positions": [
+            32,
+            62
+          ]
+        },
+        {
+          "ParticipantName": "Lászlo Bénes",
+          "ParticiantId": 629112,
+          "TeamId": 8149,
+          "TeamColor": "#E30613",
+          "StatValue": 2.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 573,
+          "MatchesPlayed": 23,
+          "StatValueCount": 2,
+          "Rank": 109,
+          "ParticipantCountryCode": "SVK",
+          "TeamName": "1. FC Union Berlin",
+          "Positions": [
+            66,
+            86,
+            75
+          ]
+        },
+        {
+          "ParticipantName": "Leonardo Bittencourt",
+          "ParticiantId": 260470,
+          "TeamId": 8697,
+          "TeamColor": "#007642",
+          "StatValue": 2.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 973,
+          "MatchesPlayed": 27,
+          "StatValueCount": 2,
+          "Rank": 109,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "SV Werder Bremen",
+          "Positions": [
+            64,
+            85
+          ]
+        },
+        {
+          "ParticipantName": "Leopold Querfeld",
+          "ParticiantId": 1199947,
+          "TeamId": 8149,
+          "TeamColor": "#E30613",
+          "StatValue": 2.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1742,
+          "MatchesPlayed": 27,
+          "StatValueCount": 2,
+          "Rank": 109,
+          "ParticipantCountryCode": "AUT",
+          "TeamName": "1. FC Union Berlin",
+          "Positions": [
+            35
+          ]
+        },
+        {
+          "ParticipantName": "Luca Kerber",
+          "ParticiantId": 1222166,
+          "TeamId": 94937,
+          "TeamColor": "#E20613",
+          "StatValue": 2.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 775,
+          "MatchesPlayed": 23,
+          "StatValueCount": 2,
+          "Rank": 109,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "1. FC Heidenheim 1846",
+          "Positions": [
+            73
+          ]
+        },
+        {
+          "ParticipantName": "Manolis Saliakas",
+          "ParticiantId": 530197,
+          "TeamId": 8152,
+          "TeamColor": "#604734",
+          "StatValue": 2.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2323,
+          "MatchesPlayed": 30,
+          "StatValueCount": 2,
+          "Rank": 109,
+          "ParticipantCountryCode": "GRE",
+          "TeamName": "FC St. Pauli",
+          "Positions": [
+            62,
+            32,
+            72
+          ]
+        },
+        {
+          "ParticipantName": "Martin Terrier",
+          "ParticiantId": 770136,
+          "TeamId": 8178,
+          "TeamColor": "#cf1e1e",
+          "StatValue": 2.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 583,
+          "MatchesPlayed": 15,
+          "StatValueCount": 2,
+          "Rank": 109,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Bayer 04 Leverkusen",
+          "Positions": [
+            84,
+            105
+          ]
+        },
+        {
+          "ParticipantName": "Matthias Ginter",
+          "ParticiantId": 303912,
+          "TeamId": 8358,
+          "TeamColor": "#BD1C2C",
+          "StatValue": 2.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2560,
+          "MatchesPlayed": 32,
+          "StatValueCount": 2,
+          "Rank": 109,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "Sport-Club Freiburg",
+          "Positions": [
+            34
+          ]
+        },
+        {
+          "ParticipantName": "Maximilian Eggestein",
+          "ParticiantId": 602523,
+          "TeamId": 8358,
+          "TeamColor": "#BD1C2C",
+          "StatValue": 2.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2855,
+          "MatchesPlayed": 33,
+          "StatValueCount": 2,
+          "Rank": 109,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "Sport-Club Freiburg",
+          "Positions": [
+            64
+          ]
+        },
+        {
+          "ParticipantName": "Mert Kömür",
+          "ParticiantId": 1453218,
+          "TeamId": 8406,
+          "TeamColor": "#B93733",
+          "StatValue": 2.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 646,
+          "MatchesPlayed": 20,
+          "StatValueCount": 2,
+          "Rank": 109,
+          "ParticipantCountryCode": "TUR",
+          "TeamName": "FC Augsburg",
+          "Positions": [
+            86,
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Michael Gregoritsch",
+          "ParticiantId": 198316,
+          "TeamId": 8358,
+          "TeamColor": "#BD1C2C",
+          "StatValue": 2.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 632,
+          "MatchesPlayed": 20,
+          "StatValueCount": 2,
+          "Rank": 109,
+          "ParticipantCountryCode": "AUT",
+          "TeamName": "Sport-Club Freiburg",
+          "Positions": [
+            105
+          ]
+        },
+        {
+          "ParticipantName": "Min-Jae Kim",
+          "ParticiantId": 828159,
+          "TeamId": 9823,
+          "TeamColor": "#C60428",
+          "StatValue": 2.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2289,
+          "MatchesPlayed": 27,
+          "StatValueCount": 2,
+          "Rank": 109,
+          "ParticipantCountryCode": "KOR",
+          "TeamName": "Bayern München",
+          "Positions": [
+            36
+          ]
+        },
+        {
+          "ParticipantName": "Nathan N'Goumou",
+          "ParticiantId": 979759,
+          "TeamId": 9788,
+          "TeamColor": "#417E37",
+          "StatValue": 2.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 827,
+          "MatchesPlayed": 19,
+          "StatValueCount": 2,
+          "Rank": 109,
+          "ParticipantCountryCode": "CMR",
+          "TeamName": "Borussia Mönchengladbach",
+          "Positions": [
+            105
+          ]
+        },
+        {
+          "ParticipantName": "Nathan Tella",
+          "ParticiantId": 877700,
+          "TeamId": 8178,
+          "TeamColor": "#cf1e1e",
+          "StatValue": 2.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1364,
+          "MatchesPlayed": 27,
+          "StatValueCount": 2,
+          "Rank": 109,
+          "ParticipantCountryCode": "NGA",
+          "TeamName": "Bayer 04 Leverkusen",
+          "Positions": [
+            86
+          ]
+        },
+        {
+          "ParticipantName": "Niklas Dorsch",
+          "ParticiantId": 674499,
+          "TeamId": 94937,
+          "TeamColor": "#E20613",
+          "StatValue": 2.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1377,
+          "MatchesPlayed": 23,
+          "StatValueCount": 2,
+          "Rank": 109,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "1. FC Heidenheim 1846",
+          "Positions": [
+            76,
+            66
+          ]
+        },
+        {
+          "ParticipantName": "Pavel Kaderábek",
+          "ParticiantId": 212156,
+          "TeamId": 8226,
+          "TeamColor": "#005098",
+          "StatValue": 2.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1574,
+          "MatchesPlayed": 24,
+          "StatValueCount": 2,
+          "Rank": 109,
+          "ParticipantCountryCode": "CZE",
+          "TeamName": "TSG 1899 Hoffenheim",
+          "Positions": [
+            32,
+            72,
+            33,
+            38
+          ]
+        },
+        {
+          "ParticipantName": "Piero Hincapié",
+          "ParticiantId": 1137667,
+          "TeamId": 8178,
+          "TeamColor": "#cf1e1e",
+          "StatValue": 2.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2670,
+          "MatchesPlayed": 32,
+          "StatValueCount": 2,
+          "Rank": 109,
+          "ParticipantCountryCode": "ECU",
+          "TeamName": "Bayer 04 Leverkusen",
+          "Positions": [
+            38,
+            36
+          ]
+        },
+        {
+          "ParticipantName": "Robert Andrich",
+          "ParticiantId": 411851,
+          "TeamId": 8178,
+          "TeamColor": "#cf1e1e",
+          "StatValue": 2.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1606,
+          "MatchesPlayed": 23,
+          "StatValueCount": 2,
+          "Rank": 109,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "Bayer 04 Leverkusen",
+          "Positions": [
+            35,
+            64
+          ]
+        },
+        {
+          "ParticipantName": "Rocco Reitz",
+          "ParticiantId": 1174726,
+          "TeamId": 9788,
+          "TeamColor": "#417E37",
+          "StatValue": 2.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1840,
+          "MatchesPlayed": 27,
+          "StatValueCount": 2,
+          "Rank": 109,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "Borussia Mönchengladbach",
+          "Positions": [
+            64,
+            73,
+            85
+          ]
+        },
+        {
+          "ParticipantName": "Sebastiaan Bornauw",
+          "ParticiantId": 922892,
+          "TeamId": 8721,
+          "TeamColor": "#65B32E",
+          "StatValue": 2.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 784,
+          "MatchesPlayed": 15,
+          "StatValueCount": 2,
+          "Rank": 109,
+          "ParticipantCountryCode": "BEL",
+          "TeamName": "VfL Wolfsburg",
+          "Positions": [
+            33
+          ]
+        },
+        {
+          "ParticipantName": "Tomás Čvančara",
+          "ParticiantId": 928696,
+          "TeamId": 9788,
+          "TeamColor": "#417E37",
+          "StatValue": 2.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 820,
+          "MatchesPlayed": 28,
+          "StatValueCount": 2,
+          "Rank": 109,
+          "ParticipantCountryCode": "CZE",
+          "TeamName": "Borussia Mönchengladbach",
+          "Positions": [
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Tuta",
+          "ParticiantId": 982158,
+          "TeamId": 9810,
+          "TeamColor": "#000000",
+          "StatValue": 2.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2275,
+          "MatchesPlayed": 30,
+          "StatValueCount": 2,
+          "Rank": 109,
+          "ParticipantCountryCode": "BRA",
+          "TeamName": "Eintracht Frankfurt",
+          "Positions": [
+            34
+          ]
+        },
+        {
+          "ParticipantName": "Waldemar Anton",
+          "ParticiantId": 664970,
+          "TeamId": 9789,
+          "TeamColor": "#d8a000",
+          "StatValue": 2.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1947,
+          "MatchesPlayed": 26,
+          "StatValueCount": 2,
+          "Rank": 109,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "Borussia Dortmund",
+          "Positions": [
+            35
+          ]
+        },
+        {
+          "ParticipantName": "Yussuf Poulsen",
+          "ParticiantId": 266527,
+          "TeamId": 178475,
+          "TeamColor": "#DD0741",
+          "StatValue": 2.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 362,
+          "MatchesPlayed": 22,
+          "StatValueCount": 2,
+          "Rank": 109,
+          "ParticipantCountryCode": "DEN",
+          "TeamName": "RB Leipzig",
+          "Positions": [
+            105
+          ]
+        },
+        {
+          "ParticipantName": "Jann-Fiete Arp",
+          "ParticiantId": 844432,
+          "TeamId": 8150,
+          "TeamColor": "#085080",
+          "StatValue": 2.0,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 697,
+          "MatchesPlayed": 23,
+          "StatValueCount": 2,
+          "Rank": 167,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "Holstein Kiel",
+          "Positions": [
+            85,
+            78,
+            82,
+            104,
+            72,
+            88
+          ]
+        },
+        {
+          "ParticipantName": "Lovro Majer",
+          "ParticiantId": 762721,
+          "TeamId": 8721,
+          "TeamColor": "#65B32E",
+          "StatValue": 2.0,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 303,
+          "MatchesPlayed": 9,
+          "StatValueCount": 1,
+          "Rank": 167,
+          "ParticipantCountryCode": "CRO",
+          "TeamName": "VfL Wolfsburg",
+          "Positions": [
+            85,
+            72
+          ]
+        },
+        {
+          "ParticipantName": "Maximilian Breunig",
+          "ParticiantId": 939409,
+          "TeamId": 94937,
+          "TeamColor": "#E20613",
+          "StatValue": 2.0,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 341,
+          "MatchesPlayed": 13,
+          "StatValueCount": 2,
+          "Rank": 167,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "1. FC Heidenheim 1846",
+          "Positions": [
+            105
+          ]
+        },
+        {
+          "ParticipantName": "Robert Skov",
+          "ParticiantId": 447959,
+          "TeamId": 8149,
+          "TeamColor": "#E30613",
+          "StatValue": 2.0,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 856,
+          "MatchesPlayed": 15,
+          "StatValueCount": 2,
+          "Rank": 167,
+          "ParticipantCountryCode": "DEN",
+          "TeamName": "1. FC Union Berlin",
+          "Positions": [
+            78
+          ]
+        },
+        {
+          "ParticipantName": "André Silva",
+          "ParticiantId": 388523,
+          "TeamId": 8697,
+          "TeamColor": "#007642",
+          "StatValue": 2.0,
+          "SubStatValue": 2.0,
+          "MinutesPlayed": 501,
+          "MatchesPlayed": 15,
+          "StatValueCount": 2,
+          "Rank": 171,
+          "ParticipantCountryCode": "POR",
+          "TeamName": "SV Werder Bremen",
+          "Positions": [
+            105
+          ]
+        },
+        {
+          "ParticipantName": "Aleksandar Pavlović",
+          "ParticiantId": 1473580,
+          "TeamId": 9823,
+          "TeamColor": "#C60428",
+          "StatValue": 1.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1456,
+          "MatchesPlayed": 21,
+          "StatValueCount": 1,
+          "Rank": 172,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "Bayern München",
+          "Positions": [
+            66,
+            74
+          ]
+        },
+        {
+          "ParticipantName": "Aljoscha Kemlein",
+          "ParticiantId": 1403332,
+          "TeamId": 8149,
+          "TeamColor": "#E30613",
+          "StatValue": 1.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 924,
+          "MatchesPlayed": 15,
+          "StatValueCount": 1,
+          "Rank": 172,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "1. FC Union Berlin",
+          "Positions": [
+            66,
+            75,
+            55
+          ]
+        },
+        {
+          "ParticipantName": "Alphonso Davies",
+          "ParticiantId": 751202,
+          "TeamId": 9823,
+          "TeamColor": "#C60428",
+          "StatValue": 1.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1561,
+          "MatchesPlayed": 19,
+          "StatValueCount": 1,
+          "Rank": 172,
+          "ParticipantCountryCode": "CAN",
+          "TeamName": "Bayern München",
+          "Positions": [
+            38
+          ]
+        },
+        {
+          "ParticipantName": "András Schäfer",
+          "ParticiantId": 836726,
+          "TeamId": 8149,
+          "TeamColor": "#E30613",
+          "StatValue": 1.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1535,
+          "MatchesPlayed": 26,
+          "StatValueCount": 1,
+          "Rank": 172,
+          "ParticipantCountryCode": "HUN",
+          "TeamName": "1. FC Union Berlin",
+          "Positions": [
+            64,
+            73,
+            84
+          ]
+        },
+        {
+          "ParticipantName": "Andreas Albers",
+          "ParticiantId": 179877,
+          "TeamId": 8152,
+          "TeamColor": "#604734",
+          "StatValue": 1.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 52,
+          "MatchesPlayed": 14,
+          "StatValueCount": 1,
+          "Rank": 172,
+          "ParticipantCountryCode": "DEN",
+          "TeamName": "FC St. Pauli",
+          "Positions": [
+            107
+          ]
+        },
+        {
+          "ParticipantName": "Andreas Hanche-Olsen",
+          "ParticiantId": 630286,
+          "TeamId": 9905,
+          "TeamColor": "#B8121C",
+          "StatValue": 1.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1279,
+          "MatchesPlayed": 22,
+          "StatValueCount": 1,
+          "Rank": 172,
+          "ParticipantCountryCode": "NOR",
+          "TeamName": "1. FSV Mainz 05",
+          "Positions": [
+            35
+          ]
+        },
+        {
+          "ParticipantName": "Andreas Skov Olsen",
+          "ParticiantId": 861932,
+          "TeamId": 8721,
+          "TeamColor": "#65B32E",
+          "StatValue": 1.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 532,
+          "MatchesPlayed": 12,
+          "StatValueCount": 1,
+          "Rank": 172,
+          "ParticipantCountryCode": "DEN",
+          "TeamName": "VfL Wolfsburg",
+          "Positions": [
+            83,
+            72
+          ]
+        },
+        {
+          "ParticipantName": "Andu Yobel Kelati",
+          "ParticiantId": 1253909,
+          "TeamId": 8150,
+          "TeamColor": "#085080",
+          "StatValue": 1.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 286,
+          "MatchesPlayed": 8,
+          "StatValueCount": 1,
+          "Rank": 172,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "Holstein Kiel",
+          "Positions": [
+            85,
+            73
+          ]
+        },
+        {
+          "ParticipantName": "Angelo Stiller",
+          "ParticiantId": 1071186,
+          "TeamId": 10269,
+          "TeamColor": "#D30029",
+          "StatValue": 1.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2743,
+          "MatchesPlayed": 32,
+          "StatValueCount": 1,
+          "Rank": 172,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "VfB Stuttgart",
+          "Positions": [
+            66,
+            76
+          ]
+        },
+        {
+          "ParticipantName": "Anthony Caci",
+          "ParticiantId": 771401,
+          "TeamId": 9905,
+          "TeamColor": "#B8121C",
+          "StatValue": 1.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2703,
+          "MatchesPlayed": 33,
+          "StatValueCount": 1,
+          "Rank": 172,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "1. FSV Mainz 05",
+          "Positions": [
+            71,
+            82,
+            62
+          ]
+        },
+        {
+          "ParticipantName": "Anthony Rouault",
+          "ParticiantId": 1079554,
+          "TeamId": 10269,
+          "TeamColor": "#D30029",
+          "StatValue": 1.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1212,
+          "MatchesPlayed": 18,
+          "StatValueCount": 1,
+          "Rank": 172,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "VfB Stuttgart",
+          "Positions": [
+            36
+          ]
+        },
+        {
+          "ParticipantName": "Anton Stach",
+          "ParticiantId": 881735,
+          "TeamId": 8226,
+          "TeamColor": "#005098",
+          "StatValue": 1.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2590,
+          "MatchesPlayed": 30,
+          "StatValueCount": 1,
+          "Rank": 172,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "TSG 1899 Hoffenheim",
+          "Positions": [
+            73,
+            84,
+            64,
+            72
+          ]
+        },
+        {
+          "ParticipantName": "Arthur Chaves",
+          "ParticiantId": 1355636,
+          "TeamId": 8226,
+          "TeamColor": "#005098",
+          "StatValue": 1.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2188,
+          "MatchesPlayed": 26,
+          "StatValueCount": 1,
+          "Rank": 172,
+          "ParticipantCountryCode": "BRA",
+          "TeamName": "TSG 1899 Hoffenheim",
+          "Positions": [
+            33
+          ]
+        },
+        {
+          "ParticipantName": "Bence Dárdai",
+          "ParticiantId": 1482729,
+          "TeamId": 8721,
+          "TeamColor": "#65B32E",
+          "StatValue": 1.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1312,
+          "MatchesPlayed": 21,
+          "StatValueCount": 1,
+          "Rank": 172,
+          "ParticipantCountryCode": "HUN",
+          "TeamName": "VfL Wolfsburg",
+          "Positions": [
+            64
+          ]
+        },
+        {
+          "ParticipantName": "Benedikt Pichler",
+          "ParticiantId": 803163,
+          "TeamId": 8150,
+          "TeamColor": "#085080",
+          "StatValue": 1.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 777,
+          "MatchesPlayed": 18,
+          "StatValueCount": 1,
+          "Rank": 172,
+          "ParticipantCountryCode": "AUT",
+          "TeamName": "Holstein Kiel",
+          "Positions": [
+            105
+          ]
+        },
+        {
+          "ParticipantName": "Carney Chukwuemeka",
+          "ParticiantId": 1089685,
+          "TeamId": 9789,
+          "TeamColor": "#d8a000",
+          "StatValue": 1.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 245,
+          "MatchesPlayed": 10,
+          "StatValueCount": 1,
+          "Rank": 172,
+          "ParticipantCountryCode": "AUT",
+          "TeamName": "Borussia Dortmund",
+          "Positions": [
+            86
+          ]
+        },
+        {
+          "ParticipantName": "Chrislain Matsima",
+          "ParticiantId": 1178512,
+          "TeamId": 8406,
+          "TeamColor": "#B93733",
+          "StatValue": 1.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2551,
+          "MatchesPlayed": 30,
+          "StatValueCount": 1,
+          "Rank": 172,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "FC Augsburg",
+          "Positions": [
+            35
+          ]
+        },
+        {
+          "ParticipantName": "Cristian Gamboa",
+          "ParticiantId": 114076,
+          "TeamId": 9911,
+          "TeamColor": "#0868B0",
+          "StatValue": 1.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 217,
+          "MatchesPlayed": 12,
+          "StatValueCount": 1,
+          "Rank": 172,
+          "ParticipantCountryCode": "CRC",
+          "TeamName": "VfL Bochum 1848",
+          "Positions": [
+            72
+          ]
+        },
+        {
+          "ParticipantName": "Daniel Svensson",
+          "ParticiantId": 1209228,
+          "TeamId": 9789,
+          "TeamColor": "#d8a000",
+          "StatValue": 1.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 779,
+          "MatchesPlayed": 12,
+          "StatValueCount": 1,
+          "Rank": 172,
+          "ParticipantCountryCode": "SWE",
+          "TeamName": "Borussia Dortmund",
+          "Positions": [
+            68,
+            79,
+            62,
+            37,
+            38,
+            32,
+            72
+          ]
+        },
+        {
+          "ParticipantName": "Danilho Doekhi",
+          "ParticiantId": 724196,
+          "TeamId": 8149,
+          "TeamColor": "#E30613",
+          "StatValue": 1.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 3060,
+          "MatchesPlayed": 34,
+          "StatValueCount": 1,
+          "Rank": 172,
+          "ParticipantCountryCode": "NED",
+          "TeamName": "1. FC Union Berlin",
+          "Positions": [
+            33
+          ]
+        },
+        {
+          "ParticipantName": "David Raum",
+          "ParticiantId": 806669,
+          "TeamId": 178475,
+          "TeamColor": "#DD0741",
+          "StatValue": 1.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1788,
+          "MatchesPlayed": 22,
+          "StatValueCount": 1,
+          "Rank": 172,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "RB Leipzig",
+          "Positions": [
+            38
+          ]
+        },
+        {
+          "ParticipantName": "Dimitrios Giannoulis",
+          "ParticiantId": 670009,
+          "TeamId": 8406,
+          "TeamColor": "#B93733",
+          "StatValue": 1.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2655,
+          "MatchesPlayed": 31,
+          "StatValueCount": 1,
+          "Rank": 172,
+          "ParticipantCountryCode": "GRE",
+          "TeamName": "FC Augsburg",
+          "Positions": [
+            68,
+            38,
+            78
+          ]
+        },
+        {
+          "ParticipantName": "Diogo Leite",
+          "ParticiantId": 824635,
+          "TeamId": 8149,
+          "TeamColor": "#E30613",
+          "StatValue": 1.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2548,
+          "MatchesPlayed": 30,
+          "StatValueCount": 1,
+          "Rank": 172,
+          "ParticipantCountryCode": "POR",
+          "TeamName": "1. FC Union Berlin",
+          "Positions": [
+            37
+          ]
+        },
+        {
+          "ParticipantName": "Ellyes Skhiri",
+          "ParticiantId": 574642,
+          "TeamId": 9810,
+          "TeamColor": "#000000",
+          "StatValue": 1.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2234,
+          "MatchesPlayed": 30,
+          "StatValueCount": 1,
+          "Rank": 172,
+          "ParticipantCountryCode": "TUN",
+          "TeamName": "Eintracht Frankfurt",
+          "Positions": [
+            66,
+            75,
+            35
+          ]
+        },
+        {
+          "ParticipantName": "Elvis Rexhbeçaj",
+          "ParticiantId": 839038,
+          "TeamId": 8406,
+          "TeamColor": "#B93733",
+          "StatValue": 1.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1792,
+          "MatchesPlayed": 27,
+          "StatValueCount": 1,
+          "Rank": 172,
+          "ParticipantCountryCode": "KVX",
+          "TeamName": "FC Augsburg",
+          "Positions": [
+            76,
+            64
+          ]
+        },
+        {
+          "ParticipantName": "Erhan Mašović",
+          "ParticiantId": 763313,
+          "TeamId": 9911,
+          "TeamColor": "#0868B0",
+          "StatValue": 1.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 907,
+          "MatchesPlayed": 16,
+          "StatValueCount": 1,
+          "Rank": 172,
+          "ParticipantCountryCode": "SRB",
+          "TeamName": "VfL Bochum 1848",
+          "Positions": [
+            34
+          ]
+        },
+        {
+          "ParticipantName": "Eric Smith",
+          "ParticiantId": 531327,
+          "TeamId": 8152,
+          "TeamColor": "#604734",
+          "StatValue": 1.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2829,
+          "MatchesPlayed": 32,
+          "StatValueCount": 1,
+          "Rank": 172,
+          "ParticipantCountryCode": "SWE",
+          "TeamName": "FC St. Pauli",
+          "Positions": [
+            35,
+            66,
+            74
+          ]
+        },
+        {
+          "ParticipantName": "Exequiel Palacios",
+          "ParticiantId": 693599,
+          "TeamId": 8178,
+          "TeamColor": "#cf1e1e",
+          "StatValue": 1.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1148,
+          "MatchesPlayed": 24,
+          "StatValueCount": 1,
+          "Rank": 172,
+          "ParticipantCountryCode": "ARG",
+          "TeamName": "Bayer 04 Leverkusen",
+          "Positions": [
+            64,
+            76
+          ]
+        },
+        {
+          "ParticipantName": "Fabian Rieder",
+          "ParticiantId": 1161211,
+          "TeamId": 10269,
+          "TeamColor": "#D30029",
+          "StatValue": 1.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 868,
+          "MatchesPlayed": 21,
+          "StatValueCount": 1,
+          "Rank": 172,
+          "ParticipantCountryCode": "SUI",
+          "TeamName": "VfB Stuttgart",
+          "Positions": [
+            84,
+            66,
+            103,
+            68
+          ]
+        },
+        {
+          "ParticipantName": "Fabio Chiarodia",
+          "ParticiantId": 1276331,
+          "TeamId": 9788,
+          "TeamColor": "#417E37",
+          "StatValue": 1.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 373,
+          "MatchesPlayed": 16,
+          "StatValueCount": 1,
+          "Rank": 172,
+          "ParticipantCountryCode": "ITA",
+          "TeamName": "Borussia Mönchengladbach",
+          "Positions": [
+            36
+          ]
+        },
+        {
+          "ParticipantName": "Farès Chaïbi",
+          "ParticiantId": 1345875,
+          "TeamId": 9810,
+          "TeamColor": "#000000",
+          "StatValue": 1.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1008,
+          "MatchesPlayed": 26,
+          "StatValueCount": 1,
+          "Rank": 172,
+          "ParticipantCountryCode": "ALG",
+          "TeamName": "Eintracht Frankfurt",
+          "Positions": [
+            64,
+            87,
+            77,
+            85,
+            78,
+            82
+          ]
+        },
+        {
+          "ParticipantName": "Felix Passlack",
+          "ParticiantId": 637753,
+          "TeamId": 9911,
+          "TeamColor": "#0868B0",
+          "StatValue": 1.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2346,
+          "MatchesPlayed": 31,
+          "StatValueCount": 1,
+          "Rank": 172,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "VfL Bochum 1848",
+          "Positions": [
+            62,
+            32,
+            72
+          ]
+        },
+        {
+          "ParticipantName": "Frans Krätzig",
+          "ParticiantId": 1459265,
+          "TeamId": 94937,
+          "TeamColor": "#E20613",
+          "StatValue": 1.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1281,
+          "MatchesPlayed": 17,
+          "StatValueCount": 1,
+          "Rank": 172,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "1. FC Heidenheim 1846",
+          "Positions": [
+            38,
+            77,
+            66
+          ]
+        },
+        {
+          "ParticipantName": "Hiroki Ito",
+          "ParticiantId": 851626,
+          "TeamId": 9823,
+          "TeamColor": "#C60428",
+          "StatValue": 1.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 249,
+          "MatchesPlayed": 6,
+          "StatValueCount": 1,
+          "Rank": 172,
+          "ParticipantCountryCode": "JPN",
+          "TeamName": "Bayern München",
+          "Positions": [
+            36,
+            38
+          ]
+        },
+        {
+          "ParticipantName": "Igor Matanović",
+          "ParticiantId": 1210893,
+          "TeamId": 9810,
+          "TeamColor": "#000000",
+          "StatValue": 1.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 300,
+          "MatchesPlayed": 16,
+          "StatValueCount": 1,
+          "Rank": 172,
+          "ParticipantCountryCode": "CRO",
+          "TeamName": "Eintracht Frankfurt",
+          "Positions": [
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Jakov Medić",
+          "ParticiantId": 824717,
+          "TeamId": 9911,
+          "TeamColor": "#0868B0",
+          "StatValue": 1.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1604,
+          "MatchesPlayed": 23,
+          "StatValueCount": 1,
+          "Rank": 172,
+          "ParticipantCountryCode": "CRO",
+          "TeamName": "VfL Bochum 1848",
+          "Positions": [
+            34
+          ]
+        },
+        {
+          "ParticipantName": "Jeffrey Gouweleeuw",
+          "ParticiantId": 245315,
+          "TeamId": 8406,
+          "TeamColor": "#B93733",
+          "StatValue": 1.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2945,
+          "MatchesPlayed": 33,
+          "StatValueCount": 1,
+          "Rank": 172,
+          "ParticipantCountryCode": "NED",
+          "TeamName": "FC Augsburg",
+          "Positions": [
+            35
+          ]
+        },
+        {
+          "ParticipantName": "Josha Vagnoman",
+          "ParticiantId": 928454,
+          "TeamId": 10269,
+          "TeamColor": "#D30029",
+          "StatValue": 1.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1835,
+          "MatchesPlayed": 26,
+          "StatValueCount": 1,
+          "Rank": 172,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "VfB Stuttgart",
+          "Positions": [
+            32,
+            62,
+            68
+          ]
+        },
+        {
+          "ParticipantName": "Julián Malatini",
+          "ParticiantId": 1201408,
+          "TeamId": 8697,
+          "TeamColor": "#007642",
+          "StatValue": 1.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 452,
+          "MatchesPlayed": 10,
+          "StatValueCount": 1,
+          "Rank": 172,
+          "ParticipantCountryCode": "ARG",
+          "TeamName": "SV Werder Bremen",
+          "Positions": [
+            33
+          ]
+        },
+        {
+          "ParticipantName": "Justin Diehl",
+          "ParticiantId": 1434478,
+          "TeamId": 10269,
+          "TeamColor": "#D30029",
+          "StatValue": 1.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 98,
+          "MatchesPlayed": 6,
+          "StatValueCount": 1,
+          "Rank": 172,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "VfB Stuttgart",
+          "Positions": [
+            87,
+            106
+          ]
+        },
+        {
+          "ParticipantName": "Kevin Behrens",
+          "ParticiantId": 614923,
+          "TeamId": 8721,
+          "TeamColor": "#65B32E",
+          "StatValue": 1.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 154,
+          "MatchesPlayed": 18,
+          "StatValueCount": 1,
+          "Rank": 172,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "VfL Wolfsburg",
+          "Positions": [
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Kevin Kampl",
+          "ParticiantId": 185175,
+          "TeamId": 178475,
+          "TeamColor": "#DD0741",
+          "StatValue": 1.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1596,
+          "MatchesPlayed": 26,
+          "StatValueCount": 1,
+          "Rank": 172,
+          "ParticipantCountryCode": "SVN",
+          "TeamName": "RB Leipzig",
+          "Positions": [
+            76
+          ]
+        },
+        {
+          "ParticipantName": "Kilian Fischer",
+          "ParticiantId": 1187389,
+          "TeamId": 8721,
+          "TeamColor": "#65B32E",
+          "StatValue": 1.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2306,
+          "MatchesPlayed": 32,
+          "StatValueCount": 1,
+          "Rank": 172,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "VfL Wolfsburg",
+          "Positions": [
+            32
+          ]
+        },
+        {
+          "ParticipantName": "Koji Miyoshi",
+          "ParticiantId": 620914,
+          "TeamId": 9911,
+          "TeamColor": "#0868B0",
+          "StatValue": 1.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 459,
+          "MatchesPlayed": 15,
+          "StatValueCount": 1,
+          "Rank": 172,
+          "ParticipantCountryCode": "JPN",
+          "TeamName": "VfL Bochum 1848",
+          "Positions": [
+            83,
+            85,
+            72
+          ]
+        },
+        {
+          "ParticipantName": "Lars Ritzka",
+          "ParticiantId": 825806,
+          "TeamId": 8152,
+          "TeamColor": "#604734",
+          "StatValue": 1.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 919,
+          "MatchesPlayed": 21,
+          "StatValueCount": 1,
+          "Rank": 172,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "FC St. Pauli",
+          "Positions": [
+            68,
+            36,
+            79
+          ]
+        },
+        {
+          "ParticipantName": "Leonidas Stergiou",
+          "ParticiantId": 1019947,
+          "TeamId": 10269,
+          "TeamColor": "#D30029",
+          "StatValue": 1.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 855,
+          "MatchesPlayed": 12,
+          "StatValueCount": 1,
+          "Rank": 172,
+          "ParticipantCountryCode": "SUI",
+          "TeamName": "VfB Stuttgart",
+          "Positions": [
+            32
+          ]
+        },
+        {
+          "ParticipantName": "Lukas Daschner",
+          "ParticiantId": 836786,
+          "TeamId": 9911,
+          "TeamColor": "#0868B0",
+          "StatValue": 1.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 405,
+          "MatchesPlayed": 14,
+          "StatValueCount": 1,
+          "Rank": 172,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "VfL Bochum 1848",
+          "Positions": [
+            65,
+            75,
+            86
+          ]
+        },
+        {
+          "ParticipantName": "Lukas Klostermann",
+          "ParticiantId": 526657,
+          "TeamId": 178475,
+          "TeamColor": "#DD0741",
+          "StatValue": 1.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1833,
+          "MatchesPlayed": 28,
+          "StatValueCount": 1,
+          "Rank": 172,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "RB Leipzig",
+          "Positions": [
+            32
+          ]
+        },
+        {
+          "ParticipantName": "Lukas Ullrich",
+          "ParticiantId": 1398483,
+          "TeamId": 9788,
+          "TeamColor": "#417E37",
+          "StatValue": 1.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1916,
+          "MatchesPlayed": 26,
+          "StatValueCount": 1,
+          "Rank": 172,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "Borussia Mönchengladbach",
+          "Positions": [
+            38,
+            68,
+            79
+          ]
+        },
+        {
+          "ParticipantName": "Lutsharel Geertruida",
+          "ParticiantId": 881640,
+          "TeamId": 178475,
+          "TeamColor": "#DD0741",
+          "StatValue": 1.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1557,
+          "MatchesPlayed": 24,
+          "StatValueCount": 1,
+          "Rank": 172,
+          "ParticipantCountryCode": "NED",
+          "TeamName": "RB Leipzig",
+          "Positions": [
+            34,
+            32,
+            66
+          ]
+        },
+        {
+          "ParticipantName": "Mahmoud Dahoud",
+          "ParticiantId": 469701,
+          "TeamId": 9810,
+          "TeamColor": "#000000",
+          "StatValue": 1.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 362,
+          "MatchesPlayed": 9,
+          "StatValueCount": 1,
+          "Rank": 172,
+          "ParticipantCountryCode": "SYR",
+          "TeamName": "Eintracht Frankfurt",
+          "Positions": [
+            66
+          ]
+        },
+        {
+          "ParticipantName": "Marcel Sabitzer",
+          "ParticiantId": 215151,
+          "TeamId": 9789,
+          "TeamColor": "#d8a000",
+          "StatValue": 1.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1613,
+          "MatchesPlayed": 26,
+          "StatValueCount": 1,
+          "Rank": 172,
+          "ParticipantCountryCode": "AUT",
+          "TeamName": "Borussia Dortmund",
+          "Positions": [
+            64,
+            87,
+            73,
+            86
+          ]
+        },
+        {
+          "ParticipantName": "Marin Ljubičić",
+          "ParticiantId": 1242198,
+          "TeamId": 8149,
+          "TeamColor": "#E30613",
+          "StatValue": 1.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 271,
+          "MatchesPlayed": 13,
+          "StatValueCount": 1,
+          "Rank": 172,
+          "ParticipantCountryCode": "CRO",
+          "TeamName": "1. FC Union Berlin",
+          "Positions": [
+            104,
+            87
+          ]
+        },
+        {
+          "ParticipantName": "Marius Wolf",
+          "ParticiantId": 556029,
+          "TeamId": 8406,
+          "TeamColor": "#B93733",
+          "StatValue": 1.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2164,
+          "MatchesPlayed": 32,
+          "StatValueCount": 1,
+          "Rank": 172,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "FC Augsburg",
+          "Positions": [
+            62,
+            68
+          ]
+        },
+        {
+          "ParticipantName": "Max Geschwill",
+          "ParticiantId": 1222134,
+          "TeamId": 8150,
+          "TeamColor": "#085080",
+          "StatValue": 1.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1284,
+          "MatchesPlayed": 19,
+          "StatValueCount": 1,
+          "Rank": 172,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "Holstein Kiel",
+          "Positions": [
+            36
+          ]
+        },
+        {
+          "ParticipantName": "Max Rosenfelder",
+          "ParticiantId": 1281107,
+          "TeamId": 8358,
+          "TeamColor": "#BD1C2C",
+          "StatValue": 1.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1243,
+          "MatchesPlayed": 25,
+          "StatValueCount": 1,
+          "Rank": 172,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "Sport-Club Freiburg",
+          "Positions": [
+            36
+          ]
+        },
+        {
+          "ParticipantName": "Maxim Leitsch",
+          "ParticiantId": 772005,
+          "TeamId": 9905,
+          "TeamColor": "#B8121C",
+          "StatValue": 1.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 670,
+          "MatchesPlayed": 14,
+          "StatValueCount": 1,
+          "Rank": 172,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "1. FSV Mainz 05",
+          "Positions": [
+            37
+          ]
+        },
+        {
+          "ParticipantName": "Maximilian Mittelstädt",
+          "ParticiantId": 614384,
+          "TeamId": 10269,
+          "TeamColor": "#D30029",
+          "StatValue": 1.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2475,
+          "MatchesPlayed": 31,
+          "StatValueCount": 1,
+          "Rank": 172,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "VfB Stuttgart",
+          "Positions": [
+            38,
+            68,
+            37
+          ]
+        },
+        {
+          "ParticipantName": "Mërgim Berisha",
+          "ParticiantId": 597737,
+          "TeamId": 8406,
+          "TeamColor": "#B93733",
+          "StatValue": 1.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 368,
+          "MatchesPlayed": 13,
+          "StatValueCount": 1,
+          "Rank": 172,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "FC Augsburg",
+          "Positions": [
+            105
+          ]
+        },
+        {
+          "ParticipantName": "Moritz Broschinski",
+          "ParticiantId": 936618,
+          "TeamId": 9911,
+          "TeamColor": "#0868B0",
+          "StatValue": 1.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1384,
+          "MatchesPlayed": 33,
+          "StatValueCount": 1,
+          "Rank": 172,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "VfL Bochum 1848",
+          "Positions": [
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Nico Elvedi",
+          "ParticiantId": 517346,
+          "TeamId": 9788,
+          "TeamColor": "#417E37",
+          "StatValue": 1.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2136,
+          "MatchesPlayed": 25,
+          "StatValueCount": 1,
+          "Rank": 172,
+          "ParticipantCountryCode": "SUI",
+          "TeamName": "Borussia Mönchengladbach",
+          "Positions": [
+            35
+          ]
+        },
+        {
+          "ParticipantName": "Nnamdi Collins",
+          "ParticiantId": 1176780,
+          "TeamId": 9810,
+          "TeamColor": "#000000",
+          "StatValue": 1.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1485,
+          "MatchesPlayed": 24,
+          "StatValueCount": 1,
+          "Rank": 172,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "Eintracht Frankfurt",
+          "Positions": [
+            33,
+            32,
+            38
+          ]
+        },
+        {
+          "ParticipantName": "Noah Weißhaupt",
+          "ParticiantId": 1231555,
+          "TeamId": 8152,
+          "TeamColor": "#604734",
+          "StatValue": 1.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1246,
+          "MatchesPlayed": 22,
+          "StatValueCount": 1,
+          "Rank": 172,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "FC St. Pauli",
+          "Positions": [
+            87,
+            83,
+            78
+          ]
+        },
+        {
+          "ParticipantName": "Nordi Mukiele",
+          "ParticiantId": 602304,
+          "TeamId": 8178,
+          "TeamColor": "#cf1e1e",
+          "StatValue": 1.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 896,
+          "MatchesPlayed": 15,
+          "StatValueCount": 1,
+          "Rank": 172,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Bayer 04 Leverkusen",
+          "Positions": [
+            32,
+            34
+          ]
+        },
+        {
+          "ParticipantName": "Oscar Højlund",
+          "ParticiantId": 1336529,
+          "TeamId": 9810,
+          "TeamColor": "#000000",
+          "StatValue": 1.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 714,
+          "MatchesPlayed": 20,
+          "StatValueCount": 1,
+          "Rank": 172,
+          "ParticipantCountryCode": "DEN",
+          "TeamName": "Eintracht Frankfurt",
+          "Positions": [
+            74,
+            64
+          ]
+        },
+        {
+          "ParticipantName": "Patrick Erras",
+          "ParticiantId": 673377,
+          "TeamId": 8150,
+          "TeamColor": "#085080",
+          "StatValue": 1.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 833,
+          "MatchesPlayed": 10,
+          "StatValueCount": 1,
+          "Rank": 172,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "Holstein Kiel",
+          "Positions": [
+            35
+          ]
+        },
+        {
+          "ParticipantName": "Patrick Mainka",
+          "ParticiantId": 423624,
+          "TeamId": 94937,
+          "TeamColor": "#E20613",
+          "StatValue": 1.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 3060,
+          "MatchesPlayed": 34,
+          "StatValueCount": 1,
+          "Rank": 172,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "1. FC Heidenheim 1846",
+          "Positions": [
+            34
+          ]
+        },
+        {
+          "ParticipantName": "Patrick Osterhage",
+          "ParticiantId": 1075815,
+          "TeamId": 8358,
+          "TeamColor": "#BD1C2C",
+          "StatValue": 1.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2274,
+          "MatchesPlayed": 30,
+          "StatValueCount": 1,
+          "Rank": 172,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "Sport-Club Freiburg",
+          "Positions": [
+            66
+          ]
+        },
+        {
+          "ParticipantName": "Philipp Lienhart",
+          "ParticiantId": 643724,
+          "TeamId": 8358,
+          "TeamColor": "#BD1C2C",
+          "StatValue": 1.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2771,
+          "MatchesPlayed": 32,
+          "StatValueCount": 1,
+          "Rank": 172,
+          "ParticipantCountryCode": "AUT",
+          "TeamName": "Sport-Club Freiburg",
+          "Positions": [
+            36
+          ]
+        },
+        {
+          "ParticipantName": "Philipp Sander",
+          "ParticiantId": 951918,
+          "TeamId": 9788,
+          "TeamColor": "#417E37",
+          "StatValue": 1.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1400,
+          "MatchesPlayed": 27,
+          "StatValueCount": 1,
+          "Rank": 172,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "Borussia Mönchengladbach",
+          "Positions": [
+            33,
+            64,
+            32
+          ]
+        },
+        {
+          "ParticipantName": "Phillipp Mwene",
+          "ParticiantId": 423812,
+          "TeamId": 9905,
+          "TeamColor": "#B8121C",
+          "StatValue": 1.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2617,
+          "MatchesPlayed": 32,
+          "StatValueCount": 1,
+          "Rank": 172,
+          "ParticipantCountryCode": "AUT",
+          "TeamName": "1. FSV Mainz 05",
+          "Positions": [
+            79,
+            38,
+            62,
+            88,
+            68
+          ]
+        },
+        {
+          "ParticipantName": "Ramy Bensebaini",
+          "ParticiantId": 559065,
+          "TeamId": 9789,
+          "TeamColor": "#d8a000",
+          "StatValue": 1.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2023,
+          "MatchesPlayed": 31,
+          "StatValueCount": 1,
+          "Rank": 172,
+          "ParticipantCountryCode": "ALG",
+          "TeamName": "Borussia Dortmund",
+          "Positions": [
+            37,
+            68
+          ]
+        },
+        {
+          "ParticipantName": "Rani Khedira",
+          "ParticiantId": 304348,
+          "TeamId": 8149,
+          "TeamColor": "#E30613",
+          "StatValue": 1.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2727,
+          "MatchesPlayed": 32,
+          "StatValueCount": 1,
+          "Rank": 172,
+          "ParticipantCountryCode": "TUN",
+          "TeamName": "1. FC Union Berlin",
+          "Positions": [
+            64,
+            75,
+            85
+          ]
+        },
+        {
+          "ParticipantName": "Shio Fukuda",
+          "ParticiantId": 1477956,
+          "TeamId": 9788,
+          "TeamColor": "#417E37",
+          "StatValue": 1.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 55,
+          "MatchesPlayed": 6,
+          "StatValueCount": 1,
+          "Rank": 172,
+          "ParticipantCountryCode": "JPN",
+          "TeamName": "Borussia Mönchengladbach",
+          "Positions": [
+            104
+          ]
+        },
+        {
+          "ParticipantName": "Siebe van der Heyden",
+          "ParticiantId": 768432,
+          "TeamId": 8152,
+          "TeamColor": "#604734",
+          "StatValue": 1.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 876,
+          "MatchesPlayed": 13,
+          "StatValueCount": 1,
+          "Rank": 172,
+          "ParticipantCountryCode": "BEL",
+          "TeamName": "FC St. Pauli",
+          "Positions": [
+            37,
+            38
+          ]
+        },
+        {
+          "ParticipantName": "Sirlord Conteh",
+          "ParticiantId": 673432,
+          "TeamId": 94937,
+          "TeamColor": "#E20613",
+          "StatValue": 1.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 873,
+          "MatchesPlayed": 29,
+          "StatValueCount": 1,
+          "Rank": 172,
+          "ParticipantCountryCode": "SLE",
+          "TeamName": "1. FC Heidenheim 1846",
+          "Positions": [
+            84
+          ]
+        },
+        {
+          "ParticipantName": "Stefan Lainer",
+          "ParticiantId": 195206,
+          "TeamId": 9788,
+          "TeamColor": "#417E37",
+          "StatValue": 1.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 745,
+          "MatchesPlayed": 21,
+          "StatValueCount": 1,
+          "Rank": 172,
+          "ParticipantCountryCode": "AUT",
+          "TeamName": "Borussia Mönchengladbach",
+          "Positions": [
+            32
+          ]
+        },
+        {
+          "ParticipantName": "Steve Mounié",
+          "ParticiantId": 478527,
+          "TeamId": 8406,
+          "TeamColor": "#B93733",
+          "StatValue": 1.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 334,
+          "MatchesPlayed": 16,
+          "StatValueCount": 1,
+          "Rank": 172,
+          "ParticipantCountryCode": "BEN",
+          "TeamName": "FC Augsburg",
+          "Positions": [
+            105
+          ]
+        },
+        {
+          "ParticipantName": "Thomas Müller",
+          "ParticiantId": 116772,
+          "TeamId": 9823,
+          "TeamColor": "#C60428",
+          "StatValue": 1.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1218,
+          "MatchesPlayed": 30,
+          "StatValueCount": 1,
+          "Rank": 172,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "Bayern München",
+          "Positions": [
+            85
+          ]
+        },
+        {
+          "ParticipantName": "Valentin Gendrey",
+          "ParticiantId": 1077653,
+          "TeamId": 8226,
+          "TeamColor": "#005098",
+          "StatValue": 1.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1416,
+          "MatchesPlayed": 22,
+          "StatValueCount": 1,
+          "Rank": 172,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "TSG 1899 Hoffenheim",
+          "Positions": [
+            38
+          ]
+        },
+        {
+          "ParticipantName": "Yannick Gerhardt",
+          "ParticiantId": 450976,
+          "TeamId": 8721,
+          "TeamColor": "#65B32E",
+          "StatValue": 1.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1508,
+          "MatchesPlayed": 29,
+          "StatValueCount": 1,
+          "Rank": 172,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "VfL Wolfsburg",
+          "Positions": [
+            64,
+            73
+          ]
+        },
+        {
+          "ParticipantName": "Yorbe Vertessen",
+          "ParticiantId": 940453,
+          "TeamId": 8149,
+          "TeamColor": "#E30613",
+          "StatValue": 1.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 715,
+          "MatchesPlayed": 17,
+          "StatValueCount": 1,
+          "Rank": 172,
+          "ParticipantCountryCode": "BEL",
+          "TeamName": "1. FC Union Berlin",
+          "Positions": [
+            115,
+            87,
+            85,
+            82
+          ]
+        },
+        {
+          "ParticipantName": "Yusuf Kabadayı",
+          "ParticiantId": 1281558,
+          "TeamId": 8406,
+          "TeamColor": "#B93733",
+          "StatValue": 1.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 66,
+          "MatchesPlayed": 5,
+          "StatValueCount": 1,
+          "Rank": 172,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "FC Augsburg",
+          "Positions": [
+            79,
+            87
+          ]
+        },
+        {
+          "ParticipantName": "Kevin Vogt",
+          "ParticiantId": 167589,
+          "TeamId": 8149,
+          "TeamColor": "#E30613",
+          "StatValue": 1.0,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 1370,
+          "MatchesPlayed": 18,
+          "StatValueCount": 1,
+          "Rank": 255,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "1. FC Union Berlin",
+          "Positions": [
+            35
+          ]
+        }
+      ],
+      "StatFormat": "number",
+      "SubstatFormat": "number",
+      "StatDecimals": 0,
+      "SubstatDecimals": 0,
+      "Order": 1,
+      "Category": "Top Stat",
+      "LocalizedCategoryId": "top_stats"
+    }
+  ],
+  "LeagueName": "Bundesliga"
+}

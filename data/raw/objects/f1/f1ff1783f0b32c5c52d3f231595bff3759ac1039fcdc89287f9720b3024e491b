@@ -1,0 +1,4214 @@
+{
+  "TopLists": [
+    {
+      "StatName": "goals",
+      "Title": "Top scorer",
+      "Subtitle": "Penalty goals",
+      "LocalizedTitleId": "goals_title",
+      "LocalizedSubtitleId": "goals_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "Harry Kane",
+          "ParticiantId": 194165,
+          "TeamId": 9823,
+          "TeamColor": "#C60428",
+          "StatValue": 36.0,
+          "SubStatValue": 5.0,
+          "MinutesPlayed": 2843,
+          "MatchesPlayed": 32,
+          "StatValueCount": 23,
+          "Rank": 1,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Bayern München",
+          "Positions": [
+            115,
+            85
+          ]
+        },
+        {
+          "ParticipantName": "Serhou Guirassy",
+          "ParticiantId": 448540,
+          "TeamId": 10269,
+          "TeamColor": "#D30029",
+          "StatValue": 28.0,
+          "SubStatValue": 4.0,
+          "MinutesPlayed": 2212,
+          "MatchesPlayed": 28,
+          "StatValueCount": 19,
+          "Rank": 2,
+          "ParticipantCountryCode": "GUI",
+          "TeamName": "VfB Stuttgart",
+          "Positions": [
+            105
+          ]
+        },
+        {
+          "ParticipantName": "Loïs Openda",
+          "ParticiantId": 747767,
+          "TeamId": 178475,
+          "TeamColor": "#DD0741",
+          "StatValue": 24.0,
+          "SubStatValue": 2.0,
+          "MinutesPlayed": 2716,
+          "MatchesPlayed": 34,
+          "StatValueCount": 20,
+          "Rank": 3,
+          "ParticipantCountryCode": "BEL",
+          "TeamName": "RB Leipzig",
+          "Positions": [
+            105
+          ]
+        }
+      ],
+      "StatFormat": "number",
+      "SubstatFormat": "number",
+      "StatDecimals": 0,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/54/season/20946/goals.json",
+      "Order": 1,
+      "Category": "Top Stat",
+      "LocalizedCategoryId": "top_stats"
+    },
+    {
+      "StatName": "goal_assist",
+      "Title": "Assists",
+      "Subtitle": "Expected assist (xA)",
+      "LocalizedTitleId": "goal_assist_title",
+      "LocalizedSubtitleId": "expected_assists",
+      "StatList": [
+        {
+          "ParticipantName": "Alejandro Grimaldo",
+          "ParticiantId": 288406,
+          "TeamId": 8178,
+          "TeamColor": "#cf1e1e",
+          "StatValue": 13.0,
+          "SubStatValue": 11.1,
+          "MinutesPlayed": 2785,
+          "MatchesPlayed": 33,
+          "StatValueCount": 12,
+          "Rank": 1,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Bayer 04 Leverkusen",
+          "Positions": [
+            68,
+            38,
+            78
+          ]
+        },
+        {
+          "ParticipantName": "Florian Wirtz",
+          "ParticiantId": 1152455,
+          "TeamId": 8178,
+          "TeamColor": "#cf1e1e",
+          "StatValue": 11.0,
+          "SubStatValue": 9.7,
+          "MinutesPlayed": 2377,
+          "MatchesPlayed": 32,
+          "StatValueCount": 11,
+          "Rank": 2,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "Bayer 04 Leverkusen",
+          "Positions": [
+            85,
+            87,
+            105
+          ]
+        },
+        {
+          "ParticipantName": "Leroy Sané",
+          "ParticiantId": 530859,
+          "TeamId": 9823,
+          "TeamColor": "#C60428",
+          "StatValue": 11.0,
+          "SubStatValue": 9.5,
+          "MinutesPlayed": 2142,
+          "MatchesPlayed": 27,
+          "StatValueCount": 8,
+          "Rank": 3,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "Bayern München",
+          "Positions": [
+            83,
+            87,
+            84
+          ]
+        }
+      ],
+      "StatFormat": "number",
+      "SubstatFormat": "fraction",
+      "StatDecimals": 0,
+      "SubstatDecimals": 1,
+      "StatLocation": "https://data.fotmob.com/stats/54/season/20946/goal_assist.json",
+      "Order": 2,
+      "Category": "Top Stat",
+      "LocalizedCategoryId": "top_stats"
+    },
+    {
+      "StatName": "_goals_and_goal_assist",
+      "Title": "Goals + Assists",
+      "Subtitle": "xG + xA",
+      "LocalizedTitleId": "goals_and_assists",
+      "LocalizedSubtitleId": "xg_and_xa",
+      "StatList": [
+        {
+          "ParticipantName": "Harry Kane",
+          "ParticiantId": 194165,
+          "TeamId": 9823,
+          "TeamColor": "#C60428",
+          "StatValue": 44.0,
+          "SubStatValue": 36.5,
+          "MinutesPlayed": 2843,
+          "MatchesPlayed": 32,
+          "StatValueCount": 1,
+          "Rank": 1,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Bayern München",
+          "Positions": [
+            115,
+            85
+          ]
+        },
+        {
+          "ParticipantName": "Loïs Openda",
+          "ParticiantId": 747767,
+          "TeamId": 178475,
+          "TeamColor": "#DD0741",
+          "StatValue": 31.0,
+          "SubStatValue": 26.8,
+          "MinutesPlayed": 2716,
+          "MatchesPlayed": 34,
+          "StatValueCount": 1,
+          "Rank": 2,
+          "ParticipantCountryCode": "BEL",
+          "TeamName": "RB Leipzig",
+          "Positions": [
+            105
+          ]
+        },
+        {
+          "ParticipantName": "Serhou Guirassy",
+          "ParticiantId": 448540,
+          "TeamId": 10269,
+          "TeamColor": "#D30029",
+          "StatValue": 30.0,
+          "SubStatValue": 26.3,
+          "MinutesPlayed": 2212,
+          "MatchesPlayed": 28,
+          "StatValueCount": 1,
+          "Rank": 3,
+          "ParticipantCountryCode": "GUI",
+          "TeamName": "VfB Stuttgart",
+          "Positions": [
+            105
+          ]
+        }
+      ],
+      "StatFormat": "number",
+      "SubstatFormat": "fraction",
+      "StatDecimals": 0,
+      "SubstatDecimals": 1,
+      "StatLocation": "https://data.fotmob.com/stats/54/season/20946/_goals_and_goal_assist.json",
+      "Order": 3,
+      "Category": "Top Stat",
+      "LocalizedCategoryId": "top_stats"
+    },
+    {
+      "StatName": "rating",
+      "Title": "FotMob rating",
+      "Subtitle": "Player of the Match",
+      "LocalizedTitleId": "rating_title",
+      "LocalizedSubtitleId": "rating_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "Exequiel Palacios",
+          "ParticiantId": 693599,
+          "TeamId": 8178,
+          "TeamColor": "#cf1e1e",
+          "StatValue": 8.05,
+          "SubStatValue": 3.0,
+          "MinutesPlayed": 1840,
+          "MatchesPlayed": 24,
+          "StatValueCount": 23,
+          "Rank": 1,
+          "ParticipantCountryCode": "ARG",
+          "TeamName": "Bayer 04 Leverkusen",
+          "Positions": [
+            64
+          ]
+        },
+        {
+          "ParticipantName": "Harry Kane",
+          "ParticiantId": 194165,
+          "TeamId": 9823,
+          "TeamColor": "#C60428",
+          "StatValue": 7.98,
+          "SubStatValue": 8.0,
+          "MinutesPlayed": 2843,
+          "MatchesPlayed": 32,
+          "StatValueCount": 32,
+          "Rank": 2,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Bayern München",
+          "Positions": [
+            115,
+            85
+          ]
+        },
+        {
+          "ParticipantName": "Alejandro Grimaldo",
+          "ParticiantId": 288406,
+          "TeamId": 8178,
+          "TeamColor": "#cf1e1e",
+          "StatValue": 7.98,
+          "SubStatValue": 7.0,
+          "MinutesPlayed": 2785,
+          "MatchesPlayed": 33,
+          "StatValueCount": 33,
+          "Rank": 3,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Bayer 04 Leverkusen",
+          "Positions": [
+            68,
+            38,
+            78
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 2,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/54/season/20946/rating.json",
+      "Order": 4,
+      "Category": "Top Stat",
+      "LocalizedCategoryId": "top_stats"
+    },
+    {
+      "StatName": "mins_played",
+      "Title": "Minutes played",
+      "Subtitle": "Total matches",
+      "LocalizedTitleId": "minutes_played",
+      "LocalizedSubtitleId": "penalty_conceded_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "Kevin Müller",
+          "ParticiantId": 215159,
+          "TeamId": 94937,
+          "TeamColor": "#E20613",
+          "StatValue": 3060.0,
+          "SubStatValue": 34.0,
+          "MinutesPlayed": 3060,
+          "MatchesPlayed": 34,
+          "StatValueCount": 34,
+          "Rank": 1,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "1. FC Heidenheim 1846",
+          "Positions": [
+            11
+          ]
+        },
+        {
+          "ParticipantName": "Marvin Schwäbe",
+          "ParticiantId": 573465,
+          "TeamId": 8722,
+          "TeamColor": "#E21718",
+          "StatValue": 3060.0,
+          "SubStatValue": 34.0,
+          "MinutesPlayed": 3060,
+          "MatchesPlayed": 34,
+          "StatValueCount": 34,
+          "Rank": 1,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "1. FC Köln",
+          "Positions": [
+            11
+          ]
+        },
+        {
+          "ParticipantName": "Noah Atubolu",
+          "ParticiantId": 1281100,
+          "TeamId": 8358,
+          "TeamColor": "#BD1C2C",
+          "StatValue": 3060.0,
+          "SubStatValue": 34.0,
+          "MinutesPlayed": 3060,
+          "MatchesPlayed": 34,
+          "StatValueCount": 34,
+          "Rank": 1,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "Sport-Club Freiburg",
+          "Positions": [
+            11
+          ]
+        }
+      ],
+      "StatFormat": "number",
+      "SubstatFormat": "number",
+      "StatDecimals": 0,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/54/season/20946/mins_played.json",
+      "Order": 5,
+      "Category": "Top Stat",
+      "LocalizedCategoryId": "top_stats"
+    },
+    {
+      "StatName": "goals_per_90",
+      "Title": "Goals per 90",
+      "Subtitle": "Goals",
+      "LocalizedTitleId": "goals_per_90_title",
+      "LocalizedSubtitleId": "goals",
+      "StatList": [
+        {
+          "ParticipantName": "Harry Kane",
+          "ParticiantId": 194165,
+          "TeamId": 9823,
+          "TeamColor": "#C60428",
+          "StatValue": 1.14,
+          "SubStatValue": 36.0,
+          "MinutesPlayed": 2843,
+          "MatchesPlayed": 32,
+          "StatValueCount": 23,
+          "Rank": 1,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Bayern München",
+          "Positions": [
+            115,
+            85
+          ]
+        },
+        {
+          "ParticipantName": "Serhou Guirassy",
+          "ParticiantId": 448540,
+          "TeamId": 10269,
+          "TeamColor": "#D30029",
+          "StatValue": 1.14,
+          "SubStatValue": 28.0,
+          "MinutesPlayed": 2212,
+          "MatchesPlayed": 28,
+          "StatValueCount": 19,
+          "Rank": 2,
+          "ParticipantCountryCode": "GUI",
+          "TeamName": "VfB Stuttgart",
+          "Positions": [
+            105
+          ]
+        },
+        {
+          "ParticipantName": "Benjamin Sesko",
+          "ParticiantId": 1073977,
+          "TeamId": 178475,
+          "TeamColor": "#DD0741",
+          "StatValue": 0.82,
+          "SubStatValue": 14.0,
+          "MinutesPlayed": 1528,
+          "MatchesPlayed": 31,
+          "StatValueCount": 13,
+          "Rank": 3,
+          "ParticipantCountryCode": "SVN",
+          "TeamName": "RB Leipzig",
+          "Positions": [
+            115
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 2,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/54/season/20946/goals_per_90.json",
+      "Order": 11,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "expected_goals",
+      "Title": "Expected goals (xG)",
+      "Subtitle": "Goals",
+      "LocalizedTitleId": "expected_goals",
+      "LocalizedSubtitleId": "goals",
+      "StatList": [
+        {
+          "ParticipantName": "Harry Kane",
+          "ParticiantId": 194165,
+          "TeamId": 9823,
+          "TeamColor": "#C60428",
+          "StatValue": 30.6,
+          "SubStatValue": 36.0,
+          "MinutesPlayed": 2843,
+          "MatchesPlayed": 32,
+          "StatValueCount": 32,
+          "Rank": 1,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Bayern München",
+          "Positions": [
+            115,
+            85
+          ]
+        },
+        {
+          "ParticipantName": "Loïs Openda",
+          "ParticiantId": 747767,
+          "TeamId": 178475,
+          "TeamColor": "#DD0741",
+          "StatValue": 22.2,
+          "SubStatValue": 24.0,
+          "MinutesPlayed": 2716,
+          "MatchesPlayed": 34,
+          "StatValueCount": 33,
+          "Rank": 2,
+          "ParticipantCountryCode": "BEL",
+          "TeamName": "RB Leipzig",
+          "Positions": [
+            105
+          ]
+        },
+        {
+          "ParticipantName": "Serhou Guirassy",
+          "ParticiantId": 448540,
+          "TeamId": 10269,
+          "TeamColor": "#D30029",
+          "StatValue": 20.8,
+          "SubStatValue": 28.0,
+          "MinutesPlayed": 2212,
+          "MatchesPlayed": 28,
+          "StatValueCount": 28,
+          "Rank": 3,
+          "ParticipantCountryCode": "GUI",
+          "TeamName": "VfB Stuttgart",
+          "Positions": [
+            105
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/54/season/20946/expected_goals.json",
+      "Order": 12,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "expected_goals_per_90",
+      "Title": "Expected goals (xG) per 90",
+      "Subtitle": "Goals per 90",
+      "LocalizedTitleId": "expected_goals_per_90",
+      "LocalizedSubtitleId": "goals_per_90_title",
+      "StatList": [
+        {
+          "ParticipantName": "Harry Kane",
+          "ParticiantId": 194165,
+          "TeamId": 9823,
+          "TeamColor": "#C60428",
+          "StatValue": 0.97,
+          "SubStatValue": 1.14,
+          "MinutesPlayed": 2843,
+          "MatchesPlayed": 32,
+          "StatValueCount": 32,
+          "Rank": 1,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Bayern München",
+          "Positions": [
+            115,
+            85
+          ]
+        },
+        {
+          "ParticipantName": "Victor Okoh Boniface",
+          "ParticiantId": 1035208,
+          "TeamId": 8178,
+          "TeamColor": "#cf1e1e",
+          "StatValue": 0.9,
+          "SubStatValue": 0.81,
+          "MinutesPlayed": 1553,
+          "MatchesPlayed": 23,
+          "StatValueCount": 20,
+          "Rank": 2,
+          "ParticipantCountryCode": "NGA",
+          "TeamName": "Bayer 04 Leverkusen",
+          "Positions": [
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Serhou Guirassy",
+          "ParticiantId": 448540,
+          "TeamId": 10269,
+          "TeamColor": "#D30029",
+          "StatValue": 0.85,
+          "SubStatValue": 1.14,
+          "MinutesPlayed": 2212,
+          "MatchesPlayed": 28,
+          "StatValueCount": 28,
+          "Rank": 3,
+          "ParticipantCountryCode": "GUI",
+          "TeamName": "VfB Stuttgart",
+          "Positions": [
+            105
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "fraction",
+      "StatDecimals": 2,
+      "SubstatDecimals": 2,
+      "StatLocation": "https://data.fotmob.com/stats/54/season/20946/expected_goals_per_90.json",
+      "Order": 13,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "expected_goalsontarget",
+      "Title": "Expected goals on target (xGOT)",
+      "Subtitle": "Goals",
+      "LocalizedTitleId": "expected_goals_on_target_variant",
+      "LocalizedSubtitleId": "goals",
+      "StatList": [
+        {
+          "ParticipantName": "Harry Kane",
+          "ParticiantId": 194165,
+          "TeamId": 9823,
+          "TeamColor": "#C60428",
+          "StatValue": 32.5,
+          "SubStatValue": 36.0,
+          "MinutesPlayed": 2843,
+          "MatchesPlayed": 32,
+          "StatValueCount": 26,
+          "Rank": 1,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Bayern München",
+          "Positions": [
+            115,
+            85
+          ]
+        },
+        {
+          "ParticipantName": "Loïs Openda",
+          "ParticiantId": 747767,
+          "TeamId": 178475,
+          "TeamColor": "#DD0741",
+          "StatValue": 23.6,
+          "SubStatValue": 24.0,
+          "MinutesPlayed": 2716,
+          "MatchesPlayed": 34,
+          "StatValueCount": 28,
+          "Rank": 2,
+          "ParticipantCountryCode": "BEL",
+          "TeamName": "RB Leipzig",
+          "Positions": [
+            105
+          ]
+        },
+        {
+          "ParticipantName": "Serhou Guirassy",
+          "ParticiantId": 448540,
+          "TeamId": 10269,
+          "TeamColor": "#D30029",
+          "StatValue": 21.9,
+          "SubStatValue": 28.0,
+          "MinutesPlayed": 2212,
+          "MatchesPlayed": 28,
+          "StatValueCount": 24,
+          "Rank": 3,
+          "ParticipantCountryCode": "GUI",
+          "TeamName": "VfB Stuttgart",
+          "Positions": [
+            105
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/54/season/20946/expected_goalsontarget.json",
+      "Order": 14,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "ontarget_scoring_att",
+      "Title": "Shots on target per 90",
+      "Subtitle": "Shots on target",
+      "LocalizedTitleId": "shots_on_target_per_90",
+      "LocalizedSubtitleId": "ShotsOnTarget",
+      "StatList": [
+        {
+          "ParticipantName": "Deniz Undav",
+          "ParticiantId": 661519,
+          "TeamId": 10269,
+          "TeamColor": "#D30029",
+          "StatValue": 2.3,
+          "SubStatValue": 49.5,
+          "MinutesPlayed": 2096,
+          "MatchesPlayed": 30,
+          "StatValueCount": 25,
+          "Rank": 1,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "VfB Stuttgart",
+          "Positions": [
+            115,
+            85
+          ]
+        },
+        {
+          "ParticipantName": "Loïs Openda",
+          "ParticiantId": 747767,
+          "TeamId": 178475,
+          "TeamColor": "#DD0741",
+          "StatValue": 2.1,
+          "SubStatValue": 51.2,
+          "MinutesPlayed": 2716,
+          "MatchesPlayed": 34,
+          "StatValueCount": 29,
+          "Rank": 2,
+          "ParticipantCountryCode": "BEL",
+          "TeamName": "RB Leipzig",
+          "Positions": [
+            105
+          ]
+        },
+        {
+          "ParticipantName": "Harry Kane",
+          "ParticiantId": 194165,
+          "TeamId": 9823,
+          "TeamColor": "#C60428",
+          "StatValue": 2.1,
+          "SubStatValue": 45.9,
+          "MinutesPlayed": 2843,
+          "MatchesPlayed": 32,
+          "StatValueCount": 27,
+          "Rank": 3,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Bayern München",
+          "Positions": [
+            115,
+            85
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "percent",
+      "StatDecimals": 1,
+      "SubstatDecimals": 1,
+      "StatLocation": "https://data.fotmob.com/stats/54/season/20946/ontarget_scoring_att.json",
+      "Order": 15,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "total_scoring_att",
+      "Title": "Shots per 90",
+      "Subtitle": "Shot conversion rate",
+      "LocalizedTitleId": "shots_per_90",
+      "LocalizedSubtitleId": "shot_conversion_rate",
+      "StatList": [
+        {
+          "ParticipantName": "Gonçalo Paciência",
+          "ParticiantId": 388514,
+          "TeamId": 9911,
+          "TeamColor": "#0868B0",
+          "StatValue": 5.3,
+          "SubStatValue": 7.9,
+          "MinutesPlayed": 645,
+          "MatchesPlayed": 19,
+          "StatValueCount": 16,
+          "Rank": 1,
+          "ParticipantCountryCode": "POR",
+          "TeamName": "VfL Bochum 1848",
+          "Positions": [
+            105
+          ]
+        },
+        {
+          "ParticipantName": "Marco Richter",
+          "ParticiantId": 642418,
+          "TeamId": 9905,
+          "TeamColor": "#B8121C",
+          "StatValue": 4.8,
+          "SubStatValue": 2.6,
+          "MinutesPlayed": 713,
+          "MatchesPlayed": 20,
+          "StatValueCount": 11,
+          "Rank": 2,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "1. FSV Mainz 05",
+          "Positions": [
+            83,
+            84,
+            72,
+            75,
+            87
+          ]
+        },
+        {
+          "ParticipantName": "Dawid Kownacki",
+          "ParticiantId": 502543,
+          "TeamId": 8697,
+          "TeamColor": "#007642",
+          "StatValue": 4.7,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 366,
+          "MatchesPlayed": 22,
+          "StatValueCount": 13,
+          "Rank": 3,
+          "ParticipantCountryCode": "POL",
+          "TeamName": "SV Werder Bremen",
+          "Positions": [
+            115
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "percent",
+      "StatDecimals": 1,
+      "SubstatDecimals": 1,
+      "StatLocation": "https://data.fotmob.com/stats/54/season/20946/total_scoring_att.json",
+      "Order": 16,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "accurate_pass",
+      "Title": "Accurate passes per 90",
+      "Subtitle": "Pass success",
+      "LocalizedTitleId": "accurate_pass_per_90",
+      "LocalizedSubtitleId": "accurate_pass_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "Granit Xhaka",
+          "ParticiantId": 207236,
+          "TeamId": 8178,
+          "TeamColor": "#cf1e1e",
+          "StatValue": 95.6,
+          "SubStatValue": 92.1,
+          "MinutesPlayed": 2828,
+          "MatchesPlayed": 33,
+          "StatValueCount": 33,
+          "Rank": 1,
+          "ParticipantCountryCode": "SUI",
+          "TeamName": "Bayer 04 Leverkusen",
+          "Positions": [
+            64,
+            74
+          ]
+        },
+        {
+          "ParticipantName": "Min-Jae Kim",
+          "ParticiantId": 828159,
+          "TeamId": 9823,
+          "TeamColor": "#C60428",
+          "StatValue": 90.5,
+          "SubStatValue": 93.0,
+          "MinutesPlayed": 1970,
+          "MatchesPlayed": 25,
+          "StatValueCount": 25,
+          "Rank": 2,
+          "ParticipantCountryCode": "KOR",
+          "TeamName": "Bayern München",
+          "Positions": [
+            36
+          ]
+        },
+        {
+          "ParticipantName": "Exequiel Palacios",
+          "ParticiantId": 693599,
+          "TeamId": 8178,
+          "TeamColor": "#cf1e1e",
+          "StatValue": 90.2,
+          "SubStatValue": 92.1,
+          "MinutesPlayed": 1840,
+          "MatchesPlayed": 24,
+          "StatValueCount": 24,
+          "Rank": 3,
+          "ParticipantCountryCode": "ARG",
+          "TeamName": "Bayer 04 Leverkusen",
+          "Positions": [
+            64
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "percent",
+      "StatDecimals": 1,
+      "SubstatDecimals": 1,
+      "StatLocation": "https://data.fotmob.com/stats/54/season/20946/accurate_pass.json",
+      "Order": 17,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "big_chance_created",
+      "Title": "Big chances created",
+      "Subtitle": "Total assists",
+      "LocalizedTitleId": "big_chance_created_team_title",
+      "LocalizedSubtitleId": "big_chance_created_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "Franck Honorat",
+          "ParticiantId": 501543,
+          "TeamId": 9788,
+          "TeamColor": "#417E37",
+          "StatValue": 19.0,
+          "SubStatValue": 9.0,
+          "MinutesPlayed": 2358,
+          "MatchesPlayed": 32,
+          "StatValueCount": 15,
+          "Rank": 1,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Borussia Mönchengladbach",
+          "Positions": [
+            83,
+            84,
+            104,
+            72
+          ]
+        },
+        {
+          "ParticipantName": "Alejandro Grimaldo",
+          "ParticiantId": 288406,
+          "TeamId": 8178,
+          "TeamColor": "#cf1e1e",
+          "StatValue": 18.0,
+          "SubStatValue": 13.0,
+          "MinutesPlayed": 2785,
+          "MatchesPlayed": 33,
+          "StatValueCount": 14,
+          "Rank": 2,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Bayer 04 Leverkusen",
+          "Positions": [
+            68,
+            38,
+            78
+          ]
+        },
+        {
+          "ParticipantName": "Julian Brandt",
+          "ParticiantId": 516846,
+          "TeamId": 9789,
+          "TeamColor": "#d8a000",
+          "StatValue": 18.0,
+          "SubStatValue": 11.0,
+          "MinutesPlayed": 2230,
+          "MatchesPlayed": 32,
+          "StatValueCount": 14,
+          "Rank": 3,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "Borussia Dortmund",
+          "Positions": [
+            86,
+            77,
+            104,
+            107
+          ]
+        }
+      ],
+      "StatFormat": "number",
+      "SubstatFormat": "number",
+      "StatDecimals": 0,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/54/season/20946/big_chance_created.json",
+      "Order": 18,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "total_att_assist",
+      "Title": "Chances created",
+      "Subtitle": "Chances created per 90",
+      "LocalizedTitleId": "chances_created",
+      "LocalizedSubtitleId": "chances_created_per_90",
+      "StatList": [
+        {
+          "ParticipantName": "Kevin Stöger",
+          "ParticiantId": 276739,
+          "TeamId": 9911,
+          "TeamColor": "#0868B0",
+          "StatValue": 127.0,
+          "SubStatValue": 4.3,
+          "MinutesPlayed": 2678,
+          "MatchesPlayed": 32,
+          "StatValueCount": 29,
+          "Rank": 1,
+          "ParticipantCountryCode": "AUT",
+          "TeamName": "VfL Bochum 1848",
+          "Positions": [
+            85,
+            64,
+            77
+          ]
+        },
+        {
+          "ParticipantName": "Franck Honorat",
+          "ParticiantId": 501543,
+          "TeamId": 9788,
+          "TeamColor": "#417E37",
+          "StatValue": 89.0,
+          "SubStatValue": 3.4,
+          "MinutesPlayed": 2358,
+          "MatchesPlayed": 32,
+          "StatValueCount": 26,
+          "Rank": 2,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Borussia Mönchengladbach",
+          "Positions": [
+            83,
+            84,
+            104,
+            72
+          ]
+        },
+        {
+          "ParticipantName": "Julian Brandt",
+          "ParticiantId": 516846,
+          "TeamId": 9789,
+          "TeamColor": "#d8a000",
+          "StatValue": 80.0,
+          "SubStatValue": 3.2,
+          "MinutesPlayed": 2230,
+          "MatchesPlayed": 32,
+          "StatValueCount": 25,
+          "Rank": 3,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "Borussia Dortmund",
+          "Positions": [
+            86,
+            77,
+            104,
+            107
+          ]
+        }
+      ],
+      "StatFormat": "number",
+      "SubstatFormat": "fraction",
+      "StatDecimals": 0,
+      "SubstatDecimals": 1,
+      "StatLocation": "https://data.fotmob.com/stats/54/season/20946/total_att_assist.json",
+      "Order": 19,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "accurate_long_balls",
+      "Title": "Accurate long balls per 90",
+      "Subtitle": "Successful long balls %",
+      "LocalizedTitleId": "accurate_long_balls_title",
+      "LocalizedSubtitleId": "accurate_long_balls_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "Kevin Vogt",
+          "ParticiantId": 167589,
+          "TeamId": 8149,
+          "TeamColor": "#E30613",
+          "StatValue": 6.5,
+          "SubStatValue": 65.6,
+          "MinutesPlayed": 2643,
+          "MatchesPlayed": 32,
+          "StatValueCount": 31,
+          "Rank": 1,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "1. FC Union Berlin",
+          "Positions": [
+            35
+          ]
+        },
+        {
+          "ParticipantName": "Mats Hummels",
+          "ParticiantId": 36388,
+          "TeamId": 9789,
+          "TeamColor": "#d8a000",
+          "StatValue": 6.0,
+          "SubStatValue": 67.7,
+          "MinutesPlayed": 1581,
+          "MatchesPlayed": 25,
+          "StatValueCount": 19,
+          "Rank": 2,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "Borussia Dortmund",
+          "Positions": [
+            33
+          ]
+        },
+        {
+          "ParticipantName": "Nico Schlotterbeck",
+          "ParticiantId": 1002058,
+          "TeamId": 9789,
+          "TeamColor": "#d8a000",
+          "StatValue": 5.9,
+          "SubStatValue": 60.2,
+          "MinutesPlayed": 2861,
+          "MatchesPlayed": 33,
+          "StatValueCount": 33,
+          "Rank": 3,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "Borussia Dortmund",
+          "Positions": [
+            37
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "percent",
+      "StatDecimals": 1,
+      "SubstatDecimals": 1,
+      "StatLocation": "https://data.fotmob.com/stats/54/season/20946/accurate_long_balls.json",
+      "Order": 20,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "expected_assists",
+      "Title": "Expected assist (xA)",
+      "Subtitle": "Assists",
+      "LocalizedTitleId": "expected_assists",
+      "LocalizedSubtitleId": "goal_assist_title",
+      "StatList": [
+        {
+          "ParticipantName": "Alejandro Grimaldo",
+          "ParticiantId": 288406,
+          "TeamId": 8178,
+          "TeamColor": "#cf1e1e",
+          "StatValue": 11.1,
+          "SubStatValue": 13.0,
+          "MinutesPlayed": 2785,
+          "MatchesPlayed": 33,
+          "StatValueCount": 33,
+          "Rank": 1,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Bayer 04 Leverkusen",
+          "Positions": [
+            68,
+            38,
+            78
+          ]
+        },
+        {
+          "ParticipantName": "David Raum",
+          "ParticiantId": 806669,
+          "TeamId": 178475,
+          "TeamColor": "#DD0741",
+          "StatValue": 10.7,
+          "SubStatValue": 8.0,
+          "MinutesPlayed": 2743,
+          "MatchesPlayed": 31,
+          "StatValueCount": 31,
+          "Rank": 2,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "RB Leipzig",
+          "Positions": [
+            38
+          ]
+        },
+        {
+          "ParticipantName": "Kevin Stöger",
+          "ParticiantId": 276739,
+          "TeamId": 9911,
+          "TeamColor": "#0868B0",
+          "StatValue": 9.8,
+          "SubStatValue": 9.0,
+          "MinutesPlayed": 2678,
+          "MatchesPlayed": 32,
+          "StatValueCount": 32,
+          "Rank": 3,
+          "ParticipantCountryCode": "AUT",
+          "TeamName": "VfL Bochum 1848",
+          "Positions": [
+            85,
+            64,
+            77
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/54/season/20946/expected_assists.json",
+      "Order": 21,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "expected_assists_per_90",
+      "Title": "Expected assist (xA) per 90",
+      "Subtitle": "Assists per 90",
+      "LocalizedTitleId": "expected_assists_per_90",
+      "LocalizedSubtitleId": "assists_per_90",
+      "StatList": [
+        {
+          "ParticipantName": "Thomas Müller",
+          "ParticiantId": 116772,
+          "TeamId": 9823,
+          "TeamColor": "#C60428",
+          "StatValue": 0.43,
+          "SubStatValue": 0.5,
+          "MinutesPlayed": 1659,
+          "MatchesPlayed": 31,
+          "StatValueCount": 31,
+          "Rank": 1,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "Bayern München",
+          "Positions": [
+            85,
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Leroy Sané",
+          "ParticiantId": 530859,
+          "TeamId": 9823,
+          "TeamColor": "#C60428",
+          "StatValue": 0.4,
+          "SubStatValue": 0.5,
+          "MinutesPlayed": 2142,
+          "MatchesPlayed": 27,
+          "StatValueCount": 27,
+          "Rank": 2,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "Bayern München",
+          "Positions": [
+            83,
+            87,
+            84
+          ]
+        },
+        {
+          "ParticipantName": "Joshua Kimmich",
+          "ParticiantId": 460632,
+          "TeamId": 9823,
+          "TeamColor": "#C60428",
+          "StatValue": 0.38,
+          "SubStatValue": 0.2,
+          "MinutesPlayed": 2185,
+          "MatchesPlayed": 28,
+          "StatValueCount": 28,
+          "Rank": 3,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "Bayern München",
+          "Positions": [
+            64,
+            32,
+            74
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "fraction",
+      "StatDecimals": 2,
+      "SubstatDecimals": 1,
+      "StatLocation": "https://data.fotmob.com/stats/54/season/20946/expected_assists_per_90.json",
+      "Order": 22,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "_expected_goals_and_expected_assists_per_90",
+      "Title": "xG + xA per 90",
+      "Subtitle": "Goals + Assists per 90",
+      "LocalizedTitleId": "xg_and_xa_per_90",
+      "LocalizedSubtitleId": "goals_and_assists_per_90",
+      "StatList": [
+        {
+          "ParticipantName": "Harry Kane",
+          "ParticiantId": 194165,
+          "TeamId": 9823,
+          "TeamColor": "#C60428",
+          "StatValue": 1.16,
+          "SubStatValue": 1.39,
+          "MinutesPlayed": 2843,
+          "MatchesPlayed": 32,
+          "StatValueCount": 1,
+          "Rank": 1,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Bayern München",
+          "Positions": [
+            115,
+            85
+          ]
+        },
+        {
+          "ParticipantName": "Victor Okoh Boniface",
+          "ParticiantId": 1035208,
+          "TeamId": 8178,
+          "TeamColor": "#cf1e1e",
+          "StatValue": 1.09,
+          "SubStatValue": 1.27,
+          "MinutesPlayed": 1553,
+          "MatchesPlayed": 23,
+          "StatValueCount": 1,
+          "Rank": 2,
+          "ParticipantCountryCode": "NGA",
+          "TeamName": "Bayer 04 Leverkusen",
+          "Positions": [
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Serhou Guirassy",
+          "ParticiantId": 448540,
+          "TeamId": 10269,
+          "TeamColor": "#D30029",
+          "StatValue": 1.07,
+          "SubStatValue": 1.22,
+          "MinutesPlayed": 2212,
+          "MatchesPlayed": 28,
+          "StatValueCount": 1,
+          "Rank": 3,
+          "ParticipantCountryCode": "GUI",
+          "TeamName": "VfB Stuttgart",
+          "Positions": [
+            105
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "fraction",
+      "StatDecimals": 2,
+      "SubstatDecimals": 2,
+      "StatLocation": "https://data.fotmob.com/stats/54/season/20946/_expected_goals_and_expected_assists_per_90.json",
+      "Order": 23,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "won_contest",
+      "Title": "Successful dribbles per 90",
+      "Subtitle": "Dribble percentage",
+      "LocalizedTitleId": "won_contest_per_90",
+      "LocalizedSubtitleId": "won_contest_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "Jamal Musiala",
+          "ParticiantId": 1156141,
+          "TeamId": 9823,
+          "TeamColor": "#C60428",
+          "StatValue": 4.4,
+          "SubStatValue": 59.6,
+          "MinutesPlayed": 1766,
+          "MatchesPlayed": 24,
+          "StatValueCount": 24,
+          "Rank": 1,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "Bayern München",
+          "Positions": [
+            85
+          ]
+        },
+        {
+          "ParticipantName": "Leroy Sané",
+          "ParticiantId": 530859,
+          "TeamId": 9823,
+          "TeamColor": "#C60428",
+          "StatValue": 3.9,
+          "SubStatValue": 58.9,
+          "MinutesPlayed": 2142,
+          "MatchesPlayed": 27,
+          "StatValueCount": 25,
+          "Rank": 2,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "Bayern München",
+          "Positions": [
+            83,
+            87,
+            84
+          ]
+        },
+        {
+          "ParticipantName": "Silas Katompa Mvumpa",
+          "ParticiantId": 959404,
+          "TeamId": 10269,
+          "TeamColor": "#D30029",
+          "StatValue": 3.8,
+          "SubStatValue": 55.1,
+          "MinutesPlayed": 890,
+          "MatchesPlayed": 27,
+          "StatValueCount": 18,
+          "Rank": 3,
+          "ParticipantCountryCode": "COD",
+          "TeamName": "VfB Stuttgart",
+          "Positions": [
+            104
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "percent",
+      "StatDecimals": 1,
+      "SubstatDecimals": 1,
+      "StatLocation": "https://data.fotmob.com/stats/54/season/20946/won_contest.json",
+      "Order": 24,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "big_chance_missed",
+      "Title": "Big chances missed",
+      "Subtitle": "Shot conversion rate",
+      "LocalizedTitleId": "big_chance_missed_title",
+      "LocalizedSubtitleId": "shot_conversion_rate",
+      "StatList": [
+        {
+          "ParticipantName": "Harry Kane",
+          "ParticiantId": 194165,
+          "TeamId": 9823,
+          "TeamColor": "#C60428",
+          "StatValue": 27.0,
+          "SubStatValue": 24.7,
+          "MinutesPlayed": 2843,
+          "MatchesPlayed": 32,
+          "StatValueCount": 18,
+          "Rank": 1,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Bayern München",
+          "Positions": [
+            115,
+            85
+          ]
+        },
+        {
+          "ParticipantName": "Loïs Openda",
+          "ParticiantId": 747767,
+          "TeamId": 178475,
+          "TeamColor": "#DD0741",
+          "StatValue": 22.0,
+          "SubStatValue": 19.8,
+          "MinutesPlayed": 2716,
+          "MatchesPlayed": 34,
+          "StatValueCount": 15,
+          "Rank": 2,
+          "ParticipantCountryCode": "BEL",
+          "TeamName": "RB Leipzig",
+          "Positions": [
+            105
+          ]
+        },
+        {
+          "ParticipantName": "Serhou Guirassy",
+          "ParticiantId": 448540,
+          "TeamId": 10269,
+          "TeamColor": "#D30029",
+          "StatValue": 20.0,
+          "SubStatValue": 30.4,
+          "MinutesPlayed": 2212,
+          "MatchesPlayed": 28,
+          "StatValueCount": 12,
+          "Rank": 3,
+          "ParticipantCountryCode": "GUI",
+          "TeamName": "VfB Stuttgart",
+          "Positions": [
+            105
+          ]
+        }
+      ],
+      "StatFormat": "number",
+      "SubstatFormat": "percent",
+      "StatDecimals": 0,
+      "SubstatDecimals": 1,
+      "StatLocation": "https://data.fotmob.com/stats/54/season/20946/big_chance_missed.json",
+      "Order": 25,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "penalty_won",
+      "Title": "Penalties won",
+      "Subtitle": "Fouled per 90",
+      "LocalizedTitleId": "penalty_won_title",
+      "LocalizedSubtitleId": "was_fouled_per_90",
+      "StatList": [
+        {
+          "ParticipantName": "Felix Agu",
+          "ParticiantId": 937368,
+          "TeamId": 8697,
+          "TeamColor": "#007642",
+          "StatValue": 3.0,
+          "SubStatValue": 2.4,
+          "MinutesPlayed": 1621,
+          "MatchesPlayed": 24,
+          "StatValueCount": 3,
+          "Rank": 1,
+          "ParticipantCountryCode": "NGA",
+          "TeamName": "SV Werder Bremen",
+          "Positions": [
+            38,
+            79,
+            68,
+            32
+          ]
+        },
+        {
+          "ParticipantName": "Noah Weisshaupt",
+          "ParticiantId": 1231555,
+          "TeamId": 8358,
+          "TeamColor": "#BD1C2C",
+          "StatValue": 2.0,
+          "SubStatValue": 3.7,
+          "MinutesPlayed": 744,
+          "MatchesPlayed": 24,
+          "StatValueCount": 2,
+          "Rank": 2,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "Sport-Club Freiburg",
+          "Positions": [
+            103,
+            107
+          ]
+        },
+        {
+          "ParticipantName": "Omar Marmoush",
+          "ParticiantId": 839204,
+          "TeamId": 9810,
+          "TeamColor": "#000000",
+          "StatValue": 2.0,
+          "SubStatValue": 2.9,
+          "MinutesPlayed": 2310,
+          "MatchesPlayed": 29,
+          "StatValueCount": 2,
+          "Rank": 3,
+          "ParticipantCountryCode": "EGY",
+          "TeamName": "Eintracht Frankfurt",
+          "Positions": [
+            106,
+            107,
+            83,
+            85
+          ]
+        }
+      ],
+      "StatFormat": "number",
+      "SubstatFormat": "fraction",
+      "StatDecimals": 0,
+      "SubstatDecimals": 1,
+      "StatLocation": "https://data.fotmob.com/stats/54/season/20946/penalty_won.json",
+      "Order": 26,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "defensive_contributions",
+      "Title": "Defensive actions per 90",
+      "Subtitle": "Total defensive actions",
+      "LocalizedTitleId": "defensive_actions_per_90",
+      "LocalizedSubtitleId": "defensive_actions",
+      "StatList": [
+        {
+          "ParticipantName": "Timo Hübers",
+          "ParticiantId": 682385,
+          "TeamId": 8722,
+          "TeamColor": "#E21718",
+          "StatValue": 10.6,
+          "SubStatValue": 326.0,
+          "MinutesPlayed": 2779,
+          "MatchesPlayed": 31,
+          "StatValueCount": 1,
+          "Rank": 1,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "1. FC Köln",
+          "Positions": [
+            34
+          ]
+        },
+        {
+          "ParticipantName": "John Anthony Brooks",
+          "ParticiantId": 278831,
+          "TeamId": 8226,
+          "TeamColor": "#005098",
+          "StatValue": 10.4,
+          "SubStatValue": 178.0,
+          "MinutesPlayed": 1539,
+          "MatchesPlayed": 21,
+          "StatValueCount": 1,
+          "Rank": 2,
+          "ParticipantCountryCode": "USA",
+          "TeamName": "TSG 1899 Hoffenheim",
+          "Positions": [
+            37
+          ]
+        },
+        {
+          "ParticipantName": "Maximilian Wöber",
+          "ParticiantId": 701149,
+          "TeamId": 9788,
+          "TeamColor": "#417E37",
+          "StatValue": 10.3,
+          "SubStatValue": 236.0,
+          "MinutesPlayed": 2070,
+          "MatchesPlayed": 25,
+          "StatValueCount": 1,
+          "Rank": 3,
+          "ParticipantCountryCode": "AUT",
+          "TeamName": "Borussia Mönchengladbach",
+          "Positions": [
+            32
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/54/season/20946/defensive_contributions.json",
+      "Order": 27,
+      "Category": "Defending",
+      "LocalizedCategoryId": "defense"
+    },
+    {
+      "StatName": "total_tackle",
+      "Title": "Tackles per 90",
+      "Subtitle": "Total tackles",
+      "LocalizedTitleId": "tackle_per_90",
+      "LocalizedSubtitleId": "matchstats.headers.tackles",
+      "StatList": [
+        {
+          "ParticipantName": "Nicolas Seiwald",
+          "ParticiantId": 1024672,
+          "TeamId": 178475,
+          "TeamColor": "#DD0741",
+          "StatValue": 4.2,
+          "SubStatValue": 33.0,
+          "MinutesPlayed": 708,
+          "MatchesPlayed": 21,
+          "StatValueCount": 17,
+          "Rank": 1,
+          "ParticipantCountryCode": "AUT",
+          "TeamName": "RB Leipzig",
+          "Positions": [
+            75,
+            66,
+            36
+          ]
+        },
+        {
+          "ParticipantName": "Maximilian Mittelstädt",
+          "ParticiantId": 614384,
+          "TeamId": 10269,
+          "TeamColor": "#D30029",
+          "StatValue": 3.9,
+          "SubStatValue": 91.0,
+          "MinutesPlayed": 2104,
+          "MatchesPlayed": 31,
+          "StatValueCount": 28,
+          "Rank": 2,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "VfB Stuttgart",
+          "Positions": [
+            38,
+            68,
+            78
+          ]
+        },
+        {
+          "ParticipantName": "Tom Krauß",
+          "ParticiantId": 992060,
+          "TeamId": 9905,
+          "TeamColor": "#B8121C",
+          "StatValue": 3.8,
+          "SubStatValue": 57.0,
+          "MinutesPlayed": 1339,
+          "MatchesPlayed": 29,
+          "StatValueCount": 21,
+          "Rank": 3,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "1. FSV Mainz 05",
+          "Positions": [
+            76,
+            66,
+            37,
+            32
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/54/season/20946/total_tackle.json",
+      "Order": 28,
+      "Category": "Defending",
+      "LocalizedCategoryId": "defense"
+    },
+    {
+      "StatName": "interception",
+      "Title": "Interceptions per 90",
+      "Subtitle": "Total interceptions",
+      "LocalizedTitleId": "interception_title",
+      "LocalizedSubtitleId": "total_interception",
+      "StatList": [
+        {
+          "ParticipantName": "Anton Stach",
+          "ParticiantId": 881735,
+          "TeamId": 8226,
+          "TeamColor": "#005098",
+          "StatValue": 2.7,
+          "SubStatValue": 74.0,
+          "MinutesPlayed": 2497,
+          "MatchesPlayed": 33,
+          "StatValueCount": 28,
+          "Rank": 1,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "TSG 1899 Hoffenheim",
+          "Positions": [
+            77,
+            64,
+            86,
+            72
+          ]
+        },
+        {
+          "ParticipantName": "Bartol Franjic",
+          "ParticiantId": 1072710,
+          "TeamId": 8262,
+          "TeamColor": "#102078",
+          "StatValue": 2.2,
+          "SubStatValue": 30.0,
+          "MinutesPlayed": 1232,
+          "MatchesPlayed": 20,
+          "StatValueCount": 12,
+          "Rank": 2,
+          "ParticipantCountryCode": "CRO",
+          "TeamName": "SV Darmstadt 98",
+          "Positions": [
+            37,
+            38
+          ]
+        },
+        {
+          "ParticipantName": "Min-Jae Kim",
+          "ParticiantId": 828159,
+          "TeamId": 9823,
+          "TeamColor": "#C60428",
+          "StatValue": 2.1,
+          "SubStatValue": 45.0,
+          "MinutesPlayed": 1970,
+          "MatchesPlayed": 25,
+          "StatValueCount": 18,
+          "Rank": 3,
+          "ParticipantCountryCode": "KOR",
+          "TeamName": "Bayern München",
+          "Positions": [
+            36
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/54/season/20946/interception.json",
+      "Order": 29,
+      "Category": "Defending",
+      "LocalizedCategoryId": "defense"
+    },
+    {
+      "StatName": "effective_clearance",
+      "Title": "Clearances per 90",
+      "Subtitle": "Total clearances",
+      "LocalizedTitleId": "effective_clearance_per_90",
+      "LocalizedSubtitleId": "effective_clearance_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "John Anthony Brooks",
+          "ParticiantId": 278831,
+          "TeamId": 8226,
+          "TeamColor": "#005098",
+          "StatValue": 6.2,
+          "SubStatValue": 106.0,
+          "MinutesPlayed": 1539,
+          "MatchesPlayed": 21,
+          "StatValueCount": 20,
+          "Rank": 1,
+          "ParticipantCountryCode": "USA",
+          "TeamName": "TSG 1899 Hoffenheim",
+          "Positions": [
+            37
+          ]
+        },
+        {
+          "ParticipantName": "Ivan Ordets",
+          "ParticiantId": 433859,
+          "TeamId": 9911,
+          "TeamColor": "#0868B0",
+          "StatValue": 6.0,
+          "SubStatValue": 126.0,
+          "MinutesPlayed": 1879,
+          "MatchesPlayed": 24,
+          "StatValueCount": 23,
+          "Rank": 2,
+          "ParticipantCountryCode": "UKR",
+          "TeamName": "VfL Bochum 1848",
+          "Positions": [
+            35
+          ]
+        },
+        {
+          "ParticipantName": "Felix Uduokhai",
+          "ParticiantId": 767800,
+          "TeamId": 8406,
+          "TeamColor": "#B93733",
+          "StatValue": 5.4,
+          "SubStatValue": 174.0,
+          "MinutesPlayed": 2922,
+          "MatchesPlayed": 33,
+          "StatValueCount": 33,
+          "Rank": 3,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "FC Augsburg",
+          "Positions": [
+            36
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/54/season/20946/effective_clearance.json",
+      "Order": 30,
+      "Category": "Defending",
+      "LocalizedCategoryId": "defense"
+    },
+    {
+      "StatName": "outfielder_block",
+      "Title": "Blocks per 90",
+      "Subtitle": "Total blocks",
+      "LocalizedTitleId": "outfielder_block_title",
+      "LocalizedSubtitleId": "outfielder_block_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "Jeff Chabot",
+          "ParticiantId": 867080,
+          "TeamId": 8722,
+          "TeamColor": "#E21718",
+          "StatValue": 1.4,
+          "SubStatValue": 43.0,
+          "MinutesPlayed": 2707,
+          "MatchesPlayed": 32,
+          "StatValueCount": 20,
+          "Rank": 1,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "1. FC Köln",
+          "Positions": [
+            36
+          ]
+        },
+        {
+          "ParticipantName": "Ivan Ordets",
+          "ParticiantId": 433859,
+          "TeamId": 9911,
+          "TeamColor": "#0868B0",
+          "StatValue": 1.4,
+          "SubStatValue": 29.0,
+          "MinutesPlayed": 1879,
+          "MatchesPlayed": 24,
+          "StatValueCount": 15,
+          "Rank": 2,
+          "ParticipantCountryCode": "UKR",
+          "TeamName": "VfL Bochum 1848",
+          "Positions": [
+            35
+          ]
+        },
+        {
+          "ParticipantName": "Marco Friedl",
+          "ParticiantId": 767789,
+          "TeamId": 8697,
+          "TeamColor": "#007642",
+          "StatValue": 1.2,
+          "SubStatValue": 29.0,
+          "MinutesPlayed": 2198,
+          "MatchesPlayed": 25,
+          "StatValueCount": 17,
+          "Rank": 3,
+          "ParticipantCountryCode": "AUT",
+          "TeamName": "SV Werder Bremen",
+          "Positions": [
+            35,
+            38
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/54/season/20946/outfielder_block.json",
+      "Order": 31,
+      "Category": "Defending",
+      "LocalizedCategoryId": "defense"
+    },
+    {
+      "StatName": "ball_recovery",
+      "Title": "Recoveries per 90",
+      "Subtitle": "Total recoveries",
+      "LocalizedTitleId": "recoveries_per_90",
+      "LocalizedSubtitleId": "recoveries",
+      "StatList": [
+        {
+          "ParticipantName": "Manuel Riemann",
+          "ParticiantId": 94865,
+          "TeamId": 9911,
+          "TeamColor": "#0868B0",
+          "StatValue": 11.6,
+          "SubStatValue": 383.0,
+          "MinutesPlayed": 2970,
+          "MatchesPlayed": 33,
+          "StatValueCount": 33,
+          "Rank": 1,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "VfL Bochum 1848",
+          "Positions": [
+            11
+          ]
+        },
+        {
+          "ParticipantName": "Marcel Schuhen",
+          "ParticiantId": 343763,
+          "TeamId": 8262,
+          "TeamColor": "#102078",
+          "StatValue": 11.2,
+          "SubStatValue": 346.0,
+          "MinutesPlayed": 2790,
+          "MatchesPlayed": 31,
+          "StatValueCount": 31,
+          "Rank": 2,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "SV Darmstadt 98",
+          "Positions": [
+            11
+          ]
+        },
+        {
+          "ParticipantName": "Oliver Baumann",
+          "ParticiantId": 178778,
+          "TeamId": 8226,
+          "TeamColor": "#005098",
+          "StatValue": 10.5,
+          "SubStatValue": 358.0,
+          "MinutesPlayed": 3060,
+          "MatchesPlayed": 34,
+          "StatValueCount": 34,
+          "Rank": 3,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "TSG 1899 Hoffenheim",
+          "Positions": [
+            11
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/54/season/20946/ball_recovery.json",
+      "Order": 32,
+      "Category": "Defending",
+      "LocalizedCategoryId": "defense"
+    },
+    {
+      "StatName": "penalty_conceded",
+      "Title": "Penalties conceded",
+      "Subtitle": "Total matches",
+      "LocalizedTitleId": "penalty_conceded_title",
+      "LocalizedSubtitleId": "penalty_conceded_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "Ivan Ordets",
+          "ParticiantId": 433859,
+          "TeamId": 9911,
+          "TeamColor": "#0868B0",
+          "StatValue": 4.0,
+          "SubStatValue": 24.0,
+          "MinutesPlayed": 1879,
+          "MatchesPlayed": 24,
+          "StatValueCount": 4,
+          "Rank": 1,
+          "ParticipantCountryCode": "UKR",
+          "TeamName": "VfL Bochum 1848",
+          "Positions": [
+            35
+          ]
+        },
+        {
+          "ParticipantName": "Ansgar Knauff",
+          "ParticiantId": 1175708,
+          "TeamId": 9810,
+          "TeamColor": "#000000",
+          "StatValue": 3.0,
+          "SubStatValue": 31.0,
+          "MinutesPlayed": 2117,
+          "MatchesPlayed": 31,
+          "StatValueCount": 3,
+          "Rank": 2,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "Eintracht Frankfurt",
+          "Positions": [
+            103,
+            84,
+            115,
+            87,
+            72,
+            79
+          ]
+        },
+        {
+          "ParticipantName": "Tim Siersleben",
+          "ParticiantId": 1173779,
+          "TeamId": 94937,
+          "TeamColor": "#E20613",
+          "StatValue": 2.0,
+          "SubStatValue": 14.0,
+          "MinutesPlayed": 909,
+          "MatchesPlayed": 14,
+          "StatValueCount": 2,
+          "Rank": 3,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "1. FC Heidenheim 1846",
+          "Positions": [
+            37
+          ]
+        }
+      ],
+      "StatFormat": "number",
+      "SubstatFormat": "number",
+      "StatDecimals": 0,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/54/season/20946/penalty_conceded.json",
+      "Order": 33,
+      "Category": "Defending",
+      "LocalizedCategoryId": "defense"
+    },
+    {
+      "StatName": "poss_won_att_3rd",
+      "Title": "Possession won final 3rd per 90",
+      "Subtitle": "Possession won midfield per 90",
+      "LocalizedTitleId": "poss_won_att_3rd_per_90",
+      "LocalizedSubtitleId": "poss_won_mid_3rd_per_90",
+      "StatList": [
+        {
+          "ParticipantName": "Florian Wirtz",
+          "ParticiantId": 1152455,
+          "TeamId": 8178,
+          "TeamColor": "#cf1e1e",
+          "StatValue": 1.4,
+          "SubStatValue": 2.7,
+          "MinutesPlayed": 2377,
+          "MatchesPlayed": 32,
+          "StatValueCount": 21,
+          "Rank": 1,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "Bayer 04 Leverkusen",
+          "Positions": [
+            85,
+            87,
+            105
+          ]
+        },
+        {
+          "ParticipantName": "Lukas Daschner",
+          "ParticiantId": 836786,
+          "TeamId": 9911,
+          "TeamColor": "#0868B0",
+          "StatValue": 1.4,
+          "SubStatValue": 2.2,
+          "MinutesPlayed": 525,
+          "MatchesPlayed": 20,
+          "StatValueCount": 5,
+          "Rank": 2,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "VfL Bochum 1848",
+          "Positions": [
+            65,
+            75,
+            86
+          ]
+        },
+        {
+          "ParticipantName": "Exequiel Palacios",
+          "ParticiantId": 693599,
+          "TeamId": 8178,
+          "TeamColor": "#cf1e1e",
+          "StatValue": 1.3,
+          "SubStatValue": 4.4,
+          "MinutesPlayed": 1840,
+          "MatchesPlayed": 24,
+          "StatValueCount": 17,
+          "Rank": 3,
+          "ParticipantCountryCode": "ARG",
+          "TeamName": "Bayer 04 Leverkusen",
+          "Positions": [
+            64
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "fraction",
+      "StatDecimals": 1,
+      "SubstatDecimals": 1,
+      "StatLocation": "https://data.fotmob.com/stats/54/season/20946/poss_won_att_3rd.json",
+      "Order": 34,
+      "Category": "Defending",
+      "LocalizedCategoryId": "defense"
+    },
+    {
+      "StatName": "clean_sheet",
+      "Title": "Clean sheets",
+      "Subtitle": "Goals conceded",
+      "LocalizedTitleId": "clean_sheet_title",
+      "LocalizedSubtitleId": "goals_conceded",
+      "StatList": [
+        {
+          "ParticipantName": "Lukás Hrádecky",
+          "ParticiantId": 66757,
+          "TeamId": 8178,
+          "TeamColor": "#cf1e1e",
+          "StatValue": 15.0,
+          "SubStatValue": 24.0,
+          "MinutesPlayed": 2970,
+          "MatchesPlayed": 33,
+          "StatValueCount": 15,
+          "Rank": 1,
+          "ParticipantCountryCode": "FIN",
+          "TeamName": "Bayer 04 Leverkusen",
+          "Positions": [
+            11
+          ]
+        },
+        {
+          "ParticipantName": "Alexander Nübel",
+          "ParticiantId": 554534,
+          "TeamId": 10269,
+          "TeamColor": "#D30029",
+          "StatValue": 11.0,
+          "SubStatValue": 36.0,
+          "MinutesPlayed": 2700,
+          "MatchesPlayed": 30,
+          "StatValueCount": 11,
+          "Rank": 2,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "VfB Stuttgart",
+          "Positions": [
+            11
+          ]
+        },
+        {
+          "ParticipantName": "Noah Atubolu",
+          "ParticiantId": 1281100,
+          "TeamId": 8358,
+          "TeamColor": "#BD1C2C",
+          "StatValue": 10.0,
+          "SubStatValue": 58.0,
+          "MinutesPlayed": 3060,
+          "MatchesPlayed": 34,
+          "StatValueCount": 10,
+          "Rank": 3,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "Sport-Club Freiburg",
+          "Positions": [
+            11
+          ]
+        }
+      ],
+      "StatFormat": "number",
+      "SubstatFormat": "number",
+      "StatDecimals": 0,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/54/season/20946/clean_sheet.json",
+      "Order": 35,
+      "Category": "Goalkeeping",
+      "LocalizedCategoryId": "goalkeeping"
+    },
+    {
+      "StatName": "_save_percentage",
+      "Title": "Save percentage",
+      "Subtitle": "Goals conceded",
+      "LocalizedTitleId": "save_percentage",
+      "LocalizedSubtitleId": "goals_conceded",
+      "StatList": [
+        {
+          "ParticipantName": "Lukás Hrádecky",
+          "ParticiantId": 66757,
+          "TeamId": 8178,
+          "TeamColor": "#cf1e1e",
+          "StatValue": 76.5,
+          "SubStatValue": 24.0,
+          "MinutesPlayed": 2970,
+          "MatchesPlayed": 33,
+          "StatValueCount": 1,
+          "Rank": 1,
+          "ParticipantCountryCode": "FIN",
+          "TeamName": "Bayer 04 Leverkusen",
+          "Positions": [
+            11
+          ]
+        },
+        {
+          "ParticipantName": "Michael Zetterer",
+          "ParticiantId": 432435,
+          "TeamId": 8697,
+          "TeamColor": "#007642",
+          "StatValue": 71.5,
+          "SubStatValue": 37.0,
+          "MinutesPlayed": 2430,
+          "MatchesPlayed": 27,
+          "StatValueCount": 1,
+          "Rank": 2,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "SV Werder Bremen",
+          "Positions": [
+            11
+          ]
+        },
+        {
+          "ParticipantName": "Gregor Kobel",
+          "ParticiantId": 764018,
+          "TeamId": 9789,
+          "TeamColor": "#d8a000",
+          "StatValue": 71.4,
+          "SubStatValue": 34.0,
+          "MinutesPlayed": 2366,
+          "MatchesPlayed": 27,
+          "StatValueCount": 1,
+          "Rank": 3,
+          "ParticipantCountryCode": "SUI",
+          "TeamName": "Borussia Dortmund",
+          "Positions": [
+            11
+          ]
+        }
+      ],
+      "StatFormat": "percent",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/54/season/20946/_save_percentage.json",
+      "Order": 36,
+      "Category": "Goalkeeping",
+      "LocalizedCategoryId": "goalkeeping"
+    },
+    {
+      "StatName": "saves",
+      "Title": "Saves per 90",
+      "Subtitle": "Total saves",
+      "LocalizedTitleId": "saves_per_90",
+      "LocalizedSubtitleId": "saves_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "Oliver Baumann",
+          "ParticiantId": 178778,
+          "TeamId": 8226,
+          "TeamColor": "#005098",
+          "StatValue": 4.3,
+          "SubStatValue": 146.0,
+          "MinutesPlayed": 3060,
+          "MatchesPlayed": 34,
+          "StatValueCount": 31,
+          "Rank": 1,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "TSG 1899 Hoffenheim",
+          "Positions": [
+            11
+          ]
+        },
+        {
+          "ParticipantName": "Moritz Nicolas",
+          "ParticiantId": 784146,
+          "TeamId": 9788,
+          "TeamColor": "#417E37",
+          "StatValue": 4.2,
+          "SubStatValue": 114.0,
+          "MinutesPlayed": 2430,
+          "MatchesPlayed": 27,
+          "StatValueCount": 27,
+          "Rank": 2,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "Borussia Mönchengladbach",
+          "Positions": [
+            11
+          ]
+        },
+        {
+          "ParticipantName": "Marcel Schuhen",
+          "ParticiantId": 343763,
+          "TeamId": 8262,
+          "TeamColor": "#102078",
+          "StatValue": 4.0,
+          "SubStatValue": 124.0,
+          "MinutesPlayed": 2790,
+          "MatchesPlayed": 31,
+          "StatValueCount": 31,
+          "Rank": 3,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "SV Darmstadt 98",
+          "Positions": [
+            11
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/54/season/20946/saves.json",
+      "Order": 37,
+      "Category": "Goalkeeping",
+      "LocalizedCategoryId": "goalkeeping"
+    },
+    {
+      "StatName": "_goals_prevented",
+      "Title": "Goals prevented",
+      "Subtitle": "Goals conceded",
+      "LocalizedTitleId": "goals_prevented",
+      "LocalizedSubtitleId": "goals_conceded",
+      "StatList": [
+        {
+          "ParticipantName": "Michael Zetterer",
+          "ParticiantId": 432435,
+          "TeamId": 8697,
+          "TeamColor": "#007642",
+          "StatValue": 5.7,
+          "SubStatValue": 37.0,
+          "MinutesPlayed": 2430,
+          "MatchesPlayed": 27,
+          "StatValueCount": 1,
+          "Rank": 1,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "SV Werder Bremen",
+          "Positions": [
+            11
+          ]
+        },
+        {
+          "ParticipantName": "Gregor Kobel",
+          "ParticiantId": 764018,
+          "TeamId": 9789,
+          "TeamColor": "#d8a000",
+          "StatValue": 4.7,
+          "SubStatValue": 34.0,
+          "MinutesPlayed": 2366,
+          "MatchesPlayed": 27,
+          "StatValueCount": 1,
+          "Rank": 2,
+          "ParticipantCountryCode": "SUI",
+          "TeamName": "Borussia Dortmund",
+          "Positions": [
+            11
+          ]
+        },
+        {
+          "ParticipantName": "Oliver Baumann",
+          "ParticiantId": 178778,
+          "TeamId": 8226,
+          "TeamColor": "#005098",
+          "StatValue": 4.0,
+          "SubStatValue": 66.0,
+          "MinutesPlayed": 3060,
+          "MatchesPlayed": 34,
+          "StatValueCount": 1,
+          "Rank": 3,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "TSG 1899 Hoffenheim",
+          "Positions": [
+            11
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/54/season/20946/_goals_prevented.json",
+      "Order": 38,
+      "Category": "Goalkeeping",
+      "LocalizedCategoryId": "goalkeeping"
+    },
+    {
+      "StatName": "goals_conceded",
+      "Title": "Goals conceded per 90",
+      "Subtitle": "Goals conceded",
+      "LocalizedTitleId": "goals_conceded_per_90",
+      "LocalizedSubtitleId": "goals_conceded",
+      "StatList": [
+        {
+          "ParticipantName": "Marcel Schuhen",
+          "ParticiantId": 343763,
+          "TeamId": 8262,
+          "TeamColor": "#102078",
+          "StatValue": 2.5,
+          "SubStatValue": 76.0,
+          "MinutesPlayed": 2790,
+          "MatchesPlayed": 31,
+          "StatValueCount": 28,
+          "Rank": 1,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "SV Darmstadt 98",
+          "Positions": [
+            11
+          ]
+        },
+        {
+          "ParticipantName": "Manuel Riemann",
+          "ParticiantId": 94865,
+          "TeamId": 9911,
+          "TeamColor": "#0868B0",
+          "StatValue": 2.1,
+          "SubStatValue": 70.0,
+          "MinutesPlayed": 2970,
+          "MatchesPlayed": 33,
+          "StatValueCount": 29,
+          "Rank": 2,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "VfL Bochum 1848",
+          "Positions": [
+            11
+          ]
+        },
+        {
+          "ParticipantName": "Oliver Baumann",
+          "ParticiantId": 178778,
+          "TeamId": 8226,
+          "TeamColor": "#005098",
+          "StatValue": 1.9,
+          "SubStatValue": 66.0,
+          "MinutesPlayed": 3060,
+          "MatchesPlayed": 34,
+          "StatValueCount": 32,
+          "Rank": 3,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "TSG 1899 Hoffenheim",
+          "Positions": [
+            11
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/54/season/20946/goals_conceded.json",
+      "Order": 39,
+      "Category": "Goalkeeping",
+      "LocalizedCategoryId": "goalkeeping"
+    },
+    {
+      "StatName": "fouls",
+      "Title": "Fouls committed per 90",
+      "Subtitle": "Yellow cards",
+      "LocalizedTitleId": "fouls_committed_per_90",
+      "LocalizedSubtitleId": "yellow_cards",
+      "StatList": [
+        {
+          "ParticipantName": "Jessic Ngankam",
+          "ParticiantId": 1083717,
+          "TeamId": 9905,
+          "TeamColor": "#B8121C",
+          "StatValue": 3.8,
+          "SubStatValue": 2.0,
+          "MinutesPlayed": 450,
+          "MatchesPlayed": 22,
+          "StatValueCount": 12,
+          "Rank": 1,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "1. FSV Mainz 05",
+          "Positions": [
+            33
+          ]
+        },
+        {
+          "ParticipantName": "Maximilian Philipp",
+          "ParticiantId": 532738,
+          "TeamId": 8358,
+          "TeamColor": "#BD1C2C",
+          "StatValue": 2.9,
+          "SubStatValue": 2.0,
+          "MinutesPlayed": 311,
+          "MatchesPlayed": 17,
+          "StatValueCount": 7,
+          "Rank": 2,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "Sport-Club Freiburg",
+          "Positions": [
+            83
+          ]
+        },
+        {
+          "ParticipantName": "Tim Kleindienst",
+          "ParticiantId": 442728,
+          "TeamId": 94937,
+          "TeamColor": "#E20613",
+          "StatValue": 2.8,
+          "SubStatValue": 6.0,
+          "MinutesPlayed": 2874,
+          "MatchesPlayed": 33,
+          "StatValueCount": 32,
+          "Rank": 3,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "1. FC Heidenheim 1846",
+          "Positions": [
+            115
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/54/season/20946/fouls.json",
+      "Order": 40,
+      "Category": "Discipline",
+      "LocalizedCategoryId": "discipline"
+    },
+    {
+      "StatName": "yellow_card",
+      "Title": "Yellow cards",
+      "Subtitle": "Red cards",
+      "LocalizedTitleId": "yellow_cards",
+      "LocalizedSubtitleId": "red_cards",
+      "StatList": [
+        {
+          "ParticipantName": "Dominik Kohr",
+          "ParticiantId": 303905,
+          "TeamId": 9905,
+          "TeamColor": "#B8121C",
+          "StatValue": 13.0,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 2190,
+          "MatchesPlayed": 31,
+          "StatValueCount": 13,
+          "Rank": 1,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "1. FSV Mainz 05",
+          "Positions": [
+            37
+          ]
+        },
+        {
+          "ParticipantName": "Nicolas Höfler",
+          "ParticiantId": 212865,
+          "TeamId": 8358,
+          "TeamColor": "#BD1C2C",
+          "StatValue": 10.0,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 2332,
+          "MatchesPlayed": 28,
+          "StatValueCount": 10,
+          "Rank": 2,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "Sport-Club Freiburg",
+          "Positions": [
+            85
+          ]
+        },
+        {
+          "ParticipantName": "Anthony Losilla",
+          "ParticiantId": 210420,
+          "TeamId": 9911,
+          "TeamColor": "#0868B0",
+          "StatValue": 10.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2586,
+          "MatchesPlayed": 31,
+          "StatValueCount": 10,
+          "Rank": 3,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "VfL Bochum 1848",
+          "Positions": [
+            75
+          ]
+        }
+      ],
+      "StatFormat": "number",
+      "SubstatFormat": "number",
+      "StatDecimals": 0,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/54/season/20946/yellow_card.json",
+      "Order": 41,
+      "Category": "Discipline",
+      "LocalizedCategoryId": "discipline"
+    },
+    {
+      "StatName": "red_card",
+      "Title": "Red cards",
+      "Subtitle": "Yellow cards",
+      "LocalizedTitleId": "red_cards",
+      "LocalizedSubtitleId": "yellow_cards",
+      "StatList": [
+        {
+          "ParticipantName": "Maxence Lacroix",
+          "ParticiantId": 950485,
+          "TeamId": 8721,
+          "TeamColor": "#65B32E",
+          "StatValue": 3.0,
+          "SubStatValue": 3.0,
+          "MinutesPlayed": 2364,
+          "MatchesPlayed": 28,
+          "StatValueCount": 3,
+          "Rank": 1,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "VfL Wolfsburg",
+          "Positions": [
+            35
+          ]
+        },
+        {
+          "ParticipantName": "Matej Maglica",
+          "ParticiantId": 1283022,
+          "TeamId": 8262,
+          "TeamColor": "#102078",
+          "StatValue": 2.0,
+          "SubStatValue": 7.0,
+          "MinutesPlayed": 1701,
+          "MatchesPlayed": 26,
+          "StatValueCount": 2,
+          "Rank": 2,
+          "ParticipantCountryCode": "CRO",
+          "TeamName": "SV Darmstadt 98",
+          "Positions": [
+            36
+          ]
+        },
+        {
+          "ParticipantName": "Kevin Volland",
+          "ParticiantId": 212893,
+          "TeamId": 8149,
+          "TeamColor": "#E30613",
+          "StatValue": 2.0,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 1346,
+          "MatchesPlayed": 26,
+          "StatValueCount": 2,
+          "Rank": 3,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "1. FC Union Berlin",
+          "Positions": [
+            85,
+            78,
+            106
+          ]
+        }
+      ],
+      "StatFormat": "number",
+      "SubstatFormat": "number",
+      "StatDecimals": 0,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/54/season/20946/red_card.json",
+      "Order": 42,
+      "Category": "Discipline",
+      "LocalizedCategoryId": "discipline"
+    },
+    {
+      "StatName": "rating_team",
+      "Title": "FotMob rating",
+      "LocalizedTitleId": "rating_team_title",
+      "StatList": [
+        {
+          "ParticipantName": "Bayer Leverkusen",
+          "ParticiantId": 0,
+          "TeamId": 8178,
+          "TeamColor": "#cf1e1e",
+          "StatValue": 7.47,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 34,
+          "Rank": 1,
+          "ParticipantCountryCode": "GER"
+        },
+        {
+          "ParticipantName": "Bayern München",
+          "ParticiantId": 0,
+          "TeamId": 9823,
+          "TeamColor": "#C60428",
+          "StatValue": 7.22,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 34,
+          "Rank": 2,
+          "ParticipantCountryCode": "GER"
+        },
+        {
+          "ParticipantName": "VfB Stuttgart",
+          "ParticiantId": 0,
+          "TeamId": 10269,
+          "TeamColor": "#D30029",
+          "StatValue": 7.16,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 34,
+          "Rank": 3,
+          "ParticipantCountryCode": "GER"
+        }
+      ],
+      "StatFormat": "fraction",
+      "StatDecimals": 2,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/54/season/20946/rating_team.json",
+      "Order": 43,
+      "Category": "Top Stat",
+      "LocalizedCategoryId": "top_stats"
+    },
+    {
+      "StatName": "goals_team_match",
+      "Title": "Goals per match",
+      "Subtitle": "Total goals scored",
+      "LocalizedTitleId": "goals_team_match_title",
+      "LocalizedSubtitleId": "goals_team_match_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "Bayern München",
+          "ParticiantId": 0,
+          "TeamId": 9823,
+          "TeamColor": "#C60428",
+          "StatValue": 2.8,
+          "SubStatValue": 94.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 31,
+          "Rank": 1,
+          "ParticipantCountryCode": "GER"
+        },
+        {
+          "ParticipantName": "Bayer Leverkusen",
+          "ParticiantId": 0,
+          "TeamId": 8178,
+          "TeamColor": "#cf1e1e",
+          "StatValue": 2.6,
+          "SubStatValue": 89.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 33,
+          "Rank": 2,
+          "ParticipantCountryCode": "GER"
+        },
+        {
+          "ParticipantName": "VfB Stuttgart",
+          "ParticiantId": 0,
+          "TeamId": 10269,
+          "TeamColor": "#D30029",
+          "StatValue": 2.3,
+          "SubStatValue": 78.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 31,
+          "Rank": 3,
+          "ParticipantCountryCode": "GER"
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/54/season/20946/goals_team_match.json",
+      "Order": 44,
+      "Category": "Top Stat",
+      "LocalizedCategoryId": "top_stats"
+    },
+    {
+      "StatName": "goals_conceded_team_match",
+      "Title": "Goals conceded per match",
+      "Subtitle": "Total goals conceded",
+      "LocalizedTitleId": "goals_conceded_team_match_title",
+      "LocalizedSubtitleId": "goals_conceded_team_match_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "Bayer Leverkusen",
+          "ParticiantId": 0,
+          "TeamId": 8178,
+          "TeamColor": "#cf1e1e",
+          "StatValue": 0.7,
+          "SubStatValue": 24.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 18,
+          "Rank": 1,
+          "ParticipantCountryCode": "GER"
+        },
+        {
+          "ParticipantName": "VfB Stuttgart",
+          "ParticiantId": 0,
+          "TeamId": 10269,
+          "TeamColor": "#D30029",
+          "StatValue": 1.1,
+          "SubStatValue": 39.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 22,
+          "Rank": 2,
+          "ParticipantCountryCode": "GER"
+        },
+        {
+          "ParticipantName": "RB Leipzig",
+          "ParticiantId": 0,
+          "TeamId": 178475,
+          "TeamColor": "#DD0741",
+          "StatValue": 1.1,
+          "SubStatValue": 39.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 24,
+          "Rank": 2,
+          "ParticipantCountryCode": "GER"
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/54/season/20946/goals_conceded_team_match.json",
+      "Order": 45,
+      "Category": "Top Stat",
+      "LocalizedCategoryId": "top_stats"
+    },
+    {
+      "StatName": "possession_percentage_team",
+      "Title": "Average possession",
+      "Subtitle": "Total goals scored",
+      "LocalizedTitleId": "possession_percentage_title",
+      "LocalizedSubtitleId": "goals_team_match_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "Bayer Leverkusen",
+          "ParticiantId": 0,
+          "TeamId": 8178,
+          "TeamColor": "#cf1e1e",
+          "StatValue": 62.0,
+          "SubStatValue": 89.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 34,
+          "Rank": 1,
+          "ParticipantCountryCode": "GER"
+        },
+        {
+          "ParticipantName": "Bayern München",
+          "ParticiantId": 0,
+          "TeamId": 9823,
+          "TeamColor": "#C60428",
+          "StatValue": 61.5,
+          "SubStatValue": 94.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 34,
+          "Rank": 2,
+          "ParticipantCountryCode": "GER"
+        },
+        {
+          "ParticipantName": "VfB Stuttgart",
+          "ParticiantId": 0,
+          "TeamId": 10269,
+          "TeamColor": "#D30029",
+          "StatValue": 60.2,
+          "SubStatValue": 78.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 34,
+          "Rank": 3,
+          "ParticipantCountryCode": "GER"
+        }
+      ],
+      "StatFormat": "percent",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/54/season/20946/possession_percentage_team.json",
+      "Order": 46,
+      "Category": "Top Stat",
+      "LocalizedCategoryId": "top_stats"
+    },
+    {
+      "StatName": "clean_sheet_team",
+      "Title": "Clean sheets",
+      "Subtitle": "Total matches",
+      "LocalizedTitleId": "clean_sheet_team_title",
+      "LocalizedSubtitleId": "clean_sheet_team_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "Bayer Leverkusen",
+          "ParticiantId": 0,
+          "TeamId": 8178,
+          "TeamColor": "#cf1e1e",
+          "StatValue": 16.0,
+          "SubStatValue": 34.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 16,
+          "Rank": 1,
+          "ParticipantCountryCode": "GER"
+        },
+        {
+          "ParticipantName": "VfB Stuttgart",
+          "ParticiantId": 0,
+          "TeamId": 10269,
+          "TeamColor": "#D30029",
+          "StatValue": 12.0,
+          "SubStatValue": 34.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 12,
+          "Rank": 2,
+          "ParticipantCountryCode": "GER"
+        },
+        {
+          "ParticipantName": "Bayern München",
+          "ParticiantId": 0,
+          "TeamId": 9823,
+          "TeamColor": "#C60428",
+          "StatValue": 11.0,
+          "SubStatValue": 34.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 11,
+          "Rank": 3,
+          "ParticipantCountryCode": "GER"
+        }
+      ],
+      "StatFormat": "number",
+      "SubstatFormat": "number",
+      "StatDecimals": 0,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/54/season/20946/clean_sheet_team.json",
+      "Order": 48,
+      "Category": "Top Stat",
+      "LocalizedCategoryId": "top_stats"
+    },
+    {
+      "StatName": "home_attendance_team",
+      "Title": "Attendance",
+      "LocalizedTitleId": "Attendance",
+      "StatList": [
+        {
+          "ParticipantName": "Borussia Dortmund",
+          "ParticiantId": 0,
+          "TeamId": 9789,
+          "TeamColor": "#d8a000",
+          "StatValue": 81305.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 17,
+          "Rank": 1,
+          "ParticipantCountryCode": "GER"
+        },
+        {
+          "ParticipantName": "Bayern München",
+          "ParticiantId": 0,
+          "TeamId": 9823,
+          "TeamColor": "#C60428",
+          "StatValue": 75000.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 17,
+          "Rank": 2,
+          "ParticipantCountryCode": "GER"
+        },
+        {
+          "ParticipantName": "Eintracht Frankfurt",
+          "ParticiantId": 0,
+          "TeamId": 9810,
+          "TeamColor": "#000000",
+          "StatValue": 56900.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 17,
+          "Rank": 3,
+          "ParticipantCountryCode": "GER"
+        }
+      ],
+      "StatFormat": "number",
+      "StatDecimals": 0,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/54/season/20946/home_attendance_team.json",
+      "Order": 49,
+      "Category": "Top Stat",
+      "LocalizedCategoryId": "top_stats"
+    },
+    {
+      "StatName": "expected_goals_team",
+      "Title": "Expected goals",
+      "Subtitle": "Goals",
+      "LocalizedTitleId": "expected_goals",
+      "LocalizedSubtitleId": "goals",
+      "StatList": [
+        {
+          "ParticipantName": "Bayern München",
+          "ParticiantId": 0,
+          "TeamId": 9823,
+          "TeamColor": "#C60428",
+          "StatValue": 86.9,
+          "SubStatValue": 94.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 34,
+          "Rank": 1,
+          "ParticipantCountryCode": "GER"
+        },
+        {
+          "ParticipantName": "Bayer Leverkusen",
+          "ParticiantId": 0,
+          "TeamId": 8178,
+          "TeamColor": "#cf1e1e",
+          "StatValue": 74.7,
+          "SubStatValue": 89.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 34,
+          "Rank": 2,
+          "ParticipantCountryCode": "GER"
+        },
+        {
+          "ParticipantName": "VfB Stuttgart",
+          "ParticiantId": 0,
+          "TeamId": 10269,
+          "TeamColor": "#D30029",
+          "StatValue": 71.8,
+          "SubStatValue": 78.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 34,
+          "Rank": 3,
+          "ParticipantCountryCode": "GER"
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/54/season/20946/expected_goals_team.json",
+      "Order": 50,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "_xg_diff_team",
+      "Title": "xG difference",
+      "Subtitle": "Goal difference",
+      "LocalizedTitleId": "xg_diff_title",
+      "LocalizedSubtitleId": "goal_diff_title",
+      "StatList": [
+        {
+          "ParticipantName": "Bayern München",
+          "ParticiantId": 0,
+          "TeamId": 9823,
+          "TeamColor": "#C60428",
+          "StatValue": 54.6,
+          "SubStatValue": 49.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 1,
+          "Rank": 1,
+          "ParticipantCountryCode": "GER"
+        },
+        {
+          "ParticipantName": "Bayer Leverkusen",
+          "ParticiantId": 0,
+          "TeamId": 8178,
+          "TeamColor": "#cf1e1e",
+          "StatValue": 44.5,
+          "SubStatValue": 65.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 1,
+          "Rank": 2,
+          "ParticipantCountryCode": "GER"
+        },
+        {
+          "ParticipantName": "VfB Stuttgart",
+          "ParticiantId": 0,
+          "TeamId": 10269,
+          "TeamColor": "#D30029",
+          "StatValue": 33.3,
+          "SubStatValue": 39.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 1,
+          "Rank": 3,
+          "ParticipantCountryCode": "GER"
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/54/season/20946/_xg_diff_team.json",
+      "Order": 51,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "ontarget_scoring_att_team",
+      "Title": "Shots on target per match",
+      "Subtitle": "Shot conversion rate",
+      "LocalizedTitleId": "ontarget_scoring_att_team_title",
+      "LocalizedSubtitleId": "shot_conversion_rate",
+      "StatList": [
+        {
+          "ParticipantName": "Bayern München",
+          "ParticiantId": 0,
+          "TeamId": 9823,
+          "TeamColor": "#C60428",
+          "StatValue": 7.1,
+          "SubStatValue": 14.7,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 34,
+          "Rank": 1,
+          "ParticipantCountryCode": "GER"
+        },
+        {
+          "ParticipantName": "Bayer Leverkusen",
+          "ParticiantId": 0,
+          "TeamId": 8178,
+          "TeamColor": "#cf1e1e",
+          "StatValue": 7.1,
+          "SubStatValue": 14.4,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 34,
+          "Rank": 2,
+          "ParticipantCountryCode": "GER"
+        },
+        {
+          "ParticipantName": "RB Leipzig",
+          "ParticiantId": 0,
+          "TeamId": 178475,
+          "TeamColor": "#DD0741",
+          "StatValue": 6.6,
+          "SubStatValue": 14.4,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 34,
+          "Rank": 3,
+          "ParticipantCountryCode": "GER"
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "percent",
+      "StatDecimals": 1,
+      "SubstatDecimals": 1,
+      "StatLocation": "https://data.fotmob.com/stats/54/season/20946/ontarget_scoring_att_team.json",
+      "Order": 52,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "big_chance_team",
+      "Title": "Big chances",
+      "Subtitle": "Total goals",
+      "LocalizedTitleId": "big_chance",
+      "LocalizedSubtitleId": "goals_team_match_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "Bayern München",
+          "ParticiantId": 0,
+          "TeamId": 9823,
+          "TeamColor": "#C60428",
+          "StatValue": 147.0,
+          "SubStatValue": 94.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 1,
+          "Rank": 1,
+          "ParticipantCountryCode": "GER"
+        },
+        {
+          "ParticipantName": "VfB Stuttgart",
+          "ParticiantId": 0,
+          "TeamId": 10269,
+          "TeamColor": "#D30029",
+          "StatValue": 128.0,
+          "SubStatValue": 78.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 1,
+          "Rank": 2,
+          "ParticipantCountryCode": "GER"
+        },
+        {
+          "ParticipantName": "Bayer Leverkusen",
+          "ParticiantId": 0,
+          "TeamId": 8178,
+          "TeamColor": "#cf1e1e",
+          "StatValue": 125.0,
+          "SubStatValue": 89.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 1,
+          "Rank": 3,
+          "ParticipantCountryCode": "GER"
+        }
+      ],
+      "StatFormat": "number",
+      "SubstatFormat": "number",
+      "StatDecimals": 0,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/54/season/20946/big_chance_team.json",
+      "Order": 53,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "big_chance_missed_team",
+      "Title": "Big chances missed",
+      "Subtitle": "Total goals",
+      "LocalizedTitleId": "big_chance_missed_team_title",
+      "LocalizedSubtitleId": "big_chance_missed_team_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "Bayern München",
+          "ParticiantId": 0,
+          "TeamId": 9823,
+          "TeamColor": "#C60428",
+          "StatValue": 85.0,
+          "SubStatValue": 94.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 30,
+          "Rank": 1,
+          "ParticipantCountryCode": "GER"
+        },
+        {
+          "ParticipantName": "Bayer Leverkusen",
+          "ParticiantId": 0,
+          "TeamId": 8178,
+          "TeamColor": "#cf1e1e",
+          "StatValue": 69.0,
+          "SubStatValue": 89.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 30,
+          "Rank": 2,
+          "ParticipantCountryCode": "GER"
+        },
+        {
+          "ParticipantName": "VfB Stuttgart",
+          "ParticiantId": 0,
+          "TeamId": 10269,
+          "TeamColor": "#D30029",
+          "StatValue": 68.0,
+          "SubStatValue": 78.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 28,
+          "Rank": 3,
+          "ParticipantCountryCode": "GER"
+        }
+      ],
+      "StatFormat": "number",
+      "SubstatFormat": "number",
+      "StatDecimals": 0,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/54/season/20946/big_chance_missed_team.json",
+      "Order": 54,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "accurate_pass_team",
+      "Title": "Accurate passes per match",
+      "Subtitle": "Pass success",
+      "LocalizedTitleId": "accurate_pass_team_title",
+      "LocalizedSubtitleId": "accurate_pass_team_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "Bayer Leverkusen",
+          "ParticiantId": 0,
+          "TeamId": 8178,
+          "TeamColor": "#cf1e1e",
+          "StatValue": 597.8,
+          "SubStatValue": 88.8,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 34,
+          "Rank": 1,
+          "ParticipantCountryCode": "GER"
+        },
+        {
+          "ParticipantName": "Bayern München",
+          "ParticiantId": 0,
+          "TeamId": 9823,
+          "TeamColor": "#C60428",
+          "StatValue": 560.4,
+          "SubStatValue": 88.9,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 34,
+          "Rank": 2,
+          "ParticipantCountryCode": "GER"
+        },
+        {
+          "ParticipantName": "VfB Stuttgart",
+          "ParticiantId": 0,
+          "TeamId": 10269,
+          "TeamColor": "#D30029",
+          "StatValue": 539.8,
+          "SubStatValue": 86.9,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 34,
+          "Rank": 3,
+          "ParticipantCountryCode": "GER"
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "percent",
+      "StatDecimals": 1,
+      "SubstatDecimals": 1,
+      "StatLocation": "https://data.fotmob.com/stats/54/season/20946/accurate_pass_team.json",
+      "Order": 55,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "accurate_long_balls_team",
+      "Title": "Accurate long balls per match",
+      "Subtitle": "Successful long balls",
+      "LocalizedTitleId": "accurate_long_balls_team_title",
+      "LocalizedSubtitleId": "accurate_long_balls_team_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "Darmstadt",
+          "ParticiantId": 0,
+          "TeamId": 8262,
+          "TeamColor": "#102078",
+          "StatValue": 29.9,
+          "SubStatValue": 45.7,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 34,
+          "Rank": 1,
+          "ParticipantCountryCode": "GER"
+        },
+        {
+          "ParticipantName": "Borussia Dortmund",
+          "ParticiantId": 0,
+          "TeamId": 9789,
+          "TeamColor": "#d8a000",
+          "StatValue": 29.6,
+          "SubStatValue": 55.6,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 34,
+          "Rank": 2,
+          "ParticipantCountryCode": "GER"
+        },
+        {
+          "ParticipantName": "Bochum",
+          "ParticiantId": 0,
+          "TeamId": 9911,
+          "TeamColor": "#0868B0",
+          "StatValue": 29.4,
+          "SubStatValue": 41.7,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 34,
+          "Rank": 3,
+          "ParticipantCountryCode": "GER"
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "percent",
+      "StatDecimals": 1,
+      "SubstatDecimals": 1,
+      "StatLocation": "https://data.fotmob.com/stats/54/season/20946/accurate_long_balls_team.json",
+      "Order": 56,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "accurate_cross_team",
+      "Title": "Accurate crosses per match",
+      "Subtitle": "Cross success",
+      "LocalizedTitleId": "accurate_cross_team_title",
+      "LocalizedSubtitleId": "accurate_cross_team_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "Bayern München",
+          "ParticiantId": 0,
+          "TeamId": 9823,
+          "TeamColor": "#C60428",
+          "StatValue": 5.9,
+          "SubStatValue": 30.4,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 34,
+          "Rank": 1,
+          "ParticipantCountryCode": "GER"
+        },
+        {
+          "ParticipantName": "Bochum",
+          "ParticiantId": 0,
+          "TeamId": 9911,
+          "TeamColor": "#0868B0",
+          "StatValue": 5.5,
+          "SubStatValue": 29.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 33,
+          "Rank": 2,
+          "ParticipantCountryCode": "GER"
+        },
+        {
+          "ParticipantName": "Borussia Mönchengladbach",
+          "ParticiantId": 0,
+          "TeamId": 9788,
+          "TeamColor": "#417E37",
+          "StatValue": 5.3,
+          "SubStatValue": 31.5,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 33,
+          "Rank": 3,
+          "ParticipantCountryCode": "GER"
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "percent",
+      "StatDecimals": 1,
+      "SubstatDecimals": 1,
+      "StatLocation": "https://data.fotmob.com/stats/54/season/20946/accurate_cross_team.json",
+      "Order": 57,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "penalty_won_team",
+      "Title": "Penalties awarded",
+      "Subtitle": "Conversion rate",
+      "LocalizedTitleId": "penalty_won_team_title",
+      "LocalizedSubtitleId": "penalty_conversion_rate",
+      "StatList": [
+        {
+          "ParticipantName": "Freiburg",
+          "ParticiantId": 0,
+          "TeamId": 8358,
+          "TeamColor": "#BD1C2C",
+          "StatValue": 9.0,
+          "SubStatValue": 77.8,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 9,
+          "Rank": 1,
+          "ParticipantCountryCode": "GER"
+        },
+        {
+          "ParticipantName": "Bayer Leverkusen",
+          "ParticiantId": 0,
+          "TeamId": 8178,
+          "TeamColor": "#cf1e1e",
+          "StatValue": 8.0,
+          "SubStatValue": 100.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 7,
+          "Rank": 2,
+          "ParticipantCountryCode": "GER"
+        },
+        {
+          "ParticipantName": "VfB Stuttgart",
+          "ParticiantId": 0,
+          "TeamId": 10269,
+          "TeamColor": "#D30029",
+          "StatValue": 8.0,
+          "SubStatValue": 62.5,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 7,
+          "Rank": 3,
+          "ParticipantCountryCode": "GER"
+        }
+      ],
+      "StatFormat": "number",
+      "SubstatFormat": "percent",
+      "StatDecimals": 0,
+      "SubstatDecimals": 1,
+      "StatLocation": "https://data.fotmob.com/stats/54/season/20946/penalty_won_team.json",
+      "Order": 58,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "touches_in_opp_box_team",
+      "Title": "Touches in opposition box",
+      "LocalizedTitleId": "touches_opp_box",
+      "StatList": [
+        {
+          "ParticipantName": "Bayern München",
+          "ParticiantId": 0,
+          "TeamId": 9823,
+          "TeamColor": "#C60428",
+          "StatValue": 1324.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 34,
+          "Rank": 1,
+          "ParticipantCountryCode": "GER"
+        },
+        {
+          "ParticipantName": "Bayer Leverkusen",
+          "ParticiantId": 0,
+          "TeamId": 8178,
+          "TeamColor": "#cf1e1e",
+          "StatValue": 1266.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 34,
+          "Rank": 2,
+          "ParticipantCountryCode": "GER"
+        },
+        {
+          "ParticipantName": "RB Leipzig",
+          "ParticiantId": 0,
+          "TeamId": 178475,
+          "TeamColor": "#DD0741",
+          "StatValue": 989.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 34,
+          "Rank": 3,
+          "ParticipantCountryCode": "GER"
+        }
+      ],
+      "StatFormat": "number",
+      "StatDecimals": 0,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/54/season/20946/touches_in_opp_box_team.json",
+      "Order": 59,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "corner_taken_team",
+      "Title": "Corners",
+      "LocalizedTitleId": "corners",
+      "StatList": [
+        {
+          "ParticipantName": "Bayer Leverkusen",
+          "ParticiantId": 0,
+          "TeamId": 8178,
+          "TeamColor": "#cf1e1e",
+          "StatValue": 236.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 34,
+          "Rank": 1,
+          "ParticipantCountryCode": "GER"
+        },
+        {
+          "ParticipantName": "Bayern München",
+          "ParticiantId": 0,
+          "TeamId": 9823,
+          "TeamColor": "#C60428",
+          "StatValue": 228.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 34,
+          "Rank": 2,
+          "ParticipantCountryCode": "GER"
+        },
+        {
+          "ParticipantName": "RB Leipzig",
+          "ParticiantId": 0,
+          "TeamId": 178475,
+          "TeamColor": "#DD0741",
+          "StatValue": 200.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 33,
+          "Rank": 3,
+          "ParticipantCountryCode": "GER"
+        }
+      ],
+      "StatFormat": "number",
+      "StatDecimals": 0,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/54/season/20946/corner_taken_team.json",
+      "Order": 60,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "_set_piece_goals_team",
+      "Title": "Set piece goals",
+      "Subtitle": "xG set play",
+      "LocalizedTitleId": "set_piece_goals",
+      "LocalizedSubtitleId": "expected_goals_set_play",
+      "StatList": [
+        {
+          "ParticipantName": "Bayer Leverkusen",
+          "ParticiantId": 0,
+          "TeamId": 8178,
+          "TeamColor": "#cf1e1e",
+          "StatValue": 17.0,
+          "SubStatValue": 11.3,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 1,
+          "Rank": 1,
+          "ParticipantCountryCode": "GER"
+        },
+        {
+          "ParticipantName": "Bayern München",
+          "ParticiantId": 0,
+          "TeamId": 9823,
+          "TeamColor": "#C60428",
+          "StatValue": 17.0,
+          "SubStatValue": 14.9,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 1,
+          "Rank": 2,
+          "ParticipantCountryCode": "GER"
+        },
+        {
+          "ParticipantName": "Bochum",
+          "ParticiantId": 0,
+          "TeamId": 9911,
+          "TeamColor": "#0868B0",
+          "StatValue": 14.0,
+          "SubStatValue": 14.9,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 1,
+          "Rank": 3,
+          "ParticipantCountryCode": "GER"
+        }
+      ],
+      "StatFormat": "number",
+      "SubstatFormat": "fraction",
+      "StatDecimals": 0,
+      "SubstatDecimals": 1,
+      "StatLocation": "https://data.fotmob.com/stats/54/season/20946/_set_piece_goals_team.json",
+      "Order": 61,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "expected_goals_conceded_team",
+      "Title": "xG conceded",
+      "Subtitle": "Goals conceded",
+      "LocalizedTitleId": "expected_goals_conceded",
+      "LocalizedSubtitleId": "goals_conceded",
+      "StatList": [
+        {
+          "ParticipantName": "Bayer Leverkusen",
+          "ParticiantId": 0,
+          "TeamId": 8178,
+          "TeamColor": "#cf1e1e",
+          "StatValue": 30.2,
+          "SubStatValue": 24.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 34,
+          "Rank": 1,
+          "ParticipantCountryCode": "GER"
+        },
+        {
+          "ParticipantName": "Bayern München",
+          "ParticiantId": 0,
+          "TeamId": 9823,
+          "TeamColor": "#C60428",
+          "StatValue": 32.3,
+          "SubStatValue": 45.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 34,
+          "Rank": 2,
+          "ParticipantCountryCode": "GER"
+        },
+        {
+          "ParticipantName": "VfB Stuttgart",
+          "ParticiantId": 0,
+          "TeamId": 10269,
+          "TeamColor": "#D30029",
+          "StatValue": 38.5,
+          "SubStatValue": 39.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 34,
+          "Rank": 3,
+          "ParticipantCountryCode": "GER"
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/54/season/20946/expected_goals_conceded_team.json",
+      "Order": 62,
+      "Category": "Defending",
+      "LocalizedCategoryId": "defense"
+    },
+    {
+      "StatName": "interception_team",
+      "Title": "Interceptions per match",
+      "Subtitle": "Total interceptions",
+      "LocalizedTitleId": "interception_team_title",
+      "LocalizedSubtitleId": "total_interception",
+      "StatList": [
+        {
+          "ParticipantName": "Hoffenheim",
+          "ParticiantId": 0,
+          "TeamId": 8226,
+          "TeamColor": "#005098",
+          "StatValue": 10.5,
+          "SubStatValue": 357.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 34,
+          "Rank": 1,
+          "ParticipantCountryCode": "GER"
+        },
+        {
+          "ParticipantName": "Mainz 05",
+          "ParticiantId": 0,
+          "TeamId": 9905,
+          "TeamColor": "#B8121C",
+          "StatValue": 10.2,
+          "SubStatValue": 346.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 34,
+          "Rank": 2,
+          "ParticipantCountryCode": "GER"
+        },
+        {
+          "ParticipantName": "Borussia Mönchengladbach",
+          "ParticiantId": 0,
+          "TeamId": 9788,
+          "TeamColor": "#417E37",
+          "StatValue": 9.8,
+          "SubStatValue": 333.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 34,
+          "Rank": 3,
+          "ParticipantCountryCode": "GER"
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/54/season/20946/interception_team.json",
+      "Order": 63,
+      "Category": "Defending",
+      "LocalizedCategoryId": "defense"
+    },
+    {
+      "StatName": "total_tackle_team",
+      "Title": "Tackles per match",
+      "Subtitle": "Total tackles",
+      "LocalizedTitleId": "tackle_title",
+      "LocalizedSubtitleId": "matchstats.headers.tackles",
+      "StatList": [
+        {
+          "ParticipantName": "1. FC Köln",
+          "ParticiantId": 0,
+          "TeamId": 8722,
+          "TeamColor": "#E21718",
+          "StatValue": 18.1,
+          "SubStatValue": 617.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 34,
+          "Rank": 1,
+          "ParticipantCountryCode": "GER"
+        },
+        {
+          "ParticipantName": "Werder Bremen",
+          "ParticiantId": 0,
+          "TeamId": 8697,
+          "TeamColor": "#007642",
+          "StatValue": 17.8,
+          "SubStatValue": 604.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 34,
+          "Rank": 2,
+          "ParticipantCountryCode": "GER"
+        },
+        {
+          "ParticipantName": "Bochum",
+          "ParticiantId": 0,
+          "TeamId": 9911,
+          "TeamColor": "#0868B0",
+          "StatValue": 17.7,
+          "SubStatValue": 603.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 34,
+          "Rank": 3,
+          "ParticipantCountryCode": "GER"
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/54/season/20946/total_tackle_team.json",
+      "Order": 64,
+      "Category": "Defending",
+      "LocalizedCategoryId": "defense"
+    },
+    {
+      "StatName": "effective_clearance_team",
+      "Title": "Clearances per match",
+      "Subtitle": "Total clearances",
+      "LocalizedTitleId": "effective_clearance_team_title",
+      "LocalizedSubtitleId": "effective_clearance_team_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "Borussia Mönchengladbach",
+          "ParticiantId": 0,
+          "TeamId": 9788,
+          "TeamColor": "#417E37",
+          "StatValue": 24.0,
+          "SubStatValue": 815.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 34,
+          "Rank": 1,
+          "ParticipantCountryCode": "GER"
+        },
+        {
+          "ParticipantName": "Union Berlin",
+          "ParticiantId": 0,
+          "TeamId": 8149,
+          "TeamColor": "#E30613",
+          "StatValue": 23.9,
+          "SubStatValue": 811.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 34,
+          "Rank": 2,
+          "ParticipantCountryCode": "GER"
+        },
+        {
+          "ParticipantName": "Hoffenheim",
+          "ParticiantId": 0,
+          "TeamId": 8226,
+          "TeamColor": "#005098",
+          "StatValue": 22.4,
+          "SubStatValue": 761.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 34,
+          "Rank": 3,
+          "ParticipantCountryCode": "GER"
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/54/season/20946/effective_clearance_team.json",
+      "Order": 65,
+      "Category": "Defending",
+      "LocalizedCategoryId": "defense"
+    },
+    {
+      "StatName": "poss_won_att_3rd_team",
+      "Title": "Possession won final 3rd per match",
+      "Subtitle": "Possession won midfield",
+      "LocalizedTitleId": "poss_won_att_3rd_title",
+      "LocalizedSubtitleId": "poss_won_att_3rd_team_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "Bayer Leverkusen",
+          "ParticiantId": 0,
+          "TeamId": 8178,
+          "TeamColor": "#cf1e1e",
+          "StatValue": 6.6,
+          "SubStatValue": 882.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 34,
+          "Rank": 1,
+          "ParticipantCountryCode": "GER"
+        },
+        {
+          "ParticipantName": "Bayern München",
+          "ParticiantId": 0,
+          "TeamId": 9823,
+          "TeamColor": "#C60428",
+          "StatValue": 5.7,
+          "SubStatValue": 780.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 34,
+          "Rank": 2,
+          "ParticipantCountryCode": "GER"
+        },
+        {
+          "ParticipantName": "VfB Stuttgart",
+          "ParticiantId": 0,
+          "TeamId": 10269,
+          "TeamColor": "#D30029",
+          "StatValue": 5.4,
+          "SubStatValue": 823.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 33,
+          "Rank": 3,
+          "ParticipantCountryCode": "GER"
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/54/season/20946/poss_won_att_3rd_team.json",
+      "Order": 66,
+      "Category": "Defending",
+      "LocalizedCategoryId": "defense"
+    },
+    {
+      "StatName": "_set_piece_goals_conceded_team",
+      "Title": "Set piece goals conceded",
+      "Subtitle": "Set piece xG conceded",
+      "LocalizedTitleId": "set_piece_goals_conceded",
+      "LocalizedSubtitleId": "expected_goals_set_play_conceded",
+      "StatList": [
+        {
+          "ParticipantName": "Bayern München",
+          "ParticiantId": 0,
+          "TeamId": 9823,
+          "TeamColor": "#C60428",
+          "StatValue": 7.0,
+          "SubStatValue": 3.8,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 23,
+          "Rank": 1,
+          "ParticipantCountryCode": "GER"
+        },
+        {
+          "ParticipantName": "Werder Bremen",
+          "ParticiantId": 0,
+          "TeamId": 8697,
+          "TeamColor": "#007642",
+          "StatValue": 7.0,
+          "SubStatValue": 9.8,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 27,
+          "Rank": 2,
+          "ParticipantCountryCode": "GER"
+        },
+        {
+          "ParticipantName": "Bayer Leverkusen",
+          "ParticiantId": 0,
+          "TeamId": 8178,
+          "TeamColor": "#cf1e1e",
+          "StatValue": 9.0,
+          "SubStatValue": 5.9,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 18,
+          "Rank": 3,
+          "ParticipantCountryCode": "GER"
+        }
+      ],
+      "StatFormat": "number",
+      "SubstatFormat": "fraction",
+      "StatDecimals": 0,
+      "SubstatDecimals": 1,
+      "StatLocation": "https://data.fotmob.com/stats/54/season/20946/_set_piece_goals_conceded_team.json",
+      "Order": 67,
+      "Category": "Defending",
+      "LocalizedCategoryId": "defense"
+    },
+    {
+      "StatName": "penalty_conceded_team",
+      "Title": "Penalties conceded",
+      "Subtitle": "Penalty goals conceded",
+      "LocalizedTitleId": "penalty_conceded_team_title",
+      "LocalizedSubtitleId": "penalty_goals_conceded",
+      "StatList": [
+        {
+          "ParticipantName": "Bochum",
+          "ParticiantId": 0,
+          "TeamId": 9911,
+          "TeamColor": "#0868B0",
+          "StatValue": 11.0,
+          "SubStatValue": 9.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 9,
+          "Rank": 1,
+          "ParticipantCountryCode": "GER"
+        },
+        {
+          "ParticipantName": "Eintracht Frankfurt",
+          "ParticiantId": 0,
+          "TeamId": 9810,
+          "TeamColor": "#000000",
+          "StatValue": 11.0,
+          "SubStatValue": 9.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 10,
+          "Rank": 1,
+          "ParticipantCountryCode": "GER"
+        },
+        {
+          "ParticipantName": "Augsburg",
+          "ParticiantId": 0,
+          "TeamId": 8406,
+          "TeamColor": "#B93733",
+          "StatValue": 10.0,
+          "SubStatValue": 7.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 10,
+          "Rank": 3,
+          "ParticipantCountryCode": "GER"
+        }
+      ],
+      "StatFormat": "number",
+      "SubstatFormat": "number",
+      "StatDecimals": 0,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/54/season/20946/penalty_conceded_team.json",
+      "Order": 68,
+      "Category": "Defending",
+      "LocalizedCategoryId": "defense"
+    },
+    {
+      "StatName": "saves_team",
+      "Title": "Saves per match",
+      "Subtitle": "Total saves",
+      "LocalizedTitleId": "saves_title",
+      "LocalizedSubtitleId": "saves_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "Hoffenheim",
+          "ParticiantId": 0,
+          "TeamId": 8226,
+          "TeamColor": "#005098",
+          "StatValue": 4.3,
+          "SubStatValue": 146.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 31,
+          "Rank": 1,
+          "ParticipantCountryCode": "GER"
+        },
+        {
+          "ParticipantName": "Borussia Mönchengladbach",
+          "ParticiantId": 0,
+          "TeamId": 9788,
+          "TeamColor": "#417E37",
+          "StatValue": 4.2,
+          "SubStatValue": 143.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 34,
+          "Rank": 2,
+          "ParticipantCountryCode": "GER"
+        },
+        {
+          "ParticipantName": "Darmstadt",
+          "ParticiantId": 0,
+          "TeamId": 8262,
+          "TeamColor": "#102078",
+          "StatValue": 3.9,
+          "SubStatValue": 131.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 34,
+          "Rank": 3,
+          "ParticipantCountryCode": "GER"
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/54/season/20946/saves_team.json",
+      "Order": 69,
+      "Category": "Defending",
+      "LocalizedCategoryId": "defense"
+    },
+    {
+      "StatName": "fk_foul_lost_team",
+      "Title": "Fouls per match",
+      "Subtitle": "Yellow cards",
+      "LocalizedTitleId": "fouls_per_match",
+      "LocalizedSubtitleId": "yellow_cards",
+      "StatList": [
+        {
+          "ParticipantName": "Mainz 05",
+          "ParticiantId": 0,
+          "TeamId": 9905,
+          "TeamColor": "#B8121C",
+          "StatValue": 13.9,
+          "SubStatValue": 97.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 34,
+          "Rank": 1,
+          "ParticipantCountryCode": "GER"
+        },
+        {
+          "ParticipantName": "Augsburg",
+          "ParticiantId": 0,
+          "TeamId": 8406,
+          "TeamColor": "#B93733",
+          "StatValue": 13.4,
+          "SubStatValue": 69.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 34,
+          "Rank": 2,
+          "ParticipantCountryCode": "GER"
+        },
+        {
+          "ParticipantName": "Bochum",
+          "ParticiantId": 0,
+          "TeamId": 9911,
+          "TeamColor": "#0868B0",
+          "StatValue": 13.1,
+          "SubStatValue": 97.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 34,
+          "Rank": 3,
+          "ParticipantCountryCode": "GER"
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/54/season/20946/fk_foul_lost_team.json",
+      "Order": 70,
+      "Category": "Discipline",
+      "LocalizedCategoryId": "discipline"
+    },
+    {
+      "StatName": "total_yel_card_team",
+      "Title": "Yellow cards",
+      "Subtitle": "Red cards",
+      "LocalizedTitleId": "yellow_cards",
+      "LocalizedSubtitleId": "red_cards",
+      "StatList": [
+        {
+          "ParticipantName": "Mainz 05",
+          "ParticiantId": 0,
+          "TeamId": 9905,
+          "TeamColor": "#B8121C",
+          "StatValue": 97.0,
+          "SubStatValue": 3.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 33,
+          "Rank": 1,
+          "ParticipantCountryCode": "GER"
+        },
+        {
+          "ParticipantName": "Bochum",
+          "ParticiantId": 0,
+          "TeamId": 9911,
+          "TeamColor": "#0868B0",
+          "StatValue": 97.0,
+          "SubStatValue": 2.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 34,
+          "Rank": 2,
+          "ParticipantCountryCode": "GER"
+        },
+        {
+          "ParticipantName": "Darmstadt",
+          "ParticiantId": 0,
+          "TeamId": 8262,
+          "TeamColor": "#102078",
+          "StatValue": 83.0,
+          "SubStatValue": 4.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 32,
+          "Rank": 3,
+          "ParticipantCountryCode": "GER"
+        }
+      ],
+      "StatFormat": "number",
+      "SubstatFormat": "number",
+      "StatDecimals": 0,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/54/season/20946/total_yel_card_team.json",
+      "Order": 71,
+      "Category": "Discipline",
+      "LocalizedCategoryId": "discipline"
+    },
+    {
+      "StatName": "total_red_card_team",
+      "Title": "Red cards",
+      "Subtitle": "Yellow cards",
+      "LocalizedTitleId": "red_cards",
+      "LocalizedSubtitleId": "yellow_cards",
+      "StatList": [
+        {
+          "ParticipantName": "Union Berlin",
+          "ParticiantId": 0,
+          "TeamId": 8149,
+          "TeamColor": "#E30613",
+          "StatValue": 7.0,
+          "SubStatValue": 61.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 7,
+          "Rank": 1,
+          "ParticipantCountryCode": "GER"
+        },
+        {
+          "ParticipantName": "Wolfsburg",
+          "ParticiantId": 0,
+          "TeamId": 8721,
+          "TeamColor": "#65B32E",
+          "StatValue": 5.0,
+          "SubStatValue": 82.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 5,
+          "Rank": 2,
+          "ParticipantCountryCode": "GER"
+        },
+        {
+          "ParticipantName": "Hoffenheim",
+          "ParticiantId": 0,
+          "TeamId": 8226,
+          "TeamColor": "#005098",
+          "StatValue": 5.0,
+          "SubStatValue": 78.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 4,
+          "Rank": 3,
+          "ParticipantCountryCode": "GER"
+        }
+      ],
+      "StatFormat": "number",
+      "SubstatFormat": "number",
+      "StatDecimals": 0,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/54/season/20946/total_red_card_team.json",
+      "Order": 72,
+      "Category": "Discipline",
+      "LocalizedCategoryId": "discipline"
+    }
+  ],
+  "LeagueName": "Bundesliga"
+}

@@ -1,0 +1,4900 @@
+{
+  "TopLists": [
+    {
+      "StatName": "goals",
+      "Title": "Top scorer",
+      "Subtitle": "Penalty goals",
+      "LocalizedTitleId": "goals_title",
+      "LocalizedSubtitleId": "goals_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "Erling Haaland",
+          "ParticiantId": 737066,
+          "TeamId": 8456,
+          "TeamColor": "#69A8D8",
+          "StatValue": 9.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 890,
+          "MatchesPlayed": 10,
+          "StatValueCount": 7,
+          "Rank": 1,
+          "ParticipantCountryCode": "NOR",
+          "TeamName": "Manchester City",
+          "Positions": [
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Alexander Isak",
+          "ParticiantId": 690107,
+          "TeamId": 8650,
+          "TeamColor": "#911712",
+          "StatValue": 7.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 750,
+          "MatchesPlayed": 9,
+          "StatValueCount": 6,
+          "Rank": 2,
+          "ParticipantCountryCode": "SWE",
+          "TeamName": "Liverpool",
+          "Positions": [
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Nicolas Jackson",
+          "ParticiantId": 1197347,
+          "TeamId": 10252,
+          "TeamColor": "#7D1142",
+          "StatValue": 6.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 727,
+          "MatchesPlayed": 9,
+          "StatValueCount": 5,
+          "Rank": 3,
+          "ParticipantCountryCode": "SEN",
+          "TeamName": "Aston Villa",
+          "Positions": [
+            115,
+            107
+          ]
+        }
+      ],
+      "StatFormat": "number",
+      "SubstatFormat": "number",
+      "StatDecimals": 0,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/47/season/36781/goals.json",
+      "Order": 1,
+      "Category": "Top Stat",
+      "LocalizedCategoryId": "top_stats"
+    },
+    {
+      "StatName": "goal_assist",
+      "Title": "Assists",
+      "Subtitle": "Expected assist (xA)",
+      "LocalizedTitleId": "goal_assist_title",
+      "LocalizedSubtitleId": "expected_assists",
+      "StatList": [
+        {
+          "ParticipantName": "Declan Rice",
+          "ParticiantId": 654096,
+          "TeamId": 9825,
+          "TeamColor": "#bd0510",
+          "StatValue": 5.0,
+          "SubStatValue": 2.0,
+          "MinutesPlayed": 827,
+          "MatchesPlayed": 10,
+          "StatValueCount": 5,
+          "Rank": 1,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Arsenal",
+          "Positions": [
+            66,
+            77
+          ]
+        },
+        {
+          "ParticipantName": "Pascal Groß",
+          "ParticiantId": 167008,
+          "TeamId": 10204,
+          "TeamColor": "#0850A0",
+          "StatValue": 4.0,
+          "SubStatValue": 2.2,
+          "MinutesPlayed": 881,
+          "MatchesPlayed": 10,
+          "StatValueCount": 3,
+          "Rank": 2,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "Brighton and Hove Albion",
+          "Positions": [
+            64,
+            77,
+            85
+          ]
+        },
+        {
+          "ParticipantName": "Evanilson",
+          "ParticiantId": 1098096,
+          "TeamId": 8678,
+          "TeamColor": "#D71921",
+          "StatValue": 4.0,
+          "SubStatValue": 1.1,
+          "MinutesPlayed": 842,
+          "MatchesPlayed": 10,
+          "StatValueCount": 4,
+          "Rank": 3,
+          "ParticipantCountryCode": "BRA",
+          "TeamName": "Bournemouth",
+          "Positions": [
+            115
+          ]
+        }
+      ],
+      "StatFormat": "number",
+      "SubstatFormat": "fraction",
+      "StatDecimals": 0,
+      "SubstatDecimals": 1,
+      "StatLocation": "https://data.fotmob.com/stats/47/season/36781/goal_assist.json",
+      "Order": 2,
+      "Category": "Top Stat",
+      "LocalizedCategoryId": "top_stats"
+    },
+    {
+      "StatName": "_goals_and_goal_assist",
+      "Title": "Goals + Assists",
+      "Subtitle": "xG + xA",
+      "LocalizedTitleId": "goals_and_assists",
+      "LocalizedSubtitleId": "xg_and_xa",
+      "StatList": [
+        {
+          "ParticipantName": "Erling Haaland",
+          "ParticiantId": 737066,
+          "TeamId": 8456,
+          "TeamColor": "#69A8D8",
+          "StatValue": 9.0,
+          "SubStatValue": 7.9,
+          "MinutesPlayed": 890,
+          "MatchesPlayed": 10,
+          "StatValueCount": 1,
+          "Rank": 1,
+          "ParticipantCountryCode": "NOR",
+          "TeamName": "Manchester City",
+          "Positions": [
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Evanilson",
+          "ParticiantId": 1098096,
+          "TeamId": 8678,
+          "TeamColor": "#D71921",
+          "StatValue": 9.0,
+          "SubStatValue": 5.5,
+          "MinutesPlayed": 842,
+          "MatchesPlayed": 10,
+          "StatValueCount": 1,
+          "Rank": 2,
+          "ParticipantCountryCode": "BRA",
+          "TeamName": "Bournemouth",
+          "Positions": [
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Pascal Groß",
+          "ParticiantId": 167008,
+          "TeamId": 10204,
+          "TeamColor": "#0850A0",
+          "StatValue": 8.0,
+          "SubStatValue": 5.2,
+          "MinutesPlayed": 881,
+          "MatchesPlayed": 10,
+          "StatValueCount": 1,
+          "Rank": 3,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "Brighton and Hove Albion",
+          "Positions": [
+            64,
+            77,
+            85
+          ]
+        }
+      ],
+      "StatFormat": "number",
+      "SubstatFormat": "fraction",
+      "StatDecimals": 0,
+      "SubstatDecimals": 1,
+      "StatLocation": "https://data.fotmob.com/stats/47/season/36781/_goals_and_goal_assist.json",
+      "Order": 3,
+      "Category": "Top Stat",
+      "LocalizedCategoryId": "top_stats"
+    },
+    {
+      "StatName": "rating",
+      "Title": "FotMob rating",
+      "Subtitle": "Player of the Match",
+      "LocalizedTitleId": "rating_title",
+      "LocalizedSubtitleId": "rating_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "Declan Rice",
+          "ParticiantId": 654096,
+          "TeamId": 9825,
+          "TeamColor": "#bd0510",
+          "StatValue": 7.76,
+          "SubStatValue": 3.0,
+          "MinutesPlayed": 827,
+          "MatchesPlayed": 10,
+          "StatValueCount": 10,
+          "Rank": 1,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Arsenal",
+          "Positions": [
+            66,
+            77
+          ]
+        },
+        {
+          "ParticipantName": "João Pedro",
+          "ParticiantId": 1021382,
+          "TeamId": 8455,
+          "TeamColor": "#051495",
+          "StatValue": 7.74,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 521,
+          "MatchesPlayed": 6,
+          "StatValueCount": 6,
+          "Rank": 2,
+          "ParticipantCountryCode": "BRA",
+          "TeamName": "Chelsea",
+          "Positions": [
+            115,
+            85
+          ]
+        },
+        {
+          "ParticipantName": "Bukayo Saka",
+          "ParticiantId": 961995,
+          "TeamId": 9825,
+          "TeamColor": "#bd0510",
+          "StatValue": 7.72,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 598,
+          "MatchesPlayed": 7,
+          "StatValueCount": 7,
+          "Rank": 3,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Arsenal",
+          "Positions": [
+            83,
+            85
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 2,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/47/season/36781/rating.json",
+      "Order": 4,
+      "Category": "Top Stat",
+      "LocalizedCategoryId": "top_stats"
+    },
+    {
+      "StatName": "mins_played",
+      "Title": "Minutes played",
+      "Subtitle": "Total matches",
+      "LocalizedTitleId": "minutes_played",
+      "LocalizedSubtitleId": "penalty_conceded_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "Alisson Becker",
+          "ParticiantId": 319784,
+          "TeamId": 8650,
+          "TeamColor": "#911712",
+          "StatValue": 900.0,
+          "SubStatValue": 10.0,
+          "MinutesPlayed": 900,
+          "MatchesPlayed": 10,
+          "StatValueCount": 10,
+          "Rank": 1,
+          "ParticipantCountryCode": "BRA",
+          "TeamName": "Liverpool",
+          "Positions": [
+            11
+          ]
+        },
+        {
+          "ParticipantName": "Antonín Kinský",
+          "ParticiantId": 1341475,
+          "TeamId": 8586,
+          "TeamColor": "#132257",
+          "StatValue": 900.0,
+          "SubStatValue": 10.0,
+          "MinutesPlayed": 900,
+          "MatchesPlayed": 10,
+          "StatValueCount": 10,
+          "Rank": 1,
+          "ParticipantCountryCode": "CZE",
+          "TeamName": "Tottenham Hotspur",
+          "Positions": [
+            11
+          ]
+        },
+        {
+          "ParticipantName": "António Silva",
+          "ParticiantId": 1292092,
+          "TeamId": 8678,
+          "TeamColor": "#D71921",
+          "StatValue": 900.0,
+          "SubStatValue": 10.0,
+          "MinutesPlayed": 900,
+          "MatchesPlayed": 10,
+          "StatValueCount": 10,
+          "Rank": 1,
+          "ParticipantCountryCode": "POR",
+          "TeamName": "Bournemouth",
+          "Positions": [
+            36
+          ]
+        }
+      ],
+      "StatFormat": "number",
+      "SubstatFormat": "number",
+      "StatDecimals": 0,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/47/season/36781/mins_played.json",
+      "Order": 5,
+      "Category": "Top Stat",
+      "LocalizedCategoryId": "top_stats"
+    },
+    {
+      "StatName": "phys_ts",
+      "Title": "Top speed",
+      "LocalizedTitleId": "physical_metrics_topspeed",
+      "StatList": [
+        {
+          "ParticipantName": "Harvey Barnes",
+          "ParticiantId": 760359,
+          "TeamId": 10261,
+          "TeamColor": "#141413",
+          "StatValue": 36.2,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 886,
+          "MatchesPlayed": 10,
+          "StatValueCount": 10,
+          "Rank": 1,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Newcastle United",
+          "Positions": [
+            87,
+            103
+          ]
+        },
+        {
+          "ParticipantName": "Bradley Barcola",
+          "ParticiantId": 1297165,
+          "TeamId": 8650,
+          "TeamColor": "#911712",
+          "StatValue": 35.9,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 584,
+          "MatchesPlayed": 8,
+          "StatValueCount": 8,
+          "Rank": 2,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Liverpool",
+          "Positions": [
+            107,
+            103,
+            105
+          ]
+        },
+        {
+          "ParticipantName": "Antoine Semenyo",
+          "ParticiantId": 933576,
+          "TeamId": 8456,
+          "TeamColor": "#69A8D8",
+          "StatValue": 35.7,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 553,
+          "MatchesPlayed": 7,
+          "StatValueCount": 7,
+          "Rank": 3,
+          "ParticipantCountryCode": "GHA",
+          "TeamName": "Manchester City",
+          "Positions": [
+            83,
+            87,
+            104,
+            72
+          ]
+        }
+      ],
+      "StatFormat": "kph",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/47/season/36781/phys_ts.json",
+      "Order": 6,
+      "Category": "Physical Metrics",
+      "LocalizedCategoryId": "physical_metrics"
+    },
+    {
+      "StatName": "phys_tdc",
+      "Title": "Total distance",
+      "Subtitle": "Distance per 90",
+      "LocalizedTitleId": "physical_metrics_distance_covered",
+      "LocalizedSubtitleId": "distance_per_90",
+      "StatList": [
+        {
+          "ParticipantName": "Pascal Groß",
+          "ParticiantId": 167008,
+          "TeamId": 10204,
+          "TeamColor": "#0850A0",
+          "StatValue": 119519.4,
+          "SubStatValue": 12209.7,
+          "MinutesPlayed": 881,
+          "MatchesPlayed": 10,
+          "StatValueCount": 10,
+          "Rank": 1,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "Brighton and Hove Albion",
+          "Positions": [
+            64,
+            77,
+            85
+          ]
+        },
+        {
+          "ParticipantName": "Ethan Ampadu",
+          "ParticiantId": 780432,
+          "TeamId": 8463,
+          "TeamColor": "#0060AA",
+          "StatValue": 116320.3,
+          "SubStatValue": 11632.0,
+          "MinutesPlayed": 900,
+          "MatchesPlayed": 10,
+          "StatValueCount": 10,
+          "Rank": 2,
+          "ParticipantCountryCode": "WAL",
+          "TeamName": "Leeds United",
+          "Positions": [
+            75,
+            64,
+            37
+          ]
+        },
+        {
+          "ParticipantName": "Harrison Armstrong",
+          "ParticiantId": 1559637,
+          "TeamId": 8668,
+          "TeamColor": "#00359C",
+          "StatValue": 114990.3,
+          "SubStatValue": 12005.9,
+          "MinutesPlayed": 862,
+          "MatchesPlayed": 10,
+          "StatValueCount": 10,
+          "Rank": 3,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Everton",
+          "Positions": [
+            64,
+            77,
+            85,
+            83
+          ]
+        }
+      ],
+      "StatFormat": "meter",
+      "SubstatFormat": "meter",
+      "StatDecimals": 1,
+      "SubstatDecimals": 1,
+      "StatLocation": "https://data.fotmob.com/stats/47/season/36781/phys_tdc.json",
+      "Order": 7,
+      "Category": "Physical Metrics",
+      "LocalizedCategoryId": "physical_metrics"
+    },
+    {
+      "StatName": "phys_sprints",
+      "Title": "Total sprints",
+      "Subtitle": "Sprints per 90",
+      "LocalizedTitleId": "number_of_sprints",
+      "LocalizedSubtitleId": "sprints_per_90",
+      "StatList": [
+        {
+          "ParticipantName": "Adrien Truffert",
+          "ParticiantId": 1177358,
+          "TeamId": 8678,
+          "TeamColor": "#D71921",
+          "StatValue": 213.0,
+          "SubStatValue": 21.4,
+          "MinutesPlayed": 894,
+          "MatchesPlayed": 10,
+          "StatValueCount": 10,
+          "Rank": 1,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Bournemouth",
+          "Positions": [
+            38
+          ]
+        },
+        {
+          "ParticipantName": "Miloš Kerkez",
+          "ParticiantId": 1195281,
+          "TeamId": 8650,
+          "TeamColor": "#911712",
+          "StatValue": 188.0,
+          "SubStatValue": 20.5,
+          "MinutesPlayed": 825,
+          "MatchesPlayed": 10,
+          "StatValueCount": 10,
+          "Rank": 2,
+          "ParticipantCountryCode": "HUN",
+          "TeamName": "Liverpool",
+          "Positions": [
+            38
+          ]
+        },
+        {
+          "ParticipantName": "Leif Davis",
+          "ParticiantId": 980381,
+          "TeamId": 9902,
+          "TeamColor": "#0333A0",
+          "StatValue": 185.0,
+          "SubStatValue": 18.5,
+          "MinutesPlayed": 900,
+          "MatchesPlayed": 10,
+          "StatValueCount": 10,
+          "Rank": 3,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Ipswich Town",
+          "Positions": [
+            38
+          ]
+        }
+      ],
+      "StatFormat": "number",
+      "SubstatFormat": "fraction",
+      "StatDecimals": 0,
+      "SubstatDecimals": 1,
+      "StatLocation": "https://data.fotmob.com/stats/47/season/36781/phys_sprints.json",
+      "Order": 8,
+      "Category": "Physical Metrics",
+      "LocalizedCategoryId": "physical_metrics"
+    },
+    {
+      "StatName": "phys_tdc_per_90",
+      "Title": "Distance per 90",
+      "Subtitle": "Total Distance",
+      "LocalizedTitleId": "distance_per_90",
+      "LocalizedSubtitleId": "physical_metrics_distance_covered",
+      "StatList": [
+        {
+          "ParticipantName": "Thomas Meunier",
+          "ParticiantId": 277771,
+          "TeamId": 8472,
+          "TeamColor": "#DC0814",
+          "StatValue": 12438.5,
+          "SubStatValue": 74354.8,
+          "MinutesPlayed": 538,
+          "MatchesPlayed": 8,
+          "StatValueCount": 8,
+          "Rank": 1,
+          "ParticipantCountryCode": "BEL",
+          "TeamName": "Sunderland",
+          "Positions": [
+            32,
+            83
+          ]
+        },
+        {
+          "ParticipantName": "Chema Andrés",
+          "ParticiantId": 1586552,
+          "TeamId": 10204,
+          "TeamColor": "#0850A0",
+          "StatValue": 12315.7,
+          "SubStatValue": 61988.9,
+          "MinutesPlayed": 453,
+          "MatchesPlayed": 7,
+          "StatValueCount": 7,
+          "Rank": 2,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Brighton and Hove Albion",
+          "Positions": [
+            66,
+            76
+          ]
+        },
+        {
+          "ParticipantName": "Pascal Groß",
+          "ParticiantId": 167008,
+          "TeamId": 10204,
+          "TeamColor": "#0850A0",
+          "StatValue": 12209.7,
+          "SubStatValue": 119519.4,
+          "MinutesPlayed": 881,
+          "MatchesPlayed": 10,
+          "StatValueCount": 10,
+          "Rank": 3,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "Brighton and Hove Albion",
+          "Positions": [
+            64,
+            77,
+            85
+          ]
+        }
+      ],
+      "StatFormat": "meter",
+      "SubstatFormat": "meter",
+      "StatDecimals": 1,
+      "SubstatDecimals": 1,
+      "StatLocation": "https://data.fotmob.com/stats/47/season/36781/phys_tdc_per_90.json",
+      "Order": 9,
+      "Category": "Physical Metrics",
+      "LocalizedCategoryId": "physical_metrics"
+    },
+    {
+      "StatName": "phys_sprints_per_90",
+      "Title": "Sprints per 90",
+      "Subtitle": "Total sprints",
+      "LocalizedTitleId": "sprints_per_90",
+      "LocalizedSubtitleId": "number_of_sprints",
+      "StatList": [
+        {
+          "ParticipantName": "Bazoumana Touré",
+          "ParticiantId": 1624586,
+          "TeamId": 10261,
+          "TeamColor": "#141413",
+          "StatValue": 28.5,
+          "SubStatValue": 37.0,
+          "MinutesPlayed": 117,
+          "MatchesPlayed": 6,
+          "StatValueCount": 6,
+          "Rank": 1,
+          "ParticipantCountryCode": "CIV",
+          "TeamName": "Newcastle United",
+          "Positions": [
+            87,
+            79,
+            106
+          ]
+        },
+        {
+          "ParticipantName": "Matias Fernandez-Pardo",
+          "ParticiantId": 1444231,
+          "TeamId": 10261,
+          "TeamColor": "#141413",
+          "StatValue": 26.9,
+          "SubStatValue": 96.0,
+          "MinutesPlayed": 321,
+          "MatchesPlayed": 6,
+          "StatValueCount": 6,
+          "Rank": 2,
+          "ParticipantCountryCode": "BEL",
+          "TeamName": "Newcastle United",
+          "Positions": [
+            115,
+            87
+          ]
+        },
+        {
+          "ParticipantName": "Jeremie Frimpong",
+          "ParticiantId": 966018,
+          "TeamId": 8650,
+          "TeamColor": "#911712",
+          "StatValue": 26.0,
+          "SubStatValue": 58.0,
+          "MinutesPlayed": 201,
+          "MatchesPlayed": 5,
+          "StatValueCount": 5,
+          "Rank": 3,
+          "ParticipantCountryCode": "NED",
+          "TeamName": "Liverpool",
+          "Positions": [
+            32,
+            83
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/47/season/36781/phys_sprints_per_90.json",
+      "Order": 10,
+      "Category": "Physical Metrics",
+      "LocalizedCategoryId": "physical_metrics"
+    },
+    {
+      "StatName": "goals_per_90",
+      "Title": "Goals per 90",
+      "Subtitle": "Goals",
+      "LocalizedTitleId": "goals_per_90_title",
+      "LocalizedSubtitleId": "goals",
+      "StatList": [
+        {
+          "ParticipantName": "Jack Hinshelwood",
+          "ParticiantId": 1251334,
+          "TeamId": 10204,
+          "TeamColor": "#0850A0",
+          "StatValue": 1.71,
+          "SubStatValue": 3.0,
+          "MinutesPlayed": 158,
+          "MatchesPlayed": 5,
+          "StatValueCount": 2,
+          "Rank": 1,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Brighton and Hove Albion",
+          "Positions": [
+            85,
+            66,
+            77
+          ]
+        },
+        {
+          "ParticipantName": "Zian Flemming",
+          "ParticiantId": 873559,
+          "TeamId": 9902,
+          "TeamColor": "#0333A0",
+          "StatValue": 1.06,
+          "SubStatValue": 2.0,
+          "MinutesPlayed": 170,
+          "MatchesPlayed": 8,
+          "StatValueCount": 2,
+          "Rank": 2,
+          "ParticipantCountryCode": "NED",
+          "TeamName": "Ipswich Town",
+          "Positions": [
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Rodrigo Muniz",
+          "ParticiantId": 1128945,
+          "TeamId": 9879,
+          "TeamColor": "#000000",
+          "StatValue": 0.94,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 96,
+          "MatchesPlayed": 8,
+          "StatValueCount": 1,
+          "Rank": 3,
+          "ParticipantCountryCode": "BRA",
+          "TeamName": "Fulham",
+          "Positions": [
+            115
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 2,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/47/season/36781/goals_per_90.json",
+      "Order": 11,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "expected_goals",
+      "Title": "Expected goals (xG)",
+      "Subtitle": "Goals",
+      "LocalizedTitleId": "expected_goals",
+      "LocalizedSubtitleId": "goals",
+      "StatList": [
+        {
+          "ParticipantName": "Thierno Barry",
+          "ParticiantId": 1398392,
+          "TeamId": 8668,
+          "TeamColor": "#00359C",
+          "StatValue": 7.3,
+          "SubStatValue": 6.0,
+          "MinutesPlayed": 855,
+          "MatchesPlayed": 10,
+          "StatValueCount": 10,
+          "Rank": 1,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Everton",
+          "Positions": [
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Erling Haaland",
+          "ParticiantId": 737066,
+          "TeamId": 8456,
+          "TeamColor": "#69A8D8",
+          "StatValue": 7.1,
+          "SubStatValue": 9.0,
+          "MinutesPlayed": 890,
+          "MatchesPlayed": 10,
+          "StatValueCount": 10,
+          "Rank": 2,
+          "ParticipantCountryCode": "NOR",
+          "TeamName": "Manchester City",
+          "Positions": [
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Alexander Isak",
+          "ParticiantId": 690107,
+          "TeamId": 8650,
+          "TeamColor": "#911712",
+          "StatValue": 4.9,
+          "SubStatValue": 7.0,
+          "MinutesPlayed": 750,
+          "MatchesPlayed": 9,
+          "StatValueCount": 9,
+          "Rank": 3,
+          "ParticipantCountryCode": "SWE",
+          "TeamName": "Liverpool",
+          "Positions": [
+            115
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/47/season/36781/expected_goals.json",
+      "Order": 12,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "expected_goals_per_90",
+      "Title": "Expected goals (xG) per 90",
+      "Subtitle": "Goals per 90",
+      "LocalizedTitleId": "expected_goals_per_90",
+      "LocalizedSubtitleId": "goals_per_90_title",
+      "StatList": [
+        {
+          "ParticipantName": "Jack Hinshelwood",
+          "ParticiantId": 1251334,
+          "TeamId": 10204,
+          "TeamColor": "#0850A0",
+          "StatValue": 1.44,
+          "SubStatValue": 1.71,
+          "MinutesPlayed": 158,
+          "MatchesPlayed": 5,
+          "StatValueCount": 4,
+          "Rank": 1,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Brighton and Hove Albion",
+          "Positions": [
+            85,
+            66,
+            77
+          ]
+        },
+        {
+          "ParticipantName": "Chuba Akpom",
+          "ParticiantId": 413158,
+          "TeamId": 9902,
+          "TeamColor": "#0333A0",
+          "StatValue": 0.98,
+          "SubStatValue": 0.76,
+          "MinutesPlayed": 119,
+          "MatchesPlayed": 8,
+          "StatValueCount": 3,
+          "Rank": 2,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Ipswich Town",
+          "Positions": [
+            115,
+            85
+          ]
+        },
+        {
+          "ParticipantName": "Zian Flemming",
+          "ParticiantId": 873559,
+          "TeamId": 9902,
+          "TeamColor": "#0333A0",
+          "StatValue": 0.91,
+          "SubStatValue": 1.06,
+          "MinutesPlayed": 170,
+          "MatchesPlayed": 8,
+          "StatValueCount": 5,
+          "Rank": 3,
+          "ParticipantCountryCode": "NED",
+          "TeamName": "Ipswich Town",
+          "Positions": [
+            115
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "fraction",
+      "StatDecimals": 2,
+      "SubstatDecimals": 2,
+      "StatLocation": "https://data.fotmob.com/stats/47/season/36781/expected_goals_per_90.json",
+      "Order": 13,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "expected_goalsontarget",
+      "Title": "Expected goals on target (xGOT)",
+      "Subtitle": "Goals",
+      "LocalizedTitleId": "expected_goals_on_target_variant",
+      "LocalizedSubtitleId": "goals",
+      "StatList": [
+        {
+          "ParticipantName": "Erling Haaland",
+          "ParticiantId": 737066,
+          "TeamId": 8456,
+          "TeamColor": "#69A8D8",
+          "StatValue": 8.5,
+          "SubStatValue": 9.0,
+          "MinutesPlayed": 890,
+          "MatchesPlayed": 10,
+          "StatValueCount": 10,
+          "Rank": 1,
+          "ParticipantCountryCode": "NOR",
+          "TeamName": "Manchester City",
+          "Positions": [
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Thierno Barry",
+          "ParticiantId": 1398392,
+          "TeamId": 8668,
+          "TeamColor": "#00359C",
+          "StatValue": 6.7,
+          "SubStatValue": 6.0,
+          "MinutesPlayed": 855,
+          "MatchesPlayed": 10,
+          "StatValueCount": 9,
+          "Rank": 2,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Everton",
+          "Positions": [
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Marcus Tavernier",
+          "ParticiantId": 789630,
+          "TeamId": 8678,
+          "TeamColor": "#D71921",
+          "StatValue": 6.0,
+          "SubStatValue": 5.0,
+          "MinutesPlayed": 845,
+          "MatchesPlayed": 10,
+          "StatValueCount": 7,
+          "Rank": 3,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Bournemouth",
+          "Positions": [
+            87,
+            85,
+            66,
+            83,
+            78
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/47/season/36781/expected_goalsontarget.json",
+      "Order": 14,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "ontarget_scoring_att",
+      "Title": "Shots on target per 90",
+      "Subtitle": "Shots on target",
+      "LocalizedTitleId": "shots_on_target_per_90",
+      "LocalizedSubtitleId": "ShotsOnTarget",
+      "StatList": [
+        {
+          "ParticipantName": "Rodrigo Muniz",
+          "ParticiantId": 1128945,
+          "TeamId": 9879,
+          "TeamColor": "#000000",
+          "StatValue": 2.8,
+          "SubStatValue": 50.0,
+          "MinutesPlayed": 96,
+          "MatchesPlayed": 8,
+          "StatValueCount": 3,
+          "Rank": 1,
+          "ParticipantCountryCode": "BRA",
+          "TeamName": "Fulham",
+          "Positions": [
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Joe Gelhardt",
+          "ParticiantId": 956161,
+          "TeamId": 8667,
+          "TeamColor": "#ED8B00",
+          "StatValue": 2.8,
+          "SubStatValue": 44.4,
+          "MinutesPlayed": 128,
+          "MatchesPlayed": 6,
+          "StatValueCount": 1,
+          "Rank": 2,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Hull City",
+          "Positions": [
+            85,
+            83,
+            72
+          ]
+        },
+        {
+          "ParticipantName": "Malick Fofana",
+          "ParticiantId": 1364069,
+          "TeamId": 8472,
+          "TeamColor": "#DC0814",
+          "StatValue": 2.7,
+          "SubStatValue": 100.0,
+          "MinutesPlayed": 131,
+          "MatchesPlayed": 5,
+          "StatValueCount": 2,
+          "Rank": 3,
+          "ParticipantCountryCode": "BEL",
+          "TeamName": "Sunderland",
+          "Positions": [
+            87
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "percent",
+      "StatDecimals": 1,
+      "SubstatDecimals": 1,
+      "StatLocation": "https://data.fotmob.com/stats/47/season/36781/ontarget_scoring_att.json",
+      "Order": 15,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "total_scoring_att",
+      "Title": "Shots per 90",
+      "Subtitle": "Shot conversion rate",
+      "LocalizedTitleId": "shots_per_90",
+      "LocalizedSubtitleId": "shot_conversion_rate",
+      "StatList": [
+        {
+          "ParticipantName": "Joe Gelhardt",
+          "ParticiantId": 956161,
+          "TeamId": 8667,
+          "TeamColor": "#ED8B00",
+          "StatValue": 6.3,
+          "SubStatValue": 11.1,
+          "MinutesPlayed": 128,
+          "MatchesPlayed": 6,
+          "StatValueCount": 3,
+          "Rank": 1,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Hull City",
+          "Positions": [
+            85,
+            83,
+            72
+          ]
+        },
+        {
+          "ParticipantName": "Rodrigo Muniz",
+          "ParticiantId": 1128945,
+          "TeamId": 9879,
+          "TeamColor": "#000000",
+          "StatValue": 5.6,
+          "SubStatValue": 16.7,
+          "MinutesPlayed": 96,
+          "MatchesPlayed": 8,
+          "StatValueCount": 4,
+          "Rank": 2,
+          "ParticipantCountryCode": "BRA",
+          "TeamName": "Fulham",
+          "Positions": [
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Estêvão",
+          "ParticiantId": 1580774,
+          "TeamId": 8455,
+          "TeamColor": "#051495",
+          "StatValue": 4.5,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 179,
+          "MatchesPlayed": 8,
+          "StatValueCount": 4,
+          "Rank": 3,
+          "ParticipantCountryCode": "BRA",
+          "TeamName": "Chelsea",
+          "Positions": [
+            83
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "percent",
+      "StatDecimals": 1,
+      "SubstatDecimals": 1,
+      "StatLocation": "https://data.fotmob.com/stats/47/season/36781/total_scoring_att.json",
+      "Order": 16,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "accurate_pass",
+      "Title": "Accurate passes per 90",
+      "Subtitle": "Pass success",
+      "LocalizedTitleId": "accurate_pass_per_90",
+      "LocalizedSubtitleId": "accurate_pass_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "Rúben Dias",
+          "ParticiantId": 614006,
+          "TeamId": 8456,
+          "TeamColor": "#69A8D8",
+          "StatValue": 86.5,
+          "SubStatValue": 91.4,
+          "MinutesPlayed": 900,
+          "MatchesPlayed": 10,
+          "StatValueCount": 10,
+          "Rank": 1,
+          "ParticipantCountryCode": "POR",
+          "TeamName": "Manchester City",
+          "Positions": [
+            34
+          ]
+        },
+        {
+          "ParticipantName": "Elliot Anderson",
+          "ParticiantId": 1089691,
+          "TeamId": 8456,
+          "TeamColor": "#69A8D8",
+          "StatValue": 81.5,
+          "SubStatValue": 90.3,
+          "MinutesPlayed": 788,
+          "MatchesPlayed": 10,
+          "StatValueCount": 10,
+          "Rank": 2,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Manchester City",
+          "Positions": [
+            66,
+            76
+          ]
+        },
+        {
+          "ParticipantName": "Marc Guéhi",
+          "ParticiantId": 844425,
+          "TeamId": 8456,
+          "TeamColor": "#69A8D8",
+          "StatValue": 81.3,
+          "SubStatValue": 94.1,
+          "MinutesPlayed": 720,
+          "MatchesPlayed": 9,
+          "StatValueCount": 9,
+          "Rank": 3,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Manchester City",
+          "Positions": [
+            36
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "percent",
+      "StatDecimals": 1,
+      "SubstatDecimals": 1,
+      "StatLocation": "https://data.fotmob.com/stats/47/season/36781/accurate_pass.json",
+      "Order": 17,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "big_chance_created",
+      "Title": "Big chances created",
+      "Subtitle": "Total assists",
+      "LocalizedTitleId": "big_chance_created_team_title",
+      "LocalizedSubtitleId": "big_chance_created_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "Pascal Groß",
+          "ParticiantId": 167008,
+          "TeamId": 10204,
+          "TeamColor": "#0850A0",
+          "StatValue": 8.0,
+          "SubStatValue": 4.0,
+          "MinutesPlayed": 881,
+          "MatchesPlayed": 10,
+          "StatValueCount": 7,
+          "Rank": 1,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "Brighton and Hove Albion",
+          "Positions": [
+            64,
+            77,
+            85
+          ]
+        },
+        {
+          "ParticipantName": "Morgan Gibbs-White",
+          "ParticiantId": 789502,
+          "TeamId": 10203,
+          "TeamColor": "#C8102E",
+          "StatValue": 8.0,
+          "SubStatValue": 3.0,
+          "MinutesPlayed": 810,
+          "MatchesPlayed": 9,
+          "StatValueCount": 5,
+          "Rank": 2,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Nottingham Forest",
+          "Positions": [
+            85,
+            78,
+            75,
+            104,
+            87
+          ]
+        },
+        {
+          "ParticipantName": "Kiernan Dewsbury-Hall",
+          "ParticiantId": 886016,
+          "TeamId": 8668,
+          "TeamColor": "#00359C",
+          "StatValue": 7.0,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 894,
+          "MatchesPlayed": 10,
+          "StatValueCount": 5,
+          "Rank": 3,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Everton",
+          "Positions": [
+            85,
+            66
+          ]
+        }
+      ],
+      "StatFormat": "number",
+      "SubstatFormat": "number",
+      "StatDecimals": 0,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/47/season/36781/big_chance_created.json",
+      "Order": 18,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "total_att_assist",
+      "Title": "Chances created",
+      "Subtitle": "Chances created per 90",
+      "LocalizedTitleId": "chances_created",
+      "LocalizedSubtitleId": "chances_created_per_90",
+      "StatList": [
+        {
+          "ParticipantName": "Pascal Groß",
+          "ParticiantId": 167008,
+          "TeamId": 10204,
+          "TeamColor": "#0850A0",
+          "StatValue": 29.0,
+          "SubStatValue": 3.0,
+          "MinutesPlayed": 881,
+          "MatchesPlayed": 10,
+          "StatValueCount": 10,
+          "Rank": 1,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "Brighton and Hove Albion",
+          "Positions": [
+            64,
+            77,
+            85
+          ]
+        },
+        {
+          "ParticipantName": "Morgan Gibbs-White",
+          "ParticiantId": 789502,
+          "TeamId": 10203,
+          "TeamColor": "#C8102E",
+          "StatValue": 24.0,
+          "SubStatValue": 2.7,
+          "MinutesPlayed": 810,
+          "MatchesPlayed": 9,
+          "StatValueCount": 7,
+          "Rank": 2,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Nottingham Forest",
+          "Positions": [
+            85,
+            78,
+            75,
+            104,
+            87
+          ]
+        },
+        {
+          "ParticipantName": "Alex Iwobi",
+          "ParticiantId": 604785,
+          "TeamId": 9879,
+          "TeamColor": "#000000",
+          "StatValue": 24.0,
+          "SubStatValue": 2.6,
+          "MinutesPlayed": 827,
+          "MatchesPlayed": 10,
+          "StatValueCount": 9,
+          "Rank": 3,
+          "ParticipantCountryCode": "NGA",
+          "TeamName": "Fulham",
+          "Positions": [
+            66,
+            87,
+            85
+          ]
+        }
+      ],
+      "StatFormat": "number",
+      "SubstatFormat": "fraction",
+      "StatDecimals": 0,
+      "SubstatDecimals": 1,
+      "StatLocation": "https://data.fotmob.com/stats/47/season/36781/total_att_assist.json",
+      "Order": 19,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "accurate_long_balls",
+      "Title": "Accurate long balls per 90",
+      "Subtitle": "Successful long balls %",
+      "LocalizedTitleId": "accurate_long_balls_title",
+      "LocalizedSubtitleId": "accurate_long_balls_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "Granit Xhaka",
+          "ParticiantId": 207236,
+          "TeamId": 8472,
+          "TeamColor": "#DC0814",
+          "StatValue": 6.7,
+          "SubStatValue": 66.3,
+          "MinutesPlayed": 814,
+          "MatchesPlayed": 10,
+          "StatValueCount": 9,
+          "Rank": 1,
+          "ParticipantCountryCode": "SUI",
+          "TeamName": "Sunderland",
+          "Positions": [
+            64,
+            74
+          ]
+        },
+        {
+          "ParticipantName": "Hidemasa Morita",
+          "ParticiantId": 915102,
+          "TeamId": 8667,
+          "TeamColor": "#ED8B00",
+          "StatValue": 5.1,
+          "SubStatValue": 66.7,
+          "MinutesPlayed": 106,
+          "MatchesPlayed": 5,
+          "StatValueCount": 3,
+          "Rank": 2,
+          "ParticipantCountryCode": "JPN",
+          "TeamName": "Hull City",
+          "Positions": [
+            66
+          ]
+        },
+        {
+          "ParticipantName": "Olivier Boscagli",
+          "ParticiantId": 613715,
+          "TeamId": 10204,
+          "TeamColor": "#0850A0",
+          "StatValue": 4.8,
+          "SubStatValue": 60.9,
+          "MinutesPlayed": 785,
+          "MatchesPlayed": 10,
+          "StatValueCount": 10,
+          "Rank": 3,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Brighton and Hove Albion",
+          "Positions": [
+            36,
+            38
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "percent",
+      "StatDecimals": 1,
+      "SubstatDecimals": 1,
+      "StatLocation": "https://data.fotmob.com/stats/47/season/36781/accurate_long_balls.json",
+      "Order": 20,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "lbp_total",
+      "Title": "Line-breaking passes per 90",
+      "Subtitle": "Line-breaking passes",
+      "LocalizedTitleId": "line_breaking_passes_per_90",
+      "LocalizedSubtitleId": "line_breaking_passes",
+      "StatList": [
+        {
+          "ParticipantName": "Elliot Anderson",
+          "ParticiantId": 1089691,
+          "TeamId": 8456,
+          "TeamColor": "#69A8D8",
+          "StatValue": 21.6,
+          "SubStatValue": 189.0,
+          "MinutesPlayed": 788,
+          "MatchesPlayed": 10,
+          "StatValueCount": 10,
+          "Rank": 1,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Manchester City",
+          "Positions": [
+            66,
+            76
+          ]
+        },
+        {
+          "ParticipantName": "Declan Rice",
+          "ParticiantId": 654096,
+          "TeamId": 9825,
+          "TeamColor": "#bd0510",
+          "StatValue": 20.8,
+          "SubStatValue": 191.0,
+          "MinutesPlayed": 827,
+          "MatchesPlayed": 10,
+          "StatValueCount": 10,
+          "Rank": 2,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Arsenal",
+          "Positions": [
+            66,
+            77
+          ]
+        },
+        {
+          "ParticipantName": "Marc Guéhi",
+          "ParticiantId": 844425,
+          "TeamId": 8456,
+          "TeamColor": "#69A8D8",
+          "StatValue": 20.5,
+          "SubStatValue": 164.0,
+          "MinutesPlayed": 720,
+          "MatchesPlayed": 9,
+          "StatValueCount": 9,
+          "Rank": 3,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Manchester City",
+          "Positions": [
+            36
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/47/season/36781/lbp_total.json",
+      "Order": 21,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "expected_assists",
+      "Title": "Expected assist (xA)",
+      "Subtitle": "Assists",
+      "LocalizedTitleId": "expected_assists",
+      "LocalizedSubtitleId": "goal_assist_title",
+      "StatList": [
+        {
+          "ParticipantName": "Alex Iwobi",
+          "ParticiantId": 604785,
+          "TeamId": 9879,
+          "TeamColor": "#000000",
+          "StatValue": 2.9,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 827,
+          "MatchesPlayed": 10,
+          "StatValueCount": 10,
+          "Rank": 1,
+          "ParticipantCountryCode": "NGA",
+          "TeamName": "Fulham",
+          "Positions": [
+            66,
+            87,
+            85
+          ]
+        },
+        {
+          "ParticipantName": "Martin Ødegaard",
+          "ParticiantId": 534670,
+          "TeamId": 9825,
+          "TeamColor": "#bd0510",
+          "StatValue": 2.5,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 829,
+          "MatchesPlayed": 10,
+          "StatValueCount": 10,
+          "Rank": 2,
+          "ParticipantCountryCode": "NOR",
+          "TeamName": "Arsenal",
+          "Positions": [
+            73,
+            85
+          ]
+        },
+        {
+          "ParticipantName": "Morgan Gibbs-White",
+          "ParticiantId": 789502,
+          "TeamId": 10203,
+          "TeamColor": "#C8102E",
+          "StatValue": 2.4,
+          "SubStatValue": 3.0,
+          "MinutesPlayed": 810,
+          "MatchesPlayed": 9,
+          "StatValueCount": 9,
+          "Rank": 3,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Nottingham Forest",
+          "Positions": [
+            85,
+            78,
+            75,
+            104,
+            87
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/47/season/36781/expected_assists.json",
+      "Order": 22,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "expected_assists_per_90",
+      "Title": "Expected assist (xA) per 90",
+      "Subtitle": "Assists per 90",
+      "LocalizedTitleId": "expected_assists_per_90",
+      "LocalizedSubtitleId": "assists_per_90",
+      "StatList": [
+        {
+          "ParticipantName": "Georginio Rutter",
+          "ParticiantId": 956925,
+          "TeamId": 10204,
+          "TeamColor": "#0850A0",
+          "StatValue": 0.54,
+          "SubStatValue": 1.2,
+          "MinutesPlayed": 154,
+          "MatchesPlayed": 7,
+          "StatValueCount": 7,
+          "Rank": 1,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Brighton and Hove Albion",
+          "Positions": [
+            115,
+            85
+          ]
+        },
+        {
+          "ParticipantName": "Phil Foden",
+          "ParticiantId": 815006,
+          "TeamId": 8456,
+          "TeamColor": "#69A8D8",
+          "StatValue": 0.4,
+          "SubStatValue": 0.5,
+          "MinutesPlayed": 364,
+          "MatchesPlayed": 8,
+          "StatValueCount": 8,
+          "Rank": 2,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Manchester City",
+          "Positions": [
+            85,
+            83,
+            88,
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Mohamed-Ali Cho",
+          "ParticiantId": 1180718,
+          "TeamId": 8667,
+          "TeamColor": "#ED8B00",
+          "StatValue": 0.4,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 187,
+          "MatchesPlayed": 7,
+          "StatValueCount": 6,
+          "Rank": 3,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Hull City",
+          "Positions": [
+            83,
+            104,
+            84,
+            72
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "fraction",
+      "StatDecimals": 2,
+      "SubstatDecimals": 1,
+      "StatLocation": "https://data.fotmob.com/stats/47/season/36781/expected_assists_per_90.json",
+      "Order": 23,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "_expected_goals_and_expected_assists_per_90",
+      "Title": "xG + xA per 90",
+      "Subtitle": "Goals + Assists per 90",
+      "LocalizedTitleId": "xg_and_xa_per_90",
+      "LocalizedSubtitleId": "goals_and_assists_per_90",
+      "StatList": [
+        {
+          "ParticipantName": "Jack Hinshelwood",
+          "ParticiantId": 1251334,
+          "TeamId": 10204,
+          "TeamColor": "#0850A0",
+          "StatValue": 1.48,
+          "SubStatValue": 1.71,
+          "MinutesPlayed": 158,
+          "MatchesPlayed": 5,
+          "StatValueCount": 1,
+          "Rank": 1,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Brighton and Hove Albion",
+          "Positions": [
+            85,
+            66,
+            77
+          ]
+        },
+        {
+          "ParticipantName": "Chuba Akpom",
+          "ParticiantId": 413158,
+          "TeamId": 9902,
+          "TeamColor": "#0333A0",
+          "StatValue": 0.99,
+          "SubStatValue": 0.76,
+          "MinutesPlayed": 119,
+          "MatchesPlayed": 8,
+          "StatValueCount": 1,
+          "Rank": 2,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Ipswich Town",
+          "Positions": [
+            115,
+            85
+          ]
+        },
+        {
+          "ParticipantName": "Phil Foden",
+          "ParticiantId": 815006,
+          "TeamId": 8456,
+          "TeamColor": "#69A8D8",
+          "StatValue": 0.97,
+          "SubStatValue": 0.74,
+          "MinutesPlayed": 364,
+          "MatchesPlayed": 8,
+          "StatValueCount": 1,
+          "Rank": 3,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Manchester City",
+          "Positions": [
+            85,
+            83,
+            88,
+            115
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "fraction",
+      "StatDecimals": 2,
+      "SubstatDecimals": 2,
+      "StatLocation": "https://data.fotmob.com/stats/47/season/36781/_expected_goals_and_expected_assists_per_90.json",
+      "Order": 24,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "won_contest",
+      "Title": "Successful dribbles per 90",
+      "Subtitle": "Dribble percentage",
+      "LocalizedTitleId": "won_contest_per_90",
+      "LocalizedSubtitleId": "won_contest_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "Jérémy Doku",
+          "ParticiantId": 942368,
+          "TeamId": 8456,
+          "TeamColor": "#69A8D8",
+          "StatValue": 6.1,
+          "SubStatValue": 50.9,
+          "MinutesPlayed": 396,
+          "MatchesPlayed": 6,
+          "StatValueCount": 5,
+          "Rank": 1,
+          "ParticipantCountryCode": "BEL",
+          "TeamName": "Manchester City",
+          "Positions": [
+            87,
+            83,
+            86
+          ]
+        },
+        {
+          "ParticipantName": "Mohammed Kudus",
+          "ParticiantId": 891743,
+          "TeamId": 8586,
+          "TeamColor": "#132257",
+          "StatValue": 4.0,
+          "SubStatValue": 58.5,
+          "MinutesPlayed": 538,
+          "MatchesPlayed": 9,
+          "StatValueCount": 9,
+          "Rank": 2,
+          "ParticipantCountryCode": "GHA",
+          "TeamName": "Tottenham Hotspur",
+          "Positions": [
+            83,
+            72
+          ]
+        },
+        {
+          "ParticipantName": "Mathys Tel",
+          "ParticiantId": 1288111,
+          "TeamId": 8586,
+          "TeamColor": "#132257",
+          "StatValue": 3.7,
+          "SubStatValue": 54.1,
+          "MinutesPlayed": 482,
+          "MatchesPlayed": 8,
+          "StatValueCount": 5,
+          "Rank": 3,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Tottenham Hotspur",
+          "Positions": [
+            87,
+            105,
+            78
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "percent",
+      "StatDecimals": 1,
+      "SubstatDecimals": 1,
+      "StatLocation": "https://data.fotmob.com/stats/47/season/36781/won_contest.json",
+      "Order": 25,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "big_chance_missed",
+      "Title": "Big chances missed",
+      "Subtitle": "Shot conversion rate",
+      "LocalizedTitleId": "big_chance_missed_title",
+      "LocalizedSubtitleId": "shot_conversion_rate",
+      "StatList": [
+        {
+          "ParticipantName": "Thierno Barry",
+          "ParticiantId": 1398392,
+          "TeamId": 8668,
+          "TeamColor": "#00359C",
+          "StatValue": 16.0,
+          "SubStatValue": 16.7,
+          "MinutesPlayed": 855,
+          "MatchesPlayed": 10,
+          "StatValueCount": 9,
+          "Rank": 1,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Everton",
+          "Positions": [
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Rayan",
+          "ParticiantId": 1478295,
+          "TeamId": 8678,
+          "TeamColor": "#D71921",
+          "StatValue": 8.0,
+          "SubStatValue": 3.6,
+          "MinutesPlayed": 880,
+          "MatchesPlayed": 10,
+          "StatValueCount": 5,
+          "Rank": 2,
+          "ParticipantCountryCode": "BRA",
+          "TeamName": "Bournemouth",
+          "Positions": [
+            83,
+            115,
+            87
+          ]
+        },
+        {
+          "ParticipantName": "Erling Haaland",
+          "ParticiantId": 737066,
+          "TeamId": 8456,
+          "TeamColor": "#69A8D8",
+          "StatValue": 7.0,
+          "SubStatValue": 23.7,
+          "MinutesPlayed": 890,
+          "MatchesPlayed": 10,
+          "StatValueCount": 7,
+          "Rank": 3,
+          "ParticipantCountryCode": "NOR",
+          "TeamName": "Manchester City",
+          "Positions": [
+            115
+          ]
+        }
+      ],
+      "StatFormat": "number",
+      "SubstatFormat": "percent",
+      "StatDecimals": 0,
+      "SubstatDecimals": 1,
+      "StatLocation": "https://data.fotmob.com/stats/47/season/36781/big_chance_missed.json",
+      "Order": 26,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "penalty_won",
+      "Title": "Penalties won",
+      "Subtitle": "Fouled per 90",
+      "LocalizedTitleId": "penalty_won_title",
+      "LocalizedSubtitleId": "was_fouled_per_90",
+      "StatList": [
+        {
+          "ParticipantName": "Matheus Cunha",
+          "ParticiantId": 863098,
+          "TeamId": 10260,
+          "TeamColor": "#C70101",
+          "StatValue": 2.0,
+          "SubStatValue": 1.9,
+          "MinutesPlayed": 706,
+          "MatchesPlayed": 10,
+          "StatValueCount": 2,
+          "Rank": 1,
+          "ParticipantCountryCode": "BRA",
+          "TeamName": "Manchester United",
+          "Positions": [
+            87,
+            115,
+            86
+          ]
+        },
+        {
+          "ParticipantName": "Darío Osorio",
+          "ParticiantId": 1329007,
+          "TeamId": 9826,
+          "TeamColor": "#0055A5",
+          "StatValue": 1.0,
+          "SubStatValue": 3.8,
+          "MinutesPlayed": 71,
+          "MatchesPlayed": 4,
+          "StatValueCount": 1,
+          "Rank": 2,
+          "ParticipantCountryCode": "CHI",
+          "TeamName": "Crystal Palace",
+          "Positions": [
+            62,
+            71,
+            84,
+            83,
+            87
+          ]
+        },
+        {
+          "ParticipantName": "Bukayo Saka",
+          "ParticiantId": 961995,
+          "TeamId": 9825,
+          "TeamColor": "#bd0510",
+          "StatValue": 1.0,
+          "SubStatValue": 3.2,
+          "MinutesPlayed": 598,
+          "MatchesPlayed": 7,
+          "StatValueCount": 1,
+          "Rank": 3,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Arsenal",
+          "Positions": [
+            83,
+            85
+          ]
+        }
+      ],
+      "StatFormat": "number",
+      "SubstatFormat": "fraction",
+      "StatDecimals": 0,
+      "SubstatDecimals": 1,
+      "StatLocation": "https://data.fotmob.com/stats/47/season/36781/penalty_won.json",
+      "Order": 27,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "defensive_contributions",
+      "Title": "Defensive actions per 90",
+      "Subtitle": "Total defensive actions",
+      "LocalizedTitleId": "defensive_actions_per_90",
+      "LocalizedSubtitleId": "defensive_actions",
+      "StatList": [
+        {
+          "ParticipantName": "Hidemasa Morita",
+          "ParticiantId": 915102,
+          "TeamId": 8667,
+          "TeamColor": "#ED8B00",
+          "StatValue": 18.7,
+          "SubStatValue": 22.0,
+          "MinutesPlayed": 106,
+          "MatchesPlayed": 5,
+          "StatValueCount": 1,
+          "Rank": 1,
+          "ParticipantCountryCode": "JPN",
+          "TeamName": "Hull City",
+          "Positions": [
+            66
+          ]
+        },
+        {
+          "ParticipantName": "Jefferson Lerma",
+          "ParticiantId": 466672,
+          "TeamId": 9826,
+          "TeamColor": "#0055A5",
+          "StatValue": 15.7,
+          "SubStatValue": 44.0,
+          "MinutesPlayed": 252,
+          "MatchesPlayed": 6,
+          "StatValueCount": 1,
+          "Rank": 2,
+          "ParticipantCountryCode": "COL",
+          "TeamName": "Crystal Palace",
+          "Positions": [
+            33,
+            66,
+            75
+          ]
+        },
+        {
+          "ParticipantName": "Mamadou Sangaré",
+          "ParticiantId": 1185211,
+          "TeamId": 9937,
+          "TeamColor": "#C00808",
+          "StatValue": 15.6,
+          "SubStatValue": 107.0,
+          "MinutesPlayed": 616,
+          "MatchesPlayed": 10,
+          "StatValueCount": 1,
+          "Rank": 3,
+          "ParticipantCountryCode": "MLI",
+          "TeamName": "Brentford",
+          "Positions": [
+            64,
+            74,
+            83
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/47/season/36781/defensive_contributions.json",
+      "Order": 28,
+      "Category": "Defending",
+      "LocalizedCategoryId": "defense"
+    },
+    {
+      "StatName": "total_tackle",
+      "Title": "Tackles per 90",
+      "Subtitle": "Total tackles",
+      "LocalizedTitleId": "tackle_per_90",
+      "LocalizedSubtitleId": "matchstats.headers.tackles",
+      "StatList": [
+        {
+          "ParticipantName": "Patrick Dorgu",
+          "ParticiantId": 1526560,
+          "TeamId": 10260,
+          "TeamColor": "#C70101",
+          "StatValue": 4.2,
+          "SubStatValue": 9.0,
+          "MinutesPlayed": 195,
+          "MatchesPlayed": 6,
+          "StatValueCount": 4,
+          "Rank": 1,
+          "ParticipantCountryCode": "DEN",
+          "TeamName": "Manchester United",
+          "Positions": [
+            87,
+            38,
+            68,
+            83
+          ]
+        },
+        {
+          "ParticipantName": "Kenny Tete",
+          "ParticiantId": 469804,
+          "TeamId": 9879,
+          "TeamColor": "#000000",
+          "StatValue": 4.2,
+          "SubStatValue": 7.0,
+          "MinutesPlayed": 150,
+          "MatchesPlayed": 5,
+          "StatValueCount": 4,
+          "Rank": 2,
+          "ParticipantCountryCode": "NED",
+          "TeamName": "Fulham",
+          "Positions": [
+            32
+          ]
+        },
+        {
+          "ParticipantName": "Mamadou Sangaré",
+          "ParticiantId": 1185211,
+          "TeamId": 9937,
+          "TeamColor": "#C00808",
+          "StatValue": 4.1,
+          "SubStatValue": 28.0,
+          "MinutesPlayed": 616,
+          "MatchesPlayed": 10,
+          "StatValueCount": 10,
+          "Rank": 3,
+          "ParticipantCountryCode": "MLI",
+          "TeamName": "Brentford",
+          "Positions": [
+            64,
+            74,
+            83
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/47/season/36781/total_tackle.json",
+      "Order": 29,
+      "Category": "Defending",
+      "LocalizedCategoryId": "defense"
+    },
+    {
+      "StatName": "interception",
+      "Title": "Interceptions per 90",
+      "Subtitle": "Total interceptions",
+      "LocalizedTitleId": "interception_title",
+      "LocalizedSubtitleId": "total_interception",
+      "StatList": [
+        {
+          "ParticipantName": "Martín Zubimendi",
+          "ParticiantId": 1031325,
+          "TeamId": 9825,
+          "TeamColor": "#bd0510",
+          "StatValue": 3.6,
+          "SubStatValue": 4.0,
+          "MinutesPlayed": 100,
+          "MatchesPlayed": 7,
+          "StatValueCount": 2,
+          "Rank": 1,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Arsenal",
+          "Positions": [
+            64,
+            75,
+            32
+          ]
+        },
+        {
+          "ParticipantName": "Axel Disasi",
+          "ParticiantId": 696646,
+          "TeamId": 9826,
+          "TeamColor": "#0055A5",
+          "StatValue": 3.3,
+          "SubStatValue": 15.0,
+          "MinutesPlayed": 410,
+          "MatchesPlayed": 6,
+          "StatValueCount": 5,
+          "Rank": 2,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Crystal Palace",
+          "Positions": [
+            36
+          ]
+        },
+        {
+          "ParticipantName": "Wesley Fofana",
+          "ParticiantId": 917802,
+          "TeamId": 8455,
+          "TeamColor": "#051495",
+          "StatValue": 3.1,
+          "SubStatValue": 17.0,
+          "MinutesPlayed": 495,
+          "MatchesPlayed": 6,
+          "StatValueCount": 6,
+          "Rank": 3,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Chelsea",
+          "Positions": [
+            34
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/47/season/36781/interception.json",
+      "Order": 30,
+      "Category": "Defending",
+      "LocalizedCategoryId": "defense"
+    },
+    {
+      "StatName": "effective_clearance",
+      "Title": "Clearances per 90",
+      "Subtitle": "Total clearances",
+      "LocalizedTitleId": "effective_clearance_per_90",
+      "LocalizedSubtitleId": "effective_clearance_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "Fabian Schär",
+          "ParticiantId": 189982,
+          "TeamId": 10261,
+          "TeamColor": "#141413",
+          "StatValue": 10.3,
+          "SubStatValue": 24.0,
+          "MinutesPlayed": 210,
+          "MatchesPlayed": 5,
+          "StatValueCount": 4,
+          "Rank": 1,
+          "ParticipantCountryCode": "SUI",
+          "TeamName": "Newcastle United",
+          "Positions": [
+            36
+          ]
+        },
+        {
+          "ParticipantName": "Nobel Mendy",
+          "ParticiantId": 1428427,
+          "TeamId": 8667,
+          "TeamColor": "#ED8B00",
+          "StatValue": 9.1,
+          "SubStatValue": 53.0,
+          "MinutesPlayed": 523,
+          "MatchesPlayed": 7,
+          "StatValueCount": 7,
+          "Rank": 2,
+          "ParticipantCountryCode": "SEN",
+          "TeamName": "Hull City",
+          "Positions": [
+            36
+          ]
+        },
+        {
+          "ParticipantName": "Tarik Muharemović",
+          "ParticiantId": 1250485,
+          "TeamId": 8463,
+          "TeamColor": "#0060AA",
+          "StatValue": 8.5,
+          "SubStatValue": 85.0,
+          "MinutesPlayed": 900,
+          "MatchesPlayed": 10,
+          "StatValueCount": 10,
+          "Rank": 3,
+          "ParticipantCountryCode": "BIH",
+          "TeamName": "Leeds United",
+          "Positions": [
+            36
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/47/season/36781/effective_clearance.json",
+      "Order": 31,
+      "Category": "Defending",
+      "LocalizedCategoryId": "defense"
+    },
+    {
+      "StatName": "outfielder_block",
+      "Title": "Blocks per 90",
+      "Subtitle": "Total blocks",
+      "LocalizedTitleId": "outfielder_block_title",
+      "LocalizedSubtitleId": "outfielder_block_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "Fabian Schär",
+          "ParticiantId": 189982,
+          "TeamId": 10261,
+          "TeamColor": "#141413",
+          "StatValue": 3.0,
+          "SubStatValue": 7.0,
+          "MinutesPlayed": 210,
+          "MatchesPlayed": 5,
+          "StatValueCount": 2,
+          "Rank": 1,
+          "ParticipantCountryCode": "SUI",
+          "TeamName": "Newcastle United",
+          "Positions": [
+            36
+          ]
+        },
+        {
+          "ParticipantName": "Ibrahim Sangaré",
+          "ParticiantId": 795371,
+          "TeamId": 10203,
+          "TeamColor": "#C8102E",
+          "StatValue": 2.3,
+          "SubStatValue": 4.0,
+          "MinutesPlayed": 156,
+          "MatchesPlayed": 6,
+          "StatValueCount": 2,
+          "Rank": 2,
+          "ParticipantCountryCode": "CIV",
+          "TeamName": "Nottingham Forest",
+          "Positions": [
+            64,
+            75
+          ]
+        },
+        {
+          "ParticipantName": "Ethan Pinnock",
+          "ParticiantId": 711357,
+          "TeamId": 8669,
+          "TeamColor": "#65b0e4",
+          "StatValue": 2.2,
+          "SubStatValue": 18.0,
+          "MinutesPlayed": 732,
+          "MatchesPlayed": 9,
+          "StatValueCount": 7,
+          "Rank": 3,
+          "ParticipantCountryCode": "JAM",
+          "TeamName": "Coventry City",
+          "Positions": [
+            36
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/47/season/36781/outfielder_block.json",
+      "Order": 32,
+      "Category": "Defending",
+      "LocalizedCategoryId": "defense"
+    },
+    {
+      "StatName": "ball_recovery",
+      "Title": "Recoveries per 90",
+      "Subtitle": "Total recoveries",
+      "LocalizedTitleId": "recoveries_per_90",
+      "LocalizedSubtitleId": "recoveries",
+      "StatList": [
+        {
+          "ParticipantName": "Konstantinos Tzolakis",
+          "ParticiantId": 1072068,
+          "TeamId": 8667,
+          "TeamColor": "#ED8B00",
+          "StatValue": 13.2,
+          "SubStatValue": 132.0,
+          "MinutesPlayed": 900,
+          "MatchesPlayed": 10,
+          "StatValueCount": 10,
+          "Rank": 1,
+          "ParticipantCountryCode": "GRE",
+          "TeamName": "Hull City",
+          "Positions": [
+            11
+          ]
+        },
+        {
+          "ParticipantName": "David Raya",
+          "ParticiantId": 562727,
+          "TeamId": 9825,
+          "TeamColor": "#bd0510",
+          "StatValue": 11.7,
+          "SubStatValue": 117.0,
+          "MinutesPlayed": 900,
+          "MatchesPlayed": 10,
+          "StatValueCount": 10,
+          "Rank": 2,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Arsenal",
+          "Positions": [
+            11
+          ]
+        },
+        {
+          "ParticipantName": "James Trafford",
+          "ParticiantId": 1187213,
+          "TeamId": 8463,
+          "TeamColor": "#0060AA",
+          "StatValue": 11.6,
+          "SubStatValue": 116.0,
+          "MinutesPlayed": 900,
+          "MatchesPlayed": 10,
+          "StatValueCount": 10,
+          "Rank": 3,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Leeds United",
+          "Positions": [
+            11
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/47/season/36781/ball_recovery.json",
+      "Order": 33,
+      "Category": "Defending",
+      "LocalizedCategoryId": "defense"
+    },
+    {
+      "StatName": "penalty_conceded",
+      "Title": "Penalties conceded",
+      "Subtitle": "Total matches",
+      "LocalizedTitleId": "penalty_conceded_title",
+      "LocalizedSubtitleId": "penalty_conceded_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "Keane Lewis-Potter",
+          "ParticiantId": 1010426,
+          "TeamId": 9937,
+          "TeamColor": "#C00808",
+          "StatValue": 2.0,
+          "SubStatValue": 10.0,
+          "MinutesPlayed": 780,
+          "MatchesPlayed": 10,
+          "StatValueCount": 2,
+          "Rank": 1,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Brentford",
+          "Positions": [
+            38,
+            87,
+            103,
+            85
+          ]
+        },
+        {
+          "ParticipantName": "Jacob Greaves",
+          "ParticiantId": 1079103,
+          "TeamId": 9902,
+          "TeamColor": "#0333A0",
+          "StatValue": 1.0,
+          "SubStatValue": 5.0,
+          "MinutesPlayed": 447,
+          "MatchesPlayed": 5,
+          "StatValueCount": 1,
+          "Rank": 2,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Ipswich Town",
+          "Positions": [
+            36,
+            38
+          ]
+        },
+        {
+          "ParticipantName": "Sorba Thomas",
+          "ParticiantId": 812982,
+          "TeamId": 8667,
+          "TeamColor": "#ED8B00",
+          "StatValue": 1.0,
+          "SubStatValue": 5.0,
+          "MinutesPlayed": 274,
+          "MatchesPlayed": 5,
+          "StatValueCount": 1,
+          "Rank": 2,
+          "ParticipantCountryCode": "WAL",
+          "TeamName": "Hull City",
+          "Positions": [
+            87,
+            32,
+            78,
+            83,
+            62
+          ]
+        }
+      ],
+      "StatFormat": "number",
+      "SubstatFormat": "number",
+      "StatDecimals": 0,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/47/season/36781/penalty_conceded.json",
+      "Order": 34,
+      "Category": "Defending",
+      "LocalizedCategoryId": "defense"
+    },
+    {
+      "StatName": "poss_won_att_3rd",
+      "Title": "Possession won final 3rd per 90",
+      "Subtitle": "Possession won midfield per 90",
+      "LocalizedTitleId": "poss_won_att_3rd_per_90",
+      "LocalizedSubtitleId": "poss_won_mid_3rd_per_90",
+      "StatList": [
+        {
+          "ParticipantName": "Georginio Rutter",
+          "ParticiantId": 956925,
+          "TeamId": 10204,
+          "TeamColor": "#0850A0",
+          "StatValue": 3.5,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 154,
+          "MatchesPlayed": 7,
+          "StatValueCount": 3,
+          "Rank": 1,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Brighton and Hove Albion",
+          "Positions": [
+            115,
+            85
+          ]
+        },
+        {
+          "ParticipantName": "Charalampos Kostoulas",
+          "ParticiantId": 1561249,
+          "TeamId": 10204,
+          "TeamColor": "#0850A0",
+          "StatValue": 1.8,
+          "SubStatValue": 2.2,
+          "MinutesPlayed": 731,
+          "MatchesPlayed": 10,
+          "StatValueCount": 8,
+          "Rank": 2,
+          "ParticipantCountryCode": "GRE",
+          "TeamName": "Brighton and Hove Albion",
+          "Positions": [
+            115,
+            107
+          ]
+        },
+        {
+          "ParticipantName": "Hidemasa Morita",
+          "ParticiantId": 915102,
+          "TeamId": 8667,
+          "TeamColor": "#ED8B00",
+          "StatValue": 1.7,
+          "SubStatValue": 5.9,
+          "MinutesPlayed": 106,
+          "MatchesPlayed": 5,
+          "StatValueCount": 1,
+          "Rank": 3,
+          "ParticipantCountryCode": "JPN",
+          "TeamName": "Hull City",
+          "Positions": [
+            66
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "fraction",
+      "StatDecimals": 1,
+      "SubstatDecimals": 1,
+      "StatLocation": "https://data.fotmob.com/stats/47/season/36781/poss_won_att_3rd.json",
+      "Order": 35,
+      "Category": "Defending",
+      "LocalizedCategoryId": "defense"
+    },
+    {
+      "StatName": "clean_sheet",
+      "Title": "Clean sheets",
+      "Subtitle": "Goals conceded",
+      "LocalizedTitleId": "clean_sheet_title",
+      "LocalizedSubtitleId": "goals_conceded",
+      "StatList": [
+        {
+          "ParticipantName": "David Raya",
+          "ParticiantId": 562727,
+          "TeamId": 9825,
+          "TeamColor": "#bd0510",
+          "StatValue": 7.0,
+          "SubStatValue": 5.0,
+          "MinutesPlayed": 900,
+          "MatchesPlayed": 10,
+          "StatValueCount": 7,
+          "Rank": 1,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Arsenal"
+        },
+        {
+          "ParticipantName": "Bart Verbruggen",
+          "ParticiantId": 1131987,
+          "TeamId": 10204,
+          "TeamColor": "#0850A0",
+          "StatValue": 7.0,
+          "SubStatValue": 7.0,
+          "MinutesPlayed": 900,
+          "MatchesPlayed": 10,
+          "StatValueCount": 7,
+          "Rank": 2,
+          "ParticipantCountryCode": "NED",
+          "TeamName": "Brighton and Hove Albion"
+        },
+        {
+          "ParticipantName": "James Trafford",
+          "ParticiantId": 1187213,
+          "TeamId": 8463,
+          "TeamColor": "#0060AA",
+          "StatValue": 4.0,
+          "SubStatValue": 8.0,
+          "MinutesPlayed": 900,
+          "MatchesPlayed": 10,
+          "StatValueCount": 4,
+          "Rank": 3,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Leeds United"
+        }
+      ],
+      "StatFormat": "number",
+      "SubstatFormat": "number",
+      "StatDecimals": 0,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/47/season/36781/clean_sheet.json",
+      "Order": 36,
+      "Category": "Goalkeeping",
+      "LocalizedCategoryId": "goalkeeping"
+    },
+    {
+      "StatName": "_save_percentage",
+      "Title": "Save percentage",
+      "Subtitle": "Goals conceded",
+      "LocalizedTitleId": "save_percentage",
+      "LocalizedSubtitleId": "goals_conceded",
+      "StatList": [
+        {
+          "ParticipantName": "James Trafford",
+          "ParticiantId": 1187213,
+          "TeamId": 8463,
+          "TeamColor": "#0060AA",
+          "StatValue": 82.2,
+          "SubStatValue": 8.0,
+          "MinutesPlayed": 900,
+          "MatchesPlayed": 10,
+          "StatValueCount": 1,
+          "Rank": 1,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Leeds United"
+        },
+        {
+          "ParticipantName": "David Raya",
+          "ParticiantId": 562727,
+          "TeamId": 9825,
+          "TeamColor": "#bd0510",
+          "StatValue": 80.0,
+          "SubStatValue": 5.0,
+          "MinutesPlayed": 900,
+          "MatchesPlayed": 10,
+          "StatValueCount": 1,
+          "Rank": 2,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Arsenal"
+        },
+        {
+          "ParticipantName": "Konstantinos Tzolakis",
+          "ParticiantId": 1072068,
+          "TeamId": 8667,
+          "TeamColor": "#ED8B00",
+          "StatValue": 78.8,
+          "SubStatValue": 11.0,
+          "MinutesPlayed": 900,
+          "MatchesPlayed": 10,
+          "StatValueCount": 1,
+          "Rank": 3,
+          "ParticipantCountryCode": "GRE",
+          "TeamName": "Hull City"
+        }
+      ],
+      "StatFormat": "percent",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/47/season/36781/_save_percentage.json",
+      "Order": 37,
+      "Category": "Goalkeeping",
+      "LocalizedCategoryId": "goalkeeping"
+    },
+    {
+      "StatName": "saves",
+      "Title": "Saves per 90",
+      "Subtitle": "Total saves",
+      "LocalizedTitleId": "saves_per_90",
+      "LocalizedSubtitleId": "saves_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "Dean Henderson",
+          "ParticiantId": 719330,
+          "TeamId": 9826,
+          "TeamColor": "#0055A5",
+          "StatValue": 4.8,
+          "SubStatValue": 24.0,
+          "MinutesPlayed": 450,
+          "MatchesPlayed": 5,
+          "StatValueCount": 5,
+          "Rank": 1,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Crystal Palace"
+        },
+        {
+          "ParticipantName": "Emiliano Martínez",
+          "ParticiantId": 268375,
+          "TeamId": 8455,
+          "TeamColor": "#051495",
+          "StatValue": 4.3,
+          "SubStatValue": 25.0,
+          "MinutesPlayed": 525,
+          "MatchesPlayed": 6,
+          "StatValueCount": 6,
+          "Rank": 2,
+          "ParticipantCountryCode": "ARG",
+          "TeamName": "Chelsea"
+        },
+        {
+          "ParticipantName": "Konstantinos Tzolakis",
+          "ParticiantId": 1072068,
+          "TeamId": 8667,
+          "TeamColor": "#ED8B00",
+          "StatValue": 4.1,
+          "SubStatValue": 41.0,
+          "MinutesPlayed": 900,
+          "MatchesPlayed": 10,
+          "StatValueCount": 10,
+          "Rank": 3,
+          "ParticipantCountryCode": "GRE",
+          "TeamName": "Hull City"
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/47/season/36781/saves.json",
+      "Order": 38,
+      "Category": "Goalkeeping",
+      "LocalizedCategoryId": "goalkeeping"
+    },
+    {
+      "StatName": "_goals_prevented",
+      "Title": "Goals prevented",
+      "Subtitle": "Goals conceded",
+      "LocalizedTitleId": "goals_prevented",
+      "LocalizedSubtitleId": "goals_conceded",
+      "StatList": [
+        {
+          "ParticipantName": "Lukás Hornícek",
+          "ParticiantId": 1186978,
+          "TeamId": 10261,
+          "TeamColor": "#141413",
+          "StatValue": 4.4,
+          "SubStatValue": 16.0,
+          "MinutesPlayed": 900,
+          "MatchesPlayed": 10,
+          "StatValueCount": 1,
+          "Rank": 1,
+          "ParticipantCountryCode": "CZE",
+          "TeamName": "Newcastle United"
+        },
+        {
+          "ParticipantName": "James Trafford",
+          "ParticiantId": 1187213,
+          "TeamId": 8463,
+          "TeamColor": "#0060AA",
+          "StatValue": 4.4,
+          "SubStatValue": 8.0,
+          "MinutesPlayed": 900,
+          "MatchesPlayed": 10,
+          "StatValueCount": 1,
+          "Rank": 2,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Leeds United"
+        },
+        {
+          "ParticipantName": "Bart Verbruggen",
+          "ParticiantId": 1131987,
+          "TeamId": 10204,
+          "TeamColor": "#0850A0",
+          "StatValue": 4.4,
+          "SubStatValue": 7.0,
+          "MinutesPlayed": 900,
+          "MatchesPlayed": 10,
+          "StatValueCount": 1,
+          "Rank": 3,
+          "ParticipantCountryCode": "NED",
+          "TeamName": "Brighton and Hove Albion"
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/47/season/36781/_goals_prevented.json",
+      "Order": 39,
+      "Category": "Goalkeeping",
+      "LocalizedCategoryId": "goalkeeping"
+    },
+    {
+      "StatName": "goals_conceded",
+      "Title": "Goals conceded per 90",
+      "Subtitle": "Goals conceded",
+      "LocalizedTitleId": "goals_conceded_per_90",
+      "LocalizedSubtitleId": "goals_conceded",
+      "StatList": [
+        {
+          "ParticipantName": "David Raya",
+          "ParticiantId": 562727,
+          "TeamId": 9825,
+          "TeamColor": "#bd0510",
+          "StatValue": 0.5,
+          "SubStatValue": 5.0,
+          "MinutesPlayed": 900,
+          "MatchesPlayed": 10,
+          "StatValueCount": 3,
+          "Rank": 1,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Arsenal"
+        },
+        {
+          "ParticipantName": "Bart Verbruggen",
+          "ParticiantId": 1131987,
+          "TeamId": 10204,
+          "TeamColor": "#0850A0",
+          "StatValue": 0.7,
+          "SubStatValue": 7.0,
+          "MinutesPlayed": 900,
+          "MatchesPlayed": 10,
+          "StatValueCount": 3,
+          "Rank": 2,
+          "ParticipantCountryCode": "NED",
+          "TeamName": "Brighton and Hove Albion"
+        },
+        {
+          "ParticipantName": "James Trafford",
+          "ParticiantId": 1187213,
+          "TeamId": 8463,
+          "TeamColor": "#0060AA",
+          "StatValue": 0.8,
+          "SubStatValue": 8.0,
+          "MinutesPlayed": 900,
+          "MatchesPlayed": 10,
+          "StatValueCount": 6,
+          "Rank": 3,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Leeds United"
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/47/season/36781/goals_conceded.json",
+      "Order": 40,
+      "Category": "Goalkeeping",
+      "LocalizedCategoryId": "goalkeeping"
+    },
+    {
+      "StatName": "total_high_claim",
+      "Title": "High claims per 90",
+      "Subtitle": "High claims",
+      "LocalizedTitleId": "high_claims_per_90",
+      "LocalizedSubtitleId": "keeper_high_claim",
+      "StatList": [
+        {
+          "ParticipantName": "Emiliano Martínez",
+          "ParticiantId": 268375,
+          "TeamId": 8455,
+          "TeamColor": "#051495",
+          "StatValue": 2.2,
+          "SubStatValue": 13.0,
+          "MinutesPlayed": 525,
+          "MatchesPlayed": 6,
+          "StatValueCount": 5,
+          "Rank": 1,
+          "ParticipantCountryCode": "ARG",
+          "TeamName": "Chelsea"
+        },
+        {
+          "ParticipantName": "Zion Suzuki",
+          "ParticiantId": 1053679,
+          "TeamId": 10252,
+          "TeamColor": "#7D1142",
+          "StatValue": 1.9,
+          "SubStatValue": 17.0,
+          "MinutesPlayed": 810,
+          "MatchesPlayed": 9,
+          "StatValueCount": 7,
+          "Rank": 2,
+          "ParticipantCountryCode": "JPN",
+          "TeamName": "Aston Villa"
+        },
+        {
+          "ParticipantName": "Konstantinos Tzolakis",
+          "ParticiantId": 1072068,
+          "TeamId": 8667,
+          "TeamColor": "#ED8B00",
+          "StatValue": 1.7,
+          "SubStatValue": 17.0,
+          "MinutesPlayed": 900,
+          "MatchesPlayed": 10,
+          "StatValueCount": 8,
+          "Rank": 3,
+          "ParticipantCountryCode": "GRE",
+          "TeamName": "Hull City"
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/47/season/36781/total_high_claim.json",
+      "Order": 41,
+      "Category": "Goalkeeping",
+      "LocalizedCategoryId": "goalkeeping"
+    },
+    {
+      "StatName": "total_keeper_sweeper",
+      "Title": "Sweeper actions per 90",
+      "Subtitle": "Acted as sweeper",
+      "LocalizedTitleId": "keeper_sweeper_per_90",
+      "LocalizedSubtitleId": "keeper_sweeper",
+      "StatList": [
+        {
+          "ParticipantName": "James Trafford",
+          "ParticiantId": 1187213,
+          "TeamId": 8463,
+          "TeamColor": "#0060AA",
+          "StatValue": 1.9,
+          "SubStatValue": 19.0,
+          "MinutesPlayed": 900,
+          "MatchesPlayed": 10,
+          "StatValueCount": 7,
+          "Rank": 1,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Leeds United"
+        },
+        {
+          "ParticipantName": "Lukás Hornícek",
+          "ParticiantId": 1186978,
+          "TeamId": 10261,
+          "TeamColor": "#141413",
+          "StatValue": 1.3,
+          "SubStatValue": 13.0,
+          "MinutesPlayed": 900,
+          "MatchesPlayed": 10,
+          "StatValueCount": 7,
+          "Rank": 2,
+          "ParticipantCountryCode": "CZE",
+          "TeamName": "Newcastle United"
+        },
+        {
+          "ParticipantName": "David Raya",
+          "ParticiantId": 562727,
+          "TeamId": 9825,
+          "TeamColor": "#bd0510",
+          "StatValue": 1.2,
+          "SubStatValue": 12.0,
+          "MinutesPlayed": 900,
+          "MatchesPlayed": 10,
+          "StatValueCount": 7,
+          "Rank": 3,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Arsenal"
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/47/season/36781/total_keeper_sweeper.json",
+      "Order": 42,
+      "Category": "Goalkeeping",
+      "LocalizedCategoryId": "goalkeeping"
+    },
+    {
+      "StatName": "penalty_save",
+      "Title": "Penalty saves",
+      "Subtitle": "Penalties faced",
+      "LocalizedTitleId": "penalty_saves",
+      "LocalizedSubtitleId": "penalties_faced",
+      "StatList": [
+        {
+          "ParticipantName": "David Raya",
+          "ParticiantId": 562727,
+          "TeamId": 9825,
+          "TeamColor": "#bd0510",
+          "StatValue": 1.0,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 900,
+          "MatchesPlayed": 10,
+          "StatValueCount": 1,
+          "Rank": 1,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Arsenal"
+        },
+        {
+          "ParticipantName": "Konstantinos Tzolakis",
+          "ParticiantId": 1072068,
+          "TeamId": 8667,
+          "TeamColor": "#ED8B00",
+          "StatValue": 1.0,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 900,
+          "MatchesPlayed": 10,
+          "StatValueCount": 1,
+          "Rank": 1,
+          "ParticipantCountryCode": "GRE",
+          "TeamName": "Hull City"
+        }
+      ],
+      "StatFormat": "number",
+      "SubstatFormat": "number",
+      "StatDecimals": 0,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/47/season/36781/penalty_save.json",
+      "Order": 43,
+      "Category": "Goalkeeping",
+      "LocalizedCategoryId": "goalkeeping"
+    },
+    {
+      "StatName": "fouls",
+      "Title": "Fouls committed per 90",
+      "Subtitle": "Yellow cards",
+      "LocalizedTitleId": "fouls_committed_per_90",
+      "LocalizedSubtitleId": "yellow_cards",
+      "StatList": [
+        {
+          "ParticipantName": "Jacob Ramsey",
+          "ParticiantId": 1021929,
+          "TeamId": 10261,
+          "TeamColor": "#141413",
+          "StatValue": 5.6,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 97,
+          "MatchesPlayed": 5,
+          "StatValueCount": 4,
+          "Rank": 1,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Newcastle United",
+          "Positions": [
+            77,
+            66,
+            107
+          ]
+        },
+        {
+          "ParticipantName": "Zian Flemming",
+          "ParticiantId": 873559,
+          "TeamId": 9902,
+          "TeamColor": "#0333A0",
+          "StatValue": 4.8,
+          "SubStatValue": 2.0,
+          "MinutesPlayed": 170,
+          "MatchesPlayed": 8,
+          "StatValueCount": 6,
+          "Rank": 2,
+          "ParticipantCountryCode": "NED",
+          "TeamName": "Ipswich Town",
+          "Positions": [
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Martín Zubimendi",
+          "ParticiantId": 1031325,
+          "TeamId": 9825,
+          "TeamColor": "#bd0510",
+          "StatValue": 3.6,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 100,
+          "MatchesPlayed": 7,
+          "StatValueCount": 2,
+          "Rank": 3,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Arsenal",
+          "Positions": [
+            64,
+            75,
+            32
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/47/season/36781/fouls.json",
+      "Order": 44,
+      "Category": "Discipline",
+      "LocalizedCategoryId": "discipline"
+    },
+    {
+      "StatName": "yellow_card",
+      "Title": "Yellow cards",
+      "Subtitle": "Red cards",
+      "LocalizedTitleId": "yellow_cards",
+      "LocalizedSubtitleId": "red_cards",
+      "StatList": [
+        {
+          "ParticipantName": "Matt Crooks",
+          "ParticiantId": 280507,
+          "TeamId": 8667,
+          "TeamColor": "#ED8B00",
+          "StatValue": 5.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 382,
+          "MatchesPlayed": 6,
+          "StatValueCount": 5,
+          "Rank": 1,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Hull City",
+          "Positions": [
+            66,
+            74,
+            85,
+            104
+          ]
+        },
+        {
+          "ParticipantName": "Matty Cash",
+          "ParticiantId": 729731,
+          "TeamId": 10252,
+          "TeamColor": "#7D1142",
+          "StatValue": 5.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 658,
+          "MatchesPlayed": 8,
+          "StatValueCount": 5,
+          "Rank": 1,
+          "ParticipantCountryCode": "POL",
+          "TeamName": "Aston Villa",
+          "Positions": [
+            32,
+            62,
+            72
+          ]
+        },
+        {
+          "ParticipantName": "Igor Thiago",
+          "ParticiantId": 1302005,
+          "TeamId": 9937,
+          "TeamColor": "#C00808",
+          "StatValue": 4.0,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 826,
+          "MatchesPlayed": 10,
+          "StatValueCount": 4,
+          "Rank": 3,
+          "ParticipantCountryCode": "BRA",
+          "TeamName": "Brentford",
+          "Positions": [
+            115
+          ]
+        }
+      ],
+      "StatFormat": "number",
+      "SubstatFormat": "number",
+      "StatDecimals": 0,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/47/season/36781/yellow_card.json",
+      "Order": 45,
+      "Category": "Discipline",
+      "LocalizedCategoryId": "discipline"
+    },
+    {
+      "StatName": "red_card",
+      "Title": "Red cards",
+      "Subtitle": "Yellow cards",
+      "LocalizedTitleId": "red_cards",
+      "LocalizedSubtitleId": "yellow_cards",
+      "StatList": [
+        {
+          "ParticipantName": "Igor Thiago",
+          "ParticiantId": 1302005,
+          "TeamId": 9937,
+          "TeamColor": "#C00808",
+          "StatValue": 1.0,
+          "SubStatValue": 4.0,
+          "MinutesPlayed": 826,
+          "MatchesPlayed": 10,
+          "StatValueCount": 1,
+          "Rank": 1,
+          "ParticipantCountryCode": "BRA",
+          "TeamName": "Brentford",
+          "Positions": [
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Vitaly Janelt",
+          "ParticiantId": 688273,
+          "TeamId": 9937,
+          "TeamColor": "#C00808",
+          "StatValue": 1.0,
+          "SubStatValue": 4.0,
+          "MinutesPlayed": 810,
+          "MatchesPlayed": 9,
+          "StatValueCount": 1,
+          "Rank": 1,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "Brentford",
+          "Positions": [
+            66,
+            75
+          ]
+        },
+        {
+          "ParticipantName": "Abdul Fatawu",
+          "ParticiantId": 1265626,
+          "TeamId": 9902,
+          "TeamColor": "#0333A0",
+          "StatValue": 1.0,
+          "SubStatValue": 2.0,
+          "MinutesPlayed": 544,
+          "MatchesPlayed": 9,
+          "StatValueCount": 1,
+          "Rank": 3,
+          "ParticipantCountryCode": "GHA",
+          "TeamName": "Ipswich Town",
+          "Positions": [
+            83,
+            72
+          ]
+        }
+      ],
+      "StatFormat": "number",
+      "SubstatFormat": "number",
+      "StatDecimals": 0,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/47/season/36781/red_card.json",
+      "Order": 46,
+      "Category": "Discipline",
+      "LocalizedCategoryId": "discipline"
+    },
+    {
+      "StatName": "rating_team",
+      "Title": "FotMob rating",
+      "LocalizedTitleId": "rating_team_title",
+      "StatList": [
+        {
+          "ParticipantName": "Manchester City",
+          "ParticiantId": 0,
+          "TeamId": 8456,
+          "TeamColor": "#69A8D8",
+          "StatValue": 7.14,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 10,
+          "StatValueCount": 10,
+          "Rank": 1,
+          "ParticipantCountryCode": "ENG"
+        },
+        {
+          "ParticipantName": "Arsenal",
+          "ParticiantId": 0,
+          "TeamId": 9825,
+          "TeamColor": "#bd0510",
+          "StatValue": 7.14,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 10,
+          "StatValueCount": 10,
+          "Rank": 1,
+          "ParticipantCountryCode": "ENG"
+        },
+        {
+          "ParticipantName": "Brighton & Hove Albion",
+          "ParticiantId": 0,
+          "TeamId": 10204,
+          "TeamColor": "#0850A0",
+          "StatValue": 7.13,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 10,
+          "StatValueCount": 10,
+          "Rank": 3,
+          "ParticipantCountryCode": "ENG"
+        }
+      ],
+      "StatFormat": "fraction",
+      "StatDecimals": 2,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/47/season/36781/rating_team.json",
+      "Order": 47,
+      "Category": "Top Stat",
+      "LocalizedCategoryId": "top_stats"
+    },
+    {
+      "StatName": "goals_team_match",
+      "Title": "Goals per match",
+      "Subtitle": "Total goals scored",
+      "LocalizedTitleId": "goals_team_match_title",
+      "LocalizedSubtitleId": "goals_team_match_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "Brighton & Hove Albion",
+          "ParticiantId": 0,
+          "TeamId": 10204,
+          "TeamColor": "#0850A0",
+          "StatValue": 2.6,
+          "SubStatValue": 26.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 10,
+          "StatValueCount": 9,
+          "Rank": 1,
+          "ParticipantCountryCode": "ENG"
+        },
+        {
+          "ParticipantName": "Manchester City",
+          "ParticiantId": 0,
+          "TeamId": 8456,
+          "TeamColor": "#69A8D8",
+          "StatValue": 2.1,
+          "SubStatValue": 21.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 10,
+          "StatValueCount": 9,
+          "Rank": 2,
+          "ParticipantCountryCode": "ENG"
+        },
+        {
+          "ParticipantName": "Chelsea",
+          "ParticiantId": 0,
+          "TeamId": 8455,
+          "TeamColor": "#051495",
+          "StatValue": 1.9,
+          "SubStatValue": 19.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 10,
+          "StatValueCount": 7,
+          "Rank": 3,
+          "ParticipantCountryCode": "ENG"
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/47/season/36781/goals_team_match.json",
+      "Order": 48,
+      "Category": "Top Stat",
+      "LocalizedCategoryId": "top_stats"
+    },
+    {
+      "StatName": "goals_conceded_team_match",
+      "Title": "Goals conceded per match",
+      "Subtitle": "Total goals conceded",
+      "LocalizedTitleId": "goals_conceded_team_match_title",
+      "LocalizedSubtitleId": "goals_conceded_team_match_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "Arsenal",
+          "ParticiantId": 0,
+          "TeamId": 9825,
+          "TeamColor": "#bd0510",
+          "StatValue": 0.5,
+          "SubStatValue": 5.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 10,
+          "StatValueCount": 3,
+          "Rank": 1,
+          "ParticipantCountryCode": "ENG"
+        },
+        {
+          "ParticipantName": "Brighton & Hove Albion",
+          "ParticiantId": 0,
+          "TeamId": 10204,
+          "TeamColor": "#0850A0",
+          "StatValue": 0.7,
+          "SubStatValue": 7.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 10,
+          "StatValueCount": 3,
+          "Rank": 2,
+          "ParticipantCountryCode": "ENG"
+        },
+        {
+          "ParticipantName": "Leeds United",
+          "ParticiantId": 0,
+          "TeamId": 8463,
+          "TeamColor": "#0060AA",
+          "StatValue": 0.8,
+          "SubStatValue": 8.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 10,
+          "StatValueCount": 6,
+          "Rank": 3,
+          "ParticipantCountryCode": "ENG"
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/47/season/36781/goals_conceded_team_match.json",
+      "Order": 49,
+      "Category": "Top Stat",
+      "LocalizedCategoryId": "top_stats"
+    },
+    {
+      "StatName": "possession_percentage_team",
+      "Title": "Average possession",
+      "Subtitle": "Total goals scored",
+      "LocalizedTitleId": "possession_percentage_title",
+      "LocalizedSubtitleId": "goals_team_match_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "Manchester City",
+          "ParticiantId": 0,
+          "TeamId": 8456,
+          "TeamColor": "#69A8D8",
+          "StatValue": 65.4,
+          "SubStatValue": 21.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 10,
+          "StatValueCount": 10,
+          "Rank": 1,
+          "ParticipantCountryCode": "ENG"
+        },
+        {
+          "ParticipantName": "Tottenham Hotspur",
+          "ParticiantId": 0,
+          "TeamId": 8586,
+          "TeamColor": "#132257",
+          "StatValue": 62.9,
+          "SubStatValue": 10.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 10,
+          "StatValueCount": 10,
+          "Rank": 2,
+          "ParticipantCountryCode": "ENG"
+        },
+        {
+          "ParticipantName": "Arsenal",
+          "ParticiantId": 0,
+          "TeamId": 9825,
+          "TeamColor": "#bd0510",
+          "StatValue": 59.7,
+          "SubStatValue": 15.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 10,
+          "StatValueCount": 10,
+          "Rank": 3,
+          "ParticipantCountryCode": "ENG"
+        }
+      ],
+      "StatFormat": "percent",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/47/season/36781/possession_percentage_team.json",
+      "Order": 50,
+      "Category": "Top Stat",
+      "LocalizedCategoryId": "top_stats"
+    },
+    {
+      "StatName": "phys_tdc_team",
+      "Title": "Distance per match",
+      "Subtitle": "Matches played",
+      "LocalizedTitleId": "distance_per_match",
+      "LocalizedSubtitleId": "rating_team_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "Fulham",
+          "ParticiantId": 0,
+          "TeamId": 9879,
+          "TeamColor": "#000000",
+          "StatValue": 119446.0,
+          "SubStatValue": 10.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 10,
+          "StatValueCount": 10,
+          "Rank": 1,
+          "ParticipantCountryCode": "ENG"
+        },
+        {
+          "ParticipantName": "Arsenal",
+          "ParticiantId": 0,
+          "TeamId": 9825,
+          "TeamColor": "#bd0510",
+          "StatValue": 119379.9,
+          "SubStatValue": 10.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 10,
+          "StatValueCount": 10,
+          "Rank": 2,
+          "ParticipantCountryCode": "ENG"
+        },
+        {
+          "ParticipantName": "Ipswich Town",
+          "ParticiantId": 0,
+          "TeamId": 9902,
+          "TeamColor": "#0333A0",
+          "StatValue": 117370.4,
+          "SubStatValue": 10.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 10,
+          "StatValueCount": 10,
+          "Rank": 3,
+          "ParticipantCountryCode": "ENG"
+        }
+      ],
+      "StatFormat": "meter",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/47/season/36781/phys_tdc_team.json",
+      "Order": 51,
+      "Category": "Top Stat",
+      "LocalizedCategoryId": "top_stats"
+    },
+    {
+      "StatName": "clean_sheet_team",
+      "Title": "Clean sheets",
+      "Subtitle": "Total matches",
+      "LocalizedTitleId": "clean_sheet_team_title",
+      "LocalizedSubtitleId": "clean_sheet_team_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "Arsenal",
+          "ParticiantId": 0,
+          "TeamId": 9825,
+          "TeamColor": "#bd0510",
+          "StatValue": 7.0,
+          "SubStatValue": 10.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 10,
+          "StatValueCount": 7,
+          "Rank": 1,
+          "ParticipantCountryCode": "ENG"
+        },
+        {
+          "ParticipantName": "Brighton & Hove Albion",
+          "ParticiantId": 0,
+          "TeamId": 10204,
+          "TeamColor": "#0850A0",
+          "StatValue": 7.0,
+          "SubStatValue": 10.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 10,
+          "StatValueCount": 7,
+          "Rank": 1,
+          "ParticipantCountryCode": "ENG"
+        },
+        {
+          "ParticipantName": "Everton",
+          "ParticiantId": 0,
+          "TeamId": 8668,
+          "TeamColor": "#00359C",
+          "StatValue": 4.0,
+          "SubStatValue": 10.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 10,
+          "StatValueCount": 4,
+          "Rank": 3,
+          "ParticipantCountryCode": "ENG"
+        }
+      ],
+      "StatFormat": "number",
+      "SubstatFormat": "number",
+      "StatDecimals": 0,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/47/season/36781/clean_sheet_team.json",
+      "Order": 52,
+      "Category": "Top Stat",
+      "LocalizedCategoryId": "top_stats"
+    },
+    {
+      "StatName": "home_attendance_team",
+      "Title": "Attendance",
+      "LocalizedTitleId": "Attendance",
+      "StatList": [
+        {
+          "ParticipantName": "Manchester United",
+          "ParticiantId": 0,
+          "TeamId": 10260,
+          "TeamColor": "#C70101",
+          "StatValue": 74146.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 10,
+          "StatValueCount": 5,
+          "Rank": 1,
+          "ParticipantCountryCode": "ENG"
+        },
+        {
+          "ParticipantName": "Tottenham Hotspur",
+          "ParticiantId": 0,
+          "TeamId": 8586,
+          "TeamColor": "#132257",
+          "StatValue": 60777.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 10,
+          "StatValueCount": 5,
+          "Rank": 2,
+          "ParticipantCountryCode": "ENG"
+        },
+        {
+          "ParticipantName": "Manchester City",
+          "ParticiantId": 0,
+          "TeamId": 8456,
+          "TeamColor": "#69A8D8",
+          "StatValue": 60635.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 10,
+          "StatValueCount": 4,
+          "Rank": 3,
+          "ParticipantCountryCode": "ENG"
+        }
+      ],
+      "StatFormat": "number",
+      "StatDecimals": 0,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/47/season/36781/home_attendance_team.json",
+      "Order": 53,
+      "Category": "Top Stat",
+      "LocalizedCategoryId": "top_stats"
+    },
+    {
+      "StatName": "expected_goals_team",
+      "Title": "Expected goals",
+      "Subtitle": "Goals",
+      "LocalizedTitleId": "expected_goals",
+      "LocalizedSubtitleId": "goals",
+      "StatList": [
+        {
+          "ParticipantName": "Manchester City",
+          "ParticiantId": 0,
+          "TeamId": 8456,
+          "TeamColor": "#69A8D8",
+          "StatValue": 20.1,
+          "SubStatValue": 21.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 10,
+          "StatValueCount": 10,
+          "Rank": 1,
+          "ParticipantCountryCode": "ENG"
+        },
+        {
+          "ParticipantName": "Brighton & Hove Albion",
+          "ParticiantId": 0,
+          "TeamId": 10204,
+          "TeamColor": "#0850A0",
+          "StatValue": 19.3,
+          "SubStatValue": 26.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 10,
+          "StatValueCount": 10,
+          "Rank": 2,
+          "ParticipantCountryCode": "ENG"
+        },
+        {
+          "ParticipantName": "AFC Bournemouth",
+          "ParticiantId": 0,
+          "TeamId": 8678,
+          "TeamColor": "#D71921",
+          "StatValue": 18.0,
+          "SubStatValue": 16.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 10,
+          "StatValueCount": 10,
+          "Rank": 3,
+          "ParticipantCountryCode": "ENG"
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/47/season/36781/expected_goals_team.json",
+      "Order": 54,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "_xg_diff_team",
+      "Title": "xG difference",
+      "Subtitle": "Goal difference",
+      "LocalizedTitleId": "xg_diff_title",
+      "LocalizedSubtitleId": "goal_diff_title",
+      "StatList": [
+        {
+          "ParticipantName": "Arsenal",
+          "ParticiantId": 0,
+          "TeamId": 9825,
+          "TeamColor": "#bd0510",
+          "StatValue": 8.6,
+          "SubStatValue": 10.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 10,
+          "StatValueCount": 1,
+          "Rank": 1,
+          "ParticipantCountryCode": "ENG"
+        },
+        {
+          "ParticipantName": "Manchester City",
+          "ParticiantId": 0,
+          "TeamId": 8456,
+          "TeamColor": "#69A8D8",
+          "StatValue": 7.4,
+          "SubStatValue": 8.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 10,
+          "StatValueCount": 1,
+          "Rank": 2,
+          "ParticipantCountryCode": "ENG"
+        },
+        {
+          "ParticipantName": "AFC Bournemouth",
+          "ParticiantId": 0,
+          "TeamId": 8678,
+          "TeamColor": "#D71921",
+          "StatValue": 6.7,
+          "SubStatValue": 2.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 10,
+          "StatValueCount": 1,
+          "Rank": 3,
+          "ParticipantCountryCode": "ENG"
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/47/season/36781/_xg_diff_team.json",
+      "Order": 55,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "ontarget_scoring_att_team",
+      "Title": "Shots on target per match",
+      "Subtitle": "Shot conversion rate",
+      "LocalizedTitleId": "ontarget_scoring_att_team_title",
+      "LocalizedSubtitleId": "shot_conversion_rate",
+      "StatList": [
+        {
+          "ParticipantName": "Chelsea",
+          "ParticiantId": 0,
+          "TeamId": 8455,
+          "TeamColor": "#051495",
+          "StatValue": 5.7,
+          "SubStatValue": 14.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 10,
+          "StatValueCount": 10,
+          "Rank": 1,
+          "ParticipantCountryCode": "ENG"
+        },
+        {
+          "ParticipantName": "Manchester City",
+          "ParticiantId": 0,
+          "TeamId": 8456,
+          "TeamColor": "#69A8D8",
+          "StatValue": 5.4,
+          "SubStatValue": 14.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 10,
+          "StatValueCount": 10,
+          "Rank": 2,
+          "ParticipantCountryCode": "ENG"
+        },
+        {
+          "ParticipantName": "Manchester United",
+          "ParticiantId": 0,
+          "TeamId": 10260,
+          "TeamColor": "#C70101",
+          "StatValue": 5.4,
+          "SubStatValue": 7.3,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 10,
+          "StatValueCount": 10,
+          "Rank": 3,
+          "ParticipantCountryCode": "ENG"
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "percent",
+      "StatDecimals": 1,
+      "SubstatDecimals": 1,
+      "StatLocation": "https://data.fotmob.com/stats/47/season/36781/ontarget_scoring_att_team.json",
+      "Order": 56,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "big_chance_team",
+      "Title": "Big chances",
+      "Subtitle": "Total goals",
+      "LocalizedTitleId": "big_chance",
+      "LocalizedSubtitleId": "goals_team_match_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "Manchester City",
+          "ParticiantId": 0,
+          "TeamId": 8456,
+          "TeamColor": "#69A8D8",
+          "StatValue": 38.0,
+          "SubStatValue": 21.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 10,
+          "StatValueCount": 1,
+          "Rank": 1,
+          "ParticipantCountryCode": "ENG"
+        },
+        {
+          "ParticipantName": "Brighton & Hove Albion",
+          "ParticiantId": 0,
+          "TeamId": 10204,
+          "TeamColor": "#0850A0",
+          "StatValue": 37.0,
+          "SubStatValue": 26.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 10,
+          "StatValueCount": 1,
+          "Rank": 2,
+          "ParticipantCountryCode": "ENG"
+        },
+        {
+          "ParticipantName": "AFC Bournemouth",
+          "ParticiantId": 0,
+          "TeamId": 8678,
+          "TeamColor": "#D71921",
+          "StatValue": 35.0,
+          "SubStatValue": 16.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 10,
+          "StatValueCount": 1,
+          "Rank": 3,
+          "ParticipantCountryCode": "ENG"
+        }
+      ],
+      "StatFormat": "number",
+      "SubstatFormat": "number",
+      "StatDecimals": 0,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/47/season/36781/big_chance_team.json",
+      "Order": 57,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "big_chance_missed_team",
+      "Title": "Big chances missed",
+      "Subtitle": "Total goals",
+      "LocalizedTitleId": "big_chance_missed_team_title",
+      "LocalizedSubtitleId": "big_chance_missed_team_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "Manchester City",
+          "ParticiantId": 0,
+          "TeamId": 8456,
+          "TeamColor": "#69A8D8",
+          "StatValue": 26.0,
+          "SubStatValue": 21.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 10,
+          "StatValueCount": 10,
+          "Rank": 1,
+          "ParticipantCountryCode": "ENG"
+        },
+        {
+          "ParticipantName": "Everton",
+          "ParticiantId": 0,
+          "TeamId": 8668,
+          "TeamColor": "#00359C",
+          "StatValue": 26.0,
+          "SubStatValue": 12.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 10,
+          "StatValueCount": 9,
+          "Rank": 2,
+          "ParticipantCountryCode": "ENG"
+        },
+        {
+          "ParticipantName": "AFC Bournemouth",
+          "ParticiantId": 0,
+          "TeamId": 8678,
+          "TeamColor": "#D71921",
+          "StatValue": 24.0,
+          "SubStatValue": 16.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 10,
+          "StatValueCount": 8,
+          "Rank": 3,
+          "ParticipantCountryCode": "ENG"
+        }
+      ],
+      "StatFormat": "number",
+      "SubstatFormat": "number",
+      "StatDecimals": 0,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/47/season/36781/big_chance_missed_team.json",
+      "Order": 58,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "accurate_pass_team",
+      "Title": "Accurate passes per match",
+      "Subtitle": "Pass success",
+      "LocalizedTitleId": "accurate_pass_team_title",
+      "LocalizedSubtitleId": "accurate_pass_team_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "Manchester City",
+          "ParticiantId": 0,
+          "TeamId": 8456,
+          "TeamColor": "#69A8D8",
+          "StatValue": 566.4,
+          "SubStatValue": 88.7,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 10,
+          "StatValueCount": 10,
+          "Rank": 1,
+          "ParticipantCountryCode": "ENG"
+        },
+        {
+          "ParticipantName": "Tottenham Hotspur",
+          "ParticiantId": 0,
+          "TeamId": 8586,
+          "TeamColor": "#132257",
+          "StatValue": 507.6,
+          "SubStatValue": 88.2,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 10,
+          "StatValueCount": 10,
+          "Rank": 2,
+          "ParticipantCountryCode": "ENG"
+        },
+        {
+          "ParticipantName": "Fulham",
+          "ParticiantId": 0,
+          "TeamId": 9879,
+          "TeamColor": "#000000",
+          "StatValue": 493.4,
+          "SubStatValue": 86.4,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 10,
+          "StatValueCount": 10,
+          "Rank": 3,
+          "ParticipantCountryCode": "ENG"
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "percent",
+      "StatDecimals": 1,
+      "SubstatDecimals": 1,
+      "StatLocation": "https://data.fotmob.com/stats/47/season/36781/accurate_pass_team.json",
+      "Order": 59,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "accurate_long_balls_team",
+      "Title": "Accurate long balls per match",
+      "Subtitle": "Successful long balls",
+      "LocalizedTitleId": "accurate_long_balls_team_title",
+      "LocalizedSubtitleId": "accurate_long_balls_team_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "Brighton & Hove Albion",
+          "ParticiantId": 0,
+          "TeamId": 10204,
+          "TeamColor": "#0850A0",
+          "StatValue": 29.6,
+          "SubStatValue": 53.9,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 10,
+          "StatValueCount": 10,
+          "Rank": 1,
+          "ParticipantCountryCode": "ENG"
+        },
+        {
+          "ParticipantName": "Nottingham Forest",
+          "ParticiantId": 0,
+          "TeamId": 10203,
+          "TeamColor": "#C8102E",
+          "StatValue": 25.4,
+          "SubStatValue": 42.1,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 10,
+          "StatValueCount": 10,
+          "Rank": 2,
+          "ParticipantCountryCode": "ENG"
+        },
+        {
+          "ParticipantName": "AFC Bournemouth",
+          "ParticiantId": 0,
+          "TeamId": 8678,
+          "TeamColor": "#D71921",
+          "StatValue": 25.2,
+          "SubStatValue": 41.2,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 10,
+          "StatValueCount": 10,
+          "Rank": 3,
+          "ParticipantCountryCode": "ENG"
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "percent",
+      "StatDecimals": 1,
+      "SubstatDecimals": 1,
+      "StatLocation": "https://data.fotmob.com/stats/47/season/36781/accurate_long_balls_team.json",
+      "Order": 60,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "accurate_cross_team",
+      "Title": "Accurate crosses per match",
+      "Subtitle": "Cross success",
+      "LocalizedTitleId": "accurate_cross_team_title",
+      "LocalizedSubtitleId": "accurate_cross_team_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "Manchester City",
+          "ParticiantId": 0,
+          "TeamId": 8456,
+          "TeamColor": "#69A8D8",
+          "StatValue": 6.2,
+          "SubStatValue": 32.3,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 10,
+          "StatValueCount": 10,
+          "Rank": 1,
+          "ParticipantCountryCode": "ENG"
+        },
+        {
+          "ParticipantName": "Brighton & Hove Albion",
+          "ParticiantId": 0,
+          "TeamId": 10204,
+          "TeamColor": "#0850A0",
+          "StatValue": 5.7,
+          "SubStatValue": 25.8,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 10,
+          "StatValueCount": 10,
+          "Rank": 2,
+          "ParticipantCountryCode": "ENG"
+        },
+        {
+          "ParticipantName": "Brentford",
+          "ParticiantId": 0,
+          "TeamId": 9937,
+          "TeamColor": "#C00808",
+          "StatValue": 5.1,
+          "SubStatValue": 28.7,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 10,
+          "StatValueCount": 10,
+          "Rank": 3,
+          "ParticipantCountryCode": "ENG"
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "percent",
+      "StatDecimals": 1,
+      "SubstatDecimals": 1,
+      "StatLocation": "https://data.fotmob.com/stats/47/season/36781/accurate_cross_team.json",
+      "Order": 61,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "penalty_won_team",
+      "Title": "Penalties awarded",
+      "Subtitle": "Conversion rate",
+      "LocalizedTitleId": "penalty_won_team_title",
+      "LocalizedSubtitleId": "penalty_conversion_rate",
+      "StatList": [
+        {
+          "ParticipantName": "Sunderland",
+          "ParticiantId": 0,
+          "TeamId": 8472,
+          "TeamColor": "#DC0814",
+          "StatValue": 4.0,
+          "SubStatValue": 75.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 10,
+          "StatValueCount": 4,
+          "Rank": 1,
+          "ParticipantCountryCode": "ENG"
+        },
+        {
+          "ParticipantName": "Brighton & Hove Albion",
+          "ParticiantId": 0,
+          "TeamId": 10204,
+          "TeamColor": "#0850A0",
+          "StatValue": 2.0,
+          "SubStatValue": 100.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 10,
+          "StatValueCount": 2,
+          "Rank": 2,
+          "ParticipantCountryCode": "ENG"
+        },
+        {
+          "ParticipantName": "Ipswich Town",
+          "ParticiantId": 0,
+          "TeamId": 9902,
+          "TeamColor": "#0333A0",
+          "StatValue": 2.0,
+          "SubStatValue": 100.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 10,
+          "StatValueCount": 2,
+          "Rank": 2,
+          "ParticipantCountryCode": "ENG"
+        }
+      ],
+      "StatFormat": "number",
+      "SubstatFormat": "percent",
+      "StatDecimals": 0,
+      "SubstatDecimals": 1,
+      "StatLocation": "https://data.fotmob.com/stats/47/season/36781/penalty_won_team.json",
+      "Order": 62,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "touches_in_opp_box_team",
+      "Title": "Touches in opposition box",
+      "LocalizedTitleId": "touches_opp_box",
+      "StatList": [
+        {
+          "ParticipantName": "Manchester City",
+          "ParticiantId": 0,
+          "TeamId": 8456,
+          "TeamColor": "#69A8D8",
+          "StatValue": 380.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 10,
+          "StatValueCount": 10,
+          "Rank": 1,
+          "ParticipantCountryCode": "ENG"
+        },
+        {
+          "ParticipantName": "Arsenal",
+          "ParticiantId": 0,
+          "TeamId": 9825,
+          "TeamColor": "#bd0510",
+          "StatValue": 339.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 10,
+          "StatValueCount": 10,
+          "Rank": 2,
+          "ParticipantCountryCode": "ENG"
+        },
+        {
+          "ParticipantName": "Fulham",
+          "ParticiantId": 0,
+          "TeamId": 9879,
+          "TeamColor": "#000000",
+          "StatValue": 327.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 10,
+          "StatValueCount": 10,
+          "Rank": 3,
+          "ParticipantCountryCode": "ENG"
+        }
+      ],
+      "StatFormat": "number",
+      "StatDecimals": 0,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/47/season/36781/touches_in_opp_box_team.json",
+      "Order": 63,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "corner_taken_team",
+      "Title": "Corners",
+      "LocalizedTitleId": "corners",
+      "StatList": [
+        {
+          "ParticipantName": "Tottenham Hotspur",
+          "ParticiantId": 0,
+          "TeamId": 8586,
+          "TeamColor": "#132257",
+          "StatValue": 75.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 10,
+          "StatValueCount": 10,
+          "Rank": 1,
+          "ParticipantCountryCode": "ENG"
+        },
+        {
+          "ParticipantName": "Manchester United",
+          "ParticiantId": 0,
+          "TeamId": 10260,
+          "TeamColor": "#C70101",
+          "StatValue": 63.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 10,
+          "StatValueCount": 10,
+          "Rank": 2,
+          "ParticipantCountryCode": "ENG"
+        },
+        {
+          "ParticipantName": "Manchester City",
+          "ParticiantId": 0,
+          "TeamId": 8456,
+          "TeamColor": "#69A8D8",
+          "StatValue": 61.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 10,
+          "StatValueCount": 10,
+          "Rank": 3,
+          "ParticipantCountryCode": "ENG"
+        }
+      ],
+      "StatFormat": "number",
+      "StatDecimals": 0,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/47/season/36781/corner_taken_team.json",
+      "Order": 64,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "_set_piece_goals_team",
+      "Title": "Set piece goals",
+      "Subtitle": "xG set play",
+      "LocalizedTitleId": "set_piece_goals",
+      "LocalizedSubtitleId": "expected_goals_set_play",
+      "StatList": [
+        {
+          "ParticipantName": "Brighton & Hove Albion",
+          "ParticiantId": 0,
+          "TeamId": 10204,
+          "TeamColor": "#0850A0",
+          "StatValue": 7.0,
+          "SubStatValue": 4.9,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 10,
+          "StatValueCount": 1,
+          "Rank": 1,
+          "ParticipantCountryCode": "ENG"
+        },
+        {
+          "ParticipantName": "Chelsea",
+          "ParticiantId": 0,
+          "TeamId": 8455,
+          "TeamColor": "#051495",
+          "StatValue": 6.0,
+          "SubStatValue": 2.8,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 10,
+          "StatValueCount": 1,
+          "Rank": 2,
+          "ParticipantCountryCode": "ENG"
+        },
+        {
+          "ParticipantName": "Leeds United",
+          "ParticiantId": 0,
+          "TeamId": 8463,
+          "TeamColor": "#0060AA",
+          "StatValue": 5.0,
+          "SubStatValue": 6.1,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 10,
+          "StatValueCount": 1,
+          "Rank": 3,
+          "ParticipantCountryCode": "ENG"
+        }
+      ],
+      "StatFormat": "number",
+      "SubstatFormat": "fraction",
+      "StatDecimals": 0,
+      "SubstatDecimals": 1,
+      "StatLocation": "https://data.fotmob.com/stats/47/season/36781/_set_piece_goals_team.json",
+      "Order": 65,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "expected_goals_conceded_team",
+      "Title": "xG conceded",
+      "Subtitle": "Goals conceded",
+      "LocalizedTitleId": "expected_goals_conceded",
+      "LocalizedSubtitleId": "goals_conceded",
+      "StatList": [
+        {
+          "ParticipantName": "Arsenal",
+          "ParticiantId": 0,
+          "TeamId": 9825,
+          "TeamColor": "#bd0510",
+          "StatValue": 7.6,
+          "SubStatValue": 5.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 10,
+          "StatValueCount": 10,
+          "Rank": 1,
+          "ParticipantCountryCode": "ENG"
+        },
+        {
+          "ParticipantName": "Nottingham Forest",
+          "ParticiantId": 0,
+          "TeamId": 10203,
+          "TeamColor": "#C8102E",
+          "StatValue": 11.0,
+          "SubStatValue": 13.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 10,
+          "StatValueCount": 10,
+          "Rank": 2,
+          "ParticipantCountryCode": "ENG"
+        },
+        {
+          "ParticipantName": "AFC Bournemouth",
+          "ParticiantId": 0,
+          "TeamId": 8678,
+          "TeamColor": "#D71921",
+          "StatValue": 11.3,
+          "SubStatValue": 14.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 10,
+          "StatValueCount": 10,
+          "Rank": 3,
+          "ParticipantCountryCode": "ENG"
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/47/season/36781/expected_goals_conceded_team.json",
+      "Order": 66,
+      "Category": "Defending",
+      "LocalizedCategoryId": "defense"
+    },
+    {
+      "StatName": "interception_team",
+      "Title": "Interceptions per match",
+      "Subtitle": "Total interceptions",
+      "LocalizedTitleId": "interception_team_title",
+      "LocalizedSubtitleId": "total_interception",
+      "StatList": [
+        {
+          "ParticipantName": "AFC Bournemouth",
+          "ParticiantId": 0,
+          "TeamId": 8678,
+          "TeamColor": "#D71921",
+          "StatValue": 12.2,
+          "SubStatValue": 122.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 10,
+          "StatValueCount": 10,
+          "Rank": 1,
+          "ParticipantCountryCode": "ENG"
+        },
+        {
+          "ParticipantName": "Manchester United",
+          "ParticiantId": 0,
+          "TeamId": 10260,
+          "TeamColor": "#C70101",
+          "StatValue": 12.0,
+          "SubStatValue": 120.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 10,
+          "StatValueCount": 10,
+          "Rank": 2,
+          "ParticipantCountryCode": "ENG"
+        },
+        {
+          "ParticipantName": "Brentford",
+          "ParticiantId": 0,
+          "TeamId": 9937,
+          "TeamColor": "#C00808",
+          "StatValue": 11.3,
+          "SubStatValue": 113.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 10,
+          "StatValueCount": 10,
+          "Rank": 3,
+          "ParticipantCountryCode": "ENG"
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/47/season/36781/interception_team.json",
+      "Order": 67,
+      "Category": "Defending",
+      "LocalizedCategoryId": "defense"
+    },
+    {
+      "StatName": "total_tackle_team",
+      "Title": "Tackles per match",
+      "Subtitle": "Total tackles",
+      "LocalizedTitleId": "tackle_title",
+      "LocalizedSubtitleId": "matchstats.headers.tackles",
+      "StatList": [
+        {
+          "ParticipantName": "Crystal Palace",
+          "ParticiantId": 0,
+          "TeamId": 9826,
+          "TeamColor": "#0055A5",
+          "StatValue": 21.0,
+          "SubStatValue": 210.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 10,
+          "StatValueCount": 10,
+          "Rank": 1,
+          "ParticipantCountryCode": "ENG"
+        },
+        {
+          "ParticipantName": "Nottingham Forest",
+          "ParticiantId": 0,
+          "TeamId": 10203,
+          "TeamColor": "#C8102E",
+          "StatValue": 18.6,
+          "SubStatValue": 186.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 10,
+          "StatValueCount": 10,
+          "Rank": 2,
+          "ParticipantCountryCode": "ENG"
+        },
+        {
+          "ParticipantName": "Aston Villa",
+          "ParticiantId": 0,
+          "TeamId": 10252,
+          "TeamColor": "#7D1142",
+          "StatValue": 18.1,
+          "SubStatValue": 181.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 10,
+          "StatValueCount": 10,
+          "Rank": 3,
+          "ParticipantCountryCode": "ENG"
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/47/season/36781/total_tackle_team.json",
+      "Order": 68,
+      "Category": "Defending",
+      "LocalizedCategoryId": "defense"
+    },
+    {
+      "StatName": "effective_clearance_team",
+      "Title": "Clearances per match",
+      "Subtitle": "Total clearances",
+      "LocalizedTitleId": "effective_clearance_team_title",
+      "LocalizedSubtitleId": "effective_clearance_team_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "Newcastle United",
+          "ParticiantId": 0,
+          "TeamId": 10261,
+          "TeamColor": "#141413",
+          "StatValue": 32.4,
+          "SubStatValue": 324.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 10,
+          "StatValueCount": 10,
+          "Rank": 1,
+          "ParticipantCountryCode": "ENG"
+        },
+        {
+          "ParticipantName": "Crystal Palace",
+          "ParticiantId": 0,
+          "TeamId": 9826,
+          "TeamColor": "#0055A5",
+          "StatValue": 31.3,
+          "SubStatValue": 313.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 10,
+          "StatValueCount": 10,
+          "Rank": 2,
+          "ParticipantCountryCode": "ENG"
+        },
+        {
+          "ParticipantName": "Leeds United",
+          "ParticiantId": 0,
+          "TeamId": 8463,
+          "TeamColor": "#0060AA",
+          "StatValue": 31.1,
+          "SubStatValue": 311.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 10,
+          "StatValueCount": 10,
+          "Rank": 3,
+          "ParticipantCountryCode": "ENG"
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/47/season/36781/effective_clearance_team.json",
+      "Order": 69,
+      "Category": "Defending",
+      "LocalizedCategoryId": "defense"
+    },
+    {
+      "StatName": "poss_won_att_3rd_team",
+      "Title": "Possession won final 3rd per match",
+      "Subtitle": "Possession won midfield",
+      "LocalizedTitleId": "poss_won_att_3rd_title",
+      "LocalizedSubtitleId": "poss_won_att_3rd_team_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "Brighton & Hove Albion",
+          "ParticiantId": 0,
+          "TeamId": 10204,
+          "TeamColor": "#0850A0",
+          "StatValue": 6.2,
+          "SubStatValue": 185.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 10,
+          "StatValueCount": 10,
+          "Rank": 1,
+          "ParticipantCountryCode": "ENG"
+        },
+        {
+          "ParticipantName": "AFC Bournemouth",
+          "ParticiantId": 0,
+          "TeamId": 8678,
+          "TeamColor": "#D71921",
+          "StatValue": 5.7,
+          "SubStatValue": 212.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 10,
+          "StatValueCount": 10,
+          "Rank": 2,
+          "ParticipantCountryCode": "ENG"
+        },
+        {
+          "ParticipantName": "Tottenham Hotspur",
+          "ParticiantId": 0,
+          "TeamId": 8586,
+          "TeamColor": "#132257",
+          "StatValue": 4.6,
+          "SubStatValue": 224.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 10,
+          "StatValueCount": 9,
+          "Rank": 3,
+          "ParticipantCountryCode": "ENG"
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/47/season/36781/poss_won_att_3rd_team.json",
+      "Order": 70,
+      "Category": "Defending",
+      "LocalizedCategoryId": "defense"
+    },
+    {
+      "StatName": "_set_piece_goals_conceded_team",
+      "Title": "Set piece goals conceded",
+      "Subtitle": "Set piece xG conceded",
+      "LocalizedTitleId": "set_piece_goals_conceded",
+      "LocalizedSubtitleId": "expected_goals_set_play_conceded",
+      "StatList": [
+        {
+          "ParticipantName": "Brentford",
+          "ParticiantId": 0,
+          "TeamId": 9937,
+          "TeamColor": "#C00808",
+          "StatValue": 0.0,
+          "SubStatValue": 1.9,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 10,
+          "StatValueCount": 7,
+          "Rank": 1,
+          "ParticipantCountryCode": "ENG"
+        },
+        {
+          "ParticipantName": "Liverpool",
+          "ParticiantId": 0,
+          "TeamId": 8650,
+          "TeamColor": "#911712",
+          "StatValue": 0.0,
+          "SubStatValue": 1.3,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 10,
+          "StatValueCount": 6,
+          "Rank": 2,
+          "ParticipantCountryCode": "ENG"
+        },
+        {
+          "ParticipantName": "Coventry City",
+          "ParticiantId": 0,
+          "TeamId": 8669,
+          "TeamColor": "#65b0e4",
+          "StatValue": 1.0,
+          "SubStatValue": 1.3,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 10,
+          "StatValueCount": 9,
+          "Rank": 3,
+          "ParticipantCountryCode": "ENG"
+        }
+      ],
+      "StatFormat": "number",
+      "SubstatFormat": "fraction",
+      "StatDecimals": 0,
+      "SubstatDecimals": 1,
+      "StatLocation": "https://data.fotmob.com/stats/47/season/36781/_set_piece_goals_conceded_team.json",
+      "Order": 71,
+      "Category": "Defending",
+      "LocalizedCategoryId": "defense"
+    },
+    {
+      "StatName": "penalty_conceded_team",
+      "Title": "Penalties conceded",
+      "Subtitle": "Penalty goals conceded",
+      "LocalizedTitleId": "penalty_conceded_team_title",
+      "LocalizedSubtitleId": "penalty_goals_conceded",
+      "StatList": [
+        {
+          "ParticipantName": "Brentford",
+          "ParticiantId": 0,
+          "TeamId": 9937,
+          "TeamColor": "#C00808",
+          "StatValue": 3.0,
+          "SubStatValue": 3.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 10,
+          "StatValueCount": 3,
+          "Rank": 1,
+          "ParticipantCountryCode": "ENG"
+        },
+        {
+          "ParticipantName": "Coventry City",
+          "ParticiantId": 0,
+          "TeamId": 8669,
+          "TeamColor": "#65b0e4",
+          "StatValue": 2.0,
+          "SubStatValue": 2.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 10,
+          "StatValueCount": 2,
+          "Rank": 2,
+          "ParticipantCountryCode": "ENG"
+        },
+        {
+          "ParticipantName": "Liverpool",
+          "ParticiantId": 0,
+          "TeamId": 8650,
+          "TeamColor": "#911712",
+          "StatValue": 2.0,
+          "SubStatValue": 2.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 10,
+          "StatValueCount": 2,
+          "Rank": 2,
+          "ParticipantCountryCode": "ENG"
+        }
+      ],
+      "StatFormat": "number",
+      "SubstatFormat": "number",
+      "StatDecimals": 0,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/47/season/36781/penalty_conceded_team.json",
+      "Order": 72,
+      "Category": "Defending",
+      "LocalizedCategoryId": "defense"
+    },
+    {
+      "StatName": "saves_team",
+      "Title": "Saves per match",
+      "Subtitle": "Total saves",
+      "LocalizedTitleId": "saves_title",
+      "LocalizedSubtitleId": "saves_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "Hull City",
+          "ParticiantId": 0,
+          "TeamId": 8667,
+          "TeamColor": "#ED8B00",
+          "StatValue": 4.1,
+          "SubStatValue": 41.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 10,
+          "StatValueCount": 10,
+          "Rank": 1,
+          "ParticipantCountryCode": "ENG"
+        },
+        {
+          "ParticipantName": "Crystal Palace",
+          "ParticiantId": 0,
+          "TeamId": 9826,
+          "TeamColor": "#0055A5",
+          "StatValue": 3.8,
+          "SubStatValue": 38.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 10,
+          "StatValueCount": 9,
+          "Rank": 2,
+          "ParticipantCountryCode": "ENG"
+        },
+        {
+          "ParticipantName": "Aston Villa",
+          "ParticiantId": 0,
+          "TeamId": 10252,
+          "TeamColor": "#7D1142",
+          "StatValue": 3.7,
+          "SubStatValue": 37.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 10,
+          "StatValueCount": 10,
+          "Rank": 3,
+          "ParticipantCountryCode": "ENG"
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/47/season/36781/saves_team.json",
+      "Order": 73,
+      "Category": "Defending",
+      "LocalizedCategoryId": "defense"
+    },
+    {
+      "StatName": "fk_foul_lost_team",
+      "Title": "Fouls per match",
+      "Subtitle": "Yellow cards",
+      "LocalizedTitleId": "fouls_per_match",
+      "LocalizedSubtitleId": "yellow_cards",
+      "StatList": [
+        {
+          "ParticipantName": "Liverpool",
+          "ParticiantId": 0,
+          "TeamId": 8650,
+          "TeamColor": "#911712",
+          "StatValue": 14.6,
+          "SubStatValue": 25.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 10,
+          "StatValueCount": 10,
+          "Rank": 1,
+          "ParticipantCountryCode": "ENG"
+        },
+        {
+          "ParticipantName": "AFC Bournemouth",
+          "ParticiantId": 0,
+          "TeamId": 8678,
+          "TeamColor": "#D71921",
+          "StatValue": 14.0,
+          "SubStatValue": 27.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 10,
+          "StatValueCount": 10,
+          "Rank": 2,
+          "ParticipantCountryCode": "ENG"
+        },
+        {
+          "ParticipantName": "Nottingham Forest",
+          "ParticiantId": 0,
+          "TeamId": 10203,
+          "TeamColor": "#C8102E",
+          "StatValue": 14.0,
+          "SubStatValue": 24.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 10,
+          "StatValueCount": 10,
+          "Rank": 3,
+          "ParticipantCountryCode": "ENG"
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/47/season/36781/fk_foul_lost_team.json",
+      "Order": 74,
+      "Category": "Discipline",
+      "LocalizedCategoryId": "discipline"
+    },
+    {
+      "StatName": "total_yel_card_team",
+      "Title": "Yellow cards",
+      "Subtitle": "Red cards",
+      "LocalizedTitleId": "yellow_cards",
+      "LocalizedSubtitleId": "red_cards",
+      "StatList": [
+        {
+          "ParticipantName": "Hull City",
+          "ParticiantId": 0,
+          "TeamId": 8667,
+          "TeamColor": "#ED8B00",
+          "StatValue": 30.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 10,
+          "StatValueCount": 9,
+          "Rank": 1,
+          "ParticipantCountryCode": "ENG"
+        },
+        {
+          "ParticipantName": "AFC Bournemouth",
+          "ParticiantId": 0,
+          "TeamId": 8678,
+          "TeamColor": "#D71921",
+          "StatValue": 27.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 10,
+          "StatValueCount": 10,
+          "Rank": 2,
+          "ParticipantCountryCode": "ENG"
+        },
+        {
+          "ParticipantName": "Newcastle United",
+          "ParticiantId": 0,
+          "TeamId": 10261,
+          "TeamColor": "#141413",
+          "StatValue": 26.0,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 10,
+          "StatValueCount": 10,
+          "Rank": 3,
+          "ParticipantCountryCode": "ENG"
+        }
+      ],
+      "StatFormat": "number",
+      "SubstatFormat": "number",
+      "StatDecimals": 0,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/47/season/36781/total_yel_card_team.json",
+      "Order": 75,
+      "Category": "Discipline",
+      "LocalizedCategoryId": "discipline"
+    },
+    {
+      "StatName": "total_red_card_team",
+      "Title": "Red cards",
+      "Subtitle": "Yellow cards",
+      "LocalizedTitleId": "red_cards",
+      "LocalizedSubtitleId": "yellow_cards",
+      "StatList": [
+        {
+          "ParticipantName": "Brentford",
+          "ParticiantId": 0,
+          "TeamId": 9937,
+          "TeamColor": "#C00808",
+          "StatValue": 3.0,
+          "SubStatValue": 22.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 10,
+          "StatValueCount": 2,
+          "Rank": 1,
+          "ParticipantCountryCode": "ENG"
+        },
+        {
+          "ParticipantName": "Sunderland",
+          "ParticiantId": 0,
+          "TeamId": 8472,
+          "TeamColor": "#DC0814",
+          "StatValue": 3.0,
+          "SubStatValue": 18.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 10,
+          "StatValueCount": 3,
+          "Rank": 2,
+          "ParticipantCountryCode": "ENG"
+        },
+        {
+          "ParticipantName": "Crystal Palace",
+          "ParticiantId": 0,
+          "TeamId": 9826,
+          "TeamColor": "#0055A5",
+          "StatValue": 2.0,
+          "SubStatValue": 15.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 10,
+          "StatValueCount": 2,
+          "Rank": 3,
+          "ParticipantCountryCode": "ENG"
+        }
+      ],
+      "StatFormat": "number",
+      "SubstatFormat": "number",
+      "StatDecimals": 0,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/47/season/36781/total_red_card_team.json",
+      "Order": 76,
+      "Category": "Discipline",
+      "LocalizedCategoryId": "discipline"
+    }
+  ],
+  "ExtraTopLists": [
+    {
+      "StatName": "squad_value_team",
+      "Title": "Squad value",
+      "LocalizedTitleId": "squad_value",
+      "StatList": [
+        {
+          "ParticipantName": "Manchester City",
+          "ParticiantId": 0,
+          "TeamId": 8456,
+          "TeamColor": "#69A8D8",
+          "StatValue": 1514822459.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 0,
+          "StatValueCount": 0,
+          "Rank": 1,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Manchester City"
+        },
+        {
+          "ParticipantName": "Arsenal",
+          "ParticiantId": 0,
+          "TeamId": 9825,
+          "TeamColor": "#bd0510",
+          "StatValue": 1440270983.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 0,
+          "StatValueCount": 0,
+          "Rank": 2,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Arsenal"
+        },
+        {
+          "ParticipantName": "Chelsea",
+          "ParticiantId": 0,
+          "TeamId": 8455,
+          "TeamColor": "#051495",
+          "StatValue": 1260511759.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 0,
+          "StatValueCount": 0,
+          "Rank": 3,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Chelsea"
+        }
+      ],
+      "StatFormat": "currency",
+      "StatDecimals": 0,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/47/season/36781/squad_value_team.json",
+      "Order": 53,
+      "Category": "Top Stat",
+      "LocalizedCategoryId": "top_stats"
+    }
+  ],
+  "LeagueName": "Premier League"
+}

@@ -1,0 +1,49 @@
+{
+  "TopLists": [
+    {
+      "StatName": "penalty_save",
+      "Title": "Penalty saves",
+      "Subtitle": "Penalties faced",
+      "LocalizedTitleId": "penalty_saves",
+      "LocalizedSubtitleId": "penalties_faced",
+      "StatList": [
+        {
+          "ParticipantName": "David Raya",
+          "ParticiantId": 562727,
+          "TeamId": 9825,
+          "TeamColor": "#bd0510",
+          "StatValue": 1.0,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 900,
+          "MatchesPlayed": 10,
+          "StatValueCount": 1,
+          "Rank": 1,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Arsenal"
+        },
+        {
+          "ParticipantName": "Konstantinos Tzolakis",
+          "ParticiantId": 1072068,
+          "TeamId": 8667,
+          "TeamColor": "#ED8B00",
+          "StatValue": 1.0,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 900,
+          "MatchesPlayed": 10,
+          "StatValueCount": 1,
+          "Rank": 1,
+          "ParticipantCountryCode": "GRE",
+          "TeamName": "Hull City"
+        }
+      ],
+      "StatFormat": "number",
+      "SubstatFormat": "number",
+      "StatDecimals": 0,
+      "SubstatDecimals": 0,
+      "Order": 43,
+      "Category": "Goalkeeping",
+      "LocalizedCategoryId": "goalkeeping"
+    }
+  ],
+  "LeagueName": "Premier League"
+}

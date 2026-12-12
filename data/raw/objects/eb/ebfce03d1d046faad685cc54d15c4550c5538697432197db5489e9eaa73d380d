@@ -1,0 +1,4219 @@
+{
+  "TopLists": [
+    {
+      "StatName": "goals",
+      "Title": "Top scorer",
+      "Subtitle": "Penalty goals",
+      "LocalizedTitleId": "goals_title",
+      "LocalizedSubtitleId": "goals_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "Kylian Mbappé",
+          "ParticiantId": 701154,
+          "TeamId": 9847,
+          "TeamColor": "#273F6D",
+          "StatValue": 27.0,
+          "SubStatValue": 6.0,
+          "MinutesPlayed": 2158,
+          "MatchesPlayed": 29,
+          "StatValueCount": 17,
+          "Rank": 1,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Paris Saint-Germain",
+          "Positions": [
+            115,
+            87
+          ]
+        },
+        {
+          "ParticipantName": "Alexandre Lacazette",
+          "ParticiantId": 169193,
+          "TeamId": 9748,
+          "TeamColor": "#0160A0",
+          "StatValue": 19.0,
+          "SubStatValue": 2.0,
+          "MinutesPlayed": 2303,
+          "MatchesPlayed": 29,
+          "StatValueCount": 15,
+          "Rank": 2,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Lyon",
+          "Positions": [
+            106
+          ]
+        },
+        {
+          "ParticipantName": "Jonathan David",
+          "ParticiantId": 939569,
+          "TeamId": 8639,
+          "TeamColor": "#E01D13",
+          "StatValue": 19.0,
+          "SubStatValue": 2.0,
+          "MinutesPlayed": 2637,
+          "MatchesPlayed": 34,
+          "StatValueCount": 14,
+          "Rank": 2,
+          "ParticipantCountryCode": "CAN",
+          "TeamName": "Lille",
+          "Positions": [
+            105,
+            85
+          ]
+        }
+      ],
+      "StatFormat": "number",
+      "SubstatFormat": "number",
+      "StatDecimals": 0,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/53/season/20868/goals.json",
+      "Order": 1,
+      "Category": "Top Stat",
+      "LocalizedCategoryId": "top_stats"
+    },
+    {
+      "StatName": "goal_assist",
+      "Title": "Assists",
+      "Subtitle": "Expected assist (xA)",
+      "LocalizedTitleId": "goal_assist_title",
+      "LocalizedSubtitleId": "expected_assists",
+      "StatList": [
+        {
+          "ParticipantName": "Romain Del Castillo",
+          "ParticiantId": 696263,
+          "TeamId": 8521,
+          "TeamColor": "#ED1C24",
+          "StatValue": 8.0,
+          "SubStatValue": 9.1,
+          "MinutesPlayed": 2515,
+          "MatchesPlayed": 33,
+          "StatValueCount": 7,
+          "Rank": 1,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Brest",
+          "Positions": [
+            83,
+            85
+          ]
+        },
+        {
+          "ParticipantName": "Angel Gomes",
+          "ParticiantId": 848667,
+          "TeamId": 8639,
+          "TeamColor": "#E01D13",
+          "StatValue": 8.0,
+          "SubStatValue": 6.0,
+          "MinutesPlayed": 2578,
+          "MatchesPlayed": 31,
+          "StatValueCount": 8,
+          "Rank": 2,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Lille",
+          "Positions": [
+            85,
+            64,
+            75
+          ]
+        },
+        {
+          "ParticipantName": "Ousmane Dembélé",
+          "ParticiantId": 692984,
+          "TeamId": 9847,
+          "TeamColor": "#273F6D",
+          "StatValue": 8.0,
+          "SubStatValue": 5.8,
+          "MinutesPlayed": 1509,
+          "MatchesPlayed": 26,
+          "StatValueCount": 8,
+          "Rank": 3,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Paris Saint-Germain",
+          "Positions": [
+            105,
+            83
+          ]
+        }
+      ],
+      "StatFormat": "number",
+      "SubstatFormat": "fraction",
+      "StatDecimals": 0,
+      "SubstatDecimals": 1,
+      "StatLocation": "https://data.fotmob.com/stats/53/season/20868/goal_assist.json",
+      "Order": 2,
+      "Category": "Top Stat",
+      "LocalizedCategoryId": "top_stats"
+    },
+    {
+      "StatName": "_goals_and_goal_assist",
+      "Title": "Goals + Assists",
+      "Subtitle": "xG + xA",
+      "LocalizedTitleId": "goals_and_assists",
+      "LocalizedSubtitleId": "xg_and_xa",
+      "StatList": [
+        {
+          "ParticipantName": "Kylian Mbappé",
+          "ParticiantId": 701154,
+          "TeamId": 9847,
+          "TeamColor": "#273F6D",
+          "StatValue": 34.0,
+          "SubStatValue": 26.2,
+          "MinutesPlayed": 2158,
+          "MatchesPlayed": 29,
+          "StatValueCount": 1,
+          "Rank": 1,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Paris Saint-Germain",
+          "Positions": [
+            115,
+            87
+          ]
+        },
+        {
+          "ParticipantName": "Pierre-Emerick Aubameyang",
+          "ParticiantId": 150565,
+          "TeamId": 8592,
+          "TeamColor": "#007EC1",
+          "StatValue": 25.0,
+          "SubStatValue": 25.0,
+          "MinutesPlayed": 2628,
+          "MatchesPlayed": 34,
+          "StatValueCount": 1,
+          "Rank": 2,
+          "ParticipantCountryCode": "GAB",
+          "TeamName": "Marseille",
+          "Positions": [
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Jonathan David",
+          "ParticiantId": 939569,
+          "TeamId": 8639,
+          "TeamColor": "#E01D13",
+          "StatValue": 23.0,
+          "SubStatValue": 19.8,
+          "MinutesPlayed": 2637,
+          "MatchesPlayed": 34,
+          "StatValueCount": 1,
+          "Rank": 3,
+          "ParticipantCountryCode": "CAN",
+          "TeamName": "Lille",
+          "Positions": [
+            105,
+            85
+          ]
+        }
+      ],
+      "StatFormat": "number",
+      "SubstatFormat": "fraction",
+      "StatDecimals": 0,
+      "SubstatDecimals": 1,
+      "StatLocation": "https://data.fotmob.com/stats/53/season/20868/_goals_and_goal_assist.json",
+      "Order": 3,
+      "Category": "Top Stat",
+      "LocalizedCategoryId": "top_stats"
+    },
+    {
+      "StatName": "rating",
+      "Title": "FotMob rating",
+      "Subtitle": "Player of the Match",
+      "LocalizedTitleId": "rating_title",
+      "LocalizedSubtitleId": "rating_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "Kylian Mbappé",
+          "ParticiantId": 701154,
+          "TeamId": 9847,
+          "TeamColor": "#273F6D",
+          "StatValue": 7.91,
+          "SubStatValue": 9.0,
+          "MinutesPlayed": 2158,
+          "MatchesPlayed": 29,
+          "StatValueCount": 29,
+          "Rank": 1,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Paris Saint-Germain",
+          "Positions": [
+            115,
+            87
+          ]
+        },
+        {
+          "ParticipantName": "Pierre Lees-Melou",
+          "ParticiantId": 660462,
+          "TeamId": 8521,
+          "TeamColor": "#ED1C24",
+          "StatValue": 7.69,
+          "SubStatValue": 8.0,
+          "MinutesPlayed": 2521,
+          "MatchesPlayed": 29,
+          "StatValueCount": 29,
+          "Rank": 2,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Brest",
+          "Positions": [
+            75,
+            64
+          ]
+        },
+        {
+          "ParticipantName": "Aleksandr Golovin",
+          "ParticiantId": 586388,
+          "TeamId": 9829,
+          "TeamColor": "#C80C13",
+          "StatValue": 7.69,
+          "SubStatValue": 5.0,
+          "MinutesPlayed": 2154,
+          "MatchesPlayed": 25,
+          "StatValueCount": 25,
+          "Rank": 3,
+          "ParticipantCountryCode": "RUS",
+          "TeamName": "Monaco",
+          "Positions": [
+            86,
+            87,
+            66
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 2,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/53/season/20868/rating.json",
+      "Order": 4,
+      "Category": "Top Stat",
+      "LocalizedCategoryId": "top_stats"
+    },
+    {
+      "StatName": "mins_played",
+      "Title": "Minutes played",
+      "Subtitle": "Total matches",
+      "LocalizedTitleId": "minutes_played",
+      "LocalizedSubtitleId": "penalty_conceded_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "Guillaume Restes",
+          "ParticiantId": 1524210,
+          "TeamId": 9941,
+          "TeamColor": "#5b417b",
+          "StatValue": 3060.0,
+          "SubStatValue": 34.0,
+          "MinutesPlayed": 3060,
+          "MatchesPlayed": 34,
+          "StatValueCount": 34,
+          "Rank": 1,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Toulouse",
+          "Positions": [
+            11
+          ]
+        },
+        {
+          "ParticipantName": "Marcin Bulka",
+          "ParticiantId": 863455,
+          "TeamId": 9831,
+          "TeamColor": "#181818",
+          "StatValue": 3060.0,
+          "SubStatValue": 34.0,
+          "MinutesPlayed": 3060,
+          "MatchesPlayed": 34,
+          "StatValueCount": 34,
+          "Rank": 1,
+          "ParticipantCountryCode": "POL",
+          "TeamName": "Nice",
+          "Positions": [
+            11
+          ]
+        },
+        {
+          "ParticipantName": "Steve Mandanda",
+          "ParticiantId": 31293,
+          "TeamId": 9851,
+          "TeamColor": "#E13327",
+          "StatValue": 3060.0,
+          "SubStatValue": 34.0,
+          "MinutesPlayed": 3060,
+          "MatchesPlayed": 34,
+          "StatValueCount": 34,
+          "Rank": 1,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Rennes",
+          "Positions": [
+            11
+          ]
+        }
+      ],
+      "StatFormat": "number",
+      "SubstatFormat": "number",
+      "StatDecimals": 0,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/53/season/20868/mins_played.json",
+      "Order": 5,
+      "Category": "Top Stat",
+      "LocalizedCategoryId": "top_stats"
+    },
+    {
+      "StatName": "goals_per_90",
+      "Title": "Goals per 90",
+      "Subtitle": "Goals",
+      "LocalizedTitleId": "goals_per_90_title",
+      "LocalizedSubtitleId": "goals",
+      "StatList": [
+        {
+          "ParticipantName": "Kylian Mbappé",
+          "ParticiantId": 701154,
+          "TeamId": 9847,
+          "TeamColor": "#273F6D",
+          "StatValue": 1.13,
+          "SubStatValue": 27.0,
+          "MinutesPlayed": 2158,
+          "MatchesPlayed": 29,
+          "StatValueCount": 17,
+          "Rank": 1,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Paris Saint-Germain",
+          "Positions": [
+            115,
+            87
+          ]
+        },
+        {
+          "ParticipantName": "Alexandre Lacazette",
+          "ParticiantId": 169193,
+          "TeamId": 9748,
+          "TeamColor": "#0160A0",
+          "StatValue": 0.74,
+          "SubStatValue": 19.0,
+          "MinutesPlayed": 2303,
+          "MatchesPlayed": 29,
+          "StatValueCount": 15,
+          "Rank": 2,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Lyon",
+          "Positions": [
+            106
+          ]
+        },
+        {
+          "ParticipantName": "Ibrahim Salah",
+          "ParticiantId": 1387741,
+          "TeamId": 9851,
+          "TeamColor": "#E13327",
+          "StatValue": 0.71,
+          "SubStatValue": 4.0,
+          "MinutesPlayed": 509,
+          "MatchesPlayed": 23,
+          "StatValueCount": 3,
+          "Rank": 3,
+          "ParticipantCountryCode": "MAR",
+          "TeamName": "Rennes",
+          "Positions": [
+            83,
+            72,
+            87
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 2,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/53/season/20868/goals_per_90.json",
+      "Order": 11,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "expected_goals",
+      "Title": "Expected goals (xG)",
+      "Subtitle": "Goals",
+      "LocalizedTitleId": "expected_goals",
+      "LocalizedSubtitleId": "goals",
+      "StatList": [
+        {
+          "ParticipantName": "Kylian Mbappé",
+          "ParticiantId": 701154,
+          "TeamId": 9847,
+          "TeamColor": "#273F6D",
+          "StatValue": 21.0,
+          "SubStatValue": 27.0,
+          "MinutesPlayed": 2158,
+          "MatchesPlayed": 29,
+          "StatValueCount": 28,
+          "Rank": 1,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Paris Saint-Germain",
+          "Positions": [
+            115,
+            87
+          ]
+        },
+        {
+          "ParticipantName": "Pierre-Emerick Aubameyang",
+          "ParticiantId": 150565,
+          "TeamId": 8592,
+          "TeamColor": "#007EC1",
+          "StatValue": 20.6,
+          "SubStatValue": 17.0,
+          "MinutesPlayed": 2628,
+          "MatchesPlayed": 34,
+          "StatValueCount": 33,
+          "Rank": 2,
+          "ParticipantCountryCode": "GAB",
+          "TeamName": "Marseille",
+          "Positions": [
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Jonathan David",
+          "ParticiantId": 939569,
+          "TeamId": 8639,
+          "TeamColor": "#E01D13",
+          "StatValue": 17.5,
+          "SubStatValue": 19.0,
+          "MinutesPlayed": 2637,
+          "MatchesPlayed": 34,
+          "StatValueCount": 30,
+          "Rank": 3,
+          "ParticipantCountryCode": "CAN",
+          "TeamName": "Lille",
+          "Positions": [
+            105,
+            85
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/53/season/20868/expected_goals.json",
+      "Order": 12,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "expected_goals_per_90",
+      "Title": "Expected goals (xG) per 90",
+      "Subtitle": "Goals per 90",
+      "LocalizedTitleId": "expected_goals_per_90",
+      "LocalizedSubtitleId": "goals_per_90_title",
+      "StatList": [
+        {
+          "ParticipantName": "Kylian Mbappé",
+          "ParticiantId": 701154,
+          "TeamId": 9847,
+          "TeamColor": "#273F6D",
+          "StatValue": 0.87,
+          "SubStatValue": 1.13,
+          "MinutesPlayed": 2158,
+          "MatchesPlayed": 29,
+          "StatValueCount": 28,
+          "Rank": 1,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Paris Saint-Germain",
+          "Positions": [
+            115,
+            87
+          ]
+        },
+        {
+          "ParticipantName": "Pierre-Emerick Aubameyang",
+          "ParticiantId": 150565,
+          "TeamId": 8592,
+          "TeamColor": "#007EC1",
+          "StatValue": 0.7,
+          "SubStatValue": 0.58,
+          "MinutesPlayed": 2628,
+          "MatchesPlayed": 34,
+          "StatValueCount": 33,
+          "Rank": 2,
+          "ParticipantCountryCode": "GAB",
+          "TeamName": "Marseille",
+          "Positions": [
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Gonçalo Ramos",
+          "ParticiantId": 940087,
+          "TeamId": 9847,
+          "TeamColor": "#273F6D",
+          "StatValue": 0.69,
+          "SubStatValue": 0.7,
+          "MinutesPlayed": 1420,
+          "MatchesPlayed": 29,
+          "StatValueCount": 23,
+          "Rank": 3,
+          "ParticipantCountryCode": "POR",
+          "TeamName": "Paris Saint-Germain",
+          "Positions": [
+            105
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "fraction",
+      "StatDecimals": 2,
+      "SubstatDecimals": 2,
+      "StatLocation": "https://data.fotmob.com/stats/53/season/20868/expected_goals_per_90.json",
+      "Order": 13,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "expected_goalsontarget",
+      "Title": "Expected goals on target (xGOT)",
+      "Subtitle": "Goals",
+      "LocalizedTitleId": "expected_goals_on_target_variant",
+      "LocalizedSubtitleId": "goals",
+      "StatList": [
+        {
+          "ParticipantName": "Kylian Mbappé",
+          "ParticiantId": 701154,
+          "TeamId": 9847,
+          "TeamColor": "#273F6D",
+          "StatValue": 21.8,
+          "SubStatValue": 27.0,
+          "MinutesPlayed": 2158,
+          "MatchesPlayed": 29,
+          "StatValueCount": 23,
+          "Rank": 1,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Paris Saint-Germain",
+          "Positions": [
+            115,
+            87
+          ]
+        },
+        {
+          "ParticipantName": "Jonathan David",
+          "ParticiantId": 939569,
+          "TeamId": 8639,
+          "TeamColor": "#E01D13",
+          "StatValue": 20.4,
+          "SubStatValue": 19.0,
+          "MinutesPlayed": 2637,
+          "MatchesPlayed": 34,
+          "StatValueCount": 22,
+          "Rank": 2,
+          "ParticipantCountryCode": "CAN",
+          "TeamName": "Lille",
+          "Positions": [
+            105,
+            85
+          ]
+        },
+        {
+          "ParticipantName": "Pierre-Emerick Aubameyang",
+          "ParticiantId": 150565,
+          "TeamId": 8592,
+          "TeamColor": "#007EC1",
+          "StatValue": 18.0,
+          "SubStatValue": 17.0,
+          "MinutesPlayed": 2628,
+          "MatchesPlayed": 34,
+          "StatValueCount": 24,
+          "Rank": 3,
+          "ParticipantCountryCode": "GAB",
+          "TeamName": "Marseille",
+          "Positions": [
+            115
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/53/season/20868/expected_goalsontarget.json",
+      "Order": 14,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "ontarget_scoring_att",
+      "Title": "Shots on target per 90",
+      "Subtitle": "Shots on target",
+      "LocalizedTitleId": "shots_on_target_per_90",
+      "LocalizedSubtitleId": "ShotsOnTarget",
+      "StatList": [
+        {
+          "ParticipantName": "Kylian Mbappé",
+          "ParticiantId": 701154,
+          "TeamId": 9847,
+          "TeamColor": "#273F6D",
+          "StatValue": 2.5,
+          "SubStatValue": 49.2,
+          "MinutesPlayed": 2158,
+          "MatchesPlayed": 29,
+          "StatValueCount": 23,
+          "Rank": 1,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Paris Saint-Germain",
+          "Positions": [
+            115,
+            87
+          ]
+        },
+        {
+          "ParticipantName": "Pierre-Emerick Aubameyang",
+          "ParticiantId": 150565,
+          "TeamId": 8592,
+          "TeamColor": "#007EC1",
+          "StatValue": 1.8,
+          "SubStatValue": 44.8,
+          "MinutesPlayed": 2628,
+          "MatchesPlayed": 34,
+          "StatValueCount": 24,
+          "Rank": 2,
+          "ParticipantCountryCode": "GAB",
+          "TeamName": "Marseille",
+          "Positions": [
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Elye Wahi",
+          "ParticiantId": 1213430,
+          "TeamId": 8588,
+          "TeamColor": "#d89f00",
+          "StatValue": 1.7,
+          "SubStatValue": 53.3,
+          "MinutesPlayed": 1712,
+          "MatchesPlayed": 28,
+          "StatValueCount": 17,
+          "Rank": 3,
+          "ParticipantCountryCode": "CIV",
+          "TeamName": "Lens",
+          "Positions": [
+            115
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "percent",
+      "StatDecimals": 1,
+      "SubstatDecimals": 1,
+      "StatLocation": "https://data.fotmob.com/stats/53/season/20868/ontarget_scoring_att.json",
+      "Order": 15,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "total_scoring_att",
+      "Title": "Shots per 90",
+      "Subtitle": "Shot conversion rate",
+      "LocalizedTitleId": "shots_per_90",
+      "LocalizedSubtitleId": "shot_conversion_rate",
+      "StatList": [
+        {
+          "ParticipantName": "Kylian Mbappé",
+          "ParticiantId": 701154,
+          "TeamId": 9847,
+          "TeamColor": "#273F6D",
+          "StatValue": 5.0,
+          "SubStatValue": 22.5,
+          "MinutesPlayed": 2158,
+          "MatchesPlayed": 29,
+          "StatValueCount": 28,
+          "Rank": 1,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Paris Saint-Germain",
+          "Positions": [
+            115,
+            87
+          ]
+        },
+        {
+          "ParticipantName": "Wesley Saïd",
+          "ParticiantId": 445856,
+          "TeamId": 8588,
+          "TeamColor": "#d89f00",
+          "StatValue": 4.0,
+          "SubStatValue": 15.6,
+          "MinutesPlayed": 1016,
+          "MatchesPlayed": 27,
+          "StatValueCount": 24,
+          "Rank": 2,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Lens",
+          "Positions": [
+            86,
+            107
+          ]
+        },
+        {
+          "ParticipantName": "Pierre-Emerick Aubameyang",
+          "ParticiantId": 150565,
+          "TeamId": 8592,
+          "TeamColor": "#007EC1",
+          "StatValue": 4.0,
+          "SubStatValue": 14.7,
+          "MinutesPlayed": 2628,
+          "MatchesPlayed": 34,
+          "StatValueCount": 33,
+          "Rank": 3,
+          "ParticipantCountryCode": "GAB",
+          "TeamName": "Marseille",
+          "Positions": [
+            115
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "percent",
+      "StatDecimals": 1,
+      "SubstatDecimals": 1,
+      "StatLocation": "https://data.fotmob.com/stats/53/season/20868/total_scoring_att.json",
+      "Order": 16,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "accurate_pass",
+      "Title": "Accurate passes per 90",
+      "Subtitle": "Pass success",
+      "LocalizedTitleId": "accurate_pass_per_90",
+      "LocalizedSubtitleId": "accurate_pass_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "Marquinhos",
+          "ParticiantId": 267365,
+          "TeamId": 9847,
+          "TeamColor": "#273F6D",
+          "StatValue": 98.5,
+          "SubStatValue": 94.5,
+          "MinutesPlayed": 1539,
+          "MatchesPlayed": 21,
+          "StatValueCount": 21,
+          "Rank": 1,
+          "ParticipantCountryCode": "BRA",
+          "TeamName": "Paris Saint-Germain",
+          "Positions": [
+            34
+          ]
+        },
+        {
+          "ParticipantName": "Milan Skriniar",
+          "ParticiantId": 309328,
+          "TeamId": 9847,
+          "TeamColor": "#273F6D",
+          "StatValue": 95.9,
+          "SubStatValue": 95.4,
+          "MinutesPlayed": 1623,
+          "MatchesPlayed": 24,
+          "StatValueCount": 24,
+          "Rank": 2,
+          "ParticipantCountryCode": "SVK",
+          "TeamName": "Paris Saint-Germain",
+          "Positions": [
+            34
+          ]
+        },
+        {
+          "ParticipantName": "Danilo Pereira",
+          "ParticiantId": 240235,
+          "TeamId": 9847,
+          "TeamColor": "#273F6D",
+          "StatValue": 94.1,
+          "SubStatValue": 94.1,
+          "MinutesPlayed": 1993,
+          "MatchesPlayed": 26,
+          "StatValueCount": 26,
+          "Rank": 3,
+          "ParticipantCountryCode": "POR",
+          "TeamName": "Paris Saint-Germain",
+          "Positions": [
+            36,
+            64
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "percent",
+      "StatDecimals": 1,
+      "SubstatDecimals": 1,
+      "StatLocation": "https://data.fotmob.com/stats/53/season/20868/accurate_pass.json",
+      "Order": 17,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "big_chance_created",
+      "Title": "Big chances created",
+      "Subtitle": "Total assists",
+      "LocalizedTitleId": "big_chance_created_team_title",
+      "LocalizedSubtitleId": "big_chance_created_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "Junya Ito",
+          "ParticiantId": 604044,
+          "TeamId": 9837,
+          "TeamColor": "#FF4C4C",
+          "StatValue": 19.0,
+          "SubStatValue": 7.0,
+          "MinutesPlayed": 2722,
+          "MatchesPlayed": 31,
+          "StatValueCount": 15,
+          "Rank": 1,
+          "ParticipantCountryCode": "JPN",
+          "TeamName": "Reims",
+          "Positions": [
+            83,
+            107,
+            72,
+            84
+          ]
+        },
+        {
+          "ParticipantName": "Angel Gomes",
+          "ParticiantId": 848667,
+          "TeamId": 8639,
+          "TeamColor": "#E01D13",
+          "StatValue": 15.0,
+          "SubStatValue": 8.0,
+          "MinutesPlayed": 2578,
+          "MatchesPlayed": 31,
+          "StatValueCount": 13,
+          "Rank": 2,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Lille",
+          "Positions": [
+            85,
+            64,
+            75
+          ]
+        },
+        {
+          "ParticipantName": "Romain Del Castillo",
+          "ParticiantId": 696263,
+          "TeamId": 8521,
+          "TeamColor": "#ED1C24",
+          "StatValue": 14.0,
+          "SubStatValue": 8.0,
+          "MinutesPlayed": 2515,
+          "MatchesPlayed": 33,
+          "StatValueCount": 12,
+          "Rank": 3,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Brest",
+          "Positions": [
+            83,
+            85
+          ]
+        }
+      ],
+      "StatFormat": "number",
+      "SubstatFormat": "number",
+      "StatDecimals": 0,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/53/season/20868/big_chance_created.json",
+      "Order": 18,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "total_att_assist",
+      "Title": "Chances created",
+      "Subtitle": "Chances created per 90",
+      "LocalizedTitleId": "chances_created",
+      "LocalizedSubtitleId": "chances_created_per_90",
+      "StatList": [
+        {
+          "ParticipantName": "Téji Savanier",
+          "ParticiantId": 179515,
+          "TeamId": 10249,
+          "TeamColor": "#40547D",
+          "StatValue": 91.0,
+          "SubStatValue": 3.0,
+          "MinutesPlayed": 2773,
+          "MatchesPlayed": 32,
+          "StatValueCount": 30,
+          "Rank": 1,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Montpellier",
+          "Positions": [
+            85
+          ]
+        },
+        {
+          "ParticipantName": "Romain Del Castillo",
+          "ParticiantId": 696263,
+          "TeamId": 8521,
+          "TeamColor": "#ED1C24",
+          "StatValue": 89.0,
+          "SubStatValue": 3.2,
+          "MinutesPlayed": 2515,
+          "MatchesPlayed": 33,
+          "StatValueCount": 29,
+          "Rank": 2,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Brest",
+          "Positions": [
+            83,
+            85
+          ]
+        },
+        {
+          "ParticipantName": "Junya Ito",
+          "ParticiantId": 604044,
+          "TeamId": 9837,
+          "TeamColor": "#FF4C4C",
+          "StatValue": 80.0,
+          "SubStatValue": 2.6,
+          "MinutesPlayed": 2722,
+          "MatchesPlayed": 31,
+          "StatValueCount": 27,
+          "Rank": 3,
+          "ParticipantCountryCode": "JPN",
+          "TeamName": "Reims",
+          "Positions": [
+            83,
+            107,
+            72,
+            84
+          ]
+        }
+      ],
+      "StatFormat": "number",
+      "SubstatFormat": "fraction",
+      "StatDecimals": 0,
+      "SubstatDecimals": 1,
+      "StatLocation": "https://data.fotmob.com/stats/53/season/20868/total_att_assist.json",
+      "Order": 19,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "accurate_long_balls",
+      "Title": "Accurate long balls per 90",
+      "Subtitle": "Successful long balls %",
+      "LocalizedTitleId": "accurate_long_balls_title",
+      "LocalizedSubtitleId": "accurate_long_balls_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "Pierre Lees-Melou",
+          "ParticiantId": 660462,
+          "TeamId": 8521,
+          "TeamColor": "#ED1C24",
+          "StatValue": 6.8,
+          "SubStatValue": 69.5,
+          "MinutesPlayed": 2521,
+          "MatchesPlayed": 29,
+          "StatValueCount": 29,
+          "Rank": 1,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Brest",
+          "Positions": [
+            75,
+            64
+          ]
+        },
+        {
+          "ParticipantName": "Joseph Okumu",
+          "ParticiantId": 726442,
+          "TeamId": 9837,
+          "TeamColor": "#FF4C4C",
+          "StatValue": 6.5,
+          "SubStatValue": 49.2,
+          "MinutesPlayed": 1742,
+          "MatchesPlayed": 21,
+          "StatValueCount": 19,
+          "Rank": 2,
+          "ParticipantCountryCode": "KEN",
+          "TeamName": "Reims",
+          "Positions": [
+            35
+          ]
+        },
+        {
+          "ParticipantName": "Téji Savanier",
+          "ParticiantId": 179515,
+          "TeamId": 10249,
+          "TeamColor": "#40547D",
+          "StatValue": 6.4,
+          "SubStatValue": 55.9,
+          "MinutesPlayed": 2773,
+          "MatchesPlayed": 32,
+          "StatValueCount": 31,
+          "Rank": 3,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Montpellier",
+          "Positions": [
+            85
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "percent",
+      "StatDecimals": 1,
+      "SubstatDecimals": 1,
+      "StatLocation": "https://data.fotmob.com/stats/53/season/20868/accurate_long_balls.json",
+      "Order": 20,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "expected_assists",
+      "Title": "Expected assist (xA)",
+      "Subtitle": "Assists",
+      "LocalizedTitleId": "expected_assists",
+      "LocalizedSubtitleId": "goal_assist_title",
+      "StatList": [
+        {
+          "ParticipantName": "Junya Ito",
+          "ParticiantId": 604044,
+          "TeamId": 9837,
+          "TeamColor": "#FF4C4C",
+          "StatValue": 9.9,
+          "SubStatValue": 7.0,
+          "MinutesPlayed": 2722,
+          "MatchesPlayed": 31,
+          "StatValueCount": 31,
+          "Rank": 1,
+          "ParticipantCountryCode": "JPN",
+          "TeamName": "Reims",
+          "Positions": [
+            83,
+            107,
+            72,
+            84
+          ]
+        },
+        {
+          "ParticipantName": "Romain Del Castillo",
+          "ParticiantId": 696263,
+          "TeamId": 8521,
+          "TeamColor": "#ED1C24",
+          "StatValue": 9.1,
+          "SubStatValue": 8.0,
+          "MinutesPlayed": 2515,
+          "MatchesPlayed": 33,
+          "StatValueCount": 33,
+          "Rank": 2,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Brest",
+          "Positions": [
+            83,
+            85
+          ]
+        },
+        {
+          "ParticipantName": "Téji Savanier",
+          "ParticiantId": 179515,
+          "TeamId": 10249,
+          "TeamColor": "#40547D",
+          "StatValue": 8.5,
+          "SubStatValue": 6.0,
+          "MinutesPlayed": 2773,
+          "MatchesPlayed": 32,
+          "StatValueCount": 32,
+          "Rank": 3,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Montpellier",
+          "Positions": [
+            85
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/53/season/20868/expected_assists.json",
+      "Order": 21,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "expected_assists_per_90",
+      "Title": "Expected assist (xA) per 90",
+      "Subtitle": "Assists per 90",
+      "LocalizedTitleId": "expected_assists_per_90",
+      "LocalizedSubtitleId": "assists_per_90",
+      "StatList": [
+        {
+          "ParticipantName": "Adam Ounas",
+          "ParticiantId": 684978,
+          "TeamId": 8639,
+          "TeamColor": "#E01D13",
+          "StatValue": 0.4,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 408,
+          "MatchesPlayed": 17,
+          "StatValueCount": 16,
+          "Rank": 1,
+          "ParticipantCountryCode": "ALG",
+          "TeamName": "Lille",
+          "Positions": [
+            83,
+            85
+          ]
+        },
+        {
+          "ParticipantName": "Ousmane Dembélé",
+          "ParticiantId": 692984,
+          "TeamId": 9847,
+          "TeamColor": "#273F6D",
+          "StatValue": 0.35,
+          "SubStatValue": 0.5,
+          "MinutesPlayed": 1509,
+          "MatchesPlayed": 26,
+          "StatValueCount": 26,
+          "Rank": 2,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Paris Saint-Germain",
+          "Positions": [
+            105,
+            83
+          ]
+        },
+        {
+          "ParticipantName": "Marco Asensio",
+          "ParticiantId": 498033,
+          "TeamId": 9847,
+          "TeamColor": "#273F6D",
+          "StatValue": 0.35,
+          "SubStatValue": 0.4,
+          "MinutesPlayed": 1112,
+          "MatchesPlayed": 19,
+          "StatValueCount": 19,
+          "Rank": 3,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Paris Saint-Germain",
+          "Positions": [
+            85,
+            83,
+            73,
+            64
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "fraction",
+      "StatDecimals": 2,
+      "SubstatDecimals": 1,
+      "StatLocation": "https://data.fotmob.com/stats/53/season/20868/expected_assists_per_90.json",
+      "Order": 22,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "_expected_goals_and_expected_assists_per_90",
+      "Title": "xG + xA per 90",
+      "Subtitle": "Goals + Assists per 90",
+      "LocalizedTitleId": "xg_and_xa_per_90",
+      "LocalizedSubtitleId": "goals_and_assists_per_90",
+      "StatList": [
+        {
+          "ParticipantName": "Kylian Mbappé",
+          "ParticiantId": 701154,
+          "TeamId": 9847,
+          "TeamColor": "#273F6D",
+          "StatValue": 1.09,
+          "SubStatValue": 1.42,
+          "MinutesPlayed": 2158,
+          "MatchesPlayed": 29,
+          "StatValueCount": 1,
+          "Rank": 1,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Paris Saint-Germain",
+          "Positions": [
+            115,
+            87
+          ]
+        },
+        {
+          "ParticipantName": "Pierre-Emerick Aubameyang",
+          "ParticiantId": 150565,
+          "TeamId": 8592,
+          "TeamColor": "#007EC1",
+          "StatValue": 0.86,
+          "SubStatValue": 0.86,
+          "MinutesPlayed": 2628,
+          "MatchesPlayed": 34,
+          "StatValueCount": 1,
+          "Rank": 2,
+          "ParticipantCountryCode": "GAB",
+          "TeamName": "Marseille",
+          "Positions": [
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Gonçalo Ramos",
+          "ParticiantId": 940087,
+          "TeamId": 9847,
+          "TeamColor": "#273F6D",
+          "StatValue": 0.79,
+          "SubStatValue": 0.76,
+          "MinutesPlayed": 1420,
+          "MatchesPlayed": 29,
+          "StatValueCount": 1,
+          "Rank": 3,
+          "ParticipantCountryCode": "POR",
+          "TeamName": "Paris Saint-Germain",
+          "Positions": [
+            105
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "fraction",
+      "StatDecimals": 2,
+      "SubstatDecimals": 2,
+      "StatLocation": "https://data.fotmob.com/stats/53/season/20868/_expected_goals_and_expected_assists_per_90.json",
+      "Order": 23,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "won_contest",
+      "Title": "Successful dribbles per 90",
+      "Subtitle": "Dribble percentage",
+      "LocalizedTitleId": "won_contest_per_90",
+      "LocalizedSubtitleId": "won_contest_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "Rayan Cherki",
+          "ParticiantId": 1104053,
+          "TeamId": 9748,
+          "TeamColor": "#0160A0",
+          "StatValue": 4.2,
+          "SubStatValue": 62.8,
+          "MinutesPlayed": 1717,
+          "MatchesPlayed": 33,
+          "StatValueCount": 27,
+          "Rank": 1,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Lyon",
+          "Positions": [
+            85,
+            83,
+            88
+          ]
+        },
+        {
+          "ParticipantName": "Ousmane Dembélé",
+          "ParticiantId": 692984,
+          "TeamId": 9847,
+          "TeamColor": "#273F6D",
+          "StatValue": 3.9,
+          "SubStatValue": 49.2,
+          "MinutesPlayed": 1509,
+          "MatchesPlayed": 26,
+          "StatValueCount": 24,
+          "Rank": 2,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Paris Saint-Germain",
+          "Positions": [
+            105,
+            83
+          ]
+        },
+        {
+          "ParticipantName": "Billal Brahimi",
+          "ParticiantId": 961770,
+          "TeamId": 8521,
+          "TeamColor": "#ED1C24",
+          "StatValue": 3.7,
+          "SubStatValue": 56.3,
+          "MinutesPlayed": 217,
+          "MatchesPlayed": 20,
+          "StatValueCount": 7,
+          "Rank": 3,
+          "ParticipantCountryCode": "ALG",
+          "TeamName": "Brest",
+          "Positions": [
+            84
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "percent",
+      "StatDecimals": 1,
+      "SubstatDecimals": 1,
+      "StatLocation": "https://data.fotmob.com/stats/53/season/20868/won_contest.json",
+      "Order": 24,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "big_chance_missed",
+      "Title": "Big chances missed",
+      "Subtitle": "Shot conversion rate",
+      "LocalizedTitleId": "big_chance_missed_title",
+      "LocalizedSubtitleId": "shot_conversion_rate",
+      "StatList": [
+        {
+          "ParticipantName": "Pierre-Emerick Aubameyang",
+          "ParticiantId": 150565,
+          "TeamId": 8592,
+          "TeamColor": "#007EC1",
+          "StatValue": 22.0,
+          "SubStatValue": 14.7,
+          "MinutesPlayed": 2628,
+          "MatchesPlayed": 34,
+          "StatValueCount": 16,
+          "Rank": 1,
+          "ParticipantCountryCode": "GAB",
+          "TeamName": "Marseille",
+          "Positions": [
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Elye Wahi",
+          "ParticiantId": 1213430,
+          "TeamId": 8588,
+          "TeamColor": "#d89f00",
+          "StatValue": 21.0,
+          "SubStatValue": 15.0,
+          "MinutesPlayed": 1712,
+          "MatchesPlayed": 28,
+          "StatValueCount": 14,
+          "Rank": 2,
+          "ParticipantCountryCode": "CIV",
+          "TeamName": "Lens",
+          "Positions": [
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Akor Adams",
+          "ParticiantId": 958640,
+          "TeamId": 10249,
+          "TeamColor": "#40547D",
+          "StatValue": 18.0,
+          "SubStatValue": 10.1,
+          "MinutesPlayed": 2264,
+          "MatchesPlayed": 32,
+          "StatValueCount": 14,
+          "Rank": 3,
+          "ParticipantCountryCode": "NGA",
+          "TeamName": "Montpellier",
+          "Positions": [
+            115
+          ]
+        }
+      ],
+      "StatFormat": "number",
+      "SubstatFormat": "percent",
+      "StatDecimals": 0,
+      "SubstatDecimals": 1,
+      "StatLocation": "https://data.fotmob.com/stats/53/season/20868/big_chance_missed.json",
+      "Order": 25,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "penalty_won",
+      "Title": "Penalties won",
+      "Subtitle": "Fouled per 90",
+      "LocalizedTitleId": "penalty_won_title",
+      "LocalizedSubtitleId": "was_fouled_per_90",
+      "StatList": [
+        {
+          "ParticipantName": "Evann Guessand",
+          "ParticiantId": 1087966,
+          "TeamId": 9831,
+          "TeamColor": "#181818",
+          "StatValue": 3.0,
+          "SubStatValue": 2.7,
+          "MinutesPlayed": 1542,
+          "MatchesPlayed": 34,
+          "StatValueCount": 3,
+          "Rank": 1,
+          "ParticipantCountryCode": "CIV",
+          "TeamName": "Nice",
+          "Positions": [
+            83,
+            106,
+            107,
+            86
+          ]
+        },
+        {
+          "ParticipantName": "Arnaud Kalimuendo-Muinga",
+          "ParticiantId": 1095445,
+          "TeamId": 9851,
+          "TeamColor": "#E13327",
+          "StatValue": 3.0,
+          "SubStatValue": 2.1,
+          "MinutesPlayed": 2152,
+          "MatchesPlayed": 30,
+          "StatValueCount": 3,
+          "Rank": 2,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Rennes",
+          "Positions": [
+            105,
+            103,
+            107,
+            86
+          ]
+        },
+        {
+          "ParticipantName": "Yann Gboho",
+          "ParticiantId": 955411,
+          "TeamId": 9941,
+          "TeamColor": "#5b417b",
+          "StatValue": 2.0,
+          "SubStatValue": 2.9,
+          "MinutesPlayed": 1199,
+          "MatchesPlayed": 16,
+          "StatValueCount": 2,
+          "Rank": 3,
+          "ParticipantCountryCode": "CIV",
+          "TeamName": "Toulouse",
+          "Positions": [
+            107,
+            86,
+            103
+          ]
+        }
+      ],
+      "StatFormat": "number",
+      "SubstatFormat": "fraction",
+      "StatDecimals": 0,
+      "SubstatDecimals": 1,
+      "StatLocation": "https://data.fotmob.com/stats/53/season/20868/penalty_won.json",
+      "Order": 26,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "defensive_contributions",
+      "Title": "Defensive actions per 90",
+      "Subtitle": "Total defensive actions",
+      "LocalizedTitleId": "defensive_actions_per_90",
+      "LocalizedSubtitleId": "defensive_actions",
+      "StatList": [
+        {
+          "ParticipantName": "Christopher Jullien",
+          "ParticiantId": 314437,
+          "TeamId": 10249,
+          "TeamColor": "#40547D",
+          "StatValue": 11.4,
+          "SubStatValue": 154.0,
+          "MinutesPlayed": 1221,
+          "MatchesPlayed": 20,
+          "StatValueCount": 1,
+          "Rank": 1,
+          "ParticipantCountryCode": "GLP",
+          "TeamName": "Montpellier",
+          "Positions": [
+            36
+          ]
+        },
+        {
+          "ParticipantName": "Nicolas Pallois",
+          "ParticiantId": 198277,
+          "TeamId": 9830,
+          "TeamColor": "#d1a302",
+          "StatValue": 10.9,
+          "SubStatValue": 192.0,
+          "MinutesPlayed": 1586,
+          "MatchesPlayed": 23,
+          "StatValueCount": 1,
+          "Rank": 2,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Nantes",
+          "Positions": [
+            36
+          ]
+        },
+        {
+          "ParticipantName": "Joseph Okumu",
+          "ParticiantId": 726442,
+          "TeamId": 9837,
+          "TeamColor": "#FF4C4C",
+          "StatValue": 10.7,
+          "SubStatValue": 208.0,
+          "MinutesPlayed": 1742,
+          "MatchesPlayed": 21,
+          "StatValueCount": 1,
+          "Rank": 3,
+          "ParticipantCountryCode": "KEN",
+          "TeamName": "Reims",
+          "Positions": [
+            35
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/53/season/20868/defensive_contributions.json",
+      "Order": 27,
+      "Category": "Defending",
+      "LocalizedCategoryId": "defense"
+    },
+    {
+      "StatName": "total_tackle",
+      "Title": "Tackles per 90",
+      "Subtitle": "Total tackles",
+      "LocalizedTitleId": "tackle_per_90",
+      "LocalizedSubtitleId": "matchstats.headers.tackles",
+      "StatList": [
+        {
+          "ParticipantName": "Manuel Ugarte",
+          "ParticiantId": 1035614,
+          "TeamId": 9847,
+          "TeamColor": "#273F6D",
+          "StatValue": 4.6,
+          "SubStatValue": 98.0,
+          "MinutesPlayed": 1934,
+          "MatchesPlayed": 25,
+          "StatValueCount": 24,
+          "Rank": 1,
+          "ParticipantCountryCode": "URU",
+          "TeamName": "Paris Saint-Germain",
+          "Positions": [
+            66,
+            75
+          ]
+        },
+        {
+          "ParticipantName": "Rassoul Ndiaye",
+          "ParticiantId": 1073905,
+          "TeamId": 9746,
+          "TeamColor": "#6fb0d8",
+          "StatValue": 4.3,
+          "SubStatValue": 25.0,
+          "MinutesPlayed": 519,
+          "MatchesPlayed": 19,
+          "StatValueCount": 13,
+          "Rank": 2,
+          "ParticipantCountryCode": "SEN",
+          "TeamName": "Le Havre",
+          "Positions": [
+            85,
+            77,
+            67,
+            87
+          ]
+        },
+        {
+          "ParticipantName": "Soungoutou Magassa",
+          "ParticiantId": 1385894,
+          "TeamId": 9829,
+          "TeamColor": "#C80C13",
+          "StatValue": 3.8,
+          "SubStatValue": 56.0,
+          "MinutesPlayed": 1342,
+          "MatchesPlayed": 21,
+          "StatValueCount": 16,
+          "Rank": 3,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Monaco",
+          "Positions": [
+            64,
+            74,
+            34
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/53/season/20868/total_tackle.json",
+      "Order": 28,
+      "Category": "Defending",
+      "LocalizedCategoryId": "defense"
+    },
+    {
+      "StatName": "interception",
+      "Title": "Interceptions per 90",
+      "Subtitle": "Total interceptions",
+      "LocalizedTitleId": "interception_title",
+      "LocalizedSubtitleId": "total_interception",
+      "StatList": [
+        {
+          "ParticipantName": "Frédéric Guilbert",
+          "ParticiantId": 612747,
+          "TeamId": 9848,
+          "TeamColor": "#294A92",
+          "StatValue": 2.6,
+          "SubStatValue": 71.0,
+          "MinutesPlayed": 2493,
+          "MatchesPlayed": 32,
+          "StatValueCount": 28,
+          "Rank": 1,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Strasbourg",
+          "Positions": [
+            32
+          ]
+        },
+        {
+          "ParticipantName": "Arouna Sangante",
+          "ParticiantId": 1244272,
+          "TeamId": 9746,
+          "TeamColor": "#6fb0d8",
+          "StatValue": 2.2,
+          "SubStatValue": 66.0,
+          "MinutesPlayed": 2690,
+          "MatchesPlayed": 30,
+          "StatValueCount": 26,
+          "Rank": 2,
+          "ParticipantCountryCode": "SEN",
+          "TeamName": "Le Havre",
+          "Positions": [
+            34,
+            32
+          ]
+        },
+        {
+          "ParticipantName": "Wilfried Singo",
+          "ParticiantId": 1027472,
+          "TeamId": 9829,
+          "TeamColor": "#C80C13",
+          "StatValue": 2.1,
+          "SubStatValue": 51.0,
+          "MinutesPlayed": 2186,
+          "MatchesPlayed": 25,
+          "StatValueCount": 19,
+          "Rank": 3,
+          "ParticipantCountryCode": "CIV",
+          "TeamName": "Monaco",
+          "Positions": [
+            34,
+            32
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/53/season/20868/interception.json",
+      "Order": 29,
+      "Category": "Defending",
+      "LocalizedCategoryId": "defense"
+    },
+    {
+      "StatName": "effective_clearance",
+      "Title": "Clearances per 90",
+      "Subtitle": "Total clearances",
+      "LocalizedTitleId": "effective_clearance_per_90",
+      "LocalizedSubtitleId": "effective_clearance_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "Christopher Jullien",
+          "ParticiantId": 314437,
+          "TeamId": 10249,
+          "TeamColor": "#40547D",
+          "StatValue": 7.8,
+          "SubStatValue": 106.0,
+          "MinutesPlayed": 1221,
+          "MatchesPlayed": 20,
+          "StatValueCount": 17,
+          "Rank": 1,
+          "ParticipantCountryCode": "GLP",
+          "TeamName": "Montpellier",
+          "Positions": [
+            36
+          ]
+        },
+        {
+          "ParticipantName": "Nicolas Pallois",
+          "ParticiantId": 198277,
+          "TeamId": 9830,
+          "TeamColor": "#d1a302",
+          "StatValue": 6.0,
+          "SubStatValue": 106.0,
+          "MinutesPlayed": 1586,
+          "MatchesPlayed": 23,
+          "StatValueCount": 22,
+          "Rank": 2,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Nantes",
+          "Positions": [
+            36
+          ]
+        },
+        {
+          "ParticipantName": "Julien Laporte",
+          "ParticiantId": 604349,
+          "TeamId": 8689,
+          "TeamColor": "#F05330",
+          "StatValue": 5.7,
+          "SubStatValue": 115.0,
+          "MinutesPlayed": 1816,
+          "MatchesPlayed": 23,
+          "StatValueCount": 22,
+          "Rank": 3,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Lorient",
+          "Positions": [
+            34
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/53/season/20868/effective_clearance.json",
+      "Order": 30,
+      "Category": "Defending",
+      "LocalizedCategoryId": "defense"
+    },
+    {
+      "StatName": "outfielder_block",
+      "Title": "Blocks per 90",
+      "Subtitle": "Total blocks",
+      "LocalizedTitleId": "outfielder_block_title",
+      "LocalizedSubtitleId": "outfielder_block_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "Nicolas Pallois",
+          "ParticiantId": 198277,
+          "TeamId": 9830,
+          "TeamColor": "#d1a302",
+          "StatValue": 1.5,
+          "SubStatValue": 26.0,
+          "MinutesPlayed": 1586,
+          "MatchesPlayed": 23,
+          "StatValueCount": 15,
+          "Rank": 1,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Nantes",
+          "Positions": [
+            36
+          ]
+        },
+        {
+          "ParticipantName": "Christopher Jullien",
+          "ParticiantId": 314437,
+          "TeamId": 10249,
+          "TeamColor": "#40547D",
+          "StatValue": 1.5,
+          "SubStatValue": 20.0,
+          "MinutesPlayed": 1221,
+          "MatchesPlayed": 20,
+          "StatValueCount": 11,
+          "Rank": 2,
+          "ParticipantCountryCode": "GLP",
+          "TeamName": "Montpellier",
+          "Positions": [
+            36
+          ]
+        },
+        {
+          "ParticipantName": "Fali Candé",
+          "ParticiantId": 1041522,
+          "TeamId": 8550,
+          "TeamColor": "#973132",
+          "StatValue": 1.4,
+          "SubStatValue": 28.0,
+          "MinutesPlayed": 1845,
+          "MatchesPlayed": 25,
+          "StatValueCount": 15,
+          "Rank": 3,
+          "ParticipantCountryCode": "GNB",
+          "TeamName": "Metz",
+          "Positions": [
+            36,
+            38
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/53/season/20868/outfielder_block.json",
+      "Order": 31,
+      "Category": "Defending",
+      "LocalizedCategoryId": "defense"
+    },
+    {
+      "StatName": "ball_recovery",
+      "Title": "Recoveries per 90",
+      "Subtitle": "Total recoveries",
+      "LocalizedTitleId": "recoveries_per_90",
+      "LocalizedSubtitleId": "recoveries",
+      "StatList": [
+        {
+          "ParticipantName": "Mory Diaw",
+          "ParticiantId": 466436,
+          "TeamId": 8311,
+          "TeamColor": "#AF1C41",
+          "StatValue": 10.6,
+          "SubStatValue": 318.0,
+          "MinutesPlayed": 2700,
+          "MatchesPlayed": 30,
+          "StatValueCount": 30,
+          "Rank": 1,
+          "ParticipantCountryCode": "SEN",
+          "TeamName": "Clermont",
+          "Positions": [
+            11
+          ]
+        },
+        {
+          "ParticipantName": "Pierre Lees-Melou",
+          "ParticiantId": 660462,
+          "TeamId": 8521,
+          "TeamColor": "#ED1C24",
+          "StatValue": 9.6,
+          "SubStatValue": 270.0,
+          "MinutesPlayed": 2521,
+          "MatchesPlayed": 29,
+          "StatValueCount": 29,
+          "Rank": 2,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Brest",
+          "Positions": [
+            75,
+            64
+          ]
+        },
+        {
+          "ParticipantName": "Alexandre Oukidja",
+          "ParticiantId": 40645,
+          "TeamId": 8550,
+          "TeamColor": "#973132",
+          "StatValue": 8.9,
+          "SubStatValue": 295.0,
+          "MinutesPlayed": 2988,
+          "MatchesPlayed": 34,
+          "StatValueCount": 33,
+          "Rank": 3,
+          "ParticipantCountryCode": "ALG",
+          "TeamName": "Metz",
+          "Positions": [
+            11
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/53/season/20868/ball_recovery.json",
+      "Order": 32,
+      "Category": "Defending",
+      "LocalizedCategoryId": "defense"
+    },
+    {
+      "StatName": "penalty_conceded",
+      "Title": "Penalties conceded",
+      "Subtitle": "Total matches",
+      "LocalizedTitleId": "penalty_conceded_title",
+      "LocalizedSubtitleId": "penalty_conceded_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "Chrislain Matsima",
+          "ParticiantId": 1178512,
+          "TeamId": 8311,
+          "TeamColor": "#AF1C41",
+          "StatValue": 4.0,
+          "SubStatValue": 20.0,
+          "MinutesPlayed": 1476,
+          "MatchesPlayed": 20,
+          "StatValueCount": 4,
+          "Rank": 1,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Clermont",
+          "Positions": [
+            33
+          ]
+        },
+        {
+          "ParticipantName": "Thérence Koudou",
+          "ParticiantId": 1451226,
+          "TeamId": 9837,
+          "TeamColor": "#FF4C4C",
+          "StatValue": 3.0,
+          "SubStatValue": 9.0,
+          "MinutesPlayed": 312,
+          "MatchesPlayed": 9,
+          "StatValueCount": 3,
+          "Rank": 2,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Reims",
+          "Positions": [
+            62,
+            72,
+            33,
+            68
+          ]
+        },
+        {
+          "ParticipantName": "Salis Abdul Samed",
+          "ParticiantId": 1074642,
+          "TeamId": 8588,
+          "TeamColor": "#d89f00",
+          "StatValue": 3.0,
+          "SubStatValue": 27.0,
+          "MinutesPlayed": 1513,
+          "MatchesPlayed": 27,
+          "StatValueCount": 3,
+          "Rank": 3,
+          "ParticipantCountryCode": "GHA",
+          "TeamName": "Lens",
+          "Positions": [
+            66,
+            75
+          ]
+        }
+      ],
+      "StatFormat": "number",
+      "SubstatFormat": "number",
+      "StatDecimals": 0,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/53/season/20868/penalty_conceded.json",
+      "Order": 33,
+      "Category": "Defending",
+      "LocalizedCategoryId": "defense"
+    },
+    {
+      "StatName": "poss_won_att_3rd",
+      "Title": "Possession won final 3rd per 90",
+      "Subtitle": "Possession won midfield per 90",
+      "LocalizedTitleId": "poss_won_att_3rd_per_90",
+      "LocalizedSubtitleId": "poss_won_mid_3rd_per_90",
+      "StatList": [
+        {
+          "ParticipantName": "Maghnes Akliouche",
+          "ParticiantId": 1305618,
+          "TeamId": 9829,
+          "TeamColor": "#C80C13",
+          "StatValue": 1.4,
+          "SubStatValue": 2.9,
+          "MinutesPlayed": 1618,
+          "MatchesPlayed": 28,
+          "StatValueCount": 16,
+          "Rank": 1,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Monaco",
+          "Positions": [
+            83,
+            84,
+            72,
+            104
+          ]
+        },
+        {
+          "ParticipantName": "Manuel Ugarte",
+          "ParticiantId": 1035614,
+          "TeamId": 9847,
+          "TeamColor": "#273F6D",
+          "StatValue": 1.3,
+          "SubStatValue": 4.2,
+          "MinutesPlayed": 1934,
+          "MatchesPlayed": 25,
+          "StatValueCount": 14,
+          "Rank": 2,
+          "ParticipantCountryCode": "URU",
+          "TeamName": "Paris Saint-Germain",
+          "Positions": [
+            66,
+            75
+          ]
+        },
+        {
+          "ParticipantName": "Adam Ounas",
+          "ParticiantId": 684978,
+          "TeamId": 8639,
+          "TeamColor": "#E01D13",
+          "StatValue": 1.1,
+          "SubStatValue": 2.6,
+          "MinutesPlayed": 408,
+          "MatchesPlayed": 17,
+          "StatValueCount": 4,
+          "Rank": 3,
+          "ParticipantCountryCode": "ALG",
+          "TeamName": "Lille",
+          "Positions": [
+            83,
+            85
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "fraction",
+      "StatDecimals": 1,
+      "SubstatDecimals": 1,
+      "StatLocation": "https://data.fotmob.com/stats/53/season/20868/poss_won_att_3rd.json",
+      "Order": 34,
+      "Category": "Defending",
+      "LocalizedCategoryId": "defense"
+    },
+    {
+      "StatName": "clean_sheet",
+      "Title": "Clean sheets",
+      "Subtitle": "Goals conceded",
+      "LocalizedTitleId": "clean_sheet_title",
+      "LocalizedSubtitleId": "goals_conceded",
+      "StatList": [
+        {
+          "ParticipantName": "Marcin Bulka",
+          "ParticiantId": 863455,
+          "TeamId": 9831,
+          "TeamColor": "#181818",
+          "StatValue": 17.0,
+          "SubStatValue": 29.0,
+          "MinutesPlayed": 3060,
+          "MatchesPlayed": 34,
+          "StatValueCount": 17,
+          "Rank": 1,
+          "ParticipantCountryCode": "POL",
+          "TeamName": "Nice",
+          "Positions": [
+            11
+          ]
+        },
+        {
+          "ParticipantName": "Lucas Chevalier",
+          "ParticiantId": 1177131,
+          "TeamId": 8639,
+          "TeamColor": "#E01D13",
+          "StatValue": 15.0,
+          "SubStatValue": 32.0,
+          "MinutesPlayed": 2969,
+          "MatchesPlayed": 33,
+          "StatValueCount": 15,
+          "Rank": 2,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Lille",
+          "Positions": [
+            11
+          ]
+        },
+        {
+          "ParticipantName": "Brice Samba",
+          "ParticiantId": 279714,
+          "TeamId": 8588,
+          "TeamColor": "#d89f00",
+          "StatValue": 14.0,
+          "SubStatValue": 35.0,
+          "MinutesPlayed": 2970,
+          "MatchesPlayed": 33,
+          "StatValueCount": 14,
+          "Rank": 3,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Lens",
+          "Positions": [
+            11
+          ]
+        }
+      ],
+      "StatFormat": "number",
+      "SubstatFormat": "number",
+      "StatDecimals": 0,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/53/season/20868/clean_sheet.json",
+      "Order": 35,
+      "Category": "Goalkeeping",
+      "LocalizedCategoryId": "goalkeeping"
+    },
+    {
+      "StatName": "_save_percentage",
+      "Title": "Save percentage",
+      "Subtitle": "Goals conceded",
+      "LocalizedTitleId": "save_percentage",
+      "LocalizedSubtitleId": "goals_conceded",
+      "StatList": [
+        {
+          "ParticipantName": "Gianluigi Donnarumma",
+          "ParticiantId": 618878,
+          "TeamId": 9847,
+          "TeamColor": "#273F6D",
+          "StatValue": 82.1,
+          "SubStatValue": 20.0,
+          "MinutesPlayed": 2170,
+          "MatchesPlayed": 25,
+          "StatValueCount": 1,
+          "Rank": 1,
+          "ParticipantCountryCode": "ITA",
+          "TeamName": "Paris Saint-Germain",
+          "Positions": [
+            11
+          ]
+        },
+        {
+          "ParticipantName": "Brice Samba",
+          "ParticiantId": 279714,
+          "TeamId": 8588,
+          "TeamColor": "#d89f00",
+          "StatValue": 74.8,
+          "SubStatValue": 35.0,
+          "MinutesPlayed": 2970,
+          "MatchesPlayed": 33,
+          "StatValueCount": 1,
+          "Rank": 2,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Lens",
+          "Positions": [
+            11
+          ]
+        },
+        {
+          "ParticipantName": "Lucas Chevalier",
+          "ParticiantId": 1177131,
+          "TeamId": 8639,
+          "TeamColor": "#E01D13",
+          "StatValue": 74.4,
+          "SubStatValue": 32.0,
+          "MinutesPlayed": 2969,
+          "MatchesPlayed": 33,
+          "StatValueCount": 1,
+          "Rank": 3,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Lille",
+          "Positions": [
+            11
+          ]
+        }
+      ],
+      "StatFormat": "percent",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/53/season/20868/_save_percentage.json",
+      "Order": 36,
+      "Category": "Goalkeeping",
+      "LocalizedCategoryId": "goalkeeping"
+    },
+    {
+      "StatName": "saves",
+      "Title": "Saves per 90",
+      "Subtitle": "Total saves",
+      "LocalizedTitleId": "saves_per_90",
+      "LocalizedSubtitleId": "saves_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "Mory Diaw",
+          "ParticiantId": 466436,
+          "TeamId": 8311,
+          "TeamColor": "#AF1C41",
+          "StatValue": 4.5,
+          "SubStatValue": 135.0,
+          "MinutesPlayed": 2700,
+          "MatchesPlayed": 30,
+          "StatValueCount": 30,
+          "Rank": 1,
+          "ParticipantCountryCode": "SEN",
+          "TeamName": "Clermont",
+          "Positions": [
+            11
+          ]
+        },
+        {
+          "ParticipantName": "Yvon Mvogo",
+          "ParticiantId": 274787,
+          "TeamId": 8689,
+          "TeamColor": "#F05330",
+          "StatValue": 4.2,
+          "SubStatValue": 144.0,
+          "MinutesPlayed": 3060,
+          "MatchesPlayed": 34,
+          "StatValueCount": 33,
+          "Rank": 2,
+          "ParticipantCountryCode": "SUI",
+          "TeamName": "Lorient",
+          "Positions": [
+            11
+          ]
+        },
+        {
+          "ParticipantName": "Alexandre Oukidja",
+          "ParticiantId": 40645,
+          "TeamId": 8550,
+          "TeamColor": "#973132",
+          "StatValue": 3.9,
+          "SubStatValue": 129.0,
+          "MinutesPlayed": 2988,
+          "MatchesPlayed": 34,
+          "StatValueCount": 31,
+          "Rank": 3,
+          "ParticipantCountryCode": "ALG",
+          "TeamName": "Metz",
+          "Positions": [
+            11
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/53/season/20868/saves.json",
+      "Order": 37,
+      "Category": "Goalkeeping",
+      "LocalizedCategoryId": "goalkeeping"
+    },
+    {
+      "StatName": "_goals_prevented",
+      "Title": "Goals prevented",
+      "Subtitle": "Goals conceded",
+      "LocalizedTitleId": "goals_prevented",
+      "LocalizedSubtitleId": "goals_conceded",
+      "StatList": [
+        {
+          "ParticipantName": "Gianluigi Donnarumma",
+          "ParticiantId": 618878,
+          "TeamId": 9847,
+          "TeamColor": "#273F6D",
+          "StatValue": 11.5,
+          "SubStatValue": 20.0,
+          "MinutesPlayed": 2170,
+          "MatchesPlayed": 25,
+          "StatValueCount": 1,
+          "Rank": 1,
+          "ParticipantCountryCode": "ITA",
+          "TeamName": "Paris Saint-Germain",
+          "Positions": [
+            11
+          ]
+        },
+        {
+          "ParticipantName": "Brice Samba",
+          "ParticiantId": 279714,
+          "TeamId": 8588,
+          "TeamColor": "#d89f00",
+          "StatValue": 9.1,
+          "SubStatValue": 35.0,
+          "MinutesPlayed": 2970,
+          "MatchesPlayed": 33,
+          "StatValueCount": 1,
+          "Rank": 2,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Lens",
+          "Positions": [
+            11
+          ]
+        },
+        {
+          "ParticipantName": "Arthur Desmas",
+          "ParticiantId": 660479,
+          "TeamId": 9746,
+          "TeamColor": "#6fb0d8",
+          "StatValue": 5.9,
+          "SubStatValue": 43.0,
+          "MinutesPlayed": 2970,
+          "MatchesPlayed": 33,
+          "StatValueCount": 1,
+          "Rank": 3,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Le Havre",
+          "Positions": [
+            11
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/53/season/20868/_goals_prevented.json",
+      "Order": 38,
+      "Category": "Goalkeeping",
+      "LocalizedCategoryId": "goalkeeping"
+    },
+    {
+      "StatName": "goals_conceded",
+      "Title": "Goals conceded per 90",
+      "Subtitle": "Goals conceded",
+      "LocalizedTitleId": "goals_conceded_per_90",
+      "LocalizedSubtitleId": "goals_conceded",
+      "StatList": [
+        {
+          "ParticipantName": "Yvon Mvogo",
+          "ParticiantId": 274787,
+          "TeamId": 8689,
+          "TeamColor": "#F05330",
+          "StatValue": 1.9,
+          "SubStatValue": 66.0,
+          "MinutesPlayed": 3060,
+          "MatchesPlayed": 34,
+          "StatValueCount": 30,
+          "Rank": 1,
+          "ParticipantCountryCode": "SUI",
+          "TeamName": "Lorient",
+          "Positions": [
+            11
+          ]
+        },
+        {
+          "ParticipantName": "Mory Diaw",
+          "ParticiantId": 466436,
+          "TeamId": 8311,
+          "TeamColor": "#AF1C41",
+          "StatValue": 1.8,
+          "SubStatValue": 54.0,
+          "MinutesPlayed": 2700,
+          "MatchesPlayed": 30,
+          "StatValueCount": 25,
+          "Rank": 2,
+          "ParticipantCountryCode": "SEN",
+          "TeamName": "Clermont",
+          "Positions": [
+            11
+          ]
+        },
+        {
+          "ParticipantName": "Alexandre Oukidja",
+          "ParticiantId": 40645,
+          "TeamId": 8550,
+          "TeamColor": "#973132",
+          "StatValue": 1.7,
+          "SubStatValue": 57.0,
+          "MinutesPlayed": 2988,
+          "MatchesPlayed": 34,
+          "StatValueCount": 27,
+          "Rank": 3,
+          "ParticipantCountryCode": "ALG",
+          "TeamName": "Metz",
+          "Positions": [
+            11
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/53/season/20868/goals_conceded.json",
+      "Order": 39,
+      "Category": "Goalkeeping",
+      "LocalizedCategoryId": "goalkeeping"
+    },
+    {
+      "StatName": "fouls",
+      "Title": "Fouls committed per 90",
+      "Subtitle": "Yellow cards",
+      "LocalizedTitleId": "fouls_committed_per_90",
+      "LocalizedSubtitleId": "yellow_cards",
+      "StatList": [
+        {
+          "ParticipantName": "Bertug Yildirim",
+          "ParticiantId": 1282765,
+          "TeamId": 9851,
+          "TeamColor": "#E13327",
+          "StatValue": 3.6,
+          "SubStatValue": 3.0,
+          "MinutesPlayed": 454,
+          "MatchesPlayed": 21,
+          "StatValueCount": 9,
+          "Rank": 1,
+          "ParticipantCountryCode": "TUR",
+          "TeamName": "Rennes",
+          "Positions": [
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Léo Leroy",
+          "ParticiantId": 1022688,
+          "TeamId": 10249,
+          "TeamColor": "#40547D",
+          "StatValue": 3.5,
+          "SubStatValue": 4.0,
+          "MinutesPlayed": 486,
+          "MatchesPlayed": 21,
+          "StatValueCount": 12,
+          "Rank": 2,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Montpellier",
+          "Positions": [
+            64,
+            74,
+            84
+          ]
+        },
+        {
+          "ParticipantName": "Alexis Claude-Maurice",
+          "ParticiantId": 689065,
+          "TeamId": 9831,
+          "TeamColor": "#181818",
+          "StatValue": 2.9,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 496,
+          "MatchesPlayed": 18,
+          "StatValueCount": 10,
+          "Rank": 3,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Nice",
+          "Positions": [
+            86,
+            107,
+            105
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/53/season/20868/fouls.json",
+      "Order": 40,
+      "Category": "Discipline",
+      "LocalizedCategoryId": "discipline"
+    },
+    {
+      "StatName": "yellow_card",
+      "Title": "Yellow cards",
+      "Subtitle": "Red cards",
+      "LocalizedTitleId": "yellow_cards",
+      "LocalizedSubtitleId": "red_cards",
+      "StatList": [
+        {
+          "ParticipantName": "Facundo Medina",
+          "ParticiantId": 812652,
+          "TeamId": 8588,
+          "TeamColor": "#d89f00",
+          "StatValue": 11.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 2714,
+          "MatchesPlayed": 31,
+          "StatValueCount": 11,
+          "Rank": 1,
+          "ParticipantCountryCode": "ARG",
+          "TeamName": "Lens",
+          "Positions": [
+            37,
+            38
+          ]
+        },
+        {
+          "ParticipantName": "Pierre Lees-Melou",
+          "ParticiantId": 660462,
+          "TeamId": 8521,
+          "TeamColor": "#ED1C24",
+          "StatValue": 10.0,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 2521,
+          "MatchesPlayed": 29,
+          "StatValueCount": 10,
+          "Rank": 2,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Brest",
+          "Positions": [
+            75,
+            64
+          ]
+        },
+        {
+          "ParticipantName": "Denis Zakaria",
+          "ParticiantId": 598355,
+          "TeamId": 9829,
+          "TeamColor": "#C80C13",
+          "StatValue": 9.0,
+          "SubStatValue": 2.0,
+          "MinutesPlayed": 2141,
+          "MatchesPlayed": 25,
+          "StatValueCount": 9,
+          "Rank": 3,
+          "ParticipantCountryCode": "SUI",
+          "TeamName": "Monaco",
+          "Positions": [
+            35,
+            66,
+            74
+          ]
+        }
+      ],
+      "StatFormat": "number",
+      "SubstatFormat": "number",
+      "StatDecimals": 0,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/53/season/20868/yellow_card.json",
+      "Order": 41,
+      "Category": "Discipline",
+      "LocalizedCategoryId": "discipline"
+    },
+    {
+      "StatName": "red_card",
+      "Title": "Red cards",
+      "Subtitle": "Yellow cards",
+      "LocalizedTitleId": "red_cards",
+      "LocalizedSubtitleId": "yellow_cards",
+      "StatList": [
+        {
+          "ParticipantName": "Denis Zakaria",
+          "ParticiantId": 598355,
+          "TeamId": 9829,
+          "TeamColor": "#C80C13",
+          "StatValue": 2.0,
+          "SubStatValue": 9.0,
+          "MinutesPlayed": 2141,
+          "MatchesPlayed": 25,
+          "StatValueCount": 2,
+          "Rank": 1,
+          "ParticipantCountryCode": "SUI",
+          "TeamName": "Monaco",
+          "Positions": [
+            35,
+            66,
+            74
+          ]
+        },
+        {
+          "ParticipantName": "Maximiliano Caufriez",
+          "ParticiantId": 658612,
+          "TeamId": 8311,
+          "TeamColor": "#AF1C41",
+          "StatValue": 2.0,
+          "SubStatValue": 6.0,
+          "MinutesPlayed": 1664,
+          "MatchesPlayed": 20,
+          "StatValueCount": 2,
+          "Rank": 2,
+          "ParticipantCountryCode": "BEL",
+          "TeamName": "Clermont",
+          "Positions": [
+            34
+          ]
+        },
+        {
+          "ParticipantName": "Elbasan Rashani",
+          "ParticiantId": 196972,
+          "TeamId": 8311,
+          "TeamColor": "#AF1C41",
+          "StatValue": 2.0,
+          "SubStatValue": 4.0,
+          "MinutesPlayed": 1175,
+          "MatchesPlayed": 24,
+          "StatValueCount": 2,
+          "Rank": 3,
+          "ParticipantCountryCode": "KVX",
+          "TeamName": "Clermont",
+          "Positions": [
+            87,
+            78
+          ]
+        }
+      ],
+      "StatFormat": "number",
+      "SubstatFormat": "number",
+      "StatDecimals": 0,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/53/season/20868/red_card.json",
+      "Order": 42,
+      "Category": "Discipline",
+      "LocalizedCategoryId": "discipline"
+    },
+    {
+      "StatName": "rating_team",
+      "Title": "FotMob rating",
+      "LocalizedTitleId": "rating_team_title",
+      "StatList": [
+        {
+          "ParticipantName": "Paris Saint-Germain",
+          "ParticiantId": 0,
+          "TeamId": 9847,
+          "TeamColor": "#273F6D",
+          "StatValue": 7.26,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 34,
+          "Rank": 1,
+          "ParticipantCountryCode": "FRA"
+        },
+        {
+          "ParticipantName": "Monaco",
+          "ParticiantId": 0,
+          "TeamId": 9829,
+          "TeamColor": "#C80C13",
+          "StatValue": 7.17,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 34,
+          "Rank": 2,
+          "ParticipantCountryCode": "FRA"
+        },
+        {
+          "ParticipantName": "Lille",
+          "ParticiantId": 0,
+          "TeamId": 8639,
+          "TeamColor": "#E01D13",
+          "StatValue": 7.06,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 34,
+          "Rank": 3,
+          "ParticipantCountryCode": "FRA"
+        }
+      ],
+      "StatFormat": "fraction",
+      "StatDecimals": 2,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/53/season/20868/rating_team.json",
+      "Order": 43,
+      "Category": "Top Stat",
+      "LocalizedCategoryId": "top_stats"
+    },
+    {
+      "StatName": "goals_team_match",
+      "Title": "Goals per match",
+      "Subtitle": "Total goals scored",
+      "LocalizedTitleId": "goals_team_match_title",
+      "LocalizedSubtitleId": "goals_team_match_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "Paris Saint-Germain",
+          "ParticiantId": 0,
+          "TeamId": 9847,
+          "TeamColor": "#273F6D",
+          "StatValue": 2.4,
+          "SubStatValue": 81.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 31,
+          "Rank": 1,
+          "ParticipantCountryCode": "FRA"
+        },
+        {
+          "ParticipantName": "Monaco",
+          "ParticiantId": 0,
+          "TeamId": 9829,
+          "TeamColor": "#C80C13",
+          "StatValue": 2.0,
+          "SubStatValue": 68.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 29,
+          "Rank": 2,
+          "ParticipantCountryCode": "FRA"
+        },
+        {
+          "ParticipantName": "Brest",
+          "ParticiantId": 0,
+          "TeamId": 8521,
+          "TeamColor": "#ED1C24",
+          "StatValue": 1.6,
+          "SubStatValue": 53.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 25,
+          "Rank": 3,
+          "ParticipantCountryCode": "FRA"
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/53/season/20868/goals_team_match.json",
+      "Order": 44,
+      "Category": "Top Stat",
+      "LocalizedCategoryId": "top_stats"
+    },
+    {
+      "StatName": "goals_conceded_team_match",
+      "Title": "Goals conceded per match",
+      "Subtitle": "Total goals conceded",
+      "LocalizedTitleId": "goals_conceded_team_match_title",
+      "LocalizedSubtitleId": "goals_conceded_team_match_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "Nice",
+          "ParticiantId": 0,
+          "TeamId": 9831,
+          "TeamColor": "#181818",
+          "StatValue": 0.9,
+          "SubStatValue": 29.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 17,
+          "Rank": 1,
+          "ParticipantCountryCode": "FRA"
+        },
+        {
+          "ParticipantName": "Paris Saint-Germain",
+          "ParticiantId": 0,
+          "TeamId": 9847,
+          "TeamColor": "#273F6D",
+          "StatValue": 1.0,
+          "SubStatValue": 33.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 22,
+          "Rank": 2,
+          "ParticipantCountryCode": "FRA"
+        },
+        {
+          "ParticipantName": "Lille",
+          "ParticiantId": 0,
+          "TeamId": 8639,
+          "TeamColor": "#E01D13",
+          "StatValue": 1.0,
+          "SubStatValue": 34.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 19,
+          "Rank": 3,
+          "ParticipantCountryCode": "FRA"
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/53/season/20868/goals_conceded_team_match.json",
+      "Order": 45,
+      "Category": "Top Stat",
+      "LocalizedCategoryId": "top_stats"
+    },
+    {
+      "StatName": "possession_percentage_team",
+      "Title": "Average possession",
+      "Subtitle": "Total goals scored",
+      "LocalizedTitleId": "possession_percentage_title",
+      "LocalizedSubtitleId": "goals_team_match_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "Paris Saint-Germain",
+          "ParticiantId": 0,
+          "TeamId": 9847,
+          "TeamColor": "#273F6D",
+          "StatValue": 65.5,
+          "SubStatValue": 81.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 34,
+          "Rank": 1,
+          "ParticipantCountryCode": "FRA"
+        },
+        {
+          "ParticipantName": "Lille",
+          "ParticiantId": 0,
+          "TeamId": 8639,
+          "TeamColor": "#E01D13",
+          "StatValue": 57.0,
+          "SubStatValue": 52.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 34,
+          "Rank": 2,
+          "ParticipantCountryCode": "FRA"
+        },
+        {
+          "ParticipantName": "Monaco",
+          "ParticiantId": 0,
+          "TeamId": 9829,
+          "TeamColor": "#C80C13",
+          "StatValue": 53.8,
+          "SubStatValue": 68.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 34,
+          "Rank": 3,
+          "ParticipantCountryCode": "FRA"
+        }
+      ],
+      "StatFormat": "percent",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/53/season/20868/possession_percentage_team.json",
+      "Order": 46,
+      "Category": "Top Stat",
+      "LocalizedCategoryId": "top_stats"
+    },
+    {
+      "StatName": "clean_sheet_team",
+      "Title": "Clean sheets",
+      "Subtitle": "Total matches",
+      "LocalizedTitleId": "clean_sheet_team_title",
+      "LocalizedSubtitleId": "clean_sheet_team_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "Nice",
+          "ParticiantId": 0,
+          "TeamId": 9831,
+          "TeamColor": "#181818",
+          "StatValue": 17.0,
+          "SubStatValue": 34.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 17,
+          "Rank": 1,
+          "ParticipantCountryCode": "FRA"
+        },
+        {
+          "ParticipantName": "Brest",
+          "ParticiantId": 0,
+          "TeamId": 8521,
+          "TeamColor": "#ED1C24",
+          "StatValue": 15.0,
+          "SubStatValue": 34.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 15,
+          "Rank": 2,
+          "ParticipantCountryCode": "FRA"
+        },
+        {
+          "ParticipantName": "Lille",
+          "ParticiantId": 0,
+          "TeamId": 8639,
+          "TeamColor": "#E01D13",
+          "StatValue": 15.0,
+          "SubStatValue": 34.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 15,
+          "Rank": 2,
+          "ParticipantCountryCode": "FRA"
+        }
+      ],
+      "StatFormat": "number",
+      "SubstatFormat": "number",
+      "StatDecimals": 0,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/53/season/20868/clean_sheet_team.json",
+      "Order": 48,
+      "Category": "Top Stat",
+      "LocalizedCategoryId": "top_stats"
+    },
+    {
+      "StatName": "home_attendance_team",
+      "Title": "Attendance",
+      "LocalizedTitleId": "Attendance",
+      "StatList": [
+        {
+          "ParticipantName": "Marseille",
+          "ParticiantId": 0,
+          "TeamId": 8592,
+          "TeamColor": "#007EC1",
+          "StatValue": 60799.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 17,
+          "Rank": 1,
+          "ParticipantCountryCode": "FRA"
+        },
+        {
+          "ParticipantName": "Paris Saint-Germain",
+          "ParticiantId": 0,
+          "TeamId": 9847,
+          "TeamColor": "#273F6D",
+          "StatValue": 47370.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 17,
+          "Rank": 2,
+          "ParticipantCountryCode": "FRA"
+        },
+        {
+          "ParticipantName": "Lyon",
+          "ParticiantId": 0,
+          "TeamId": 9748,
+          "TeamColor": "#0160A0",
+          "StatValue": 43700.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 17,
+          "Rank": 3,
+          "ParticipantCountryCode": "FRA"
+        }
+      ],
+      "StatFormat": "number",
+      "StatDecimals": 0,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/53/season/20868/home_attendance_team.json",
+      "Order": 49,
+      "Category": "Top Stat",
+      "LocalizedCategoryId": "top_stats"
+    },
+    {
+      "StatName": "expected_goals_team",
+      "Title": "Expected goals",
+      "Subtitle": "Goals",
+      "LocalizedTitleId": "expected_goals",
+      "LocalizedSubtitleId": "goals",
+      "StatList": [
+        {
+          "ParticipantName": "Paris Saint-Germain",
+          "ParticiantId": 0,
+          "TeamId": 9847,
+          "TeamColor": "#273F6D",
+          "StatValue": 69.4,
+          "SubStatValue": 81.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 34,
+          "Rank": 1,
+          "ParticipantCountryCode": "FRA"
+        },
+        {
+          "ParticipantName": "Monaco",
+          "ParticiantId": 0,
+          "TeamId": 9829,
+          "TeamColor": "#C80C13",
+          "StatValue": 56.2,
+          "SubStatValue": 68.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 34,
+          "Rank": 2,
+          "ParticipantCountryCode": "FRA"
+        },
+        {
+          "ParticipantName": "Marseille",
+          "ParticiantId": 0,
+          "TeamId": 8592,
+          "TeamColor": "#007EC1",
+          "StatValue": 55.6,
+          "SubStatValue": 52.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 34,
+          "Rank": 3,
+          "ParticipantCountryCode": "FRA"
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/53/season/20868/expected_goals_team.json",
+      "Order": 50,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "_xg_diff_team",
+      "Title": "xG difference",
+      "Subtitle": "Goal difference",
+      "LocalizedTitleId": "xg_diff_title",
+      "LocalizedSubtitleId": "goal_diff_title",
+      "StatList": [
+        {
+          "ParticipantName": "Paris Saint-Germain",
+          "ParticiantId": 0,
+          "TeamId": 9847,
+          "TeamColor": "#273F6D",
+          "StatValue": 28.5,
+          "SubStatValue": 48.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 1,
+          "Rank": 1,
+          "ParticipantCountryCode": "FRA"
+        },
+        {
+          "ParticipantName": "Marseille",
+          "ParticiantId": 0,
+          "TeamId": 8592,
+          "TeamColor": "#007EC1",
+          "StatValue": 19.9,
+          "SubStatValue": 11.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 1,
+          "Rank": 2,
+          "ParticipantCountryCode": "FRA"
+        },
+        {
+          "ParticipantName": "Nice",
+          "ParticiantId": 0,
+          "TeamId": 9831,
+          "TeamColor": "#181818",
+          "StatValue": 14.6,
+          "SubStatValue": 11.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 1,
+          "Rank": 3,
+          "ParticipantCountryCode": "FRA"
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/53/season/20868/_xg_diff_team.json",
+      "Order": 51,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "ontarget_scoring_att_team",
+      "Title": "Shots on target per match",
+      "Subtitle": "Shot conversion rate",
+      "LocalizedTitleId": "ontarget_scoring_att_team_title",
+      "LocalizedSubtitleId": "shot_conversion_rate",
+      "StatList": [
+        {
+          "ParticipantName": "Monaco",
+          "ParticiantId": 0,
+          "TeamId": 9829,
+          "TeamColor": "#C80C13",
+          "StatValue": 6.2,
+          "SubStatValue": 13.2,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 34,
+          "Rank": 1,
+          "ParticipantCountryCode": "FRA"
+        },
+        {
+          "ParticipantName": "Paris Saint-Germain",
+          "ParticiantId": 0,
+          "TeamId": 9847,
+          "TeamColor": "#273F6D",
+          "StatValue": 5.9,
+          "SubStatValue": 15.8,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 34,
+          "Rank": 2,
+          "ParticipantCountryCode": "FRA"
+        },
+        {
+          "ParticipantName": "Lens",
+          "ParticiantId": 0,
+          "TeamId": 8588,
+          "TeamColor": "#d89f00",
+          "StatValue": 5.2,
+          "SubStatValue": 9.1,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 34,
+          "Rank": 3,
+          "ParticipantCountryCode": "FRA"
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "percent",
+      "StatDecimals": 1,
+      "SubstatDecimals": 1,
+      "StatLocation": "https://data.fotmob.com/stats/53/season/20868/ontarget_scoring_att_team.json",
+      "Order": 52,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "big_chance_team",
+      "Title": "Big chances",
+      "Subtitle": "Total goals",
+      "LocalizedTitleId": "big_chance",
+      "LocalizedSubtitleId": "goals_team_match_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "Paris Saint-Germain",
+          "ParticiantId": 0,
+          "TeamId": 9847,
+          "TeamColor": "#273F6D",
+          "StatValue": 106.0,
+          "SubStatValue": 81.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 1,
+          "Rank": 1,
+          "ParticipantCountryCode": "FRA"
+        },
+        {
+          "ParticipantName": "Lens",
+          "ParticiantId": 0,
+          "TeamId": 8588,
+          "TeamColor": "#d89f00",
+          "StatValue": 97.0,
+          "SubStatValue": 45.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 1,
+          "Rank": 2,
+          "ParticipantCountryCode": "FRA"
+        },
+        {
+          "ParticipantName": "Monaco",
+          "ParticiantId": 0,
+          "TeamId": 9829,
+          "TeamColor": "#C80C13",
+          "StatValue": 93.0,
+          "SubStatValue": 68.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 1,
+          "Rank": 3,
+          "ParticipantCountryCode": "FRA"
+        }
+      ],
+      "StatFormat": "number",
+      "SubstatFormat": "number",
+      "StatDecimals": 0,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/53/season/20868/big_chance_team.json",
+      "Order": 53,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "big_chance_missed_team",
+      "Title": "Big chances missed",
+      "Subtitle": "Total goals",
+      "LocalizedTitleId": "big_chance_missed_team_title",
+      "LocalizedSubtitleId": "big_chance_missed_team_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "Lens",
+          "ParticiantId": 0,
+          "TeamId": 8588,
+          "TeamColor": "#d89f00",
+          "StatValue": 65.0,
+          "SubStatValue": 45.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 24,
+          "Rank": 1,
+          "ParticipantCountryCode": "FRA"
+        },
+        {
+          "ParticipantName": "Paris Saint-Germain",
+          "ParticiantId": 0,
+          "TeamId": 9847,
+          "TeamColor": "#273F6D",
+          "StatValue": 60.0,
+          "SubStatValue": 81.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 30,
+          "Rank": 2,
+          "ParticipantCountryCode": "FRA"
+        },
+        {
+          "ParticipantName": "Lille",
+          "ParticiantId": 0,
+          "TeamId": 8639,
+          "TeamColor": "#E01D13",
+          "StatValue": 55.0,
+          "SubStatValue": 52.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 28,
+          "Rank": 3,
+          "ParticipantCountryCode": "FRA"
+        }
+      ],
+      "StatFormat": "number",
+      "SubstatFormat": "number",
+      "StatDecimals": 0,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/53/season/20868/big_chance_missed_team.json",
+      "Order": 54,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "accurate_pass_team",
+      "Title": "Accurate passes per match",
+      "Subtitle": "Pass success",
+      "LocalizedTitleId": "accurate_pass_team_title",
+      "LocalizedSubtitleId": "accurate_pass_team_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "Paris Saint-Germain",
+          "ParticiantId": 0,
+          "TeamId": 9847,
+          "TeamColor": "#273F6D",
+          "StatValue": 610.9,
+          "SubStatValue": 89.7,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 34,
+          "Rank": 1,
+          "ParticipantCountryCode": "FRA"
+        },
+        {
+          "ParticipantName": "Lille",
+          "ParticiantId": 0,
+          "TeamId": 8639,
+          "TeamColor": "#E01D13",
+          "StatValue": 455.6,
+          "SubStatValue": 86.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 34,
+          "Rank": 2,
+          "ParticipantCountryCode": "FRA"
+        },
+        {
+          "ParticipantName": "Nice",
+          "ParticiantId": 0,
+          "TeamId": 9831,
+          "TeamColor": "#181818",
+          "StatValue": 433.0,
+          "SubStatValue": 86.7,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 34,
+          "Rank": 3,
+          "ParticipantCountryCode": "FRA"
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "percent",
+      "StatDecimals": 1,
+      "SubstatDecimals": 1,
+      "StatLocation": "https://data.fotmob.com/stats/53/season/20868/accurate_pass_team.json",
+      "Order": 55,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "accurate_long_balls_team",
+      "Title": "Accurate long balls per match",
+      "Subtitle": "Successful long balls",
+      "LocalizedTitleId": "accurate_long_balls_team_title",
+      "LocalizedSubtitleId": "accurate_long_balls_team_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "Brest",
+          "ParticiantId": 0,
+          "TeamId": 8521,
+          "TeamColor": "#ED1C24",
+          "StatValue": 39.4,
+          "SubStatValue": 55.3,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 34,
+          "Rank": 1,
+          "ParticipantCountryCode": "FRA"
+        },
+        {
+          "ParticipantName": "Montpellier",
+          "ParticiantId": 0,
+          "TeamId": 10249,
+          "TeamColor": "#40547D",
+          "StatValue": 28.4,
+          "SubStatValue": 46.7,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 34,
+          "Rank": 2,
+          "ParticipantCountryCode": "FRA"
+        },
+        {
+          "ParticipantName": "Clermont Foot",
+          "ParticiantId": 0,
+          "TeamId": 8311,
+          "TeamColor": "#AF1C41",
+          "StatValue": 27.2,
+          "SubStatValue": 46.2,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 34,
+          "Rank": 3,
+          "ParticipantCountryCode": "FRA"
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "percent",
+      "StatDecimals": 1,
+      "SubstatDecimals": 1,
+      "StatLocation": "https://data.fotmob.com/stats/53/season/20868/accurate_long_balls_team.json",
+      "Order": 56,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "accurate_cross_team",
+      "Title": "Accurate crosses per match",
+      "Subtitle": "Cross success",
+      "LocalizedTitleId": "accurate_cross_team_title",
+      "LocalizedSubtitleId": "accurate_cross_team_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "Brest",
+          "ParticiantId": 0,
+          "TeamId": 8521,
+          "TeamColor": "#ED1C24",
+          "StatValue": 6.1,
+          "SubStatValue": 26.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 34,
+          "Rank": 1,
+          "ParticipantCountryCode": "FRA"
+        },
+        {
+          "ParticipantName": "Lens",
+          "ParticiantId": 0,
+          "TeamId": 8588,
+          "TeamColor": "#d89f00",
+          "StatValue": 5.3,
+          "SubStatValue": 24.5,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 34,
+          "Rank": 2,
+          "ParticipantCountryCode": "FRA"
+        },
+        {
+          "ParticipantName": "Marseille",
+          "ParticiantId": 0,
+          "TeamId": 8592,
+          "TeamColor": "#007EC1",
+          "StatValue": 4.8,
+          "SubStatValue": 23.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 33,
+          "Rank": 3,
+          "ParticipantCountryCode": "FRA"
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "percent",
+      "StatDecimals": 1,
+      "SubstatDecimals": 1,
+      "StatLocation": "https://data.fotmob.com/stats/53/season/20868/accurate_cross_team.json",
+      "Order": 57,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "penalty_won_team",
+      "Title": "Penalties awarded",
+      "Subtitle": "Conversion rate",
+      "LocalizedTitleId": "penalty_won_team_title",
+      "LocalizedSubtitleId": "penalty_conversion_rate",
+      "StatList": [
+        {
+          "ParticipantName": "Rennes",
+          "ParticiantId": 0,
+          "TeamId": 9851,
+          "TeamColor": "#E13327",
+          "StatValue": 11.0,
+          "SubStatValue": 90.9,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 10,
+          "Rank": 1,
+          "ParticipantCountryCode": "FRA"
+        },
+        {
+          "ParticipantName": "Paris Saint-Germain",
+          "ParticiantId": 0,
+          "TeamId": 9847,
+          "TeamColor": "#273F6D",
+          "StatValue": 9.0,
+          "SubStatValue": 77.8,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 9,
+          "Rank": 2,
+          "ParticipantCountryCode": "FRA"
+        },
+        {
+          "ParticipantName": "Toulouse",
+          "ParticiantId": 0,
+          "TeamId": 9941,
+          "TeamColor": "#5b417b",
+          "StatValue": 9.0,
+          "SubStatValue": 66.7,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 9,
+          "Rank": 3,
+          "ParticipantCountryCode": "FRA"
+        }
+      ],
+      "StatFormat": "number",
+      "SubstatFormat": "percent",
+      "StatDecimals": 0,
+      "SubstatDecimals": 1,
+      "StatLocation": "https://data.fotmob.com/stats/53/season/20868/penalty_won_team.json",
+      "Order": 58,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "touches_in_opp_box_team",
+      "Title": "Touches in opposition box",
+      "LocalizedTitleId": "touches_opp_box",
+      "StatList": [
+        {
+          "ParticipantName": "Paris Saint-Germain",
+          "ParticiantId": 0,
+          "TeamId": 9847,
+          "TeamColor": "#273F6D",
+          "StatValue": 1039.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 34,
+          "Rank": 1,
+          "ParticipantCountryCode": "FRA"
+        },
+        {
+          "ParticipantName": "Monaco",
+          "ParticiantId": 0,
+          "TeamId": 9829,
+          "TeamColor": "#C80C13",
+          "StatValue": 953.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 34,
+          "Rank": 2,
+          "ParticipantCountryCode": "FRA"
+        },
+        {
+          "ParticipantName": "Lyon",
+          "ParticiantId": 0,
+          "TeamId": 9748,
+          "TeamColor": "#0160A0",
+          "StatValue": 935.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 34,
+          "Rank": 3,
+          "ParticipantCountryCode": "FRA"
+        }
+      ],
+      "StatFormat": "number",
+      "StatDecimals": 0,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/53/season/20868/touches_in_opp_box_team.json",
+      "Order": 59,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "corner_taken_team",
+      "Title": "Corners",
+      "LocalizedTitleId": "corners",
+      "StatList": [
+        {
+          "ParticipantName": "Paris Saint-Germain",
+          "ParticiantId": 0,
+          "TeamId": 9847,
+          "TeamColor": "#273F6D",
+          "StatValue": 198.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 34,
+          "Rank": 1,
+          "ParticipantCountryCode": "FRA"
+        },
+        {
+          "ParticipantName": "Marseille",
+          "ParticiantId": 0,
+          "TeamId": 8592,
+          "TeamColor": "#007EC1",
+          "StatValue": 184.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 34,
+          "Rank": 2,
+          "ParticipantCountryCode": "FRA"
+        },
+        {
+          "ParticipantName": "Nice",
+          "ParticiantId": 0,
+          "TeamId": 9831,
+          "TeamColor": "#181818",
+          "StatValue": 184.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 34,
+          "Rank": 2,
+          "ParticipantCountryCode": "FRA"
+        }
+      ],
+      "StatFormat": "number",
+      "StatDecimals": 0,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/53/season/20868/corner_taken_team.json",
+      "Order": 60,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "_set_piece_goals_team",
+      "Title": "Set piece goals",
+      "Subtitle": "xG set play",
+      "LocalizedTitleId": "set_piece_goals",
+      "LocalizedSubtitleId": "expected_goals_set_play",
+      "StatList": [
+        {
+          "ParticipantName": "Lille",
+          "ParticiantId": 0,
+          "TeamId": 8639,
+          "TeamColor": "#E01D13",
+          "StatValue": 16.0,
+          "SubStatValue": 11.3,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 1,
+          "Rank": 1,
+          "ParticipantCountryCode": "FRA"
+        },
+        {
+          "ParticipantName": "Brest",
+          "ParticiantId": 0,
+          "TeamId": 8521,
+          "TeamColor": "#ED1C24",
+          "StatValue": 14.0,
+          "SubStatValue": 11.2,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 1,
+          "Rank": 2,
+          "ParticipantCountryCode": "FRA"
+        },
+        {
+          "ParticipantName": "Lyon",
+          "ParticiantId": 0,
+          "TeamId": 9748,
+          "TeamColor": "#0160A0",
+          "StatValue": 12.0,
+          "SubStatValue": 12.9,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 1,
+          "Rank": 3,
+          "ParticipantCountryCode": "FRA"
+        }
+      ],
+      "StatFormat": "number",
+      "SubstatFormat": "fraction",
+      "StatDecimals": 0,
+      "SubstatDecimals": 1,
+      "StatLocation": "https://data.fotmob.com/stats/53/season/20868/_set_piece_goals_team.json",
+      "Order": 61,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    },
+    {
+      "StatName": "expected_goals_conceded_team",
+      "Title": "xG conceded",
+      "Subtitle": "Goals conceded",
+      "LocalizedTitleId": "expected_goals_conceded",
+      "LocalizedSubtitleId": "goals_conceded",
+      "StatList": [
+        {
+          "ParticipantName": "Marseille",
+          "ParticiantId": 0,
+          "TeamId": 8592,
+          "TeamColor": "#007EC1",
+          "StatValue": 35.7,
+          "SubStatValue": 41.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 34,
+          "Rank": 1,
+          "ParticipantCountryCode": "FRA"
+        },
+        {
+          "ParticipantName": "Nice",
+          "ParticiantId": 0,
+          "TeamId": 9831,
+          "TeamColor": "#181818",
+          "StatValue": 35.9,
+          "SubStatValue": 29.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 34,
+          "Rank": 2,
+          "ParticipantCountryCode": "FRA"
+        },
+        {
+          "ParticipantName": "Lille",
+          "ParticiantId": 0,
+          "TeamId": 8639,
+          "TeamColor": "#E01D13",
+          "StatValue": 36.7,
+          "SubStatValue": 34.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 34,
+          "Rank": 3,
+          "ParticipantCountryCode": "FRA"
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/53/season/20868/expected_goals_conceded_team.json",
+      "Order": 62,
+      "Category": "Defending",
+      "LocalizedCategoryId": "defense"
+    },
+    {
+      "StatName": "interception_team",
+      "Title": "Interceptions per match",
+      "Subtitle": "Total interceptions",
+      "LocalizedTitleId": "interception_team_title",
+      "LocalizedSubtitleId": "total_interception",
+      "StatList": [
+        {
+          "ParticipantName": "Monaco",
+          "ParticiantId": 0,
+          "TeamId": 9829,
+          "TeamColor": "#C80C13",
+          "StatValue": 11.6,
+          "SubStatValue": 394.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 34,
+          "Rank": 1,
+          "ParticipantCountryCode": "FRA"
+        },
+        {
+          "ParticipantName": "Le Havre",
+          "ParticiantId": 0,
+          "TeamId": 9746,
+          "TeamColor": "#6fb0d8",
+          "StatValue": 10.7,
+          "SubStatValue": 363.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 34,
+          "Rank": 2,
+          "ParticipantCountryCode": "FRA"
+        },
+        {
+          "ParticipantName": "Metz",
+          "ParticiantId": 0,
+          "TeamId": 8550,
+          "TeamColor": "#973132",
+          "StatValue": 10.2,
+          "SubStatValue": 348.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 34,
+          "Rank": 3,
+          "ParticipantCountryCode": "FRA"
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/53/season/20868/interception_team.json",
+      "Order": 63,
+      "Category": "Defending",
+      "LocalizedCategoryId": "defense"
+    },
+    {
+      "StatName": "total_tackle_team",
+      "Title": "Tackles per match",
+      "Subtitle": "Total tackles",
+      "LocalizedTitleId": "tackle_title",
+      "LocalizedSubtitleId": "matchstats.headers.tackles",
+      "StatList": [
+        {
+          "ParticipantName": "Brest",
+          "ParticiantId": 0,
+          "TeamId": 8521,
+          "TeamColor": "#ED1C24",
+          "StatValue": 20.0,
+          "SubStatValue": 679.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 34,
+          "Rank": 1,
+          "ParticipantCountryCode": "FRA"
+        },
+        {
+          "ParticipantName": "Monaco",
+          "ParticiantId": 0,
+          "TeamId": 9829,
+          "TeamColor": "#C80C13",
+          "StatValue": 19.5,
+          "SubStatValue": 664.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 34,
+          "Rank": 2,
+          "ParticipantCountryCode": "FRA"
+        },
+        {
+          "ParticipantName": "Reims",
+          "ParticiantId": 0,
+          "TeamId": 9837,
+          "TeamColor": "#FF4C4C",
+          "StatValue": 18.8,
+          "SubStatValue": 640.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 34,
+          "Rank": 3,
+          "ParticipantCountryCode": "FRA"
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/53/season/20868/total_tackle_team.json",
+      "Order": 64,
+      "Category": "Defending",
+      "LocalizedCategoryId": "defense"
+    },
+    {
+      "StatName": "effective_clearance_team",
+      "Title": "Clearances per match",
+      "Subtitle": "Total clearances",
+      "LocalizedTitleId": "effective_clearance_team_title",
+      "LocalizedSubtitleId": "effective_clearance_team_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "Metz",
+          "ParticiantId": 0,
+          "TeamId": 8550,
+          "TeamColor": "#973132",
+          "StatValue": 23.4,
+          "SubStatValue": 796.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 34,
+          "Rank": 1,
+          "ParticipantCountryCode": "FRA"
+        },
+        {
+          "ParticipantName": "Lorient",
+          "ParticiantId": 0,
+          "TeamId": 8689,
+          "TeamColor": "#F05330",
+          "StatValue": 22.3,
+          "SubStatValue": 758.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 34,
+          "Rank": 2,
+          "ParticipantCountryCode": "FRA"
+        },
+        {
+          "ParticipantName": "Montpellier",
+          "ParticiantId": 0,
+          "TeamId": 10249,
+          "TeamColor": "#40547D",
+          "StatValue": 21.4,
+          "SubStatValue": 729.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 34,
+          "Rank": 3,
+          "ParticipantCountryCode": "FRA"
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/53/season/20868/effective_clearance_team.json",
+      "Order": 65,
+      "Category": "Defending",
+      "LocalizedCategoryId": "defense"
+    },
+    {
+      "StatName": "poss_won_att_3rd_team",
+      "Title": "Possession won final 3rd per match",
+      "Subtitle": "Possession won midfield",
+      "LocalizedTitleId": "poss_won_att_3rd_title",
+      "LocalizedSubtitleId": "poss_won_att_3rd_team_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "Monaco",
+          "ParticiantId": 0,
+          "TeamId": 9829,
+          "TeamColor": "#C80C13",
+          "StatValue": 6.1,
+          "SubStatValue": 953.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 33,
+          "Rank": 1,
+          "ParticipantCountryCode": "FRA"
+        },
+        {
+          "ParticipantName": "Paris Saint-Germain",
+          "ParticiantId": 0,
+          "TeamId": 9847,
+          "TeamColor": "#273F6D",
+          "StatValue": 5.6,
+          "SubStatValue": 823.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 33,
+          "Rank": 2,
+          "ParticipantCountryCode": "FRA"
+        },
+        {
+          "ParticipantName": "Marseille",
+          "ParticiantId": 0,
+          "TeamId": 8592,
+          "TeamColor": "#007EC1",
+          "StatValue": 5.0,
+          "SubStatValue": 782.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 34,
+          "Rank": 3,
+          "ParticipantCountryCode": "FRA"
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/53/season/20868/poss_won_att_3rd_team.json",
+      "Order": 66,
+      "Category": "Defending",
+      "LocalizedCategoryId": "defense"
+    },
+    {
+      "StatName": "_set_piece_goals_conceded_team",
+      "Title": "Set piece goals conceded",
+      "Subtitle": "Set piece xG conceded",
+      "LocalizedTitleId": "set_piece_goals_conceded",
+      "LocalizedSubtitleId": "expected_goals_set_play_conceded",
+      "StatList": [
+        {
+          "ParticipantName": "Nice",
+          "ParticiantId": 0,
+          "TeamId": 9831,
+          "TeamColor": "#181818",
+          "StatValue": 2.0,
+          "SubStatValue": 3.6,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 17,
+          "Rank": 1,
+          "ParticipantCountryCode": "FRA"
+        },
+        {
+          "ParticipantName": "Lille",
+          "ParticiantId": 0,
+          "TeamId": 8639,
+          "TeamColor": "#E01D13",
+          "StatValue": 3.0,
+          "SubStatValue": 3.3,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 19,
+          "Rank": 2,
+          "ParticipantCountryCode": "FRA"
+        },
+        {
+          "ParticipantName": "Paris Saint-Germain",
+          "ParticiantId": 0,
+          "TeamId": 9847,
+          "TeamColor": "#273F6D",
+          "StatValue": 4.0,
+          "SubStatValue": 4.8,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 22,
+          "Rank": 3,
+          "ParticipantCountryCode": "FRA"
+        }
+      ],
+      "StatFormat": "number",
+      "SubstatFormat": "fraction",
+      "StatDecimals": 0,
+      "SubstatDecimals": 1,
+      "StatLocation": "https://data.fotmob.com/stats/53/season/20868/_set_piece_goals_conceded_team.json",
+      "Order": 67,
+      "Category": "Defending",
+      "LocalizedCategoryId": "defense"
+    },
+    {
+      "StatName": "penalty_conceded_team",
+      "Title": "Penalties conceded",
+      "Subtitle": "Penalty goals conceded",
+      "LocalizedTitleId": "penalty_conceded_team_title",
+      "LocalizedSubtitleId": "penalty_goals_conceded",
+      "StatList": [
+        {
+          "ParticipantName": "Nantes",
+          "ParticiantId": 0,
+          "TeamId": 9830,
+          "TeamColor": "#d1a302",
+          "StatValue": 10.0,
+          "SubStatValue": 9.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 8,
+          "Rank": 1,
+          "ParticipantCountryCode": "FRA"
+        },
+        {
+          "ParticipantName": "Clermont Foot",
+          "ParticiantId": 0,
+          "TeamId": 8311,
+          "TeamColor": "#AF1C41",
+          "StatValue": 9.0,
+          "SubStatValue": 7.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 9,
+          "Rank": 2,
+          "ParticipantCountryCode": "FRA"
+        },
+        {
+          "ParticipantName": "Lorient",
+          "ParticiantId": 0,
+          "TeamId": 8689,
+          "TeamColor": "#F05330",
+          "StatValue": 8.0,
+          "SubStatValue": 8.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 8,
+          "Rank": 3,
+          "ParticipantCountryCode": "FRA"
+        }
+      ],
+      "StatFormat": "number",
+      "SubstatFormat": "number",
+      "StatDecimals": 0,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/53/season/20868/penalty_conceded_team.json",
+      "Order": 68,
+      "Category": "Defending",
+      "LocalizedCategoryId": "defense"
+    },
+    {
+      "StatName": "saves_team",
+      "Title": "Saves per match",
+      "Subtitle": "Total saves",
+      "LocalizedTitleId": "saves_title",
+      "LocalizedSubtitleId": "saves_subtitle",
+      "StatList": [
+        {
+          "ParticipantName": "Clermont Foot",
+          "ParticiantId": 0,
+          "TeamId": 8311,
+          "TeamColor": "#AF1C41",
+          "StatValue": 4.5,
+          "SubStatValue": 153.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 34,
+          "Rank": 1,
+          "ParticipantCountryCode": "FRA"
+        },
+        {
+          "ParticipantName": "Lorient",
+          "ParticiantId": 0,
+          "TeamId": 8689,
+          "TeamColor": "#F05330",
+          "StatValue": 4.2,
+          "SubStatValue": 144.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 33,
+          "Rank": 2,
+          "ParticipantCountryCode": "FRA"
+        },
+        {
+          "ParticipantName": "Metz",
+          "ParticiantId": 0,
+          "TeamId": 8550,
+          "TeamColor": "#973132",
+          "StatValue": 3.9,
+          "SubStatValue": 131.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 31,
+          "Rank": 3,
+          "ParticipantCountryCode": "FRA"
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/53/season/20868/saves_team.json",
+      "Order": 69,
+      "Category": "Defending",
+      "LocalizedCategoryId": "defense"
+    },
+    {
+      "StatName": "fk_foul_lost_team",
+      "Title": "Fouls per match",
+      "Subtitle": "Yellow cards",
+      "LocalizedTitleId": "fouls_per_match",
+      "LocalizedSubtitleId": "yellow_cards",
+      "StatList": [
+        {
+          "ParticipantName": "Toulouse",
+          "ParticiantId": 0,
+          "TeamId": 9941,
+          "TeamColor": "#5b417b",
+          "StatValue": 14.7,
+          "SubStatValue": 75.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 34,
+          "Rank": 1,
+          "ParticipantCountryCode": "FRA"
+        },
+        {
+          "ParticipantName": "Monaco",
+          "ParticiantId": 0,
+          "TeamId": 9829,
+          "TeamColor": "#C80C13",
+          "StatValue": 14.1,
+          "SubStatValue": 72.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 34,
+          "Rank": 2,
+          "ParticipantCountryCode": "FRA"
+        },
+        {
+          "ParticipantName": "Strasbourg",
+          "ParticiantId": 0,
+          "TeamId": 9848,
+          "TeamColor": "#294A92",
+          "StatValue": 13.6,
+          "SubStatValue": 57.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 34,
+          "Rank": 3,
+          "ParticipantCountryCode": "FRA"
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "number",
+      "StatDecimals": 1,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/53/season/20868/fk_foul_lost_team.json",
+      "Order": 70,
+      "Category": "Discipline",
+      "LocalizedCategoryId": "discipline"
+    },
+    {
+      "StatName": "total_yel_card_team",
+      "Title": "Yellow cards",
+      "Subtitle": "Red cards",
+      "LocalizedTitleId": "yellow_cards",
+      "LocalizedSubtitleId": "red_cards",
+      "StatList": [
+        {
+          "ParticipantName": "Brest",
+          "ParticiantId": 0,
+          "TeamId": 8521,
+          "TeamColor": "#ED1C24",
+          "StatValue": 80.0,
+          "SubStatValue": 5.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 32,
+          "Rank": 1,
+          "ParticipantCountryCode": "FRA"
+        },
+        {
+          "ParticipantName": "Lens",
+          "ParticiantId": 0,
+          "TeamId": 8588,
+          "TeamColor": "#d89f00",
+          "StatValue": 77.0,
+          "SubStatValue": 3.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 31,
+          "Rank": 2,
+          "ParticipantCountryCode": "FRA"
+        },
+        {
+          "ParticipantName": "Toulouse",
+          "ParticiantId": 0,
+          "TeamId": 9941,
+          "TeamColor": "#5b417b",
+          "StatValue": 75.0,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 32,
+          "Rank": 3,
+          "ParticipantCountryCode": "FRA"
+        }
+      ],
+      "StatFormat": "number",
+      "SubstatFormat": "number",
+      "StatDecimals": 0,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/53/season/20868/total_yel_card_team.json",
+      "Order": 71,
+      "Category": "Discipline",
+      "LocalizedCategoryId": "discipline"
+    },
+    {
+      "StatName": "total_red_card_team",
+      "Title": "Red cards",
+      "Subtitle": "Yellow cards",
+      "LocalizedTitleId": "red_cards",
+      "LocalizedSubtitleId": "yellow_cards",
+      "StatList": [
+        {
+          "ParticipantName": "Monaco",
+          "ParticiantId": 0,
+          "TeamId": 9829,
+          "TeamColor": "#C80C13",
+          "StatValue": 8.0,
+          "SubStatValue": 72.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 6,
+          "Rank": 1,
+          "ParticipantCountryCode": "FRA"
+        },
+        {
+          "ParticipantName": "Le Havre",
+          "ParticiantId": 0,
+          "TeamId": 9746,
+          "TeamColor": "#6fb0d8",
+          "StatValue": 6.0,
+          "SubStatValue": 62.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 6,
+          "Rank": 2,
+          "ParticipantCountryCode": "FRA"
+        },
+        {
+          "ParticipantName": "Clermont Foot",
+          "ParticiantId": 0,
+          "TeamId": 8311,
+          "TeamColor": "#AF1C41",
+          "StatValue": 6.0,
+          "SubStatValue": 60.0,
+          "MinutesPlayed": 0,
+          "MatchesPlayed": 34,
+          "StatValueCount": 6,
+          "Rank": 3,
+          "ParticipantCountryCode": "FRA"
+        }
+      ],
+      "StatFormat": "number",
+      "SubstatFormat": "number",
+      "StatDecimals": 0,
+      "SubstatDecimals": 0,
+      "StatLocation": "https://data.fotmob.com/stats/53/season/20868/total_red_card_team.json",
+      "Order": 72,
+      "Category": "Discipline",
+      "LocalizedCategoryId": "discipline"
+    }
+  ],
+  "LeagueName": "Ligue 1"
+}

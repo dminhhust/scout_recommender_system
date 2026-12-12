@@ -1,0 +1,2763 @@
+{
+  "TopLists": [
+    {
+      "StatName": "goal_assist",
+      "Title": "Assists",
+      "Subtitle": "Expected assist (xA)",
+      "LocalizedTitleId": "goal_assist_title",
+      "LocalizedSubtitleId": "expected_assists",
+      "StatList": [
+        {
+          "ParticipantName": "Mattia Zaccagni",
+          "ParticiantId": 541555,
+          "TeamId": 8543,
+          "TeamColor": "#75acd4",
+          "StatValue": 5.0,
+          "SubStatValue": 2.7,
+          "MinutesPlayed": 844,
+          "MatchesPlayed": 10,
+          "StatValueCount": 4,
+          "Rank": 1,
+          "ParticipantCountryCode": "ITA",
+          "TeamName": "Lazio",
+          "Positions": [
+            107
+          ]
+        },
+        {
+          "ParticipantName": "Juan Miranda",
+          "ParticiantId": 873956,
+          "TeamId": 9857,
+          "TeamColor": "#102880",
+          "StatValue": 5.0,
+          "SubStatValue": 1.2,
+          "MinutesPlayed": 708,
+          "MatchesPlayed": 10,
+          "StatValueCount": 5,
+          "Rank": 2,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Bologna",
+          "Positions": [
+            38,
+            78,
+            68
+          ]
+        },
+        {
+          "ParticipantName": "Paulo Dybala",
+          "ParticiantId": 325916,
+          "TeamId": 8686,
+          "TeamColor": "#96092B",
+          "StatValue": 4.0,
+          "SubStatValue": 3.4,
+          "MinutesPlayed": 496,
+          "MatchesPlayed": 6,
+          "StatValueCount": 2,
+          "Rank": 3,
+          "ParticipantCountryCode": "ARG",
+          "TeamName": "Roma",
+          "Positions": [
+            84,
+            104
+          ]
+        },
+        {
+          "ParticipantName": "Giorgi Kvernadze",
+          "ParticiantId": 1342748,
+          "TeamId": 9891,
+          "TeamColor": "#d5a300",
+          "StatValue": 4.0,
+          "SubStatValue": 2.2,
+          "MinutesPlayed": 901,
+          "MatchesPlayed": 11,
+          "StatValueCount": 3,
+          "Rank": 4,
+          "ParticipantCountryCode": "GEO",
+          "TeamName": "Frosinone",
+          "Positions": [
+            107
+          ]
+        },
+        {
+          "ParticipantName": "Andy Diouf",
+          "ParticiantId": 1254297,
+          "TeamId": 8636,
+          "TeamColor": "#010E80",
+          "StatValue": 4.0,
+          "SubStatValue": 1.8,
+          "MinutesPlayed": 694,
+          "MatchesPlayed": 10,
+          "StatValueCount": 3,
+          "Rank": 5,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Internazionale",
+          "Positions": [
+            71,
+            77,
+            84,
+            38
+          ]
+        },
+        {
+          "ParticipantName": "Farès Ghedjemis",
+          "ParticiantId": 1523327,
+          "TeamId": 9891,
+          "TeamColor": "#d5a300",
+          "StatValue": 4.0,
+          "SubStatValue": 1.1,
+          "MinutesPlayed": 686,
+          "MatchesPlayed": 9,
+          "StatValueCount": 2,
+          "Rank": 6,
+          "ParticipantCountryCode": "ALG",
+          "TeamName": "Frosinone",
+          "Positions": [
+            103
+          ]
+        },
+        {
+          "ParticipantName": "Romano Schmid",
+          "ParticiantId": 749488,
+          "TeamId": 9891,
+          "TeamColor": "#d5a300",
+          "StatValue": 4.0,
+          "SubStatValue": 0.9,
+          "MinutesPlayed": 837,
+          "MatchesPlayed": 11,
+          "StatValueCount": 3,
+          "Rank": 7,
+          "ParticipantCountryCode": "AUT",
+          "TeamName": "Frosinone",
+          "Positions": [
+            85,
+            88,
+            83,
+            73
+          ]
+        },
+        {
+          "ParticipantName": "Adrien Rabiot",
+          "ParticiantId": 352879,
+          "TeamId": 8564,
+          "TeamColor": "#CF2C27",
+          "StatValue": 4.0,
+          "SubStatValue": 0.8,
+          "MinutesPlayed": 666,
+          "MatchesPlayed": 9,
+          "StatValueCount": 4,
+          "Rank": 8,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Milan",
+          "Positions": [
+            77,
+            66,
+            84
+          ]
+        },
+        {
+          "ParticipantName": "Tijjani Noslin",
+          "ParticiantId": 1282285,
+          "TeamId": 8543,
+          "TeamColor": "#75acd4",
+          "StatValue": 4.0,
+          "SubStatValue": 0.6,
+          "MinutesPlayed": 668,
+          "MatchesPlayed": 10,
+          "StatValueCount": 3,
+          "Rank": 9,
+          "ParticipantCountryCode": "NED",
+          "TeamName": "Lazio",
+          "Positions": [
+            105,
+            107
+          ]
+        },
+        {
+          "ParticipantName": "Matias Soulé",
+          "ParticiantId": 1280082,
+          "TeamId": 8686,
+          "TeamColor": "#96092B",
+          "StatValue": 3.0,
+          "SubStatValue": 3.4,
+          "MinutesPlayed": 763,
+          "MatchesPlayed": 11,
+          "StatValueCount": 2,
+          "Rank": 10,
+          "ParticipantCountryCode": "ARG",
+          "TeamName": "Roma",
+          "Positions": [
+            84,
+            104,
+            103
+          ]
+        },
+        {
+          "ParticipantName": "Charles De Ketelaere",
+          "ParticiantId": 1095432,
+          "TeamId": 8524,
+          "TeamColor": "#004ca6",
+          "StatValue": 3.0,
+          "SubStatValue": 2.1,
+          "MinutesPlayed": 852,
+          "MatchesPlayed": 11,
+          "StatValueCount": 3,
+          "Rank": 11,
+          "ParticipantCountryCode": "BEL",
+          "TeamName": "Atalanta",
+          "Positions": [
+            84,
+            115,
+            103
+          ]
+        },
+        {
+          "ParticipantName": "Wesley",
+          "ParticiantId": 1320176,
+          "TeamId": 8686,
+          "TeamColor": "#96092B",
+          "StatValue": 3.0,
+          "SubStatValue": 2.1,
+          "MinutesPlayed": 736,
+          "MatchesPlayed": 10,
+          "StatValueCount": 3,
+          "Rank": 11,
+          "ParticipantCountryCode": "BRA",
+          "TeamName": "Roma",
+          "Positions": [
+            68,
+            79,
+            32,
+            62
+          ]
+        },
+        {
+          "ParticipantName": "Matteo Politano",
+          "ParticiantId": 415539,
+          "TeamId": 9875,
+          "TeamColor": "#12A0D7",
+          "StatValue": 3.0,
+          "SubStatValue": 1.9,
+          "MinutesPlayed": 579,
+          "MatchesPlayed": 11,
+          "StatValueCount": 3,
+          "Rank": 13,
+          "ParticipantCountryCode": "ITA",
+          "TeamName": "Napoli",
+          "Positions": [
+            62,
+            103,
+            71,
+            84
+          ]
+        },
+        {
+          "ParticipantName": "Nicolò Cambiaghi",
+          "ParticiantId": 1044029,
+          "TeamId": 9857,
+          "TeamColor": "#102880",
+          "StatValue": 3.0,
+          "SubStatValue": 1.7,
+          "MinutesPlayed": 799,
+          "MatchesPlayed": 11,
+          "StatValueCount": 2,
+          "Rank": 14,
+          "ParticipantCountryCode": "ITA",
+          "TeamName": "Bologna",
+          "Positions": [
+            107,
+            86
+          ]
+        },
+        {
+          "ParticipantName": "Nuno Tavares",
+          "ParticiantId": 957118,
+          "TeamId": 8543,
+          "TeamColor": "#75acd4",
+          "StatValue": 3.0,
+          "SubStatValue": 1.6,
+          "MinutesPlayed": 757,
+          "MatchesPlayed": 11,
+          "StatValueCount": 3,
+          "Rank": 15,
+          "ParticipantCountryCode": "POR",
+          "TeamName": "Lazio",
+          "Positions": [
+            38
+          ]
+        },
+        {
+          "ParticipantName": "Nico Paz",
+          "ParticiantId": 1347574,
+          "TeamId": 10171,
+          "TeamColor": "#005ea9",
+          "StatValue": 3.0,
+          "SubStatValue": 1.3,
+          "MinutesPlayed": 824,
+          "MatchesPlayed": 10,
+          "StatValueCount": 3,
+          "Rank": 16,
+          "ParticipantCountryCode": "ARG",
+          "TeamName": "Como",
+          "Positions": [
+            85,
+            105,
+            83,
+            72
+          ]
+        },
+        {
+          "ParticipantName": "Diego Moreira",
+          "ParticiantId": 1342754,
+          "TeamId": 8564,
+          "TeamColor": "#CF2C27",
+          "StatValue": 3.0,
+          "SubStatValue": 1.1,
+          "MinutesPlayed": 486,
+          "MatchesPlayed": 7,
+          "StatValueCount": 2,
+          "Rank": 17,
+          "ParticipantCountryCode": "BEL",
+          "TeamName": "Milan",
+          "Positions": [
+            83,
+            62,
+            78,
+            68
+          ]
+        },
+        {
+          "ParticipantName": "Nicola Zalewski",
+          "ParticiantId": 1053714,
+          "TeamId": 8524,
+          "TeamColor": "#004ca6",
+          "StatValue": 3.0,
+          "SubStatValue": 0.8,
+          "MinutesPlayed": 442,
+          "MatchesPlayed": 9,
+          "StatValueCount": 3,
+          "Rank": 18,
+          "ParticipantCountryCode": "POL",
+          "TeamName": "Atalanta",
+          "Positions": [
+            86,
+            68,
+            87,
+            78,
+            103
+          ]
+        },
+        {
+          "ParticipantName": "Rafik Belghali",
+          "ParticiantId": 1231029,
+          "TeamId": 9804,
+          "TeamColor": "#80110B",
+          "StatValue": 3.0,
+          "SubStatValue": 0.4,
+          "MinutesPlayed": 598,
+          "MatchesPlayed": 9,
+          "StatValueCount": 2,
+          "Rank": 19,
+          "ParticipantCountryCode": "ALG",
+          "TeamName": "Torino",
+          "Positions": [
+            71,
+            32,
+            51,
+            84,
+            79
+          ]
+        },
+        {
+          "ParticipantName": "Nicolò Barella",
+          "ParticiantId": 541820,
+          "TeamId": 8636,
+          "TeamColor": "#010E80",
+          "StatValue": 2.0,
+          "SubStatValue": 1.9,
+          "MinutesPlayed": 842,
+          "MatchesPlayed": 10,
+          "StatValueCount": 2,
+          "Rank": 20,
+          "ParticipantCountryCode": "ITA",
+          "TeamName": "Internazionale",
+          "Positions": [
+            73,
+            86
+          ]
+        },
+        {
+          "ParticipantName": "Randal Kolo Muani",
+          "ParticiantId": 823825,
+          "TeamId": 9885,
+          "TeamColor": "#000001",
+          "StatValue": 2.0,
+          "SubStatValue": 1.9,
+          "MinutesPlayed": 936,
+          "MatchesPlayed": 11,
+          "StatValueCount": 2,
+          "Rank": 20,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Juventus",
+          "Positions": [
+            115,
+            83,
+            87,
+            84
+          ]
+        },
+        {
+          "ParticipantName": "Antoine Hainaut",
+          "ParticiantId": 1290968,
+          "TeamId": 7881,
+          "TeamColor": "#101010",
+          "StatValue": 2.0,
+          "SubStatValue": 1.8,
+          "MinutesPlayed": 946,
+          "MatchesPlayed": 11,
+          "StatValueCount": 2,
+          "Rank": 22,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Venezia",
+          "Positions": [
+            71
+          ]
+        },
+        {
+          "ParticipantName": "Douglas Luiz",
+          "ParticiantId": 787350,
+          "TeamId": 9885,
+          "TeamColor": "#000001",
+          "StatValue": 2.0,
+          "SubStatValue": 1.8,
+          "MinutesPlayed": 916,
+          "MatchesPlayed": 11,
+          "StatValueCount": 2,
+          "Rank": 22,
+          "ParticipantCountryCode": "BRA",
+          "TeamName": "Juventus",
+          "Positions": [
+            66,
+            74
+          ]
+        },
+        {
+          "ParticipantName": "Carlos Augusto",
+          "ParticiantId": 940829,
+          "TeamId": 8636,
+          "TeamColor": "#010E80",
+          "StatValue": 2.0,
+          "SubStatValue": 1.7,
+          "MinutesPlayed": 625,
+          "MatchesPlayed": 9,
+          "StatValueCount": 2,
+          "Rank": 24,
+          "ParticipantCountryCode": "BRA",
+          "TeamName": "Internazionale",
+          "Positions": [
+            37,
+            79,
+            71,
+            68
+          ]
+        },
+        {
+          "ParticipantName": "Cher Ndour",
+          "ParticiantId": 1246009,
+          "TeamId": 8535,
+          "TeamColor": "#5F259F",
+          "StatValue": 2.0,
+          "SubStatValue": 1.7,
+          "MinutesPlayed": 927,
+          "MatchesPlayed": 11,
+          "StatValueCount": 2,
+          "Rank": 24,
+          "ParticipantCountryCode": "ITA",
+          "TeamName": "Fiorentina",
+          "Positions": [
+            77,
+            64,
+            86
+          ]
+        },
+        {
+          "ParticipantName": "Samuele Birindelli",
+          "ParticiantId": 799497,
+          "TeamId": 6504,
+          "TeamColor": "#e10032",
+          "StatValue": 2.0,
+          "SubStatValue": 1.5,
+          "MinutesPlayed": 893,
+          "MatchesPlayed": 10,
+          "StatValueCount": 2,
+          "Rank": 26,
+          "ParticipantCountryCode": "ITA",
+          "TeamName": "Monza",
+          "Positions": [
+            62,
+            33,
+            68,
+            72
+          ]
+        },
+        {
+          "ParticipantName": "Alieu Njie",
+          "ParticiantId": 1607014,
+          "TeamId": 8535,
+          "TeamColor": "#5F259F",
+          "StatValue": 2.0,
+          "SubStatValue": 1.3,
+          "MinutesPlayed": 695,
+          "MatchesPlayed": 10,
+          "StatValueCount": 2,
+          "Rank": 27,
+          "ParticipantCountryCode": "SWE",
+          "TeamName": "Fiorentina",
+          "Positions": [
+            107,
+            72,
+            106
+          ]
+        },
+        {
+          "ParticipantName": "Edon Zhegrova",
+          "ParticiantId": 862616,
+          "TeamId": 9885,
+          "TeamColor": "#000001",
+          "StatValue": 2.0,
+          "SubStatValue": 1.3,
+          "MinutesPlayed": 249,
+          "MatchesPlayed": 9,
+          "StatValueCount": 2,
+          "Rank": 27,
+          "ParticipantCountryCode": "KVX",
+          "TeamName": "Juventus",
+          "Positions": [
+            84,
+            83
+          ]
+        },
+        {
+          "ParticipantName": "Piotr Zieliński",
+          "ParticiantId": 362212,
+          "TeamId": 8636,
+          "TeamColor": "#010E80",
+          "StatValue": 2.0,
+          "SubStatValue": 1.2,
+          "MinutesPlayed": 623,
+          "MatchesPlayed": 10,
+          "StatValueCount": 2,
+          "Rank": 29,
+          "ParticipantCountryCode": "POL",
+          "TeamName": "Internazionale",
+          "Positions": [
+            75,
+            66
+          ]
+        },
+        {
+          "ParticipantName": "Samuel Chukwueze",
+          "ParticiantId": 688300,
+          "TeamId": 8564,
+          "TeamColor": "#CF2C27",
+          "StatValue": 2.0,
+          "SubStatValue": 1.2,
+          "MinutesPlayed": 524,
+          "MatchesPlayed": 7,
+          "StatValueCount": 2,
+          "Rank": 29,
+          "ParticipantCountryCode": "NGA",
+          "TeamName": "Milan",
+          "Positions": [
+            87,
+            62,
+            72,
+            83
+          ]
+        },
+        {
+          "ParticipantName": "Yan Couto",
+          "ParticiantId": 1109171,
+          "TeamId": 10171,
+          "TeamColor": "#005ea9",
+          "StatValue": 2.0,
+          "SubStatValue": 1.2,
+          "MinutesPlayed": 818,
+          "MatchesPlayed": 10,
+          "StatValueCount": 2,
+          "Rank": 29,
+          "ParticipantCountryCode": "BRA",
+          "TeamName": "Como",
+          "Positions": [
+            32,
+            62
+          ]
+        },
+        {
+          "ParticipantName": "Alfonso Pedraza",
+          "ParticiantId": 629594,
+          "TeamId": 8543,
+          "TeamColor": "#75acd4",
+          "StatValue": 2.0,
+          "SubStatValue": 1.1,
+          "MinutesPlayed": 251,
+          "MatchesPlayed": 10,
+          "StatValueCount": 2,
+          "Rank": 32,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Lazio",
+          "Positions": [
+            38
+          ]
+        },
+        {
+          "ParticipantName": "Maxence Caqueret",
+          "ParticiantId": 846000,
+          "TeamId": 10171,
+          "TeamColor": "#005ea9",
+          "StatValue": 2.0,
+          "SubStatValue": 1.1,
+          "MinutesPlayed": 429,
+          "MatchesPlayed": 10,
+          "StatValueCount": 2,
+          "Rank": 32,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Como",
+          "Positions": [
+            85,
+            66,
+            87
+          ]
+        },
+        {
+          "ParticipantName": "Danilo Veiga",
+          "ParticiantId": 1306664,
+          "TeamId": 9888,
+          "TeamColor": "#e12300",
+          "StatValue": 2.0,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 990,
+          "MatchesPlayed": 11,
+          "StatValueCount": 2,
+          "Rank": 34,
+          "ParticipantCountryCode": "POR",
+          "TeamName": "Lecce",
+          "Positions": [
+            32,
+            71
+          ]
+        },
+        {
+          "ParticipantName": "Marcus Thuram",
+          "ParticiantId": 621562,
+          "TeamId": 8636,
+          "TeamColor": "#010E80",
+          "StatValue": 2.0,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 723,
+          "MatchesPlayed": 10,
+          "StatValueCount": 2,
+          "Rank": 34,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Internazionale",
+          "Positions": [
+            104
+          ]
+        },
+        {
+          "ParticipantName": "Nicolò Fagioli",
+          "ParticiantId": 951712,
+          "TeamId": 8535,
+          "TeamColor": "#5F259F",
+          "StatValue": 2.0,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 763,
+          "MatchesPlayed": 11,
+          "StatValueCount": 2,
+          "Rank": 34,
+          "ParticipantCountryCode": "ITA",
+          "TeamName": "Fiorentina",
+          "Positions": [
+            75,
+            65
+          ]
+        },
+        {
+          "ParticipantName": "Ricardo Mangas",
+          "ParticiantId": 824655,
+          "TeamId": 6504,
+          "TeamColor": "#e10032",
+          "StatValue": 2.0,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 891,
+          "MatchesPlayed": 11,
+          "StatValueCount": 2,
+          "Rank": 34,
+          "ParticipantCountryCode": "POR",
+          "TeamName": "Monza",
+          "Positions": [
+            68,
+            38
+          ]
+        },
+        {
+          "ParticipantName": "Álex Jiménez",
+          "ParticiantId": 1526689,
+          "TeamId": 8535,
+          "TeamColor": "#5F259F",
+          "StatValue": 2.0,
+          "SubStatValue": 0.9,
+          "MinutesPlayed": 786,
+          "MatchesPlayed": 10,
+          "StatValueCount": 2,
+          "Rank": 38,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Fiorentina",
+          "Positions": [
+            32,
+            83
+          ]
+        },
+        {
+          "ParticipantName": "Nahuel Molina",
+          "ParticiantId": 726345,
+          "TeamId": 8686,
+          "TeamColor": "#96092B",
+          "StatValue": 2.0,
+          "SubStatValue": 0.9,
+          "MinutesPlayed": 555,
+          "MatchesPlayed": 9,
+          "StatValueCount": 2,
+          "Rank": 38,
+          "ParticipantCountryCode": "ARG",
+          "TeamName": "Roma",
+          "Positions": [
+            32,
+            62,
+            68
+          ]
+        },
+        {
+          "ParticipantName": "Nikola Krstović",
+          "ParticiantId": 833638,
+          "TeamId": 8524,
+          "TeamColor": "#004ca6",
+          "StatValue": 2.0,
+          "SubStatValue": 0.9,
+          "MinutesPlayed": 711,
+          "MatchesPlayed": 11,
+          "StatValueCount": 2,
+          "Rank": 38,
+          "ParticipantCountryCode": "MNE",
+          "TeamName": "Atalanta",
+          "Positions": [
+            105
+          ]
+        },
+        {
+          "ParticipantName": "Pote",
+          "ParticiantId": 875133,
+          "TeamId": 8535,
+          "TeamColor": "#5F259F",
+          "StatValue": 2.0,
+          "SubStatValue": 0.9,
+          "MinutesPlayed": 196,
+          "MatchesPlayed": 8,
+          "StatValueCount": 2,
+          "Rank": 38,
+          "ParticipantCountryCode": "POR",
+          "TeamName": "Fiorentina",
+          "Positions": [
+            87,
+            85
+          ]
+        },
+        {
+          "ParticipantName": "Gianluca Mancini",
+          "ParticiantId": 588687,
+          "TeamId": 8686,
+          "TeamColor": "#96092B",
+          "StatValue": 2.0,
+          "SubStatValue": 0.8,
+          "MinutesPlayed": 659,
+          "MatchesPlayed": 9,
+          "StatValueCount": 2,
+          "Rank": 42,
+          "ParticipantCountryCode": "ITA",
+          "TeamName": "Roma",
+          "Positions": [
+            33
+          ]
+        },
+        {
+          "ParticipantName": "Giovanni Di Lorenzo",
+          "ParticiantId": 414906,
+          "TeamId": 9875,
+          "TeamColor": "#12A0D7",
+          "StatValue": 2.0,
+          "SubStatValue": 0.8,
+          "MinutesPlayed": 845,
+          "MatchesPlayed": 10,
+          "StatValueCount": 2,
+          "Rank": 42,
+          "ParticipantCountryCode": "ITA",
+          "TeamName": "Napoli",
+          "Positions": [
+            33,
+            32,
+            62,
+            72
+          ]
+        },
+        {
+          "ParticipantName": "Luka Modrić",
+          "ParticiantId": 31097,
+          "TeamId": 8564,
+          "TeamColor": "#CF2C27",
+          "StatValue": 2.0,
+          "SubStatValue": 0.8,
+          "MinutesPlayed": 746,
+          "MatchesPlayed": 11,
+          "StatValueCount": 2,
+          "Rank": 42,
+          "ParticipantCountryCode": "CRO",
+          "TeamName": "Milan",
+          "Positions": [
+            75,
+            64
+          ]
+        },
+        {
+          "ParticipantName": "Paul Mendy",
+          "ParticiantId": 1902196,
+          "TeamId": 8529,
+          "TeamColor": "#B51F2B",
+          "StatValue": 2.0,
+          "SubStatValue": 0.8,
+          "MinutesPlayed": 747,
+          "MatchesPlayed": 11,
+          "StatValueCount": 2,
+          "Rank": 42,
+          "ParticipantCountryCode": "SEN",
+          "TeamName": "Cagliari",
+          "Positions": [
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Darryl Bakola",
+          "ParticiantId": 1641041,
+          "TeamId": 7943,
+          "TeamColor": "#009A44",
+          "StatValue": 2.0,
+          "SubStatValue": 0.7,
+          "MinutesPlayed": 657,
+          "MatchesPlayed": 9,
+          "StatValueCount": 2,
+          "Rank": 46,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Sassuolo",
+          "Positions": [
+            77,
+            85,
+            66
+          ]
+        },
+        {
+          "ParticipantName": "Gonçalo Ramos",
+          "ParticiantId": 940087,
+          "TeamId": 8564,
+          "TeamColor": "#CF2C27",
+          "StatValue": 2.0,
+          "SubStatValue": 0.7,
+          "MinutesPlayed": 980,
+          "MatchesPlayed": 11,
+          "StatValueCount": 2,
+          "Rank": 46,
+          "ParticipantCountryCode": "POR",
+          "TeamName": "Milan",
+          "Positions": [
+            105
+          ]
+        },
+        {
+          "ParticipantName": "Keinan Davis",
+          "ParticiantId": 724368,
+          "TeamId": 8600,
+          "TeamColor": "#101010",
+          "StatValue": 2.0,
+          "SubStatValue": 0.7,
+          "MinutesPlayed": 688,
+          "MatchesPlayed": 10,
+          "StatValueCount": 2,
+          "Rank": 46,
+          "ParticipantCountryCode": "JAM",
+          "TeamName": "Udinese",
+          "Positions": [
+            106
+          ]
+        },
+        {
+          "ParticipantName": "Lorenzo Colombo",
+          "ParticiantId": 1050163,
+          "TeamId": 10233,
+          "TeamColor": "#CB1111",
+          "StatValue": 2.0,
+          "SubStatValue": 0.7,
+          "MinutesPlayed": 377,
+          "MatchesPlayed": 9,
+          "StatValueCount": 2,
+          "Rank": 46,
+          "ParticipantCountryCode": "ITA",
+          "TeamName": "Genoa",
+          "Positions": [
+            104
+          ]
+        },
+        {
+          "ParticipantName": "Donyell Malen",
+          "ParticiantId": 660301,
+          "TeamId": 8686,
+          "TeamColor": "#96092B",
+          "StatValue": 2.0,
+          "SubStatValue": 0.6,
+          "MinutesPlayed": 652,
+          "MatchesPlayed": 10,
+          "StatValueCount": 2,
+          "Rank": 50,
+          "ParticipantCountryCode": "NED",
+          "TeamName": "Roma",
+          "Positions": [
+            105,
+            103
+          ]
+        },
+        {
+          "ParticipantName": "Michel Ndary Adopo",
+          "ParticiantId": 936164,
+          "TeamId": 8529,
+          "TeamColor": "#B51F2B",
+          "StatValue": 2.0,
+          "SubStatValue": 0.6,
+          "MinutesPlayed": 989,
+          "MatchesPlayed": 11,
+          "StatValueCount": 2,
+          "Rank": 50,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Cagliari",
+          "Positions": [
+            73,
+            63,
+            83,
+            51,
+            84
+          ]
+        },
+        {
+          "ParticipantName": "Nemanja Matić",
+          "ParticiantId": 115067,
+          "TeamId": 7943,
+          "TeamColor": "#009A44",
+          "StatValue": 2.0,
+          "SubStatValue": 0.6,
+          "MinutesPlayed": 741,
+          "MatchesPlayed": 10,
+          "StatValueCount": 2,
+          "Rank": 50,
+          "ParticipantCountryCode": "SRB",
+          "TeamName": "Sassuolo",
+          "Positions": [
+            75
+          ]
+        },
+        {
+          "ParticipantName": "Álex Valle",
+          "ParticiantId": 1384881,
+          "TeamId": 10171,
+          "TeamColor": "#005ea9",
+          "StatValue": 2.0,
+          "SubStatValue": 0.5,
+          "MinutesPlayed": 538,
+          "MatchesPlayed": 8,
+          "StatValueCount": 2,
+          "Rank": 53,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Como",
+          "Positions": [
+            38,
+            68
+          ]
+        },
+        {
+          "ParticipantName": "Dany Mota",
+          "ParticiantId": 737339,
+          "TeamId": 6504,
+          "TeamColor": "#e10032",
+          "StatValue": 2.0,
+          "SubStatValue": 0.4,
+          "MinutesPlayed": 379,
+          "MatchesPlayed": 8,
+          "StatValueCount": 2,
+          "Rank": 54,
+          "ParticipantCountryCode": "POR",
+          "TeamName": "Monza",
+          "Positions": [
+            86,
+            105
+          ]
+        },
+        {
+          "ParticipantName": "Hassane Kamara",
+          "ParticiantId": 488415,
+          "TeamId": 8600,
+          "TeamColor": "#101010",
+          "StatValue": 2.0,
+          "SubStatValue": 0.4,
+          "MinutesPlayed": 864,
+          "MatchesPlayed": 11,
+          "StatValueCount": 2,
+          "Rank": 54,
+          "ParticipantCountryCode": "CIV",
+          "TeamName": "Udinese",
+          "Positions": [
+            79,
+            68
+          ]
+        },
+        {
+          "ParticipantName": "Giovanni Fabbian",
+          "ParticiantId": 1276505,
+          "TeamId": 10167,
+          "TeamColor": "#000000",
+          "StatValue": 2.0,
+          "SubStatValue": 0.3,
+          "MinutesPlayed": 369,
+          "MatchesPlayed": 9,
+          "StatValueCount": 2,
+          "Rank": 56,
+          "ParticipantCountryCode": "ITA",
+          "TeamName": "Parma",
+          "Positions": [
+            73,
+            85
+          ]
+        },
+        {
+          "ParticipantName": "Ivan Ilić",
+          "ParticiantId": 1036182,
+          "TeamId": 9888,
+          "TeamColor": "#e12300",
+          "StatValue": 2.0,
+          "SubStatValue": 0.3,
+          "MinutesPlayed": 256,
+          "MatchesPlayed": 5,
+          "StatValueCount": 1,
+          "Rank": 56,
+          "ParticipantCountryCode": "SRB",
+          "TeamName": "Lecce",
+          "Positions": [
+            75,
+            85
+          ]
+        },
+        {
+          "ParticipantName": "Santiago Castro",
+          "ParticiantId": 1282008,
+          "TeamId": 8686,
+          "TeamColor": "#96092B",
+          "StatValue": 2.0,
+          "SubStatValue": 0.3,
+          "MinutesPlayed": 327,
+          "MatchesPlayed": 9,
+          "StatValueCount": 2,
+          "Rank": 56,
+          "ParticipantCountryCode": "ARG",
+          "TeamName": "Roma",
+          "Positions": [
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Gianluca Busio",
+          "ParticiantId": 924431,
+          "TeamId": 7881,
+          "TeamColor": "#101010",
+          "StatValue": 2.0,
+          "SubStatValue": 0.2,
+          "MinutesPlayed": 398,
+          "MatchesPlayed": 6,
+          "StatValueCount": 2,
+          "Rank": 59,
+          "ParticipantCountryCode": "USA",
+          "TeamName": "Venezia",
+          "Positions": [
+            75,
+            65
+          ]
+        },
+        {
+          "ParticipantName": "Gvidas Gineitis",
+          "ParticiantId": 1421505,
+          "TeamId": 9804,
+          "TeamColor": "#80110B",
+          "StatValue": 2.0,
+          "SubStatValue": 0.2,
+          "MinutesPlayed": 460,
+          "MatchesPlayed": 10,
+          "StatValueCount": 2,
+          "Rank": 59,
+          "ParticipantCountryCode": "LTU",
+          "TeamName": "Torino",
+          "Positions": [
+            77,
+            66
+          ]
+        },
+        {
+          "ParticipantName": "Stephan El Shaarawy",
+          "ParticiantId": 161328,
+          "TeamId": 10233,
+          "TeamColor": "#CB1111",
+          "StatValue": 2.0,
+          "SubStatValue": 0.2,
+          "MinutesPlayed": 332,
+          "MatchesPlayed": 7,
+          "StatValueCount": 2,
+          "Rank": 59,
+          "ParticipantCountryCode": "ITA",
+          "TeamName": "Genoa",
+          "Positions": [
+            86,
+            107
+          ]
+        },
+        {
+          "ParticipantName": "Tommaso Baldanzi",
+          "ParticiantId": 1200591,
+          "TeamId": 10233,
+          "TeamColor": "#CB1111",
+          "StatValue": 2.0,
+          "SubStatValue": 0.2,
+          "MinutesPlayed": 421,
+          "MatchesPlayed": 7,
+          "StatValueCount": 2,
+          "Rank": 59,
+          "ParticipantCountryCode": "ITA",
+          "TeamName": "Genoa",
+          "Positions": [
+            84,
+            75,
+            105
+          ]
+        },
+        {
+          "ParticipantName": "Federico Dimarco",
+          "ParticiantId": 605224,
+          "TeamId": 8636,
+          "TeamColor": "#010E80",
+          "StatValue": 1.0,
+          "SubStatValue": 2.4,
+          "MinutesPlayed": 657,
+          "MatchesPlayed": 11,
+          "StatValueCount": 1,
+          "Rank": 63,
+          "ParticipantCountryCode": "ITA",
+          "TeamName": "Internazionale",
+          "Positions": [
+            79,
+            88
+          ]
+        },
+        {
+          "ParticipantName": "Kevin De Bruyne",
+          "ParticiantId": 169200,
+          "TeamId": 9875,
+          "TeamColor": "#12A0D7",
+          "StatValue": 1.0,
+          "SubStatValue": 2.3,
+          "MinutesPlayed": 623,
+          "MatchesPlayed": 11,
+          "StatValueCount": 1,
+          "Rank": 64,
+          "ParticipantCountryCode": "BEL",
+          "TeamName": "Napoli",
+          "Positions": [
+            85,
+            75
+          ]
+        },
+        {
+          "ParticipantName": "Giacomo Calò",
+          "ParticiantId": 746829,
+          "TeamId": 9891,
+          "TeamColor": "#d5a300",
+          "StatValue": 1.0,
+          "SubStatValue": 2.2,
+          "MinutesPlayed": 946,
+          "MatchesPlayed": 11,
+          "StatValueCount": 1,
+          "Rank": 65,
+          "ParticipantCountryCode": "ITA",
+          "TeamName": "Frosinone",
+          "Positions": [
+            73,
+            66
+          ]
+        },
+        {
+          "ParticipantName": "Antonino Gallo",
+          "ParticiantId": 879065,
+          "TeamId": 9888,
+          "TeamColor": "#e12300",
+          "StatValue": 1.0,
+          "SubStatValue": 2.0,
+          "MinutesPlayed": 855,
+          "MatchesPlayed": 10,
+          "StatValueCount": 1,
+          "Rank": 66,
+          "ParticipantCountryCode": "ITA",
+          "TeamName": "Lecce",
+          "Positions": [
+            38,
+            79
+          ]
+        },
+        {
+          "ParticipantName": "Martin Baturina",
+          "ParticiantId": 1215064,
+          "TeamId": 10171,
+          "TeamColor": "#005ea9",
+          "StatValue": 1.0,
+          "SubStatValue": 1.9,
+          "MinutesPlayed": 487,
+          "MatchesPlayed": 10,
+          "StatValueCount": 1,
+          "Rank": 67,
+          "ParticipantCountryCode": "CRO",
+          "TeamName": "Como",
+          "Positions": [
+            87,
+            85
+          ]
+        },
+        {
+          "ParticipantName": "Armand Laurienté",
+          "ParticiantId": 935769,
+          "TeamId": 7943,
+          "TeamColor": "#009A44",
+          "StatValue": 1.0,
+          "SubStatValue": 1.8,
+          "MinutesPlayed": 901,
+          "MatchesPlayed": 11,
+          "StatValueCount": 1,
+          "Rank": 68,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Sassuolo",
+          "Positions": [
+            107
+          ]
+        },
+        {
+          "ParticipantName": "Christian Pulisic",
+          "ParticiantId": 688295,
+          "TeamId": 8564,
+          "TeamColor": "#CF2C27",
+          "StatValue": 1.0,
+          "SubStatValue": 1.8,
+          "MinutesPlayed": 550,
+          "MatchesPlayed": 8,
+          "StatValueCount": 1,
+          "Rank": 68,
+          "ParticipantCountryCode": "USA",
+          "TeamName": "Milan",
+          "Positions": [
+            104,
+            107,
+            84
+          ]
+        },
+        {
+          "ParticipantName": "Teun Koopmeiners",
+          "ParticiantId": 866516,
+          "TeamId": 9885,
+          "TeamColor": "#000001",
+          "StatValue": 1.0,
+          "SubStatValue": 1.7,
+          "MinutesPlayed": 420,
+          "MatchesPlayed": 10,
+          "StatValueCount": 1,
+          "Rank": 70,
+          "ParticipantCountryCode": "NED",
+          "TeamName": "Juventus",
+          "Positions": [
+            37,
+            76,
+            66
+          ]
+        },
+        {
+          "ParticipantName": "Kenneth Taylor",
+          "ParticiantId": 970565,
+          "TeamId": 8543,
+          "TeamColor": "#75acd4",
+          "StatValue": 1.0,
+          "SubStatValue": 1.4,
+          "MinutesPlayed": 876,
+          "MatchesPlayed": 11,
+          "StatValueCount": 1,
+          "Rank": 71,
+          "ParticipantCountryCode": "NED",
+          "TeamName": "Lazio",
+          "Positions": [
+            77
+          ]
+        },
+        {
+          "ParticipantName": "Kerim Alajbegović",
+          "ParticiantId": 1684401,
+          "TeamId": 9885,
+          "TeamColor": "#000001",
+          "StatValue": 1.0,
+          "SubStatValue": 1.4,
+          "MinutesPlayed": 470,
+          "MatchesPlayed": 10,
+          "StatValueCount": 1,
+          "Rank": 71,
+          "ParticipantCountryCode": "BIH",
+          "TeamName": "Juventus",
+          "Positions": [
+            87,
+            86,
+            78,
+            77
+          ]
+        },
+        {
+          "ParticipantName": "Alieu Fadera",
+          "ParticiantId": 1159233,
+          "TeamId": 8529,
+          "TeamColor": "#B51F2B",
+          "StatValue": 1.0,
+          "SubStatValue": 1.3,
+          "MinutesPlayed": 285,
+          "MatchesPlayed": 9,
+          "StatValueCount": 1,
+          "Rank": 73,
+          "ParticipantCountryCode": "GAM",
+          "TeamName": "Cagliari",
+          "Positions": [
+            103,
+            107
+          ]
+        },
+        {
+          "ParticipantName": "Eljif Elmas",
+          "ParticiantId": 741049,
+          "TeamId": 8524,
+          "TeamColor": "#004ca6",
+          "StatValue": 1.0,
+          "SubStatValue": 1.2,
+          "MinutesPlayed": 454,
+          "MatchesPlayed": 9,
+          "StatValueCount": 1,
+          "Rank": 74,
+          "ParticipantCountryCode": "MKD",
+          "TeamName": "Atalanta",
+          "Positions": [
+            86,
+            64,
+            83,
+            76,
+            107
+          ]
+        },
+        {
+          "ParticipantName": "Emanuele Lulli",
+          "ParticiantId": 1800491,
+          "TeamId": 8686,
+          "TeamColor": "#96092B",
+          "StatValue": 1.0,
+          "SubStatValue": 1.2,
+          "MinutesPlayed": 477,
+          "MatchesPlayed": 7,
+          "StatValueCount": 1,
+          "Rank": 74,
+          "ParticipantCountryCode": "ITA",
+          "TeamName": "Roma",
+          "Positions": [
+            62
+          ]
+        },
+        {
+          "ParticipantName": "Sebastiano Esposito",
+          "ParticiantId": 1030212,
+          "TeamId": 7943,
+          "TeamColor": "#009A44",
+          "StatValue": 1.0,
+          "SubStatValue": 1.2,
+          "MinutesPlayed": 494,
+          "MatchesPlayed": 8,
+          "StatValueCount": 1,
+          "Rank": 74,
+          "ParticipantCountryCode": "ITA",
+          "TeamName": "Sassuolo",
+          "Positions": [
+            104,
+            107,
+            83
+          ]
+        },
+        {
+          "ParticipantName": "Bryan Cristante",
+          "ParticiantId": 299799,
+          "TeamId": 8686,
+          "TeamColor": "#96092B",
+          "StatValue": 1.0,
+          "SubStatValue": 1.1,
+          "MinutesPlayed": 784,
+          "MatchesPlayed": 9,
+          "StatValueCount": 1,
+          "Rank": 77,
+          "ParticipantCountryCode": "ITA",
+          "TeamName": "Roma",
+          "Positions": [
+            64,
+            75,
+            85
+          ]
+        },
+        {
+          "ParticipantName": "Francisco Conceição",
+          "ParticiantId": 1185336,
+          "TeamId": 9885,
+          "TeamColor": "#000001",
+          "StatValue": 1.0,
+          "SubStatValue": 1.1,
+          "MinutesPlayed": 432,
+          "MatchesPlayed": 7,
+          "StatValueCount": 1,
+          "Rank": 77,
+          "ParticipantCountryCode": "POR",
+          "TeamName": "Juventus",
+          "Positions": [
+            83,
+            84
+          ]
+        },
+        {
+          "ParticipantName": "Nadir Zortea",
+          "ParticiantId": 1080669,
+          "TeamId": 9857,
+          "TeamColor": "#102880",
+          "StatValue": 1.0,
+          "SubStatValue": 1.1,
+          "MinutesPlayed": 644,
+          "MatchesPlayed": 9,
+          "StatValueCount": 1,
+          "Rank": 77,
+          "ParticipantCountryCode": "ITA",
+          "TeamName": "Bologna",
+          "Positions": [
+            32,
+            72,
+            62
+          ]
+        },
+        {
+          "ParticipantName": "Junior Messias",
+          "ParticiantId": 1003368,
+          "TeamId": 10233,
+          "TeamColor": "#CB1111",
+          "StatValue": 1.0,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 581,
+          "MatchesPlayed": 11,
+          "StatValueCount": 1,
+          "Rank": 80,
+          "ParticipantCountryCode": "BRA",
+          "TeamName": "Genoa",
+          "Positions": [
+            84
+          ]
+        },
+        {
+          "ParticipantName": "Kaiki",
+          "ParticiantId": 1459564,
+          "TeamId": 10171,
+          "TeamColor": "#005ea9",
+          "StatValue": 1.0,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 467,
+          "MatchesPlayed": 9,
+          "StatValueCount": 1,
+          "Rank": 80,
+          "ParticipantCountryCode": "BRA",
+          "TeamName": "Como",
+          "Positions": [
+            38
+          ]
+        },
+        {
+          "ParticipantName": "Noa Lang",
+          "ParticiantId": 837341,
+          "TeamId": 9875,
+          "TeamColor": "#12A0D7",
+          "StatValue": 1.0,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 604,
+          "MatchesPlayed": 9,
+          "StatValueCount": 1,
+          "Rank": 80,
+          "ParticipantCountryCode": "NED",
+          "TeamName": "Napoli",
+          "Positions": [
+            87,
+            86
+          ]
+        },
+        {
+          "ParticipantName": "Assane Diao",
+          "ParticiantId": 1434889,
+          "TeamId": 10171,
+          "TeamColor": "#005ea9",
+          "StatValue": 1.0,
+          "SubStatValue": 0.9,
+          "MinutesPlayed": 427,
+          "MatchesPlayed": 6,
+          "StatValueCount": 1,
+          "Rank": 83,
+          "ParticipantCountryCode": "SEN",
+          "TeamName": "Como",
+          "Positions": [
+            83,
+            87
+          ]
+        },
+        {
+          "ParticipantName": "Jay Robinson",
+          "ParticiantId": 1453338,
+          "TeamId": 6504,
+          "TeamColor": "#e10032",
+          "StatValue": 1.0,
+          "SubStatValue": 0.9,
+          "MinutesPlayed": 575,
+          "MatchesPlayed": 9,
+          "StatValueCount": 1,
+          "Rank": 83,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Monza",
+          "Positions": [
+            86,
+            106
+          ]
+        },
+        {
+          "ParticipantName": "Jurgen Ekkelenkamp",
+          "ParticiantId": 934156,
+          "TeamId": 8600,
+          "TeamColor": "#101010",
+          "StatValue": 1.0,
+          "SubStatValue": 0.9,
+          "MinutesPlayed": 939,
+          "MatchesPlayed": 11,
+          "StatValueCount": 1,
+          "Rank": 83,
+          "ParticipantCountryCode": "NED",
+          "TeamName": "Udinese",
+          "Positions": [
+            73,
+            84,
+            107
+          ]
+        },
+        {
+          "ParticipantName": "Kian Fitz-Jim",
+          "ParticiantId": 1218556,
+          "TeamId": 9804,
+          "TeamColor": "#80110B",
+          "StatValue": 1.0,
+          "SubStatValue": 0.8,
+          "MinutesPlayed": 571,
+          "MatchesPlayed": 8,
+          "StatValueCount": 1,
+          "Rank": 86,
+          "ParticipantCountryCode": "NED",
+          "TeamName": "Torino",
+          "Positions": [
+            77,
+            66,
+            84
+          ]
+        },
+        {
+          "ParticipantName": "Vincent Sierro",
+          "ParticiantId": 634310,
+          "TeamId": 10167,
+          "TeamColor": "#000000",
+          "StatValue": 1.0,
+          "SubStatValue": 0.8,
+          "MinutesPlayed": 558,
+          "MatchesPlayed": 8,
+          "StatValueCount": 1,
+          "Rank": 86,
+          "ParticipantCountryCode": "SUI",
+          "TeamName": "Parma",
+          "Positions": [
+            75,
+            66
+          ]
+        },
+        {
+          "ParticipantName": "Ebenezer Akinsanmiro",
+          "ParticiantId": 1481909,
+          "TeamId": 6504,
+          "TeamColor": "#e10032",
+          "StatValue": 1.0,
+          "SubStatValue": 0.7,
+          "MinutesPlayed": 629,
+          "MatchesPlayed": 9,
+          "StatValueCount": 1,
+          "Rank": 88,
+          "ParticipantCountryCode": "NGA",
+          "TeamName": "Monza",
+          "Positions": [
+            66,
+            75
+          ]
+        },
+        {
+          "ParticipantName": "Manuel Akanji",
+          "ParticiantId": 521318,
+          "TeamId": 8636,
+          "TeamColor": "#010E80",
+          "StatValue": 1.0,
+          "SubStatValue": 0.7,
+          "MinutesPlayed": 818,
+          "MatchesPlayed": 10,
+          "StatValueCount": 1,
+          "Rank": 88,
+          "ParticipantCountryCode": "SUI",
+          "TeamName": "Internazionale",
+          "Positions": [
+            35
+          ]
+        },
+        {
+          "ParticipantName": "Mathías Olivera",
+          "ParticiantId": 729093,
+          "TeamId": 9875,
+          "TeamColor": "#12A0D7",
+          "StatValue": 1.0,
+          "SubStatValue": 0.7,
+          "MinutesPlayed": 514,
+          "MatchesPlayed": 9,
+          "StatValueCount": 1,
+          "Rank": 88,
+          "ParticipantCountryCode": "URU",
+          "TeamName": "Napoli",
+          "Positions": [
+            37,
+            38,
+            68,
+            78
+          ]
+        },
+        {
+          "ParticipantName": "Patrizio Masini",
+          "ParticiantId": 1189223,
+          "TeamId": 9891,
+          "TeamColor": "#d5a300",
+          "StatValue": 1.0,
+          "SubStatValue": 0.7,
+          "MinutesPlayed": 658,
+          "MatchesPlayed": 9,
+          "StatValueCount": 1,
+          "Rank": 88,
+          "ParticipantCountryCode": "ITA",
+          "TeamName": "Frosinone",
+          "Positions": [
+            64,
+            73
+          ]
+        },
+        {
+          "ParticipantName": "Richie Sagrado",
+          "ParticiantId": 1388039,
+          "TeamId": 7881,
+          "TeamColor": "#101010",
+          "StatValue": 1.0,
+          "SubStatValue": 0.7,
+          "MinutesPlayed": 272,
+          "MatchesPlayed": 6,
+          "StatValueCount": 1,
+          "Rank": 88,
+          "ParticipantCountryCode": "BEL",
+          "TeamName": "Venezia",
+          "Positions": [
+            79
+          ]
+        },
+        {
+          "ParticipantName": "Rolando Mandragora",
+          "ParticiantId": 577911,
+          "TeamId": 9804,
+          "TeamColor": "#80110B",
+          "StatValue": 1.0,
+          "SubStatValue": 0.7,
+          "MinutesPlayed": 502,
+          "MatchesPlayed": 8,
+          "StatValueCount": 1,
+          "Rank": 88,
+          "ParticipantCountryCode": "ITA",
+          "TeamName": "Torino",
+          "Positions": [
+            73,
+            64,
+            84
+          ]
+        },
+        {
+          "ParticipantName": "Zeki Çelik",
+          "ParticiantId": 867225,
+          "TeamId": 9885,
+          "TeamColor": "#000001",
+          "StatValue": 1.0,
+          "SubStatValue": 0.7,
+          "MinutesPlayed": 599,
+          "MatchesPlayed": 8,
+          "StatValueCount": 1,
+          "Rank": 88,
+          "ParticipantCountryCode": "TUR",
+          "TeamName": "Juventus",
+          "Positions": [
+            62,
+            33,
+            32,
+            38,
+            72
+          ]
+        },
+        {
+          "ParticipantName": "Anthony Oyono",
+          "ParticiantId": 1235421,
+          "TeamId": 9891,
+          "TeamColor": "#d5a300",
+          "StatValue": 1.0,
+          "SubStatValue": 0.6,
+          "MinutesPlayed": 803,
+          "MatchesPlayed": 10,
+          "StatValueCount": 1,
+          "Rank": 95,
+          "ParticipantCountryCode": "GAB",
+          "TeamName": "Frosinone",
+          "Positions": [
+            32
+          ]
+        },
+        {
+          "ParticipantName": "Davide Zappacosta",
+          "ParticiantId": 244811,
+          "TeamId": 8524,
+          "TeamColor": "#004ca6",
+          "StatValue": 1.0,
+          "SubStatValue": 0.6,
+          "MinutesPlayed": 648,
+          "MatchesPlayed": 9,
+          "StatValueCount": 1,
+          "Rank": 95,
+          "ParticipantCountryCode": "ITA",
+          "TeamName": "Atalanta",
+          "Positions": [
+            62,
+            68,
+            32,
+            38
+          ]
+        },
+        {
+          "ParticipantName": "Djed Spence",
+          "ParticiantId": 894803,
+          "TeamId": 8636,
+          "TeamColor": "#010E80",
+          "StatValue": 1.0,
+          "SubStatValue": 0.6,
+          "MinutesPlayed": 201,
+          "MatchesPlayed": 4,
+          "StatValueCount": 1,
+          "Rank": 95,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Internazionale",
+          "Positions": [
+            38,
+            32,
+            71,
+            62,
+            78,
+            68
+          ]
+        },
+        {
+          "ParticipantName": "Giovane Nascimento",
+          "ParticiantId": 1355574,
+          "TeamId": 9875,
+          "TeamColor": "#12A0D7",
+          "StatValue": 1.0,
+          "SubStatValue": 0.6,
+          "MinutesPlayed": 114,
+          "MatchesPlayed": 5,
+          "StatValueCount": 1,
+          "Rank": 95,
+          "ParticipantCountryCode": "BRA",
+          "TeamName": "Napoli",
+          "Positions": [
+            104,
+            84,
+            103
+          ]
+        },
+        {
+          "ParticipantName": "Gustav Isaksen",
+          "ParticiantId": 1016093,
+          "TeamId": 8543,
+          "TeamColor": "#75acd4",
+          "StatValue": 1.0,
+          "SubStatValue": 0.6,
+          "MinutesPlayed": 649,
+          "MatchesPlayed": 11,
+          "StatValueCount": 1,
+          "Rank": 95,
+          "ParticipantCountryCode": "DEN",
+          "TeamName": "Lazio",
+          "Positions": [
+            103,
+            72
+          ]
+        },
+        {
+          "ParticipantName": "Raoul Bellanova",
+          "ParticiantId": 902651,
+          "TeamId": 8524,
+          "TeamColor": "#004ca6",
+          "StatValue": 1.0,
+          "SubStatValue": 0.6,
+          "MinutesPlayed": 468,
+          "MatchesPlayed": 7,
+          "StatValueCount": 1,
+          "Rank": 95,
+          "ParticipantCountryCode": "ITA",
+          "TeamName": "Atalanta",
+          "Positions": [
+            62,
+            32
+          ]
+        },
+        {
+          "ParticipantName": "Ridgeciano Haps",
+          "ParticiantId": 414232,
+          "TeamId": 7881,
+          "TeamColor": "#101010",
+          "StatValue": 1.0,
+          "SubStatValue": 0.6,
+          "MinutesPlayed": 433,
+          "MatchesPlayed": 8,
+          "StatValueCount": 1,
+          "Rank": 95,
+          "ParticipantCountryCode": "SUR",
+          "TeamName": "Venezia",
+          "Positions": [
+            79,
+            38
+          ]
+        },
+        {
+          "ParticipantName": "Adam Obert",
+          "ParticiantId": 1289961,
+          "TeamId": 8529,
+          "TeamColor": "#B51F2B",
+          "StatValue": 1.0,
+          "SubStatValue": 0.5,
+          "MinutesPlayed": 891,
+          "MatchesPlayed": 10,
+          "StatValueCount": 1,
+          "Rank": 102,
+          "ParticipantCountryCode": "SVK",
+          "TeamName": "Cagliari",
+          "Positions": [
+            38,
+            79,
+            36,
+            59
+          ]
+        },
+        {
+          "ParticipantName": "Alessio Cacciamani",
+          "ParticiantId": 1746591,
+          "TeamId": 9804,
+          "TeamColor": "#80110B",
+          "StatValue": 1.0,
+          "SubStatValue": 0.5,
+          "MinutesPlayed": 746,
+          "MatchesPlayed": 10,
+          "StatValueCount": 1,
+          "Rank": 102,
+          "ParticipantCountryCode": "ITA",
+          "TeamName": "Torino",
+          "Positions": [
+            79,
+            68
+          ]
+        },
+        {
+          "ParticipantName": "Alexis Saelemaekers",
+          "ParticiantId": 921341,
+          "TeamId": 8564,
+          "TeamColor": "#CF2C27",
+          "StatValue": 1.0,
+          "SubStatValue": 0.5,
+          "MinutesPlayed": 185,
+          "MatchesPlayed": 4,
+          "StatValueCount": 1,
+          "Rank": 102,
+          "ParticipantCountryCode": "BEL",
+          "TeamName": "Milan",
+          "Positions": [
+            71,
+            83,
+            86
+          ]
+        },
+        {
+          "ParticipantName": "Antonio Vergara",
+          "ParticiantId": 1320863,
+          "TeamId": 9875,
+          "TeamColor": "#12A0D7",
+          "StatValue": 1.0,
+          "SubStatValue": 0.5,
+          "MinutesPlayed": 271,
+          "MatchesPlayed": 7,
+          "StatValueCount": 1,
+          "Rank": 102,
+          "ParticipantCountryCode": "ITA",
+          "TeamName": "Napoli",
+          "Positions": [
+            84,
+            74,
+            103
+          ]
+        },
+        {
+          "ParticipantName": "Djibril Sow",
+          "ParticiantId": 707970,
+          "TeamId": 10233,
+          "TeamColor": "#CB1111",
+          "StatValue": 1.0,
+          "SubStatValue": 0.5,
+          "MinutesPlayed": 327,
+          "MatchesPlayed": 7,
+          "StatValueCount": 1,
+          "Rank": 102,
+          "ParticipantCountryCode": "SUI",
+          "TeamName": "Genoa",
+          "Positions": [
+            77,
+            66,
+            83,
+            78
+          ]
+        },
+        {
+          "ParticipantName": "Fikayo Tomori",
+          "ParticiantId": 749662,
+          "TeamId": 8564,
+          "TeamColor": "#CF2C27",
+          "StatValue": 1.0,
+          "SubStatValue": 0.5,
+          "MinutesPlayed": 124,
+          "MatchesPlayed": 3,
+          "StatValueCount": 1,
+          "Rank": 102,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Milan",
+          "Positions": [
+            33,
+            32
+          ]
+        },
+        {
+          "ParticipantName": "Francesco Pio Esposito",
+          "ParticiantId": 1367618,
+          "TeamId": 8636,
+          "TeamColor": "#010E80",
+          "StatValue": 1.0,
+          "SubStatValue": 0.5,
+          "MinutesPlayed": 579,
+          "MatchesPlayed": 11,
+          "StatValueCount": 1,
+          "Rank": 102,
+          "ParticipantCountryCode": "ITA",
+          "TeamName": "Internazionale",
+          "Positions": [
+            106
+          ]
+        },
+        {
+          "ParticipantName": "Giovanni Simeone",
+          "ParticiantId": 469615,
+          "TeamId": 9804,
+          "TeamColor": "#80110B",
+          "StatValue": 1.0,
+          "SubStatValue": 0.5,
+          "MinutesPlayed": 832,
+          "MatchesPlayed": 11,
+          "StatValueCount": 1,
+          "Rank": 102,
+          "ParticipantCountryCode": "ARG",
+          "TeamName": "Torino",
+          "Positions": [
+            104
+          ]
+        },
+        {
+          "ParticipantName": "Manuel Locatelli",
+          "ParticiantId": 624166,
+          "TeamId": 9885,
+          "TeamColor": "#000001",
+          "StatValue": 1.0,
+          "SubStatValue": 0.5,
+          "MinutesPlayed": 270,
+          "MatchesPlayed": 3,
+          "StatValueCount": 1,
+          "Rank": 102,
+          "ParticipantCountryCode": "ITA",
+          "TeamName": "Juventus",
+          "Positions": [
+            64,
+            75
+          ]
+        },
+        {
+          "ParticipantName": "Máximo Perrone",
+          "ParticiantId": 1336582,
+          "TeamId": 10171,
+          "TeamColor": "#005ea9",
+          "StatValue": 1.0,
+          "SubStatValue": 0.5,
+          "MinutesPlayed": 592,
+          "MatchesPlayed": 11,
+          "StatValueCount": 1,
+          "Rank": 102,
+          "ParticipantCountryCode": "ARG",
+          "TeamName": "Como",
+          "Positions": [
+            64
+          ]
+        },
+        {
+          "ParticipantName": "Unai Gómez",
+          "ParticiantId": 1436270,
+          "TeamId": 8600,
+          "TeamColor": "#101010",
+          "StatValue": 1.0,
+          "SubStatValue": 0.5,
+          "MinutesPlayed": 357,
+          "MatchesPlayed": 10,
+          "StatValueCount": 1,
+          "Rank": 102,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Udinese",
+          "Positions": [
+            85,
+            105,
+            83,
+            87
+          ]
+        },
+        {
+          "ParticipantName": "Vasilije Adžić",
+          "ParticiantId": 1382375,
+          "TeamId": 7943,
+          "TeamColor": "#009A44",
+          "StatValue": 1.0,
+          "SubStatValue": 0.5,
+          "MinutesPlayed": 447,
+          "MatchesPlayed": 9,
+          "StatValueCount": 1,
+          "Rank": 102,
+          "ParticipantCountryCode": "MNE",
+          "TeamName": "Sassuolo",
+          "Positions": [
+            73,
+            85
+          ]
+        },
+        {
+          "ParticipantName": "Gustavo Varela",
+          "ParticiantId": 1585676,
+          "TeamId": 6504,
+          "TeamColor": "#e10032",
+          "StatValue": 1.0,
+          "SubStatValue": 0.4,
+          "MinutesPlayed": 850,
+          "MatchesPlayed": 10,
+          "StatValueCount": 1,
+          "Rank": 114,
+          "ParticipantCountryCode": "POR",
+          "TeamName": "Monza",
+          "Positions": [
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Jacopo Fazzini",
+          "ParticiantId": 1329487,
+          "TeamId": 8529,
+          "TeamColor": "#B51F2B",
+          "StatValue": 1.0,
+          "SubStatValue": 0.4,
+          "MinutesPlayed": 336,
+          "MatchesPlayed": 7,
+          "StatValueCount": 1,
+          "Rank": 114,
+          "ParticipantCountryCode": "ITA",
+          "TeamName": "Cagliari",
+          "Positions": [
+            87,
+            78,
+            86
+          ]
+        },
+        {
+          "ParticipantName": "Jens Odgaard",
+          "ParticiantId": 689680,
+          "TeamId": 9857,
+          "TeamColor": "#102880",
+          "StatValue": 1.0,
+          "SubStatValue": 0.4,
+          "MinutesPlayed": 547,
+          "MatchesPlayed": 9,
+          "StatValueCount": 1,
+          "Rank": 114,
+          "ParticipantCountryCode": "DEN",
+          "TeamName": "Bologna",
+          "Positions": [
+            85,
+            105
+          ]
+        },
+        {
+          "ParticipantName": "Marco Brescianini",
+          "ParticiantId": 950596,
+          "TeamId": 8535,
+          "TeamColor": "#5F259F",
+          "StatValue": 1.0,
+          "SubStatValue": 0.4,
+          "MinutesPlayed": 430,
+          "MatchesPlayed": 9,
+          "StatValueCount": 1,
+          "Rank": 114,
+          "ParticipantCountryCode": "ITA",
+          "TeamName": "Fiorentina",
+          "Positions": [
+            77,
+            67,
+            86
+          ]
+        },
+        {
+          "ParticipantName": "Simone Cinquegrano",
+          "ParticiantId": 1735847,
+          "TeamId": 7943,
+          "TeamColor": "#009A44",
+          "StatValue": 1.0,
+          "SubStatValue": 0.4,
+          "MinutesPlayed": 609,
+          "MatchesPlayed": 9,
+          "StatValueCount": 1,
+          "Rank": 114,
+          "ParticipantCountryCode": "ITA",
+          "TeamName": "Sassuolo",
+          "Positions": [
+            32
+          ]
+        },
+        {
+          "ParticipantName": "Strahinja Pavlović",
+          "ParticiantId": 1048023,
+          "TeamId": 8564,
+          "TeamColor": "#CF2C27",
+          "StatValue": 1.0,
+          "SubStatValue": 0.4,
+          "MinutesPlayed": 900,
+          "MatchesPlayed": 10,
+          "StatValueCount": 1,
+          "Rank": 114,
+          "ParticipantCountryCode": "SRB",
+          "TeamName": "Milan",
+          "Positions": [
+            37
+          ]
+        },
+        {
+          "ParticipantName": "Andrea Pinamonti",
+          "ParticiantId": 750030,
+          "TeamId": 8543,
+          "TeamColor": "#75acd4",
+          "StatValue": 1.0,
+          "SubStatValue": 0.3,
+          "MinutesPlayed": 259,
+          "MatchesPlayed": 9,
+          "StatValueCount": 1,
+          "Rank": 120,
+          "ParticipantCountryCode": "ITA",
+          "TeamName": "Lazio",
+          "Positions": [
+            105
+          ]
+        },
+        {
+          "ParticipantName": "Gabriele Bracaglia",
+          "ParticiantId": 1396091,
+          "TeamId": 9891,
+          "TeamColor": "#d5a300",
+          "StatValue": 1.0,
+          "SubStatValue": 0.3,
+          "MinutesPlayed": 766,
+          "MatchesPlayed": 10,
+          "StatValueCount": 1,
+          "Rank": 120,
+          "ParticipantCountryCode": "ITA",
+          "TeamName": "Frosinone",
+          "Positions": [
+            38,
+            37
+          ]
+        },
+        {
+          "ParticipantName": "Henrikh Mkhitaryan",
+          "ParticiantId": 73167,
+          "TeamId": 8636,
+          "TeamColor": "#010E80",
+          "StatValue": 1.0,
+          "SubStatValue": 0.3,
+          "MinutesPlayed": 277,
+          "MatchesPlayed": 6,
+          "StatValueCount": 1,
+          "Rank": 120,
+          "ParticipantCountryCode": "ARM",
+          "TeamName": "Internazionale",
+          "Positions": [
+            77
+          ]
+        },
+        {
+          "ParticipantName": "Mikael Egill Ellertsson",
+          "ParticiantId": 942193,
+          "TeamId": 10233,
+          "TeamColor": "#CB1111",
+          "StatValue": 1.0,
+          "SubStatValue": 0.3,
+          "MinutesPlayed": 922,
+          "MatchesPlayed": 11,
+          "StatValueCount": 1,
+          "Rank": 120,
+          "ParticipantCountryCode": "ISL",
+          "TeamName": "Genoa",
+          "Positions": [
+            62,
+            77,
+            68,
+            72,
+            38
+          ]
+        },
+        {
+          "ParticipantName": "Milutin Osmajić",
+          "ParticiantId": 936603,
+          "TeamId": 10233,
+          "TeamColor": "#CB1111",
+          "StatValue": 1.0,
+          "SubStatValue": 0.3,
+          "MinutesPlayed": 825,
+          "MatchesPlayed": 10,
+          "StatValueCount": 1,
+          "Rank": 120,
+          "ParticipantCountryCode": "MNE",
+          "TeamName": "Genoa",
+          "Positions": [
+            104,
+            103
+          ]
+        },
+        {
+          "ParticipantName": "Andrea Cambiaso",
+          "ParticiantId": 1078846,
+          "TeamId": 9885,
+          "TeamColor": "#000001",
+          "StatValue": 1.0,
+          "SubStatValue": 0.2,
+          "MinutesPlayed": 208,
+          "MatchesPlayed": 7,
+          "StatValueCount": 1,
+          "Rank": 125,
+          "ParticipantCountryCode": "ITA",
+          "TeamName": "Juventus",
+          "Positions": [
+            68,
+            38,
+            78,
+            62,
+            72
+          ]
+        },
+        {
+          "ParticipantName": "Boulaye Dia",
+          "ParticiantId": 972120,
+          "TeamId": 8543,
+          "TeamColor": "#75acd4",
+          "StatValue": 1.0,
+          "SubStatValue": 0.2,
+          "MinutesPlayed": 159,
+          "MatchesPlayed": 2,
+          "StatValueCount": 1,
+          "Rank": 125,
+          "ParticipantCountryCode": "SEN",
+          "TeamName": "Lazio",
+          "Positions": [
+            105
+          ]
+        },
+        {
+          "ParticipantName": "Daniele Ghilardi",
+          "ParticiantId": 1386006,
+          "TeamId": 8686,
+          "TeamColor": "#96092B",
+          "StatValue": 1.0,
+          "SubStatValue": 0.2,
+          "MinutesPlayed": 253,
+          "MatchesPlayed": 8,
+          "StatValueCount": 1,
+          "Rank": 125,
+          "ParticipantCountryCode": "ITA",
+          "TeamName": "Roma",
+          "Positions": [
+            33
+          ]
+        },
+        {
+          "ParticipantName": "Danilho Doekhi",
+          "ParticiantId": 724196,
+          "TeamId": 8543,
+          "TeamColor": "#75acd4",
+          "StatValue": 1.0,
+          "SubStatValue": 0.2,
+          "MinutesPlayed": 323,
+          "MatchesPlayed": 4,
+          "StatValueCount": 1,
+          "Rank": 125,
+          "ParticipantCountryCode": "NED",
+          "TeamName": "Lazio",
+          "Positions": [
+            33
+          ]
+        },
+        {
+          "ParticipantName": "El Bilal Touré",
+          "ParticiantId": 1054114,
+          "TeamId": 10167,
+          "TeamColor": "#000000",
+          "StatValue": 1.0,
+          "SubStatValue": 0.2,
+          "MinutesPlayed": 832,
+          "MatchesPlayed": 11,
+          "StatValueCount": 1,
+          "Rank": 125,
+          "ParticipantCountryCode": "MLI",
+          "TeamName": "Parma",
+          "Positions": [
+            88,
+            115,
+            86
+          ]
+        },
+        {
+          "ParticipantName": "Gianluca Gaetano",
+          "ParticiantId": 1012842,
+          "TeamId": 8524,
+          "TeamColor": "#004ca6",
+          "StatValue": 1.0,
+          "SubStatValue": 0.2,
+          "MinutesPlayed": 452,
+          "MatchesPlayed": 8,
+          "StatValueCount": 1,
+          "Rank": 125,
+          "ParticipantCountryCode": "ITA",
+          "TeamName": "Atalanta",
+          "Positions": [
+            75,
+            64,
+            86
+          ]
+        },
+        {
+          "ParticipantName": "Lassana Coulibaly",
+          "ParticiantId": 664587,
+          "TeamId": 9888,
+          "TeamColor": "#e12300",
+          "StatValue": 1.0,
+          "SubStatValue": 0.2,
+          "MinutesPlayed": 599,
+          "MatchesPlayed": 8,
+          "StatValueCount": 1,
+          "Rank": 125,
+          "ParticipantCountryCode": "MLI",
+          "TeamName": "Lecce",
+          "Positions": [
+            85,
+            73,
+            66,
+            83
+          ]
+        },
+        {
+          "ParticipantName": "Mathis Mout",
+          "ParticiantId": 1879542,
+          "TeamId": 6504,
+          "TeamColor": "#e10032",
+          "StatValue": 1.0,
+          "SubStatValue": 0.2,
+          "MinutesPlayed": 256,
+          "MatchesPlayed": 8,
+          "StatValueCount": 1,
+          "Rank": 125,
+          "ParticipantCountryCode": "ITA",
+          "TeamName": "Monza",
+          "Positions": [
+            74,
+            66
+          ]
+        },
+        {
+          "ParticipantName": "Moise Kean",
+          "ParticiantId": 747926,
+          "TeamId": 10171,
+          "TeamColor": "#005ea9",
+          "StatValue": 1.0,
+          "SubStatValue": 0.2,
+          "MinutesPlayed": 160,
+          "MatchesPlayed": 4,
+          "StatValueCount": 1,
+          "Rank": 125,
+          "ParticipantCountryCode": "ITA",
+          "TeamName": "Como",
+          "Positions": [
+            104
+          ]
+        },
+        {
+          "ParticipantName": "Pasquale Mazzocchi",
+          "ParticiantId": 675327,
+          "TeamId": 7881,
+          "TeamColor": "#101010",
+          "StatValue": 1.0,
+          "SubStatValue": 0.2,
+          "MinutesPlayed": 274,
+          "MatchesPlayed": 5,
+          "StatValueCount": 1,
+          "Rank": 125,
+          "ParticipantCountryCode": "ITA",
+          "TeamName": "Venezia",
+          "Positions": [
+            62,
+            79
+          ]
+        },
+        {
+          "ParticipantName": "Pontus Almqvist",
+          "ParticiantId": 822589,
+          "TeamId": 10167,
+          "TeamColor": "#000000",
+          "StatValue": 1.0,
+          "SubStatValue": 0.2,
+          "MinutesPlayed": 98,
+          "MatchesPlayed": 7,
+          "StatValueCount": 1,
+          "Rank": 125,
+          "ParticipantCountryCode": "SWE",
+          "TeamName": "Parma",
+          "Positions": [
+            71
+          ]
+        },
+        {
+          "ParticipantName": "Radu Drăgușin",
+          "ParticiantId": 1203661,
+          "TeamId": 8535,
+          "TeamColor": "#5F259F",
+          "StatValue": 1.0,
+          "SubStatValue": 0.2,
+          "MinutesPlayed": 990,
+          "MatchesPlayed": 11,
+          "StatValueCount": 1,
+          "Rank": 125,
+          "ParticipantCountryCode": "ROU",
+          "TeamName": "Fiorentina",
+          "Positions": [
+            34
+          ]
+        },
+        {
+          "ParticipantName": "Simon Sohm",
+          "ParticiantId": 975242,
+          "TeamId": 7881,
+          "TeamColor": "#101010",
+          "StatValue": 1.0,
+          "SubStatValue": 0.2,
+          "MinutesPlayed": 738,
+          "MatchesPlayed": 10,
+          "StatValueCount": 1,
+          "Rank": 125,
+          "ParticipantCountryCode": "SUI",
+          "TeamName": "Venezia",
+          "Positions": [
+            77,
+            85,
+            64
+          ]
+        },
+        {
+          "ParticipantName": "Amir Rrahmani",
+          "ParticiantId": 544693,
+          "TeamId": 9875,
+          "TeamColor": "#12A0D7",
+          "StatValue": 1.0,
+          "SubStatValue": 0.1,
+          "MinutesPlayed": 810,
+          "MatchesPlayed": 10,
+          "StatValueCount": 1,
+          "Rank": 138,
+          "ParticipantCountryCode": "KVX",
+          "TeamName": "Napoli",
+          "Positions": [
+            35
+          ]
+        },
+        {
+          "ParticipantName": "Costantino Favasuli",
+          "ParticiantId": 1403328,
+          "TeamId": 9875,
+          "TeamColor": "#12A0D7",
+          "StatValue": 1.0,
+          "SubStatValue": 0.1,
+          "MinutesPlayed": 62,
+          "MatchesPlayed": 2,
+          "StatValueCount": 1,
+          "Rank": 138,
+          "ParticipantCountryCode": "ITA",
+          "TeamName": "Napoli",
+          "Positions": [
+            62,
+            71,
+            37
+          ]
+        },
+        {
+          "ParticipantName": "Eray Cömert",
+          "ParticiantId": 705484,
+          "TeamId": 9804,
+          "TeamColor": "#80110B",
+          "StatValue": 1.0,
+          "SubStatValue": 0.1,
+          "MinutesPlayed": 315,
+          "MatchesPlayed": 4,
+          "StatValueCount": 1,
+          "Rank": 138,
+          "ParticipantCountryCode": "SUI",
+          "TeamName": "Torino",
+          "Positions": [
+            36
+          ]
+        },
+        {
+          "ParticipantName": "Fisayo Dele-Bashiru",
+          "ParticiantId": 1091907,
+          "TeamId": 8543,
+          "TeamColor": "#75acd4",
+          "StatValue": 1.0,
+          "SubStatValue": 0.1,
+          "MinutesPlayed": 233,
+          "MatchesPlayed": 7,
+          "StatValueCount": 1,
+          "Rank": 138,
+          "ParticipantCountryCode": "NGA",
+          "TeamName": "Lazio",
+          "Positions": [
+            73
+          ]
+        },
+        {
+          "ParticipantName": "Foe Ondoa",
+          "ParticiantId": 1577900,
+          "TeamId": 6504,
+          "TeamColor": "#e10032",
+          "StatValue": 1.0,
+          "SubStatValue": 0.1,
+          "MinutesPlayed": 526,
+          "MatchesPlayed": 8,
+          "StatValueCount": 1,
+          "Rank": 138,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Monza",
+          "Positions": [
+            74,
+            64,
+            85
+          ]
+        },
+        {
+          "ParticipantName": "Nesta Elphege",
+          "ParticiantId": 1460253,
+          "TeamId": 10167,
+          "TeamColor": "#000000",
+          "StatValue": 1.0,
+          "SubStatValue": 0.1,
+          "MinutesPlayed": 235,
+          "MatchesPlayed": 7,
+          "StatValueCount": 1,
+          "Rank": 138,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Parma",
+          "Positions": [
+            104
+          ]
+        },
+        {
+          "ParticipantName": "Olaf Gorter",
+          "ParticiantId": 1414124,
+          "TeamId": 9888,
+          "TeamColor": "#e12300",
+          "StatValue": 1.0,
+          "SubStatValue": 0.1,
+          "MinutesPlayed": 195,
+          "MatchesPlayed": 4,
+          "StatValueCount": 1,
+          "Rank": 138,
+          "ParticipantCountryCode": "NED",
+          "TeamName": "Lecce",
+          "Positions": [
+            77
+          ]
+        },
+        {
+          "ParticipantName": "Tiago Gabriel",
+          "ParticiantId": 1574492,
+          "TeamId": 9888,
+          "TeamColor": "#e12300",
+          "StatValue": 1.0,
+          "SubStatValue": 0.1,
+          "MinutesPlayed": 751,
+          "MatchesPlayed": 10,
+          "StatValueCount": 1,
+          "Rank": 138,
+          "ParticipantCountryCode": "POR",
+          "TeamName": "Lecce",
+          "Positions": [
+            36
+          ]
+        },
+        {
+          "ParticipantName": "Vakoun Issouf Bayo",
+          "ParticiantId": 644738,
+          "TeamId": 8600,
+          "TeamColor": "#101010",
+          "StatValue": 1.0,
+          "SubStatValue": 0.1,
+          "MinutesPlayed": 94,
+          "MatchesPlayed": 5,
+          "StatValueCount": 1,
+          "Rank": 138,
+          "ParticipantCountryCode": "CIV",
+          "TeamName": "Udinese",
+          "Positions": [
+            105,
+            86
+          ]
+        },
+        {
+          "ParticipantName": "Beto",
+          "ParticiantId": 1079485,
+          "TeamId": 8535,
+          "TeamColor": "#5F259F",
+          "StatValue": 1.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 199,
+          "MatchesPlayed": 9,
+          "StatValueCount": 1,
+          "Rank": 147,
+          "ParticipantCountryCode": "GNB",
+          "TeamName": "Fiorentina",
+          "Positions": [
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Fedde Leysen",
+          "ParticiantId": 1203195,
+          "TeamId": 7943,
+          "TeamColor": "#009A44",
+          "StatValue": 1.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 402,
+          "MatchesPlayed": 6,
+          "StatValueCount": 1,
+          "Rank": 147,
+          "ParticipantCountryCode": "BEL",
+          "TeamName": "Sassuolo",
+          "Positions": [
+            37
+          ]
+        },
+        {
+          "ParticipantName": "Federico Gatti",
+          "ParticiantId": 1189288,
+          "TeamId": 9885,
+          "TeamColor": "#000001",
+          "StatValue": 1.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 183,
+          "MatchesPlayed": 5,
+          "StatValueCount": 1,
+          "Rank": 147,
+          "ParticipantCountryCode": "ITA",
+          "TeamName": "Juventus",
+          "Positions": [
+            34
+          ]
+        },
+        {
+          "ParticipantName": "Wisdom Amey",
+          "ParticiantId": 1250568,
+          "TeamId": 9891,
+          "TeamColor": "#d5a300",
+          "StatValue": 1.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 24,
+          "MatchesPlayed": 4,
+          "StatValueCount": 1,
+          "Rank": 147,
+          "ParticipantCountryCode": "ITA",
+          "TeamName": "Frosinone",
+          "Positions": [
+            34
+          ]
+        }
+      ],
+      "StatFormat": "number",
+      "SubstatFormat": "fraction",
+      "StatDecimals": 0,
+      "SubstatDecimals": 1,
+      "Order": 2,
+      "Category": "Top Stat",
+      "LocalizedCategoryId": "top_stats"
+    }
+  ],
+  "LeagueName": "Serie A"
+}

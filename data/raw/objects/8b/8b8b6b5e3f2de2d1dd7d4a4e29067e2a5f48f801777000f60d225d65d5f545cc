@@ -1,0 +1,5800 @@
+{
+  "TopLists": [
+    {
+      "StatName": "expected_goals_per_90",
+      "Title": "Expected goals (xG) per 90",
+      "Subtitle": "Goals per 90",
+      "LocalizedTitleId": "expected_goals_per_90",
+      "LocalizedSubtitleId": "goals_per_90_title",
+      "StatList": [
+        {
+          "ParticipantName": "Raphinha",
+          "ParticiantId": 696679,
+          "TeamId": 8634,
+          "TeamColor": "#971e48",
+          "StatValue": 1.24,
+          "SubStatValue": 1.66,
+          "MinutesPlayed": 813,
+          "MatchesPlayed": 11,
+          "StatValueCount": 11,
+          "Rank": 1,
+          "ParticipantCountryCode": "BRA",
+          "TeamName": "Barcelona",
+          "Positions": [
+            87,
+            115,
+            85,
+            83,
+            78
+          ]
+        },
+        {
+          "ParticipantName": "Kylian Mbappé",
+          "ParticiantId": 701154,
+          "TeamId": 8633,
+          "TeamColor": "#085098",
+          "StatValue": 1.22,
+          "SubStatValue": 1.09,
+          "MinutesPlayed": 1073,
+          "MatchesPlayed": 12,
+          "StatValueCount": 12,
+          "Rank": 2,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Real Madrid",
+          "Positions": [
+            115,
+            87
+          ]
+        },
+        {
+          "ParticipantName": "Karim Adeyemi",
+          "ParticiantId": 959594,
+          "TeamId": 8634,
+          "TeamColor": "#971e48",
+          "StatValue": 0.96,
+          "SubStatValue": 0.43,
+          "MinutesPlayed": 422,
+          "MatchesPlayed": 12,
+          "StatValueCount": 7,
+          "Rank": 3,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "Barcelona",
+          "Positions": [
+            84,
+            103,
+            87,
+            104
+          ]
+        },
+        {
+          "ParticipantName": "Jonathan David",
+          "ParticiantId": 939569,
+          "TeamId": 9906,
+          "TeamColor": "#C63527",
+          "StatValue": 0.82,
+          "SubStatValue": 0.82,
+          "MinutesPlayed": 330,
+          "MatchesPlayed": 7,
+          "StatValueCount": 5,
+          "Rank": 4,
+          "ParticipantCountryCode": "CAN",
+          "TeamName": "Atlético Madrid",
+          "Positions": [
+            105
+          ]
+        },
+        {
+          "ParticipantName": "Orri Óskarsson",
+          "ParticiantId": 1097229,
+          "TeamId": 8560,
+          "TeamColor": "#0056B3",
+          "StatValue": 0.82,
+          "SubStatValue": 0.61,
+          "MinutesPlayed": 595,
+          "MatchesPlayed": 10,
+          "StatValueCount": 8,
+          "Rank": 5,
+          "ParticipantCountryCode": "ISL",
+          "TeamName": "Real Sociedad",
+          "Positions": [
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Etta Eyong",
+          "ParticiantId": 1392779,
+          "TeamId": 8581,
+          "TeamColor": "#335686",
+          "StatValue": 0.77,
+          "SubStatValue": 0.4,
+          "MinutesPlayed": 226,
+          "MatchesPlayed": 7,
+          "StatValueCount": 5,
+          "Rank": 6,
+          "ParticipantCountryCode": "CMR",
+          "TeamName": "Levante",
+          "Positions": [
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Yassir Zabiri",
+          "ParticiantId": 1640985,
+          "TeamId": 8696,
+          "TeamColor": "#2D8E2D",
+          "StatValue": 0.72,
+          "SubStatValue": 1.01,
+          "MinutesPlayed": 802,
+          "MatchesPlayed": 12,
+          "StatValueCount": 10,
+          "Rank": 7,
+          "ParticipantCountryCode": "MAR",
+          "TeamName": "Racing de Santander",
+          "Positions": [
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Lamine Yamal",
+          "ParticiantId": 1467236,
+          "TeamId": 8634,
+          "TeamColor": "#971e48",
+          "StatValue": 0.72,
+          "SubStatValue": 0.9,
+          "MinutesPlayed": 995,
+          "MatchesPlayed": 12,
+          "StatValueCount": 12,
+          "Rank": 8,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Barcelona",
+          "Positions": [
+            83
+          ]
+        },
+        {
+          "ParticipantName": "Gabriel Jesus",
+          "ParticiantId": 576165,
+          "TeamId": 8634,
+          "TeamColor": "#971e48",
+          "StatValue": 0.71,
+          "SubStatValue": 1.19,
+          "MinutesPlayed": 227,
+          "MatchesPlayed": 7,
+          "StatValueCount": 4,
+          "Rank": 9,
+          "ParticipantCountryCode": "BRA",
+          "TeamName": "Barcelona",
+          "Positions": [
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Ante Budimir",
+          "ParticiantId": 251269,
+          "TeamId": 8371,
+          "TeamColor": "#af1428",
+          "StatValue": 0.68,
+          "SubStatValue": 0.77,
+          "MinutesPlayed": 930,
+          "MatchesPlayed": 12,
+          "StatValueCount": 11,
+          "Rank": 10,
+          "ParticipantCountryCode": "CRO",
+          "TeamName": "Osasuna",
+          "Positions": [
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Andrés Martin",
+          "ParticiantId": 899195,
+          "TeamId": 8696,
+          "TeamColor": "#2D8E2D",
+          "StatValue": 0.67,
+          "SubStatValue": 0.24,
+          "MinutesPlayed": 380,
+          "MatchesPlayed": 6,
+          "StatValueCount": 5,
+          "Rank": 11,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Racing de Santander",
+          "Positions": [
+            83
+          ]
+        },
+        {
+          "ParticipantName": "Georges Mikautadze",
+          "ParticiantId": 1117069,
+          "TeamId": 10205,
+          "TeamColor": "#e19d00",
+          "StatValue": 0.65,
+          "SubStatValue": 0.41,
+          "MinutesPlayed": 664,
+          "MatchesPlayed": 12,
+          "StatValueCount": 11,
+          "Rank": 12,
+          "ParticipantCountryCode": "GEO",
+          "TeamName": "Villarreal",
+          "Positions": [
+            106
+          ]
+        },
+        {
+          "ParticipantName": "Marcos Fernández",
+          "ParticiantId": 1407741,
+          "TeamId": 8558,
+          "TeamColor": "#1954B2",
+          "StatValue": 0.55,
+          "SubStatValue": 0.37,
+          "MinutesPlayed": 244,
+          "MatchesPlayed": 10,
+          "StatValueCount": 7,
+          "Rank": 13,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Espanyol",
+          "Positions": [
+            105
+          ]
+        },
+        {
+          "ParticipantName": "Ayoze Pérez",
+          "ParticiantId": 479020,
+          "TeamId": 10205,
+          "TeamColor": "#e19d00",
+          "StatValue": 0.54,
+          "SubStatValue": 0.14,
+          "MinutesPlayed": 649,
+          "MatchesPlayed": 12,
+          "StatValueCount": 9,
+          "Rank": 14,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Villarreal",
+          "Positions": [
+            104
+          ]
+        },
+        {
+          "ParticipantName": "Fer Niño",
+          "ParticiantId": 1127224,
+          "TeamId": 10268,
+          "TeamColor": "#00662D",
+          "StatValue": 0.53,
+          "SubStatValue": 0.69,
+          "MinutesPlayed": 786,
+          "MatchesPlayed": 12,
+          "StatValueCount": 10,
+          "Rank": 15,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Elche",
+          "Positions": [
+            104
+          ]
+        },
+        {
+          "ParticipantName": "Pierre-Emerick Aubameyang",
+          "ParticiantId": 150565,
+          "TeamId": 9783,
+          "TeamColor": "#00599D",
+          "StatValue": 0.48,
+          "SubStatValue": 0.72,
+          "MinutesPlayed": 626,
+          "MatchesPlayed": 9,
+          "StatValueCount": 7,
+          "Rank": 16,
+          "ParticipantCountryCode": "GAB",
+          "TeamName": "Deportivo A Coruña",
+          "Positions": [
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Oihan Sancet",
+          "ParticiantId": 950545,
+          "TeamId": 8315,
+          "TeamColor": "#E2001A",
+          "StatValue": 0.48,
+          "SubStatValue": 0.17,
+          "MinutesPlayed": 541,
+          "MatchesPlayed": 8,
+          "StatValueCount": 7,
+          "Rank": 17,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Athletic Club",
+          "Positions": [
+            85
+          ]
+        },
+        {
+          "ParticipantName": "Pablo Durán",
+          "ParticiantId": 1322858,
+          "TeamId": 9910,
+          "TeamColor": "#67ade0",
+          "StatValue": 0.47,
+          "SubStatValue": 0.35,
+          "MinutesPlayed": 511,
+          "MatchesPlayed": 9,
+          "StatValueCount": 6,
+          "Rank": 18,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Celta de Vigo",
+          "Positions": [
+            105,
+            103
+          ]
+        },
+        {
+          "ParticipantName": "Vinícius Júnior",
+          "ParticiantId": 846033,
+          "TeamId": 8633,
+          "TeamColor": "#085098",
+          "StatValue": 0.47,
+          "SubStatValue": 0.15,
+          "MinutesPlayed": 585,
+          "MatchesPlayed": 8,
+          "StatValueCount": 8,
+          "Rank": 19,
+          "ParticipantCountryCode": "BRA",
+          "TeamName": "Real Madrid",
+          "Positions": [
+            87,
+            106
+          ]
+        },
+        {
+          "ParticipantName": "Adrián Niño",
+          "ParticiantId": 1403695,
+          "TeamId": 9864,
+          "TeamColor": "#518EC7",
+          "StatValue": 0.46,
+          "SubStatValue": 0.98,
+          "MinutesPlayed": 460,
+          "MatchesPlayed": 8,
+          "StatValueCount": 8,
+          "Rank": 20,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Málaga",
+          "Positions": [
+            104
+          ]
+        },
+        {
+          "ParticipantName": "Fermín López",
+          "ParticiantId": 1404415,
+          "TeamId": 8634,
+          "TeamColor": "#971e48",
+          "StatValue": 0.46,
+          "SubStatValue": 0.81,
+          "MinutesPlayed": 776,
+          "MatchesPlayed": 11,
+          "StatValueCount": 10,
+          "Rank": 21,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Barcelona",
+          "Positions": [
+            85,
+            73,
+            87
+          ]
+        },
+        {
+          "ParticipantName": "Gerard Moreno",
+          "ParticiantId": 246438,
+          "TeamId": 10205,
+          "TeamColor": "#e19d00",
+          "StatValue": 0.46,
+          "SubStatValue": 0.41,
+          "MinutesPlayed": 434,
+          "MatchesPlayed": 10,
+          "StatValueCount": 8,
+          "Rank": 22,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Villarreal",
+          "Positions": [
+            104
+          ]
+        },
+        {
+          "ParticipantName": "Isco",
+          "ParticiantId": 191315,
+          "TeamId": 8603,
+          "TeamColor": "#009048",
+          "StatValue": 0.43,
+          "SubStatValue": 0.29,
+          "MinutesPlayed": 614,
+          "MatchesPlayed": 11,
+          "StatValueCount": 8,
+          "Rank": 23,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Real Betis",
+          "Positions": [
+            85
+          ]
+        },
+        {
+          "ParticipantName": "Troy Parrott",
+          "ParticiantId": 942365,
+          "TeamId": 8603,
+          "TeamColor": "#009048",
+          "StatValue": 0.43,
+          "SubStatValue": 0.23,
+          "MinutesPlayed": 387,
+          "MatchesPlayed": 9,
+          "StatValueCount": 8,
+          "Rank": 24,
+          "ParticipantCountryCode": "IRL",
+          "TeamName": "Real Betis",
+          "Positions": [
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Alemão",
+          "ParticiantId": 924300,
+          "TeamId": 8370,
+          "TeamColor": "#EB3A32",
+          "StatValue": 0.43,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 188,
+          "MatchesPlayed": 10,
+          "StatValueCount": 6,
+          "Rank": 25,
+          "ParticipantCountryCode": "BRA",
+          "TeamName": "Rayo Vallecano",
+          "Positions": [
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Julián Álvarez",
+          "ParticiantId": 974753,
+          "TeamId": 9906,
+          "TeamColor": "#C63527",
+          "StatValue": 0.41,
+          "SubStatValue": 0.21,
+          "MinutesPlayed": 420,
+          "MatchesPlayed": 8,
+          "StatValueCount": 8,
+          "Rank": 26,
+          "ParticipantCountryCode": "ARG",
+          "TeamName": "Atlético Madrid",
+          "Positions": [
+            106
+          ]
+        },
+        {
+          "ParticipantName": "Chupe",
+          "ParticiantId": 1669622,
+          "TeamId": 9864,
+          "TeamColor": "#518EC7",
+          "StatValue": 0.41,
+          "SubStatValue": 0.1,
+          "MinutesPlayed": 876,
+          "MatchesPlayed": 12,
+          "StatValueCount": 11,
+          "Rank": 27,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Málaga",
+          "Positions": [
+            104
+          ]
+        },
+        {
+          "ParticipantName": "Jonathan Dubasin",
+          "ParticiantId": 1242139,
+          "TeamId": 8371,
+          "TeamColor": "#af1428",
+          "StatValue": 0.41,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 499,
+          "MatchesPlayed": 12,
+          "StatValueCount": 5,
+          "Rank": 28,
+          "ParticipantCountryCode": "BEL",
+          "TeamName": "Osasuna",
+          "Positions": [
+            83,
+            115,
+            107,
+            72,
+            85
+          ]
+        },
+        {
+          "ParticipantName": "Roger Brugué",
+          "ParticiantId": 1286471,
+          "TeamId": 8581,
+          "TeamColor": "#335686",
+          "StatValue": 0.4,
+          "SubStatValue": 0.49,
+          "MinutesPlayed": 921,
+          "MatchesPlayed": 11,
+          "StatValueCount": 9,
+          "Rank": 29,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Levante",
+          "Positions": [
+            82,
+            78,
+            72
+          ]
+        },
+        {
+          "ParticipantName": "Anthony Gordon",
+          "ParticiantId": 906937,
+          "TeamId": 8634,
+          "TeamColor": "#971e48",
+          "StatValue": 0.4,
+          "SubStatValue": 0.26,
+          "MinutesPlayed": 683,
+          "MatchesPlayed": 11,
+          "StatValueCount": 10,
+          "Rank": 30,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Barcelona",
+          "Positions": [
+            87,
+            105
+          ]
+        },
+        {
+          "ParticipantName": "Alberto Moleiro",
+          "ParticiantId": 1184694,
+          "TeamId": 10205,
+          "TeamColor": "#e19d00",
+          "StatValue": 0.4,
+          "SubStatValue": 0.25,
+          "MinutesPlayed": 733,
+          "MatchesPlayed": 12,
+          "StatValueCount": 8,
+          "Rank": 31,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Villarreal",
+          "Positions": [
+            78,
+            85,
+            87,
+            104
+          ]
+        },
+        {
+          "ParticipantName": "Sergio Camello",
+          "ParticiantId": 980422,
+          "TeamId": 8370,
+          "TeamColor": "#EB3A32",
+          "StatValue": 0.39,
+          "SubStatValue": 0.82,
+          "MinutesPlayed": 771,
+          "MatchesPlayed": 12,
+          "StatValueCount": 10,
+          "Rank": 32,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Rayo Vallecano",
+          "Positions": [
+            115,
+            85,
+            87
+          ]
+        },
+        {
+          "ParticipantName": "Arda Güler",
+          "ParticiantId": 1253890,
+          "TeamId": 8633,
+          "TeamColor": "#085098",
+          "StatValue": 0.39,
+          "SubStatValue": 0.36,
+          "MinutesPlayed": 744,
+          "MatchesPlayed": 12,
+          "StatValueCount": 11,
+          "Rank": 33,
+          "ParticipantCountryCode": "TUR",
+          "TeamName": "Real Madrid",
+          "Positions": [
+            85,
+            74,
+            83,
+            78,
+            64,
+            105
+          ]
+        },
+        {
+          "ParticipantName": "Juan Hernández",
+          "ParticiantId": 852071,
+          "TeamId": 8603,
+          "TeamColor": "#009048",
+          "StatValue": 0.39,
+          "SubStatValue": 0.31,
+          "MinutesPlayed": 589,
+          "MatchesPlayed": 9,
+          "StatValueCount": 6,
+          "Rank": 34,
+          "ParticipantCountryCode": "COL",
+          "TeamName": "Real Betis",
+          "Positions": [
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Raúl García",
+          "ParticiantId": 1094778,
+          "TeamId": 8371,
+          "TeamColor": "#af1428",
+          "StatValue": 0.39,
+          "SubStatValue": 0.19,
+          "MinutesPlayed": 486,
+          "MatchesPlayed": 12,
+          "StatValueCount": 9,
+          "Rank": 35,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Osasuna",
+          "Positions": [
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Alex Berenguer",
+          "ParticiantId": 574629,
+          "TeamId": 8315,
+          "TeamColor": "#E2001A",
+          "StatValue": 0.38,
+          "SubStatValue": 0.48,
+          "MinutesPlayed": 754,
+          "MatchesPlayed": 12,
+          "StatValueCount": 8,
+          "Rank": 36,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Athletic Club",
+          "Positions": [
+            83,
+            87,
+            85
+          ]
+        },
+        {
+          "ParticipantName": "Pablo García",
+          "ParticiantId": 1662379,
+          "TeamId": 8696,
+          "TeamColor": "#2D8E2D",
+          "StatValue": 0.38,
+          "SubStatValue": 0.45,
+          "MinutesPlayed": 402,
+          "MatchesPlayed": 11,
+          "StatValueCount": 10,
+          "Rank": 37,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Racing de Santander",
+          "Positions": [
+            83,
+            72
+          ]
+        },
+        {
+          "ParticipantName": "Iñaki Williams",
+          "ParticiantId": 604105,
+          "TeamId": 8315,
+          "TeamColor": "#E2001A",
+          "StatValue": 0.38,
+          "SubStatValue": 0.23,
+          "MinutesPlayed": 790,
+          "MatchesPlayed": 12,
+          "StatValueCount": 9,
+          "Rank": 38,
+          "ParticipantCountryCode": "GHA",
+          "TeamName": "Athletic Club",
+          "Positions": [
+            83,
+            115,
+            87
+          ]
+        },
+        {
+          "ParticipantName": "Mariano Díaz",
+          "ParticiantId": 518525,
+          "TeamId": 9866,
+          "TeamColor": "#0351A3",
+          "StatValue": 0.37,
+          "SubStatValue": 0.76,
+          "MinutesPlayed": 475,
+          "MatchesPlayed": 12,
+          "StatValueCount": 7,
+          "Rank": 39,
+          "ParticipantCountryCode": "DOM",
+          "TeamName": "Deportivo Alavés",
+          "Positions": [
+            106
+          ]
+        },
+        {
+          "ParticipantName": "Iván Romero",
+          "ParticiantId": 1209441,
+          "TeamId": 8581,
+          "TeamColor": "#335686",
+          "StatValue": 0.37,
+          "SubStatValue": 0.33,
+          "MinutesPlayed": 828,
+          "MatchesPlayed": 12,
+          "StatValueCount": 11,
+          "Rank": 40,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Levante",
+          "Positions": [
+            115,
+            87,
+            85
+          ]
+        },
+        {
+          "ParticipantName": "Iago Aspas",
+          "ParticiantId": 174472,
+          "TeamId": 9910,
+          "TeamColor": "#67ade0",
+          "StatValue": 0.37,
+          "SubStatValue": 0.25,
+          "MinutesPlayed": 367,
+          "MatchesPlayed": 10,
+          "StatValueCount": 8,
+          "Rank": 41,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Celta de Vigo",
+          "Positions": [
+            103,
+            84,
+            105
+          ]
+        },
+        {
+          "ParticipantName": "Toni Martínez",
+          "ParticiantId": 640123,
+          "TeamId": 9866,
+          "TeamColor": "#0351A3",
+          "StatValue": 0.37,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 618,
+          "MatchesPlayed": 11,
+          "StatValueCount": 9,
+          "Rank": 42,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Deportivo Alavés",
+          "Positions": [
+            104
+          ]
+        },
+        {
+          "ParticipantName": "Rodrigo Riquelme",
+          "ParticiantId": 1072200,
+          "TeamId": 8603,
+          "TeamColor": "#009048",
+          "StatValue": 0.36,
+          "SubStatValue": 0.56,
+          "MinutesPlayed": 480,
+          "MatchesPlayed": 11,
+          "StatValueCount": 6,
+          "Rank": 43,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Real Betis",
+          "Positions": [
+            87,
+            83
+          ]
+        },
+        {
+          "ParticipantName": "Roberto Fernández",
+          "ParticiantId": 1252373,
+          "TeamId": 8558,
+          "TeamColor": "#1954B2",
+          "StatValue": 0.36,
+          "SubStatValue": 0.52,
+          "MinutesPlayed": 1047,
+          "MatchesPlayed": 12,
+          "StatValueCount": 10,
+          "Rank": 44,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Espanyol",
+          "Positions": [
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Hugo González",
+          "ParticiantId": 1226783,
+          "TeamId": 9910,
+          "TeamColor": "#67ade0",
+          "StatValue": 0.36,
+          "SubStatValue": 0.26,
+          "MinutesPlayed": 350,
+          "MatchesPlayed": 7,
+          "StatValueCount": 5,
+          "Rank": 45,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Celta de Vigo",
+          "Positions": [
+            103,
+            107
+          ]
+        },
+        {
+          "ParticipantName": "Facundo Buonanotte",
+          "ParticiantId": 1336566,
+          "TeamId": 10268,
+          "TeamColor": "#00662D",
+          "StatValue": 0.35,
+          "SubStatValue": 0.25,
+          "MinutesPlayed": 354,
+          "MatchesPlayed": 8,
+          "StatValueCount": 5,
+          "Rank": 46,
+          "ParticipantCountryCode": "ARG",
+          "TeamName": "Elche",
+          "Positions": [
+            85
+          ]
+        },
+        {
+          "ParticipantName": "Álvaro Garcia",
+          "ParticiantId": 474658,
+          "TeamId": 8370,
+          "TeamColor": "#EB3A32",
+          "StatValue": 0.33,
+          "SubStatValue": 0.35,
+          "MinutesPlayed": 770,
+          "MatchesPlayed": 11,
+          "StatValueCount": 8,
+          "Rank": 47,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Rayo Vallecano",
+          "Positions": [
+            87
+          ]
+        },
+        {
+          "ParticipantName": "Aitor Mañas",
+          "ParticiantId": 1553663,
+          "TeamId": 9866,
+          "TeamColor": "#0351A3",
+          "StatValue": 0.32,
+          "SubStatValue": 0.58,
+          "MinutesPlayed": 155,
+          "MatchesPlayed": 9,
+          "StatValueCount": 1,
+          "Rank": 48,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Deportivo Alavés",
+          "Positions": [
+            106
+          ]
+        },
+        {
+          "ParticipantName": "Abdessamad Ezzalzouli",
+          "ParticiantId": 1209399,
+          "TeamId": 8603,
+          "TeamColor": "#009048",
+          "StatValue": 0.32,
+          "SubStatValue": 0.4,
+          "MinutesPlayed": 681,
+          "MatchesPlayed": 9,
+          "StatValueCount": 8,
+          "Rank": 49,
+          "ParticipantCountryCode": "MAR",
+          "TeamName": "Real Betis",
+          "Positions": [
+            87,
+            78
+          ]
+        },
+        {
+          "ParticipantName": "Nico Williams",
+          "ParticiantId": 1202110,
+          "TeamId": 8315,
+          "TeamColor": "#E2001A",
+          "StatValue": 0.32,
+          "SubStatValue": 0.29,
+          "MinutesPlayed": 616,
+          "MatchesPlayed": 10,
+          "StatValueCount": 10,
+          "Rank": 50,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Athletic Club",
+          "Positions": [
+            87
+          ]
+        },
+        {
+          "ParticipantName": "David Otorbi",
+          "ParticiantId": 1600732,
+          "TeamId": 10267,
+          "TeamColor": "#ff671f",
+          "StatValue": 0.32,
+          "SubStatValue": 0.26,
+          "MinutesPlayed": 345,
+          "MatchesPlayed": 9,
+          "StatValueCount": 5,
+          "Rank": 51,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Valencia CF",
+          "Positions": [
+            72
+          ]
+        },
+        {
+          "ParticipantName": "Bil Nsongo",
+          "ParticiantId": 1690831,
+          "TeamId": 9783,
+          "TeamColor": "#00599D",
+          "StatValue": 0.32,
+          "SubStatValue": 0.21,
+          "MinutesPlayed": 845,
+          "MatchesPlayed": 12,
+          "StatValueCount": 11,
+          "Rank": 52,
+          "ParticipantCountryCode": "CMR",
+          "TeamName": "Deportivo A Coruña",
+          "Positions": [
+            106
+          ]
+        },
+        {
+          "ParticipantName": "Enrique Barja",
+          "ParticiantId": 574624,
+          "TeamId": 8371,
+          "TeamColor": "#af1428",
+          "StatValue": 0.31,
+          "SubStatValue": 0.35,
+          "MinutesPlayed": 259,
+          "MatchesPlayed": 9,
+          "StatValueCount": 3,
+          "Rank": 53,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Osasuna",
+          "Positions": [
+            87,
+            78
+          ]
+        },
+        {
+          "ParticipantName": "Antony",
+          "ParticiantId": 967622,
+          "TeamId": 8603,
+          "TeamColor": "#009048",
+          "StatValue": 0.31,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 698,
+          "MatchesPlayed": 11,
+          "StatValueCount": 9,
+          "Rank": 54,
+          "ParticipantCountryCode": "BRA",
+          "TeamName": "Real Betis",
+          "Positions": [
+            83,
+            72
+          ]
+        },
+        {
+          "ParticipantName": "Tani Oluwaseyi",
+          "ParticiantId": 1338740,
+          "TeamId": 10205,
+          "TeamColor": "#e19d00",
+          "StatValue": 0.31,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 207,
+          "MatchesPlayed": 7,
+          "StatValueCount": 4,
+          "Rank": 54,
+          "ParticipantCountryCode": "CAN",
+          "TeamName": "Villarreal",
+          "Positions": [
+            106,
+            87
+          ]
+        },
+        {
+          "ParticipantName": "Gonçalo Guedes",
+          "ParticiantId": 536455,
+          "TeamId": 8560,
+          "TeamColor": "#0056B3",
+          "StatValue": 0.3,
+          "SubStatValue": 0.32,
+          "MinutesPlayed": 554,
+          "MatchesPlayed": 11,
+          "StatValueCount": 11,
+          "Rank": 56,
+          "ParticipantCountryCode": "POR",
+          "TeamName": "Real Sociedad",
+          "Positions": [
+            78,
+            87,
+            72,
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Tajon Buchanan",
+          "ParticiantId": 1026135,
+          "TeamId": 10205,
+          "TeamColor": "#e19d00",
+          "StatValue": 0.3,
+          "SubStatValue": 0.14,
+          "MinutesPlayed": 635,
+          "MatchesPlayed": 10,
+          "StatValueCount": 9,
+          "Rank": 57,
+          "ParticipantCountryCode": "CAN",
+          "TeamName": "Villarreal",
+          "Positions": [
+            72,
+            78,
+            83,
+            87
+          ]
+        },
+        {
+          "ParticipantName": "Abiel Osorio",
+          "ParticiantId": 1343195,
+          "TeamId": 10268,
+          "TeamColor": "#00662D",
+          "StatValue": 0.29,
+          "SubStatValue": 0.26,
+          "MinutesPlayed": 343,
+          "MatchesPlayed": 9,
+          "StatValueCount": 4,
+          "Rank": 58,
+          "ParticipantCountryCode": "ARG",
+          "TeamName": "Elche",
+          "Positions": [
+            106
+          ]
+        },
+        {
+          "ParticipantName": "Dani Olmo",
+          "ParticiantId": 614834,
+          "TeamId": 8634,
+          "TeamColor": "#971e48",
+          "StatValue": 0.28,
+          "SubStatValue": 0.26,
+          "MinutesPlayed": 348,
+          "MatchesPlayed": 9,
+          "StatValueCount": 8,
+          "Rank": 59,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Barcelona",
+          "Positions": [
+            85,
+            73,
+            87,
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Maguette Gueye",
+          "ParticiantId": 1363232,
+          "TeamId": 8696,
+          "TeamColor": "#2D8E2D",
+          "StatValue": 0.27,
+          "SubStatValue": 0.59,
+          "MinutesPlayed": 153,
+          "MatchesPlayed": 7,
+          "StatValueCount": 2,
+          "Rank": 60,
+          "ParticipantCountryCode": "SEN",
+          "TeamName": "Racing de Santander",
+          "Positions": [
+            64
+          ]
+        },
+        {
+          "ParticipantName": "Lucas Boyé",
+          "ParticiantId": 561164,
+          "TeamId": 9866,
+          "TeamColor": "#0351A3",
+          "StatValue": 0.27,
+          "SubStatValue": 0.51,
+          "MinutesPlayed": 887,
+          "MatchesPlayed": 11,
+          "StatValueCount": 10,
+          "Rank": 61,
+          "ParticipantCountryCode": "ARG",
+          "TeamName": "Deportivo Alavés",
+          "Positions": [
+            106
+          ]
+        },
+        {
+          "ParticipantName": "Jude Bellingham",
+          "ParticiantId": 1077894,
+          "TeamId": 8633,
+          "TeamColor": "#085098",
+          "StatValue": 0.27,
+          "SubStatValue": 0.38,
+          "MinutesPlayed": 957,
+          "MatchesPlayed": 12,
+          "StatValueCount": 10,
+          "Rank": 62,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Real Madrid",
+          "Positions": [
+            85,
+            74,
+            78
+          ]
+        },
+        {
+          "ParticipantName": "Félix Correia",
+          "ParticiantId": 942358,
+          "TeamId": 8302,
+          "TeamColor": "#C90F20",
+          "StatValue": 0.27,
+          "SubStatValue": 0.29,
+          "MinutesPlayed": 611,
+          "MatchesPlayed": 8,
+          "StatValueCount": 7,
+          "Rank": 63,
+          "ParticipantCountryCode": "POR",
+          "TeamName": "Sevilla",
+          "Positions": [
+            87,
+            78,
+            83
+          ]
+        },
+        {
+          "ParticipantName": "Mikel Oyarzabal",
+          "ParticiantId": 678234,
+          "TeamId": 8560,
+          "TeamColor": "#0056B3",
+          "StatValue": 0.27,
+          "SubStatValue": 0.23,
+          "MinutesPlayed": 782,
+          "MatchesPlayed": 11,
+          "StatValueCount": 9,
+          "Rank": 64,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Real Sociedad",
+          "Positions": [
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Yeremay Hernández",
+          "ParticiantId": 1319204,
+          "TeamId": 9783,
+          "TeamColor": "#00599D",
+          "StatValue": 0.27,
+          "SubStatValue": 0.16,
+          "MinutesPlayed": 556,
+          "MatchesPlayed": 11,
+          "StatValueCount": 6,
+          "Rank": 65,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Deportivo A Coruña",
+          "Positions": [
+            104,
+            87,
+            78
+          ]
+        },
+        {
+          "ParticipantName": "Hugo Duro",
+          "ParticiantId": 929838,
+          "TeamId": 10267,
+          "TeamColor": "#ff671f",
+          "StatValue": 0.27,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 415,
+          "MatchesPlayed": 10,
+          "StatValueCount": 5,
+          "Rank": 66,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Valencia CF",
+          "Positions": [
+            106
+          ]
+        },
+        {
+          "ParticipantName": "Pape Gueye",
+          "ParticiantId": 844544,
+          "TeamId": 10205,
+          "TeamColor": "#e19d00",
+          "StatValue": 0.26,
+          "SubStatValue": 0.33,
+          "MinutesPlayed": 809,
+          "MatchesPlayed": 11,
+          "StatValueCount": 7,
+          "Rank": 67,
+          "ParticipantCountryCode": "SEN",
+          "TeamName": "Villarreal",
+          "Positions": [
+            76,
+            66
+          ]
+        },
+        {
+          "ParticipantName": "Hugo Burcio",
+          "ParticiantId": 1825995,
+          "TeamId": 9910,
+          "TeamColor": "#67ade0",
+          "StatValue": 0.26,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 134,
+          "MatchesPlayed": 6,
+          "StatValueCount": 4,
+          "Rank": 68,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Celta de Vigo",
+          "Positions": [
+            76
+          ]
+        },
+        {
+          "ParticipantName": "Álex Baena",
+          "ParticiantId": 942372,
+          "TeamId": 9906,
+          "TeamColor": "#C63527",
+          "StatValue": 0.24,
+          "SubStatValue": 0.59,
+          "MinutesPlayed": 766,
+          "MatchesPlayed": 12,
+          "StatValueCount": 11,
+          "Rank": 69,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Atlético Madrid",
+          "Positions": [
+            78,
+            87,
+            86,
+            106,
+            77,
+            72
+          ]
+        },
+        {
+          "ParticipantName": "Alejandro Grimaldo",
+          "ParticiantId": 288406,
+          "TeamId": 9906,
+          "TeamColor": "#C63527",
+          "StatValue": 0.24,
+          "SubStatValue": 0.38,
+          "MinutesPlayed": 940,
+          "MatchesPlayed": 11,
+          "StatValueCount": 9,
+          "Rank": 70,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Atlético Madrid",
+          "Positions": [
+            68,
+            38,
+            78
+          ]
+        },
+        {
+          "ParticipantName": "Jon Guridi",
+          "ParticiantId": 678192,
+          "TeamId": 8302,
+          "TeamColor": "#C90F20",
+          "StatValue": 0.24,
+          "SubStatValue": 0.25,
+          "MinutesPlayed": 355,
+          "MatchesPlayed": 8,
+          "StatValueCount": 3,
+          "Rank": 71,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Sevilla",
+          "Positions": [
+            77,
+            85,
+            66
+          ]
+        },
+        {
+          "ParticipantName": "Ademola Lookman",
+          "ParticiantId": 690516,
+          "TeamId": 9906,
+          "TeamColor": "#C63527",
+          "StatValue": 0.23,
+          "SubStatValue": 0.15,
+          "MinutesPlayed": 609,
+          "MatchesPlayed": 11,
+          "StatValueCount": 8,
+          "Rank": 72,
+          "ParticipantCountryCode": "NGA",
+          "TeamName": "Atlético Madrid",
+          "Positions": [
+            106,
+            78,
+            85,
+            87
+          ]
+        },
+        {
+          "ParticipantName": "Giuliano Simeone",
+          "ParticiantId": 1226147,
+          "TeamId": 9906,
+          "TeamColor": "#C63527",
+          "StatValue": 0.22,
+          "SubStatValue": 0.42,
+          "MinutesPlayed": 862,
+          "MatchesPlayed": 12,
+          "StatValueCount": 9,
+          "Rank": 73,
+          "ParticipantCountryCode": "ARG",
+          "TeamName": "Atlético Madrid",
+          "Positions": [
+            72,
+            103,
+            62
+          ]
+        },
+        {
+          "ParticipantName": "Job Ochieng",
+          "ParticiantId": 1724551,
+          "TeamId": 8560,
+          "TeamColor": "#0056B3",
+          "StatValue": 0.22,
+          "SubStatValue": 0.29,
+          "MinutesPlayed": 313,
+          "MatchesPlayed": 9,
+          "StatValueCount": 5,
+          "Rank": 74,
+          "ParticipantCountryCode": "KEN",
+          "TeamName": "Real Sociedad",
+          "Positions": [
+            87,
+            106,
+            78,
+            72
+          ]
+        },
+        {
+          "ParticipantName": "Robert Navarro",
+          "ParticiantId": 1011117,
+          "TeamId": 8315,
+          "TeamColor": "#E2001A",
+          "StatValue": 0.22,
+          "SubStatValue": 0.27,
+          "MinutesPlayed": 661,
+          "MatchesPlayed": 10,
+          "StatValueCount": 8,
+          "Rank": 75,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Athletic Club",
+          "Positions": [
+            87,
+            83,
+            85
+          ]
+        },
+        {
+          "ParticipantName": "Isi Palazón",
+          "ParticiantId": 638010,
+          "TeamId": 8370,
+          "TeamColor": "#EB3A32",
+          "StatValue": 0.22,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 210,
+          "MatchesPlayed": 6,
+          "StatValueCount": 3,
+          "Rank": 76,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Rayo Vallecano",
+          "Positions": [
+            85,
+            73,
+            83
+          ]
+        },
+        {
+          "ParticipantName": "Pedro Díaz",
+          "ParticiantId": 715069,
+          "TeamId": 8370,
+          "TeamColor": "#EB3A32",
+          "StatValue": 0.22,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 618,
+          "MatchesPlayed": 11,
+          "StatValueCount": 8,
+          "Rank": 76,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Rayo Vallecano",
+          "Positions": [
+            73,
+            85,
+            66
+          ]
+        },
+        {
+          "ParticipantName": "Jules Koundé",
+          "ParticiantId": 705450,
+          "TeamId": 8634,
+          "TeamColor": "#971e48",
+          "StatValue": 0.21,
+          "SubStatValue": 0.26,
+          "MinutesPlayed": 351,
+          "MatchesPlayed": 6,
+          "StatValueCount": 1,
+          "Rank": 78,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Barcelona",
+          "Positions": [
+            32
+          ]
+        },
+        {
+          "ParticipantName": "Enes Ünal",
+          "ParticiantId": 464486,
+          "TeamId": 8305,
+          "TeamColor": "#084888",
+          "StatValue": 0.21,
+          "SubStatValue": 0.22,
+          "MinutesPlayed": 809,
+          "MatchesPlayed": 11,
+          "StatValueCount": 8,
+          "Rank": 79,
+          "ParticipantCountryCode": "TUR",
+          "TeamName": "Getafe",
+          "Positions": [
+            104
+          ]
+        },
+        {
+          "ParticipantName": "Lucas Stassin",
+          "ParticiantId": 1398377,
+          "TeamId": 8302,
+          "TeamColor": "#C90F20",
+          "StatValue": 0.21,
+          "SubStatValue": 0.19,
+          "MinutesPlayed": 472,
+          "MatchesPlayed": 7,
+          "StatValueCount": 6,
+          "Rank": 80,
+          "ParticipantCountryCode": "BEL",
+          "TeamName": "Sevilla",
+          "Positions": [
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Martín Satriano",
+          "ParticiantId": 1197039,
+          "TeamId": 8305,
+          "TeamColor": "#084888",
+          "StatValue": 0.2,
+          "SubStatValue": 0.29,
+          "MinutesPlayed": 929,
+          "MatchesPlayed": 12,
+          "StatValueCount": 11,
+          "Rank": 81,
+          "ParticipantCountryCode": "URU",
+          "TeamName": "Getafe",
+          "Positions": [
+            106,
+            78,
+            87
+          ]
+        },
+        {
+          "ParticipantName": "Ferrán Jutglà",
+          "ParticiantId": 1102732,
+          "TeamId": 9910,
+          "TeamColor": "#67ade0",
+          "StatValue": 0.2,
+          "SubStatValue": 0.28,
+          "MinutesPlayed": 643,
+          "MatchesPlayed": 11,
+          "StatValueCount": 6,
+          "Rank": 82,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Celta de Vigo",
+          "Positions": [
+            105,
+            103,
+            107
+          ]
+        },
+        {
+          "ParticipantName": "Kang-In Lee",
+          "ParticiantId": 940976,
+          "TeamId": 9906,
+          "TeamColor": "#C63527",
+          "StatValue": 0.2,
+          "SubStatValue": 0.24,
+          "MinutesPlayed": 758,
+          "MatchesPlayed": 12,
+          "StatValueCount": 10,
+          "Rank": 83,
+          "ParticipantCountryCode": "KOR",
+          "TeamName": "Atlético Madrid",
+          "Positions": [
+            104,
+            103,
+            84,
+            72,
+            73
+          ]
+        },
+        {
+          "ParticipantName": "Jonathan Asp",
+          "ParticiantId": 1621150,
+          "TeamId": 9783,
+          "TeamColor": "#00599D",
+          "StatValue": 0.2,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 258,
+          "MatchesPlayed": 8,
+          "StatValueCount": 7,
+          "Rank": 84,
+          "ParticipantCountryCode": "DEN",
+          "TeamName": "Deportivo A Coruña",
+          "Positions": [
+            107,
+            86,
+            78
+          ]
+        },
+        {
+          "ParticipantName": "Cristian Romero",
+          "ParticiantId": 789066,
+          "TeamId": 9906,
+          "TeamColor": "#C63527",
+          "StatValue": 0.19,
+          "SubStatValue": 0.21,
+          "MinutesPlayed": 435,
+          "MatchesPlayed": 6,
+          "StatValueCount": 4,
+          "Rank": 85,
+          "ParticipantCountryCode": "ARG",
+          "TeamName": "Atlético Madrid",
+          "Positions": [
+            34
+          ]
+        },
+        {
+          "ParticipantName": "Iván Azon",
+          "ParticiantId": 1203946,
+          "TeamId": 8305,
+          "TeamColor": "#084888",
+          "StatValue": 0.19,
+          "SubStatValue": 0.21,
+          "MinutesPlayed": 425,
+          "MatchesPlayed": 8,
+          "StatValueCount": 6,
+          "Rank": 85,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Getafe",
+          "Positions": [
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Pablo Fornals",
+          "ParticiantId": 683450,
+          "TeamId": 8603,
+          "TeamColor": "#009048",
+          "StatValue": 0.19,
+          "SubStatValue": 0.11,
+          "MinutesPlayed": 788,
+          "MatchesPlayed": 11,
+          "StatValueCount": 8,
+          "Rank": 87,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Real Betis",
+          "Positions": [
+            85,
+            64,
+            73,
+            83
+          ]
+        },
+        {
+          "ParticipantName": "Maroan Sannadi",
+          "ParticiantId": 1425206,
+          "TeamId": 8315,
+          "TeamColor": "#E2001A",
+          "StatValue": 0.19,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 255,
+          "MatchesPlayed": 7,
+          "StatValueCount": 2,
+          "Rank": 88,
+          "ParticipantCountryCode": "MAR",
+          "TeamName": "Athletic Club",
+          "Positions": [
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Nelson Deossa",
+          "ParticiantId": 1315711,
+          "TeamId": 8603,
+          "TeamColor": "#009048",
+          "StatValue": 0.19,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 447,
+          "MatchesPlayed": 12,
+          "StatValueCount": 10,
+          "Rank": 88,
+          "ParticipantCountryCode": "COL",
+          "TeamName": "Real Betis",
+          "Positions": [
+            64,
+            73,
+            85,
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Álex Calatrava",
+          "ParticiantId": 1300457,
+          "TeamId": 8558,
+          "TeamColor": "#1954B2",
+          "StatValue": 0.18,
+          "SubStatValue": 0.16,
+          "MinutesPlayed": 570,
+          "MatchesPlayed": 11,
+          "StatValueCount": 8,
+          "Rank": 90,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Espanyol",
+          "Positions": [
+            104,
+            72,
+            83,
+            85
+          ]
+        },
+        {
+          "ParticipantName": "Giorgi Tsitaishvili",
+          "ParticiantId": 939061,
+          "TeamId": 8370,
+          "TeamColor": "#EB3A32",
+          "StatValue": 0.18,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 406,
+          "MatchesPlayed": 8,
+          "StatValueCount": 5,
+          "Rank": 91,
+          "ParticipantCountryCode": "GEO",
+          "TeamName": "Rayo Vallecano",
+          "Positions": [
+            87,
+            83,
+            38,
+            59
+          ]
+        },
+        {
+          "ParticipantName": "Iker Luque",
+          "ParticiantId": 1586390,
+          "TeamId": 8696,
+          "TeamColor": "#2D8E2D",
+          "StatValue": 0.17,
+          "SubStatValue": 0.27,
+          "MinutesPlayed": 338,
+          "MatchesPlayed": 6,
+          "StatValueCount": 4,
+          "Rank": 92,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Racing de Santander",
+          "Positions": [
+            83
+          ]
+        },
+        {
+          "ParticipantName": "Robbie Ure",
+          "ParticiantId": 1399218,
+          "TeamId": 8302,
+          "TeamColor": "#C90F20",
+          "StatValue": 0.17,
+          "SubStatValue": 0.15,
+          "MinutesPlayed": 582,
+          "MatchesPlayed": 12,
+          "StatValueCount": 6,
+          "Rank": 93,
+          "ParticipantCountryCode": "SCO",
+          "TeamName": "Sevilla",
+          "Positions": [
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Carlos Soler",
+          "ParticiantId": 708890,
+          "TeamId": 8560,
+          "TeamColor": "#0056B3",
+          "StatValue": 0.17,
+          "SubStatValue": 0.11,
+          "MinutesPlayed": 803,
+          "MatchesPlayed": 11,
+          "StatValueCount": 6,
+          "Rank": 94,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Real Sociedad",
+          "Positions": [
+            76,
+            66,
+            85,
+            104
+          ]
+        },
+        {
+          "ParticipantName": "Carlos Protesoni",
+          "ParticiantId": 799914,
+          "TeamId": 9866,
+          "TeamColor": "#0351A3",
+          "StatValue": 0.17,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 240,
+          "MatchesPlayed": 6,
+          "StatValueCount": 4,
+          "Rank": 95,
+          "ParticipantCountryCode": "URU",
+          "TeamName": "Deportivo Alavés",
+          "Positions": [
+            34,
+            73
+          ]
+        },
+        {
+          "ParticipantName": "David Mella",
+          "ParticiantId": 1368655,
+          "TeamId": 9783,
+          "TeamColor": "#00599D",
+          "StatValue": 0.17,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 375,
+          "MatchesPlayed": 7,
+          "StatValueCount": 2,
+          "Rank": 95,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Deportivo A Coruña",
+          "Positions": [
+            83,
+            72,
+            78
+          ]
+        },
+        {
+          "ParticipantName": "Nicolas Pépé",
+          "ParticiantId": 575735,
+          "TeamId": 10205,
+          "TeamColor": "#e19d00",
+          "StatValue": 0.16,
+          "SubStatValue": 0.35,
+          "MinutesPlayed": 509,
+          "MatchesPlayed": 8,
+          "StatValueCount": 6,
+          "Rank": 97,
+          "ParticipantCountryCode": "CIV",
+          "TeamName": "Villarreal",
+          "Positions": [
+            72,
+            104,
+            83
+          ]
+        },
+        {
+          "ParticipantName": "Takefusa Kubo",
+          "ParticiantId": 848289,
+          "TeamId": 8560,
+          "TeamColor": "#0056B3",
+          "StatValue": 0.16,
+          "SubStatValue": 0.24,
+          "MinutesPlayed": 371,
+          "MatchesPlayed": 8,
+          "StatValueCount": 5,
+          "Rank": 98,
+          "ParticipantCountryCode": "JPN",
+          "TeamName": "Real Sociedad",
+          "Positions": [
+            83,
+            72,
+            84
+          ]
+        },
+        {
+          "ParticipantName": "Asier Osambela",
+          "ParticiantId": 1431121,
+          "TeamId": 8371,
+          "TeamColor": "#af1428",
+          "StatValue": 0.16,
+          "SubStatValue": 0.22,
+          "MinutesPlayed": 412,
+          "MatchesPlayed": 10,
+          "StatValueCount": 5,
+          "Rank": 99,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Osasuna",
+          "Positions": [
+            33
+          ]
+        },
+        {
+          "ParticipantName": "Eric García",
+          "ParticiantId": 940573,
+          "TeamId": 8634,
+          "TeamColor": "#971e48",
+          "StatValue": 0.16,
+          "SubStatValue": 0.15,
+          "MinutesPlayed": 620,
+          "MatchesPlayed": 9,
+          "StatValueCount": 5,
+          "Rank": 100,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Barcelona",
+          "Positions": [
+            32,
+            36,
+            64
+          ]
+        },
+        {
+          "ParticipantName": "Federico Redondo",
+          "ParticiantId": 1277343,
+          "TeamId": 10268,
+          "TeamColor": "#00662D",
+          "StatValue": 0.16,
+          "SubStatValue": 0.14,
+          "MinutesPlayed": 652,
+          "MatchesPlayed": 9,
+          "StatValueCount": 4,
+          "Rank": 101,
+          "ParticipantCountryCode": "ARG",
+          "TeamName": "Elche",
+          "Positions": [
+            34
+          ]
+        },
+        {
+          "ParticipantName": "Arnaut Danjuma",
+          "ParticiantId": 704151,
+          "TeamId": 10267,
+          "TeamColor": "#ff671f",
+          "StatValue": 0.16,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 929,
+          "MatchesPlayed": 12,
+          "StatValueCount": 10,
+          "Rank": 102,
+          "ParticipantCountryCode": "NED",
+          "TeamName": "Valencia CF",
+          "Positions": [
+            78,
+            115,
+            87
+          ]
+        },
+        {
+          "ParticipantName": "Asier Villalibre",
+          "ParticiantId": 670031,
+          "TeamId": 8696,
+          "TeamColor": "#2D8E2D",
+          "StatValue": 0.16,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 256,
+          "MatchesPlayed": 8,
+          "StatValueCount": 3,
+          "Rank": 102,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Racing de Santander",
+          "Positions": [
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Couhaib Driouech",
+          "ParticiantId": 1184693,
+          "TeamId": 9910,
+          "TeamColor": "#67ade0",
+          "StatValue": 0.16,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 243,
+          "MatchesPlayed": 7,
+          "StatValueCount": 4,
+          "Rank": 102,
+          "ParticipantCountryCode": "MAR",
+          "TeamName": "Celta de Vigo",
+          "Positions": [
+            87,
+            78
+          ]
+        },
+        {
+          "ParticipantName": "Sergio Carreira",
+          "ParticiantId": 1106742,
+          "TeamId": 9910,
+          "TeamColor": "#67ade0",
+          "StatValue": 0.16,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 706,
+          "MatchesPlayed": 12,
+          "StatValueCount": 6,
+          "Rank": 102,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Celta de Vigo",
+          "Positions": [
+            78,
+            72,
+            68
+          ]
+        },
+        {
+          "ParticipantName": "Williot Swedberg",
+          "ParticiantId": 1272740,
+          "TeamId": 9910,
+          "TeamColor": "#67ade0",
+          "StatValue": 0.16,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 449,
+          "MatchesPlayed": 11,
+          "StatValueCount": 2,
+          "Rank": 102,
+          "ParticipantCountryCode": "SWE",
+          "TeamName": "Celta de Vigo",
+          "Positions": [
+            107,
+            86,
+            103
+          ]
+        },
+        {
+          "ParticipantName": "Ander Barrenetxea",
+          "ParticiantId": 1002618,
+          "TeamId": 8560,
+          "TeamColor": "#0056B3",
+          "StatValue": 0.15,
+          "SubStatValue": 0.29,
+          "MinutesPlayed": 626,
+          "MatchesPlayed": 11,
+          "StatValueCount": 9,
+          "Rank": 107,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Real Sociedad",
+          "Positions": [
+            87,
+            78,
+            83,
+            72
+          ]
+        },
+        {
+          "ParticipantName": "Diego Villares",
+          "ParticiantId": 988178,
+          "TeamId": 9783,
+          "TeamColor": "#00599D",
+          "StatValue": 0.15,
+          "SubStatValue": 0.25,
+          "MinutesPlayed": 364,
+          "MatchesPlayed": 7,
+          "StatValueCount": 4,
+          "Rank": 108,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Deportivo A Coruña",
+          "Positions": [
+            74,
+            64
+          ]
+        },
+        {
+          "ParticipantName": "Carlos Dotor",
+          "ParticiantId": 1209421,
+          "TeamId": 9864,
+          "TeamColor": "#518EC7",
+          "StatValue": 0.15,
+          "SubStatValue": 0.22,
+          "MinutesPlayed": 808,
+          "MatchesPlayed": 11,
+          "StatValueCount": 7,
+          "Rank": 109,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Málaga",
+          "Positions": [
+            73,
+            85,
+            104,
+            64
+          ]
+        },
+        {
+          "ParticipantName": "Sergio Canales",
+          "ParticiantId": 150649,
+          "TeamId": 8696,
+          "TeamColor": "#2D8E2D",
+          "StatValue": 0.15,
+          "SubStatValue": 0.1,
+          "MinutesPlayed": 896,
+          "MatchesPlayed": 12,
+          "StatValueCount": 10,
+          "Rank": 110,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Racing de Santander",
+          "Positions": [
+            85,
+            83,
+            104
+          ]
+        },
+        {
+          "ParticipantName": "Nathan Saliba",
+          "ParticiantId": 1216798,
+          "TeamId": 10205,
+          "TeamColor": "#e19d00",
+          "StatValue": 0.15,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 360,
+          "MatchesPlayed": 7,
+          "StatValueCount": 5,
+          "Rank": 111,
+          "ParticipantCountryCode": "CAN",
+          "TeamName": "Villarreal",
+          "Positions": [
+            64,
+            74,
+            85
+          ]
+        },
+        {
+          "ParticipantName": "Isaac Romero",
+          "ParticiantId": 1130991,
+          "TeamId": 8302,
+          "TeamColor": "#C90F20",
+          "StatValue": 0.14,
+          "SubStatValue": 0.67,
+          "MinutesPlayed": 405,
+          "MatchesPlayed": 10,
+          "StatValueCount": 6,
+          "Rank": 112,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Sevilla",
+          "Positions": [
+            106,
+            85
+          ]
+        },
+        {
+          "ParticipantName": "Luka Sučić",
+          "ParticiantId": 959597,
+          "TeamId": 8560,
+          "TeamColor": "#0056B3",
+          "StatValue": 0.14,
+          "SubStatValue": 0.41,
+          "MinutesPlayed": 868,
+          "MatchesPlayed": 11,
+          "StatValueCount": 10,
+          "Rank": 113,
+          "ParticipantCountryCode": "CRO",
+          "TeamName": "Real Sociedad",
+          "Positions": [
+            104,
+            85,
+            72,
+            83
+          ]
+        },
+        {
+          "ParticipantName": "Chidera Ejuke",
+          "ParticiantId": 837270,
+          "TeamId": 8302,
+          "TeamColor": "#C90F20",
+          "StatValue": 0.14,
+          "SubStatValue": 0.2,
+          "MinutesPlayed": 447,
+          "MatchesPlayed": 10,
+          "StatValueCount": 5,
+          "Rank": 114,
+          "ParticipantCountryCode": "NGA",
+          "TeamName": "Sevilla",
+          "Positions": [
+            83,
+            78,
+            72
+          ]
+        },
+        {
+          "ParticipantName": "Dani Requena",
+          "ParticiantId": 1481503,
+          "TeamId": 8581,
+          "TeamColor": "#335686",
+          "StatValue": 0.14,
+          "SubStatValue": 0.16,
+          "MinutesPlayed": 555,
+          "MatchesPlayed": 9,
+          "StatValueCount": 6,
+          "Rank": 115,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Levante",
+          "Positions": [
+            77,
+            66
+          ]
+        },
+        {
+          "ParticipantName": "Ángel Pérez",
+          "ParticiantId": 1563022,
+          "TeamId": 9866,
+          "TeamColor": "#0351A3",
+          "StatValue": 0.14,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 777,
+          "MatchesPlayed": 11,
+          "StatValueCount": 9,
+          "Rank": 116,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Deportivo Alavés",
+          "Positions": [
+            71,
+            51,
+            83,
+            32
+          ]
+        },
+        {
+          "ParticipantName": "Lucas Cepeda",
+          "ParticiantId": 1280756,
+          "TeamId": 10268,
+          "TeamColor": "#00662D",
+          "StatValue": 0.14,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 520,
+          "MatchesPlayed": 12,
+          "StatValueCount": 10,
+          "Rank": 116,
+          "ParticipantCountryCode": "CHI",
+          "TeamName": "Elche",
+          "Positions": [
+            103,
+            73,
+            85
+          ]
+        },
+        {
+          "ParticipantName": "Marc Bernal",
+          "ParticiantId": 1573126,
+          "TeamId": 8634,
+          "TeamColor": "#971e48",
+          "StatValue": 0.14,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 430,
+          "MatchesPlayed": 10,
+          "StatValueCount": 4,
+          "Rank": 116,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Barcelona",
+          "Positions": [
+            64,
+            75
+          ]
+        },
+        {
+          "ParticipantName": "Pere Milla",
+          "ParticiantId": 593129,
+          "TeamId": 8558,
+          "TeamColor": "#1954B2",
+          "StatValue": 0.14,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 155,
+          "MatchesPlayed": 7,
+          "StatValueCount": 3,
+          "Rank": 116,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Espanyol",
+          "Positions": [
+            87,
+            104,
+            78
+          ]
+        },
+        {
+          "ParticipantName": "Yan Diomande",
+          "ParticiantId": 1735453,
+          "TeamId": 8633,
+          "TeamColor": "#085098",
+          "StatValue": 0.13,
+          "SubStatValue": 0.38,
+          "MinutesPlayed": 714,
+          "MatchesPlayed": 12,
+          "StatValueCount": 8,
+          "Rank": 120,
+          "ParticipantCountryCode": "CIV",
+          "TeamName": "Real Madrid",
+          "Positions": [
+            103,
+            107,
+            78,
+            72
+          ]
+        },
+        {
+          "ParticipantName": "Luismi Cruz",
+          "ParticiantId": 1204447,
+          "TeamId": 9783,
+          "TeamColor": "#00599D",
+          "StatValue": 0.13,
+          "SubStatValue": 0.14,
+          "MinutesPlayed": 664,
+          "MatchesPlayed": 12,
+          "StatValueCount": 9,
+          "Rank": 121,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Deportivo A Coruña",
+          "Positions": [
+            78,
+            72,
+            104,
+            85,
+            83,
+            51
+          ]
+        },
+        {
+          "ParticipantName": "Rodri",
+          "ParticiantId": 675088,
+          "TeamId": 8634,
+          "TeamColor": "#971e48",
+          "StatValue": 0.13,
+          "SubStatValue": 0.13,
+          "MinutesPlayed": 697,
+          "MatchesPlayed": 10,
+          "StatValueCount": 5,
+          "Rank": 122,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Barcelona",
+          "Positions": [
+            64,
+            75
+          ]
+        },
+        {
+          "ParticipantName": "Ramón Terrats",
+          "ParticiantId": 1202587,
+          "TeamId": 8305,
+          "TeamColor": "#084888",
+          "StatValue": 0.13,
+          "SubStatValue": 0.11,
+          "MinutesPlayed": 852,
+          "MatchesPlayed": 11,
+          "StatValueCount": 9,
+          "Rank": 123,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Getafe",
+          "Positions": [
+            78,
+            85,
+            73,
+            104,
+            87,
+            72
+          ]
+        },
+        {
+          "ParticipantName": "Raúl Moro",
+          "ParticiantId": 1169596,
+          "TeamId": 8371,
+          "TeamColor": "#af1428",
+          "StatValue": 0.13,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 349,
+          "MatchesPlayed": 9,
+          "StatValueCount": 5,
+          "Rank": 124,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Osasuna",
+          "Positions": [
+            87
+          ]
+        },
+        {
+          "ParticipantName": "Thiago Fernández",
+          "ParticiantId": 1460063,
+          "TeamId": 8581,
+          "TeamColor": "#335686",
+          "StatValue": 0.13,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 705,
+          "MatchesPlayed": 10,
+          "StatValueCount": 9,
+          "Rank": 124,
+          "ParticipantCountryCode": "ARG",
+          "TeamName": "Levante",
+          "Positions": [
+            107,
+            78
+          ]
+        },
+        {
+          "ParticipantName": "Jorge de Frutos",
+          "ParticiantId": 797901,
+          "TeamId": 8370,
+          "TeamColor": "#EB3A32",
+          "StatValue": 0.12,
+          "SubStatValue": 0.26,
+          "MinutesPlayed": 688,
+          "MatchesPlayed": 10,
+          "StatValueCount": 5,
+          "Rank": 126,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Rayo Vallecano",
+          "Positions": [
+            83,
+            115
+          ]
+        },
+        {
+          "ParticipantName": "Youssouf Fofana",
+          "ParticiantId": 954621,
+          "TeamId": 8302,
+          "TeamColor": "#C90F20",
+          "StatValue": 0.12,
+          "SubStatValue": 0.13,
+          "MinutesPlayed": 708,
+          "MatchesPlayed": 9,
+          "StatValueCount": 7,
+          "Rank": 127,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Sevilla",
+          "Positions": [
+            73,
+            64,
+            85
+          ]
+        },
+        {
+          "ParticipantName": "Edu Expósito",
+          "ParticiantId": 837089,
+          "TeamId": 8558,
+          "TeamColor": "#1954B2",
+          "StatValue": 0.12,
+          "SubStatValue": 0.09,
+          "MinutesPlayed": 971,
+          "MatchesPlayed": 12,
+          "StatValueCount": 10,
+          "Rank": 128,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Espanyol",
+          "Positions": [
+            66,
+            76,
+            85,
+            104
+          ]
+        },
+        {
+          "ParticipantName": "Hugo Álvarez",
+          "ParticiantId": 1308414,
+          "TeamId": 9910,
+          "TeamColor": "#67ade0",
+          "StatValue": 0.12,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 617,
+          "MatchesPlayed": 10,
+          "StatValueCount": 4,
+          "Rank": 129,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Celta de Vigo",
+          "Positions": [
+            107,
+            103,
+            78,
+            86
+          ]
+        },
+        {
+          "ParticipantName": "Miguel Sierra",
+          "ParticiantId": 1797904,
+          "TeamId": 8302,
+          "TeamColor": "#C90F20",
+          "StatValue": 0.11,
+          "SubStatValue": 0.32,
+          "MinutesPlayed": 564,
+          "MatchesPlayed": 8,
+          "StatValueCount": 7,
+          "Rank": 130,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Sevilla",
+          "Positions": [
+            83
+          ]
+        },
+        {
+          "ParticipantName": "Luis Rioja",
+          "ParticiantId": 638070,
+          "TeamId": 10267,
+          "TeamColor": "#ff671f",
+          "StatValue": 0.11,
+          "SubStatValue": 0.25,
+          "MinutesPlayed": 365,
+          "MatchesPlayed": 8,
+          "StatValueCount": 3,
+          "Rank": 131,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Valencia CF",
+          "Positions": [
+            72,
+            78,
+            83
+          ]
+        },
+        {
+          "ParticipantName": "Adrián De La Fuente",
+          "ParticiantId": 952528,
+          "TeamId": 8581,
+          "TeamColor": "#335686",
+          "StatValue": 0.11,
+          "SubStatValue": 0.24,
+          "MinutesPlayed": 765,
+          "MatchesPlayed": 10,
+          "StatValueCount": 8,
+          "Rank": 132,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Levante",
+          "Positions": [
+            34
+          ]
+        },
+        {
+          "ParticipantName": "Andreas Christensen",
+          "ParticiantId": 449232,
+          "TeamId": 8634,
+          "TeamColor": "#971e48",
+          "StatValue": 0.11,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 432,
+          "MatchesPlayed": 7,
+          "StatValueCount": 3,
+          "Rank": 133,
+          "ParticipantCountryCode": "DEN",
+          "TeamName": "Barcelona",
+          "Positions": [
+            34
+          ]
+        },
+        {
+          "ParticipantName": "Javier Guerra",
+          "ParticiantId": 1284429,
+          "TeamId": 10267,
+          "TeamColor": "#ff671f",
+          "StatValue": 0.11,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 980,
+          "MatchesPlayed": 12,
+          "StatValueCount": 6,
+          "Rank": 133,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Valencia CF",
+          "Positions": [
+            104,
+            74,
+            64,
+            85,
+            78
+          ]
+        },
+        {
+          "ParticipantName": "Pathé Ciss",
+          "ParticiantId": 872396,
+          "TeamId": 8370,
+          "TeamColor": "#EB3A32",
+          "StatValue": 0.11,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 925,
+          "MatchesPlayed": 11,
+          "StatValueCount": 3,
+          "Rank": 133,
+          "ParticipantCountryCode": "SEN",
+          "TeamName": "Rayo Vallecano",
+          "Positions": [
+            66,
+            36,
+            75
+          ]
+        },
+        {
+          "ParticipantName": "Rafa Rodríguez",
+          "ParticiantId": 1434474,
+          "TeamId": 9864,
+          "TeamColor": "#518EC7",
+          "StatValue": 0.11,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 290,
+          "MatchesPlayed": 8,
+          "StatValueCount": 5,
+          "Rank": 133,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Málaga",
+          "Positions": [
+            76,
+            65,
+            104
+          ]
+        },
+        {
+          "ParticipantName": "Germán Valera",
+          "ParticiantId": 1102708,
+          "TeamId": 10268,
+          "TeamColor": "#00662D",
+          "StatValue": 0.1,
+          "SubStatValue": 0.18,
+          "MinutesPlayed": 979,
+          "MatchesPlayed": 12,
+          "StatValueCount": 6,
+          "Rank": 137,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Elche",
+          "Positions": [
+            79,
+            59,
+            107,
+            82,
+            38
+          ]
+        },
+        {
+          "ParticipantName": "Denis Suárez",
+          "ParticiantId": 282281,
+          "TeamId": 9866,
+          "TeamColor": "#0351A3",
+          "StatValue": 0.1,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 477,
+          "MatchesPlayed": 10,
+          "StatValueCount": 2,
+          "Rank": 138,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Deportivo Alavés",
+          "Positions": [
+            77,
+            86
+          ]
+        },
+        {
+          "ParticipantName": "Héctor Bellerín",
+          "ParticiantId": 427438,
+          "TeamId": 8603,
+          "TeamColor": "#009048",
+          "StatValue": 0.1,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 847,
+          "MatchesPlayed": 11,
+          "StatValueCount": 4,
+          "Rank": 138,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Real Betis",
+          "Positions": [
+            32
+          ]
+        },
+        {
+          "ParticipantName": "Ilias Akhomach",
+          "ParticiantId": 1311915,
+          "TeamId": 10205,
+          "TeamColor": "#e19d00",
+          "StatValue": 0.1,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 388,
+          "MatchesPlayed": 9,
+          "StatValueCount": 6,
+          "Rank": 138,
+          "ParticipantCountryCode": "MAR",
+          "TeamName": "Villarreal",
+          "Positions": [
+            83,
+            72
+          ]
+        },
+        {
+          "ParticipantName": "Javi Hernández",
+          "ParticiantId": 1427828,
+          "TeamId": 8558,
+          "TeamColor": "#1954B2",
+          "StatValue": 0.1,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 882,
+          "MatchesPlayed": 12,
+          "StatValueCount": 8,
+          "Rank": 138,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Espanyol",
+          "Positions": [
+            85,
+            83,
+            104,
+            72,
+            73
+          ]
+        },
+        {
+          "ParticipantName": "Pedro Felipe",
+          "ParticiantId": 1644302,
+          "TeamId": 8696,
+          "TeamColor": "#2D8E2D",
+          "StatValue": 0.1,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 235,
+          "MatchesPlayed": 6,
+          "StatValueCount": 2,
+          "Rank": 138,
+          "ParticipantCountryCode": "BRA",
+          "TeamName": "Racing de Santander",
+          "Positions": [
+            34
+          ]
+        },
+        {
+          "ParticipantName": "Beñat Turrientes",
+          "ParticiantId": 1210647,
+          "TeamId": 8560,
+          "TeamColor": "#0056B3",
+          "StatValue": 0.09,
+          "SubStatValue": 0.22,
+          "MinutesPlayed": 415,
+          "MatchesPlayed": 7,
+          "StatValueCount": 6,
+          "Rank": 143,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Real Sociedad",
+          "Positions": [
+            66,
+            74
+          ]
+        },
+        {
+          "ParticipantName": "Carlos Romero",
+          "ParticiantId": 1395964,
+          "TeamId": 10205,
+          "TeamColor": "#e19d00",
+          "StatValue": 0.09,
+          "SubStatValue": 0.17,
+          "MinutesPlayed": 542,
+          "MatchesPlayed": 8,
+          "StatValueCount": 6,
+          "Rank": 144,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Villarreal",
+          "Positions": [
+            38
+          ]
+        },
+        {
+          "ParticipantName": "Ville Koski",
+          "ParticiantId": 1056461,
+          "TeamId": 9866,
+          "TeamColor": "#0351A3",
+          "StatValue": 0.09,
+          "SubStatValue": 0.09,
+          "MinutesPlayed": 999,
+          "MatchesPlayed": 12,
+          "StatValueCount": 4,
+          "Rank": 145,
+          "ParticipantCountryCode": "FIN",
+          "TeamName": "Deportivo Alavés",
+          "Positions": [
+            35
+          ]
+        },
+        {
+          "ParticipantName": "Juan Iglesias",
+          "ParticiantId": 1102289,
+          "TeamId": 8302,
+          "TeamColor": "#C90F20",
+          "StatValue": 0.09,
+          "SubStatValue": 0.08,
+          "MinutesPlayed": 1062,
+          "MatchesPlayed": 12,
+          "StatValueCount": 8,
+          "Rank": 146,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Sevilla",
+          "Positions": [
+            32,
+            59,
+            51,
+            33,
+            72
+          ]
+        },
+        {
+          "ParticipantName": "Aymeric Laporte",
+          "ParticiantId": 411617,
+          "TeamId": 8315,
+          "TeamColor": "#E2001A",
+          "StatValue": 0.09,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 825,
+          "MatchesPlayed": 10,
+          "StatValueCount": 3,
+          "Rank": 147,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Athletic Club",
+          "Positions": [
+            36
+          ]
+        },
+        {
+          "ParticipantName": "David Larrubia",
+          "ParticiantId": 1108863,
+          "TeamId": 9864,
+          "TeamColor": "#518EC7",
+          "StatValue": 0.09,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 948,
+          "MatchesPlayed": 12,
+          "StatValueCount": 8,
+          "Rank": 147,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Málaga",
+          "Positions": [
+            72,
+            103
+          ]
+        },
+        {
+          "ParticipantName": "Martim Neto",
+          "ParticiantId": 1226189,
+          "TeamId": 10268,
+          "TeamColor": "#00662D",
+          "StatValue": 0.09,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 313,
+          "MatchesPlayed": 8,
+          "StatValueCount": 5,
+          "Rank": 147,
+          "ParticipantCountryCode": "POR",
+          "TeamName": "Elche",
+          "Positions": [
+            73,
+            84
+          ]
+        },
+        {
+          "ParticipantName": "Petar Ratkov",
+          "ParticiantId": 1302821,
+          "TeamId": 8581,
+          "TeamColor": "#335686",
+          "StatValue": 0.09,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 273,
+          "MatchesPlayed": 7,
+          "StatValueCount": 4,
+          "Rank": 147,
+          "ParticipantCountryCode": "SRB",
+          "TeamName": "Levante",
+          "Positions": [
+            106
+          ]
+        },
+        {
+          "ParticipantName": "Santi Comesaña",
+          "ParticiantId": 671865,
+          "TeamId": 10205,
+          "TeamColor": "#e19d00",
+          "StatValue": 0.09,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 603,
+          "MatchesPlayed": 11,
+          "StatValueCount": 2,
+          "Rank": 147,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Villarreal",
+          "Positions": [
+            74,
+            64
+          ]
+        },
+        {
+          "ParticipantName": "Sebastián Boselli",
+          "ParticiantId": 1414777,
+          "TeamId": 8305,
+          "TeamColor": "#084888",
+          "StatValue": 0.09,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 335,
+          "MatchesPlayed": 9,
+          "StatValueCount": 2,
+          "Rank": 147,
+          "ParticipantCountryCode": "URU",
+          "TeamName": "Getafe",
+          "Positions": [
+            33
+          ]
+        },
+        {
+          "ParticipantName": "Marc Bartra",
+          "ParticiantId": 195305,
+          "TeamId": 8603,
+          "TeamColor": "#009048",
+          "StatValue": 0.08,
+          "SubStatValue": 0.5,
+          "MinutesPlayed": 535,
+          "MatchesPlayed": 8,
+          "StatValueCount": 6,
+          "Rank": 153,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Real Betis",
+          "Positions": [
+            34
+          ]
+        },
+        {
+          "ParticipantName": "Bryan Zaragoza",
+          "ParticiantId": 1202525,
+          "TeamId": 8558,
+          "TeamColor": "#1954B2",
+          "StatValue": 0.08,
+          "SubStatValue": 0.2,
+          "MinutesPlayed": 457,
+          "MatchesPlayed": 9,
+          "StatValueCount": 6,
+          "Rank": 154,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Espanyol",
+          "Positions": [
+            107,
+            84,
+            78
+          ]
+        },
+        {
+          "ParticipantName": "Mario Soriano",
+          "ParticiantId": 1050828,
+          "TeamId": 9783,
+          "TeamColor": "#00599D",
+          "StatValue": 0.08,
+          "SubStatValue": 0.19,
+          "MinutesPlayed": 939,
+          "MatchesPlayed": 12,
+          "StatValueCount": 10,
+          "Rank": 155,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Deportivo A Coruña",
+          "Positions": [
+            76,
+            66,
+            104,
+            85,
+            78
+          ]
+        },
+        {
+          "ParticipantName": "Ifeanyi Ndukwe",
+          "ParticiantId": 1780239,
+          "TeamId": 8581,
+          "TeamColor": "#335686",
+          "StatValue": 0.08,
+          "SubStatValue": 0.17,
+          "MinutesPlayed": 541,
+          "MatchesPlayed": 8,
+          "StatValueCount": 2,
+          "Rank": 156,
+          "ParticipantCountryCode": "AUT",
+          "TeamName": "Levante",
+          "Positions": [
+            34
+          ]
+        },
+        {
+          "ParticipantName": "Tyrhys Dolan",
+          "ParticiantId": 1181101,
+          "TeamId": 8558,
+          "TeamColor": "#1954B2",
+          "StatValue": 0.08,
+          "SubStatValue": 0.15,
+          "MinutesPlayed": 607,
+          "MatchesPlayed": 9,
+          "StatValueCount": 4,
+          "Rank": 157,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Espanyol",
+          "Positions": [
+            87,
+            83,
+            72,
+            78
+          ]
+        },
+        {
+          "ParticipantName": "Nacho Pérez",
+          "ParticiantId": 1800611,
+          "TeamId": 8581,
+          "TeamColor": "#335686",
+          "StatValue": 0.08,
+          "SubStatValue": 0.14,
+          "MinutesPlayed": 627,
+          "MatchesPlayed": 11,
+          "StatValueCount": 3,
+          "Rank": 158,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Levante",
+          "Positions": [
+            32,
+            38
+          ]
+        },
+        {
+          "ParticipantName": "Andrei Rațiu",
+          "ParticiantId": 970578,
+          "TeamId": 8370,
+          "TeamColor": "#EB3A32",
+          "StatValue": 0.08,
+          "SubStatValue": 0.13,
+          "MinutesPlayed": 720,
+          "MatchesPlayed": 8,
+          "StatValueCount": 5,
+          "Rank": 159,
+          "ParticipantCountryCode": "ROU",
+          "TeamName": "Rayo Vallecano",
+          "Positions": [
+            32,
+            103
+          ]
+        },
+        {
+          "ParticipantName": "Yuri Berchiche",
+          "ParticiantId": 80295,
+          "TeamId": 8315,
+          "TeamColor": "#E2001A",
+          "StatValue": 0.08,
+          "SubStatValue": 0.12,
+          "MinutesPlayed": 751,
+          "MatchesPlayed": 10,
+          "StatValueCount": 7,
+          "Rank": 160,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Athletic Club",
+          "Positions": [
+            38,
+            36
+          ]
+        },
+        {
+          "ParticipantName": "Alejandro Catena",
+          "ParticiantId": 814663,
+          "TeamId": 8371,
+          "TeamColor": "#af1428",
+          "StatValue": 0.08,
+          "SubStatValue": 0.09,
+          "MinutesPlayed": 990,
+          "MatchesPlayed": 11,
+          "StatValueCount": 3,
+          "Rank": 161,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Osasuna",
+          "Positions": [
+            34
+          ]
+        },
+        {
+          "ParticipantName": "Pablo Ibáñez",
+          "ParticiantId": 1238154,
+          "TeamId": 9866,
+          "TeamColor": "#0351A3",
+          "StatValue": 0.08,
+          "SubStatValue": 0.09,
+          "MinutesPlayed": 975,
+          "MatchesPlayed": 12,
+          "StatValueCount": 6,
+          "Rank": 161,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Deportivo Alavés",
+          "Positions": [
+            73,
+            84
+          ]
+        },
+        {
+          "ParticipantName": "Pepelu",
+          "ParticiantId": 673689,
+          "TeamId": 10267,
+          "TeamColor": "#ff671f",
+          "StatValue": 0.08,
+          "SubStatValue": 0.09,
+          "MinutesPlayed": 1018,
+          "MatchesPlayed": 12,
+          "StatValueCount": 4,
+          "Rank": 161,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Valencia CF",
+          "Positions": [
+            36,
+            76,
+            66
+          ]
+        },
+        {
+          "ParticipantName": "Brahim Díaz",
+          "ParticiantId": 750027,
+          "TeamId": 8633,
+          "TeamColor": "#085098",
+          "StatValue": 0.08,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 149,
+          "MatchesPlayed": 6,
+          "StatValueCount": 2,
+          "Rank": 164,
+          "ParticipantCountryCode": "MAR",
+          "TeamName": "Real Madrid",
+          "Positions": [
+            83,
+            104,
+            72,
+            78
+          ]
+        },
+        {
+          "ParticipantName": "Gabriel Moscardo",
+          "ParticiantId": 1503655,
+          "TeamId": 8558,
+          "TeamColor": "#1954B2",
+          "StatValue": 0.08,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 204,
+          "MatchesPlayed": 7,
+          "StatValueCount": 3,
+          "Rank": 164,
+          "ParticipantCountryCode": "BRA",
+          "TeamName": "Espanyol",
+          "Positions": [
+            37,
+            64,
+            73
+          ]
+        },
+        {
+          "ParticipantName": "Joaquín Muñoz",
+          "ParticiantId": 951739,
+          "TeamId": 9864,
+          "TeamColor": "#518EC7",
+          "StatValue": 0.08,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 481,
+          "MatchesPlayed": 10,
+          "StatValueCount": 7,
+          "Rank": 164,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Málaga",
+          "Positions": [
+            78,
+            107
+          ]
+        },
+        {
+          "ParticipantName": "Johaneko Louis-Jean",
+          "ParticiantId": 1327006,
+          "TeamId": 8315,
+          "TeamColor": "#E2001A",
+          "StatValue": 0.08,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 281,
+          "MatchesPlayed": 9,
+          "StatValueCount": 3,
+          "Rank": 164,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Athletic Club",
+          "Positions": [
+            38
+          ]
+        },
+        {
+          "ParticipantName": "Peio Canales",
+          "ParticiantId": 1585726,
+          "TeamId": 8315,
+          "TeamColor": "#E2001A",
+          "StatValue": 0.08,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 627,
+          "MatchesPlayed": 10,
+          "StatValueCount": 5,
+          "Rank": 164,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Athletic Club",
+          "Positions": [
+            85,
+            66,
+            74
+          ]
+        },
+        {
+          "ParticipantName": "Rubén Garcia",
+          "ParticiantId": 384413,
+          "TeamId": 8371,
+          "TeamColor": "#af1428",
+          "StatValue": 0.08,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 696,
+          "MatchesPlayed": 12,
+          "StatValueCount": 6,
+          "Rank": 164,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Osasuna",
+          "Positions": [
+            83,
+            72,
+            85
+          ]
+        },
+        {
+          "ParticipantName": "Santiago Mouriño",
+          "ParticiantId": 1407468,
+          "TeamId": 10205,
+          "TeamColor": "#e19d00",
+          "StatValue": 0.08,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 581,
+          "MatchesPlayed": 9,
+          "StatValueCount": 4,
+          "Rank": 164,
+          "ParticipantCountryCode": "URU",
+          "TeamName": "Villarreal",
+          "Positions": [
+            32,
+            34
+          ]
+        },
+        {
+          "ParticipantName": "Thomas Lemar",
+          "ParticiantId": 468931,
+          "TeamId": 10268,
+          "TeamColor": "#00662D",
+          "StatValue": 0.07,
+          "SubStatValue": 0.22,
+          "MinutesPlayed": 413,
+          "MatchesPlayed": 8,
+          "StatValueCount": 4,
+          "Rank": 171,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Elche",
+          "Positions": [
+            85,
+            77
+          ]
+        },
+        {
+          "ParticipantName": "Jeanuël Belocian",
+          "ParticiantId": 1329406,
+          "TeamId": 8696,
+          "TeamColor": "#2D8E2D",
+          "StatValue": 0.07,
+          "SubStatValue": 0.14,
+          "MinutesPlayed": 665,
+          "MatchesPlayed": 8,
+          "StatValueCount": 5,
+          "Rank": 172,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Racing de Santander",
+          "Positions": [
+            33,
+            38
+          ]
+        },
+        {
+          "ParticipantName": "Pedri",
+          "ParticiantId": 1083323,
+          "TeamId": 8634,
+          "TeamColor": "#971e48",
+          "StatValue": 0.07,
+          "SubStatValue": 0.11,
+          "MinutesPlayed": 846,
+          "MatchesPlayed": 12,
+          "StatValueCount": 5,
+          "Rank": 173,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Barcelona",
+          "Positions": [
+            66,
+            77,
+            86
+          ]
+        },
+        {
+          "ParticipantName": "Jon Olasagasti",
+          "ParticiantId": 1131957,
+          "TeamId": 8581,
+          "TeamColor": "#335686",
+          "StatValue": 0.07,
+          "SubStatValue": 0.09,
+          "MinutesPlayed": 975,
+          "MatchesPlayed": 12,
+          "StatValueCount": 9,
+          "Rank": 174,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Levante",
+          "Positions": [
+            84,
+            73,
+            64
+          ]
+        },
+        {
+          "ParticipantName": "Carles Aleñá",
+          "ParticiantId": 637756,
+          "TeamId": 9866,
+          "TeamColor": "#0351A3",
+          "StatValue": 0.07,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 222,
+          "MatchesPlayed": 8,
+          "StatValueCount": 3,
+          "Rank": 175,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Deportivo Alavés",
+          "Positions": [
+            78,
+            77,
+            88
+          ]
+        },
+        {
+          "ParticipantName": "Dean Huijsen",
+          "ParticiantId": 1367619,
+          "TeamId": 8633,
+          "TeamColor": "#085098",
+          "StatValue": 0.07,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 862,
+          "MatchesPlayed": 10,
+          "StatValueCount": 5,
+          "Rank": 175,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Real Madrid",
+          "Positions": [
+            36
+          ]
+        },
+        {
+          "ParticipantName": "Denzel Dumfries",
+          "ParticiantId": 593118,
+          "TeamId": 8633,
+          "TeamColor": "#085098",
+          "StatValue": 0.07,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 447,
+          "MatchesPlayed": 8,
+          "StatValueCount": 3,
+          "Rank": 175,
+          "ParticipantCountryCode": "NED",
+          "TeamName": "Real Madrid",
+          "Positions": [
+            32,
+            71
+          ]
+        },
+        {
+          "ParticipantName": "Mario Martín",
+          "ParticiantId": 1321605,
+          "TeamId": 8305,
+          "TeamColor": "#084888",
+          "StatValue": 0.07,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 599,
+          "MatchesPlayed": 8,
+          "StatValueCount": 5,
+          "Rank": 175,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Getafe",
+          "Positions": [
+            73,
+            104,
+            64,
+            78,
+            86
+          ]
+        },
+        {
+          "ParticipantName": "Yeray Álvarez",
+          "ParticiantId": 639450,
+          "TeamId": 8315,
+          "TeamColor": "#E2001A",
+          "StatValue": 0.07,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 432,
+          "MatchesPlayed": 8,
+          "StatValueCount": 4,
+          "Rank": 175,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Athletic Club",
+          "Positions": [
+            34
+          ]
+        },
+        {
+          "ParticipantName": "Aitor Paredes",
+          "ParticiantId": 1191407,
+          "TeamId": 8315,
+          "TeamColor": "#E2001A",
+          "StatValue": 0.06,
+          "SubStatValue": 0.35,
+          "MinutesPlayed": 513,
+          "MatchesPlayed": 8,
+          "StatValueCount": 2,
+          "Rank": 180,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Athletic Club",
+          "Positions": [
+            36
+          ]
+        },
+        {
+          "ParticipantName": "Pablo Martínez",
+          "ParticiantId": 923298,
+          "TeamId": 9864,
+          "TeamColor": "#518EC7",
+          "StatValue": 0.06,
+          "SubStatValue": 0.18,
+          "MinutesPlayed": 487,
+          "MatchesPlayed": 8,
+          "StatValueCount": 5,
+          "Rank": 181,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Málaga",
+          "Positions": [
+            66,
+            86,
+            76,
+            87
+          ]
+        },
+        {
+          "ParticipantName": "Leandro Cabrera",
+          "ParticiantId": 169586,
+          "TeamId": 8558,
+          "TeamColor": "#1954B2",
+          "StatValue": 0.06,
+          "SubStatValue": 0.11,
+          "MinutesPlayed": 810,
+          "MatchesPlayed": 9,
+          "StatValueCount": 5,
+          "Rank": 182,
+          "ParticipantCountryCode": "URU",
+          "TeamName": "Espanyol",
+          "Positions": [
+            36
+          ]
+        },
+        {
+          "ParticipantName": "Natan",
+          "ParticiantId": 1188375,
+          "TeamId": 8603,
+          "TeamColor": "#009048",
+          "StatValue": 0.06,
+          "SubStatValue": 0.1,
+          "MinutesPlayed": 900,
+          "MatchesPlayed": 10,
+          "StatValueCount": 5,
+          "Rank": 183,
+          "ParticipantCountryCode": "BRA",
+          "TeamName": "Real Betis",
+          "Positions": [
+            36
+          ]
+        },
+        {
+          "ParticipantName": "Dávid Hancko",
+          "ParticiantId": 727897,
+          "TeamId": 9906,
+          "TeamColor": "#C63527",
+          "StatValue": 0.06,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 933,
+          "MatchesPlayed": 12,
+          "StatValueCount": 6,
+          "Rank": 184,
+          "ParticipantCountryCode": "SVK",
+          "TeamName": "Atlético Madrid",
+          "Positions": [
+            36,
+            38
+          ]
+        },
+        {
+          "ParticipantName": "Filip Ugrinic",
+          "ParticiantId": 800615,
+          "TeamId": 10267,
+          "TeamColor": "#ff671f",
+          "StatValue": 0.06,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 623,
+          "MatchesPlayed": 12,
+          "StatValueCount": 4,
+          "Rank": 184,
+          "ParticipantCountryCode": "SUI",
+          "TeamName": "Valencia CF",
+          "Positions": [
+            74
+          ]
+        },
+        {
+          "ParticipantName": "Gnangoro Bouare",
+          "ParticiantId": 1889232,
+          "TeamId": 8370,
+          "TeamColor": "#EB3A32",
+          "StatValue": 0.06,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 240,
+          "MatchesPlayed": 8,
+          "StatValueCount": 2,
+          "Rank": 184,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Rayo Vallecano",
+          "Positions": [
+            66
+          ]
+        },
+        {
+          "ParticipantName": "Jorge Salinas",
+          "ParticiantId": 1670161,
+          "TeamId": 8696,
+          "TeamColor": "#2D8E2D",
+          "StatValue": 0.06,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 897,
+          "MatchesPlayed": 11,
+          "StatValueCount": 5,
+          "Rank": 184,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Racing de Santander",
+          "Positions": [
+            38,
+            36
+          ]
+        },
+        {
+          "ParticipantName": "Juan Foyth",
+          "ParticiantId": 833219,
+          "TeamId": 10205,
+          "TeamColor": "#e19d00",
+          "StatValue": 0.06,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 481,
+          "MatchesPlayed": 6,
+          "StatValueCount": 1,
+          "Rank": 184,
+          "ParticipantCountryCode": "ARG",
+          "TeamName": "Villarreal",
+          "Positions": [
+            34
+          ]
+        },
+        {
+          "ParticipantName": "Lucas Torró",
+          "ParticiantId": 303879,
+          "TeamId": 8371,
+          "TeamColor": "#af1428",
+          "StatValue": 0.06,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 511,
+          "MatchesPlayed": 9,
+          "StatValueCount": 4,
+          "Rank": 184,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Osasuna",
+          "Positions": [
+            66,
+            74
+          ]
+        },
+        {
+          "ParticipantName": "Morten Hjulmand",
+          "ParticiantId": 950199,
+          "TeamId": 9906,
+          "TeamColor": "#C63527",
+          "StatValue": 0.06,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 620,
+          "MatchesPlayed": 11,
+          "StatValueCount": 5,
+          "Rank": 184,
+          "ParticipantCountryCode": "DEN",
+          "TeamName": "Atlético Madrid",
+          "Positions": [
+            64,
+            74
+          ]
+        },
+        {
+          "ParticipantName": "Pau Cubarsí",
+          "ParticiantId": 1532137,
+          "TeamId": 8634,
+          "TeamColor": "#971e48",
+          "StatValue": 0.06,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 782,
+          "MatchesPlayed": 9,
+          "StatValueCount": 4,
+          "Rank": 184,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Barcelona",
+          "Positions": [
+            34
+          ]
+        },
+        {
+          "ParticipantName": "Rubén Sánchez",
+          "ParticiantId": 1330035,
+          "TeamId": 10268,
+          "TeamColor": "#00662D",
+          "StatValue": 0.06,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 298,
+          "MatchesPlayed": 7,
+          "StatValueCount": 3,
+          "Rank": 184,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Elche",
+          "Positions": [
+            32,
+            83
+          ]
+        },
+        {
+          "ParticipantName": "Víctor García",
+          "ParticiantId": 977618,
+          "TeamId": 8581,
+          "TeamColor": "#335686",
+          "StatValue": 0.06,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 396,
+          "MatchesPlayed": 11,
+          "StatValueCount": 2,
+          "Rank": 184,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Levante",
+          "Positions": [
+            82,
+            72
+          ]
+        },
+        {
+          "ParticipantName": "Enzo Bardeli",
+          "ParticiantId": 1332540,
+          "TeamId": 8581,
+          "TeamColor": "#335686",
+          "StatValue": 0.05,
+          "SubStatValue": 0.2,
+          "MinutesPlayed": 449,
+          "MatchesPlayed": 7,
+          "StatValueCount": 3,
+          "Rank": 194,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Levante",
+          "Positions": [
+            86,
+            73
+          ]
+        },
+        {
+          "ParticipantName": "Orel Mangala",
+          "ParticiantId": 765693,
+          "TeamId": 8305,
+          "TeamColor": "#084888",
+          "StatValue": 0.05,
+          "SubStatValue": 0.13,
+          "MinutesPlayed": 680,
+          "MatchesPlayed": 9,
+          "StatValueCount": 5,
+          "Rank": 195,
+          "ParticipantCountryCode": "BEL",
+          "TeamName": "Getafe",
+          "Positions": [
+            75,
+            65
+          ]
+        },
+        {
+          "ParticipantName": "Jon Martín",
+          "ParticiantId": 1523234,
+          "TeamId": 8560,
+          "TeamColor": "#0056B3",
+          "StatValue": 0.05,
+          "SubStatValue": 0.1,
+          "MinutesPlayed": 906,
+          "MatchesPlayed": 11,
+          "StatValueCount": 6,
+          "Rank": 196,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Real Sociedad",
+          "Positions": [
+            34
+          ]
+        },
+        {
+          "ParticipantName": "Kike Salas",
+          "ParticiantId": 1327489,
+          "TeamId": 8302,
+          "TeamColor": "#C90F20",
+          "StatValue": 0.05,
+          "SubStatValue": 0.1,
+          "MinutesPlayed": 898,
+          "MatchesPlayed": 10,
+          "StatValueCount": 7,
+          "Rank": 196,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Sevilla",
+          "Positions": [
+            36
+          ]
+        },
+        {
+          "ParticipantName": "Nahuel Tenaglia",
+          "ParticiantId": 860314,
+          "TeamId": 9866,
+          "TeamColor": "#0351A3",
+          "StatValue": 0.05,
+          "SubStatValue": 0.09,
+          "MinutesPlayed": 1035,
+          "MatchesPlayed": 12,
+          "StatValueCount": 5,
+          "Rank": 198,
+          "ParticipantCountryCode": "ARG",
+          "TeamName": "Deportivo Alavés",
+          "Positions": [
+            34,
+            32,
+            51
+          ]
+        },
+        {
+          "ParticipantName": "Abderrahman Rebbach",
+          "ParticiantId": 1200941,
+          "TeamId": 9866,
+          "TeamColor": "#0351A3",
+          "StatValue": 0.05,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 879,
+          "MatchesPlayed": 12,
+          "StatValueCount": 7,
+          "Rank": 199,
+          "ParticipantCountryCode": "ALG",
+          "TeamName": "Deportivo Alavés",
+          "Positions": [
+            79,
+            59,
+            88
+          ]
+        },
+        {
+          "ParticipantName": "Bright Ede",
+          "ParticiantId": 1711969,
+          "TeamId": 9783,
+          "TeamColor": "#00599D",
+          "StatValue": 0.05,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 461,
+          "MatchesPlayed": 6,
+          "StatValueCount": 3,
+          "Rank": 199,
+          "ParticipantCountryCode": "POL",
+          "TeamName": "Deportivo A Coruña",
+          "Positions": [
+            36
+          ]
+        },
+        {
+          "ParticipantName": "Carlos Maciá",
+          "ParticiantId": 1841906,
+          "TeamId": 10205,
+          "TeamColor": "#e19d00",
+          "StatValue": 0.05,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 368,
+          "MatchesPlayed": 8,
+          "StatValueCount": 3,
+          "Rank": 199,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Villarreal",
+          "Positions": [
+            74,
+            64
+          ]
+        },
+        {
+          "ParticipantName": "Dani Lorenzo",
+          "ParticiantId": 1317624,
+          "TeamId": 9864,
+          "TeamColor": "#518EC7",
+          "StatValue": 0.05,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 789,
+          "MatchesPlayed": 11,
+          "StatValueCount": 5,
+          "Rank": 199,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Málaga",
+          "Positions": [
+            76,
+            86,
+            106,
+            66,
+            78
+          ]
+        },
+        {
+          "ParticipantName": "Florian Lejeune",
+          "ParticiantId": 184521,
+          "TeamId": 8370,
+          "TeamColor": "#EB3A32",
+          "StatValue": 0.05,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1015,
+          "MatchesPlayed": 12,
+          "StatValueCount": 9,
+          "Rank": 199,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Rayo Vallecano",
+          "Positions": [
+            34
+          ]
+        },
+        {
+          "ParticipantName": "Gonzalo Villar",
+          "ParticiantId": 881773,
+          "TeamId": 10268,
+          "TeamColor": "#00662D",
+          "StatValue": 0.05,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 869,
+          "MatchesPlayed": 11,
+          "StatValueCount": 5,
+          "Rank": 199,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Elche",
+          "Positions": [
+            73
+          ]
+        },
+        {
+          "ParticipantName": "Iñigo Ruiz de Galarreta",
+          "ParticiantId": 282462,
+          "TeamId": 8315,
+          "TeamColor": "#E2001A",
+          "StatValue": 0.05,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 499,
+          "MatchesPlayed": 10,
+          "StatValueCount": 4,
+          "Rank": 199,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Athletic Club",
+          "Positions": [
+            64
+          ]
+        },
+        {
+          "ParticipantName": "Marcos Alonso",
+          "ParticiantId": 196169,
+          "TeamId": 9910,
+          "TeamColor": "#67ade0",
+          "StatValue": 0.05,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 694,
+          "MatchesPlayed": 9,
+          "StatValueCount": 4,
+          "Rank": 199,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Celta de Vigo",
+          "Positions": [
+            37
+          ]
+        },
+        {
+          "ParticipantName": "Mikel Jauregizar",
+          "ParticiantId": 1553099,
+          "TeamId": 8315,
+          "TeamColor": "#E2001A",
+          "StatValue": 0.05,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 302,
+          "MatchesPlayed": 7,
+          "StatValueCount": 3,
+          "Rank": 199,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Athletic Club",
+          "Positions": [
+            66,
+            84
+          ]
+        },
+        {
+          "ParticipantName": "Mujaid Sadick",
+          "ParticiantId": 939427,
+          "TeamId": 8370,
+          "TeamColor": "#EB3A32",
+          "StatValue": 0.05,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 540,
+          "MatchesPlayed": 8,
+          "StatValueCount": 2,
+          "Rank": 199,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Rayo Vallecano",
+          "Positions": [
+            34
+          ]
+        },
+        {
+          "ParticipantName": "Nicolás Valentini",
+          "ParticiantId": 1249665,
+          "TeamId": 9866,
+          "TeamColor": "#0351A3",
+          "StatValue": 0.05,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 541,
+          "MatchesPlayed": 8,
+          "StatValueCount": 3,
+          "Rank": 199,
+          "ParticipantCountryCode": "ARG",
+          "TeamName": "Deportivo Alavés",
+          "Positions": [
+            37
+          ]
+        },
+        {
+          "ParticipantName": "Riki Rodríguez",
+          "ParticiantId": 970566,
+          "TeamId": 9783,
+          "TeamColor": "#00599D",
+          "StatValue": 0.05,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 373,
+          "MatchesPlayed": 9,
+          "StatValueCount": 2,
+          "Rank": 199,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Deportivo A Coruña",
+          "Positions": [
+            74,
+            64,
+            78
+          ]
+        },
+        {
+          "ParticipantName": "Roy Revivo",
+          "ParticiantId": 1337914,
+          "TeamId": 10268,
+          "TeamColor": "#00662D",
+          "StatValue": 0.05,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 703,
+          "MatchesPlayed": 9,
+          "StatValueCount": 4,
+          "Rank": 199,
+          "ParticipantCountryCode": "ISR",
+          "TeamName": "Elche",
+          "Positions": [
+            38,
+            59,
+            37
+          ]
+        },
+        {
+          "ParticipantName": "Yangel Herrera",
+          "ParticiantId": 730901,
+          "TeamId": 8560,
+          "TeamColor": "#0056B3",
+          "StatValue": 0.04,
+          "SubStatValue": 0.18,
+          "MinutesPlayed": 512,
+          "MatchesPlayed": 9,
+          "StatValueCount": 3,
+          "Rank": 212,
+          "ParticipantCountryCode": "VEN",
+          "TeamName": "Real Sociedad",
+          "Positions": [
+            76,
+            64
+          ]
+        },
+        {
+          "ParticipantName": "Javi Rodríguez",
+          "ParticiantId": 1435439,
+          "TeamId": 9910,
+          "TeamColor": "#67ade0",
+          "StatValue": 0.04,
+          "SubStatValue": 0.16,
+          "MinutesPlayed": 546,
+          "MatchesPlayed": 8,
+          "StatValueCount": 3,
+          "Rank": 213,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Celta de Vigo",
+          "Positions": [
+            33,
+            32
+          ]
+        },
+        {
+          "ParticipantName": "Alex Freeman",
+          "ParticiantId": 1338696,
+          "TeamId": 10205,
+          "TeamColor": "#e19d00",
+          "StatValue": 0.04,
+          "SubStatValue": 0.15,
+          "MinutesPlayed": 620,
+          "MatchesPlayed": 11,
+          "StatValueCount": 3,
+          "Rank": 214,
+          "ParticipantCountryCode": "USA",
+          "TeamName": "Villarreal",
+          "Positions": [
+            32,
+            33
+          ]
+        },
+        {
+          "ParticipantName": "Xavi Espart",
+          "ParticiantId": 1815149,
+          "TeamId": 8634,
+          "TeamColor": "#971e48",
+          "StatValue": 0.04,
+          "SubStatValue": 0.14,
+          "MinutesPlayed": 650,
+          "MatchesPlayed": 8,
+          "StatValueCount": 6,
+          "Rank": 215,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Barcelona",
+          "Positions": [
+            38,
+            32,
+            75
+          ]
+        },
+        {
+          "ParticipantName": "Federico Valverde",
+          "ParticiantId": 743533,
+          "TeamId": 8633,
+          "TeamColor": "#085098",
+          "StatValue": 0.04,
+          "SubStatValue": 0.1,
+          "MinutesPlayed": 891,
+          "MatchesPlayed": 11,
+          "StatValueCount": 6,
+          "Rank": 216,
+          "ParticipantCountryCode": "URU",
+          "TeamName": "Real Madrid",
+          "Positions": [
+            72,
+            32,
+            64,
+            73,
+            83,
+            85
+          ]
+        },
+        {
+          "ParticipantName": "Unai López",
+          "ParticiantId": 571615,
+          "TeamId": 8370,
+          "TeamColor": "#EB3A32",
+          "StatValue": 0.04,
+          "SubStatValue": 0.1,
+          "MinutesPlayed": 909,
+          "MatchesPlayed": 12,
+          "StatValueCount": 8,
+          "Rank": 216,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Rayo Vallecano",
+          "Positions": [
+            64,
+            77
+          ]
+        },
+        {
+          "ParticipantName": "Adama Traoré",
+          "ParticiantId": 493647,
+          "TeamId": 9783,
+          "TeamColor": "#00599D",
+          "StatValue": 0.04,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 268,
+          "MatchesPlayed": 9,
+          "StatValueCount": 3,
+          "Rank": 218,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Deportivo A Coruña",
+          "Positions": [
+            83
+          ]
+        },
+        {
+          "ParticipantName": "Álvaro Mantilla",
+          "ParticiantId": 1199649,
+          "TeamId": 8696,
+          "TeamColor": "#2D8E2D",
+          "StatValue": 0.04,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 811,
+          "MatchesPlayed": 10,
+          "StatValueCount": 2,
+          "Rank": 218,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Racing de Santander",
+          "Positions": [
+            32
+          ]
+        },
+        {
+          "ParticipantName": "André Almeida",
+          "ParticiantId": 777028,
+          "TeamId": 8696,
+          "TeamColor": "#2D8E2D",
+          "StatValue": 0.04,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 261,
+          "MatchesPlayed": 8,
+          "StatValueCount": 3,
+          "Rank": 218,
+          "ParticipantCountryCode": "POR",
+          "TeamName": "Racing de Santander",
+          "Positions": [
+            85,
+            77,
+            78,
+            64
+          ]
+        },
+        {
+          "ParticipantName": "Andrés García",
+          "ParticiantId": 1430406,
+          "TeamId": 8305,
+          "TeamColor": "#084888",
+          "StatValue": 0.04,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 798,
+          "MatchesPlayed": 11,
+          "StatValueCount": 5,
+          "Rank": 218,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Getafe",
+          "Positions": [
+            72,
+            32,
+            83
+          ]
+        },
+        {
+          "ParticipantName": "Aurélien Tchouaméni",
+          "ParticiantId": 914458,
+          "TeamId": 8633,
+          "TeamColor": "#085098",
+          "StatValue": 0.04,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 628,
+          "MatchesPlayed": 8,
+          "StatValueCount": 6,
+          "Rank": 218,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Real Madrid",
+          "Positions": [
+            76,
+            64
+          ]
+        },
+        {
+          "ParticipantName": "César Tárrega",
+          "ParticiantId": 1311985,
+          "TeamId": 10267,
+          "TeamColor": "#ff671f",
+          "StatValue": 0.04,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 690,
+          "MatchesPlayed": 9,
+          "StatValueCount": 4,
+          "Rank": 218,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Valencia CF",
+          "Positions": [
+            34
+          ]
+        },
+        {
+          "ParticipantName": "Facundo Bernal",
+          "ParticiantId": 1436133,
+          "TeamId": 8603,
+          "TeamColor": "#009048",
+          "StatValue": 0.04,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 468,
+          "MatchesPlayed": 8,
+          "StatValueCount": 3,
+          "Rank": 218,
+          "ParticipantCountryCode": "URU",
+          "TeamName": "Real Betis",
+          "Positions": [
+            64,
+            75
+          ]
+        },
+        {
+          "ParticipantName": "Giorgi Kochorashvili",
+          "ParticiantId": 953958,
+          "TeamId": 8302,
+          "TeamColor": "#C90F20",
+          "StatValue": 0.04,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 276,
+          "MatchesPlayed": 7,
+          "StatValueCount": 3,
+          "Rank": 218,
+          "ParticipantCountryCode": "GEO",
+          "TeamName": "Sevilla",
+          "Positions": [
+            64,
+            73
+          ]
+        },
+        {
+          "ParticipantName": "Harvey Elliott",
+          "ParticiantId": 963964,
+          "TeamId": 10267,
+          "TeamColor": "#ff671f",
+          "StatValue": 0.04,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 152,
+          "MatchesPlayed": 6,
+          "StatValueCount": 3,
+          "Rank": 218,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Valencia CF",
+          "Positions": [
+            85
+          ]
+        },
+        {
+          "ParticipantName": "Ibrahima Konaté",
+          "ParticiantId": 820140,
+          "TeamId": 8633,
+          "TeamColor": "#085098",
+          "StatValue": 0.04,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 990,
+          "MatchesPlayed": 11,
+          "StatValueCount": 5,
+          "Rank": 218,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Real Madrid",
+          "Positions": [
+            34
+          ]
+        },
+        {
+          "ParticipantName": "Iker Muñoz",
+          "ParticiantId": 1323863,
+          "TeamId": 8371,
+          "TeamColor": "#af1428",
+          "StatValue": 0.04,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 660,
+          "MatchesPlayed": 10,
+          "StatValueCount": 4,
+          "Rank": 218,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Osasuna",
+          "Positions": [
+            66,
+            75
+          ]
+        },
+        {
+          "ParticipantName": "Iñigo Vicente",
+          "ParticiantId": 889229,
+          "TeamId": 8696,
+          "TeamColor": "#2D8E2D",
+          "StatValue": 0.04,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 967,
+          "MatchesPlayed": 12,
+          "StatValueCount": 4,
+          "Rank": 218,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Racing de Santander",
+          "Positions": [
+            87,
+            85
+          ]
+        },
+        {
+          "ParticipantName": "Javi Rueda",
+          "ParticiantId": 1310440,
+          "TeamId": 9910,
+          "TeamColor": "#67ade0",
+          "StatValue": 0.04,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 714,
+          "MatchesPlayed": 12,
+          "StatValueCount": 7,
+          "Rank": 218,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Celta de Vigo",
+          "Positions": [
+            72,
+            62,
+            103
+          ]
+        },
+        {
+          "ParticipantName": "Jeremy Toljan",
+          "ParticiantId": 443966,
+          "TeamId": 8581,
+          "TeamColor": "#335686",
+          "StatValue": 0.04,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 611,
+          "MatchesPlayed": 11,
+          "StatValueCount": 3,
+          "Rank": 218,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "Levante",
+          "Positions": [
+            32
+          ]
+        },
+        {
+          "ParticipantName": "José Gayà",
+          "ParticiantId": 391058,
+          "TeamId": 10267,
+          "TeamColor": "#ff671f",
+          "StatValue": 0.04,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 794,
+          "MatchesPlayed": 10,
+          "StatValueCount": 5,
+          "Rank": 218,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Valencia CF",
+          "Positions": [
+            38,
+            59
+          ]
+        },
+        {
+          "ParticipantName": "José Giménez",
+          "ParticiantId": 474589,
+          "TeamId": 9783,
+          "TeamColor": "#00599D",
+          "StatValue": 0.04,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 814,
+          "MatchesPlayed": 11,
+          "StatValueCount": 3,
+          "Rank": 218,
+          "ParticipantCountryCode": "URU",
+          "TeamName": "Deportivo A Coruña",
+          "Positions": [
+            34
+          ]
+        },
+        {
+          "ParticipantName": "Lorenzo Amatucci",
+          "ParticiantId": 1425989,
+          "TeamId": 9783,
+          "TeamColor": "#00599D",
+          "StatValue": 0.04,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 836,
+          "MatchesPlayed": 10,
+          "StatValueCount": 2,
+          "Rank": 218,
+          "ParticipantCountryCode": "ITA",
+          "TeamName": "Deportivo A Coruña",
+          "Positions": [
+            76,
+            66
+          ]
+        },
+        {
+          "ParticipantName": "Marcos Llorente",
+          "ParticiantId": 602563,
+          "TeamId": 9906,
+          "TeamColor": "#C63527",
+          "StatValue": 0.04,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 860,
+          "MatchesPlayed": 12,
+          "StatValueCount": 5,
+          "Rank": 218,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Atlético Madrid",
+          "Positions": [
+            32,
+            74,
+            72,
+            64
+          ]
+        },
+        {
+          "ParticipantName": "Pablo Barrios",
+          "ParticiantId": 1338192,
+          "TeamId": 9906,
+          "TeamColor": "#C63527",
+          "StatValue": 0.04,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 605,
+          "MatchesPlayed": 9,
+          "StatValueCount": 4,
+          "Rank": 218,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Atlético Madrid",
+          "Positions": [
+            74,
+            64
+          ]
+        },
+        {
+          "ParticipantName": "Pablo Ramón",
+          "ParticiantId": 982734,
+          "TeamId": 8696,
+          "TeamColor": "#2D8E2D",
+          "StatValue": 0.04,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 757,
+          "MatchesPlayed": 10,
+          "StatValueCount": 3,
+          "Rank": 218,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Racing de Santander",
+          "Positions": [
+            36
+          ]
+        },
+        {
+          "ParticipantName": "Pol Lozano",
+          "ParticiantId": 750031,
+          "TeamId": 8558,
+          "TeamColor": "#1954B2",
+          "StatValue": 0.04,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 423,
+          "MatchesPlayed": 8,
+          "StatValueCount": 2,
+          "Rank": 218,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Espanyol",
+          "Positions": [
+            76,
+            66
+          ]
+        },
+        {
+          "ParticipantName": "Tete Morente",
+          "ParticiantId": 801213,
+          "TeamId": 10268,
+          "TeamColor": "#00662D",
+          "StatValue": 0.04,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 543,
+          "MatchesPlayed": 12,
+          "StatValueCount": 6,
+          "Rank": 218,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Elche",
+          "Positions": [
+            71,
+            78,
+            62,
+            82
+          ]
+        },
+        {
+          "ParticipantName": "Víctor Chust",
+          "ParticiantId": 1192393,
+          "TeamId": 10268,
+          "TeamColor": "#00662D",
+          "StatValue": 0.04,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1080,
+          "MatchesPlayed": 12,
+          "StatValueCount": 6,
+          "Rank": 218,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Elche",
+          "Positions": [
+            35
+          ]
+        },
+        {
+          "ParticipantName": "Marc Aguado",
+          "ParticiantId": 1392232,
+          "TeamId": 10268,
+          "TeamColor": "#00662D",
+          "StatValue": 0.03,
+          "SubStatValue": 0.24,
+          "MinutesPlayed": 375,
+          "MatchesPlayed": 6,
+          "StatValueCount": 2,
+          "Rank": 241,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Elche",
+          "Positions": [
+            75,
+            65
+          ]
+        },
+        {
+          "ParticipantName": "João Cancelo",
+          "ParticiantId": 361757,
+          "TeamId": 8634,
+          "TeamColor": "#971e48",
+          "StatValue": 0.03,
+          "SubStatValue": 0.22,
+          "MinutesPlayed": 418,
+          "MatchesPlayed": 9,
+          "StatValueCount": 3,
+          "Rank": 242,
+          "ParticipantCountryCode": "POR",
+          "TeamName": "Barcelona",
+          "Positions": [
+            38,
+            32
+          ]
+        },
+        {
+          "ParticipantName": "Miguel Román",
+          "ParticiantId": 1359911,
+          "TeamId": 9910,
+          "TeamColor": "#67ade0",
+          "StatValue": 0.03,
+          "SubStatValue": 0.16,
+          "MinutesPlayed": 579,
+          "MatchesPlayed": 7,
+          "StatValueCount": 3,
+          "Rank": 243,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Celta de Vigo",
+          "Positions": [
+            74,
+            64
+          ]
+        },
+        {
+          "ParticipantName": "Adrià Pedrosa",
+          "ParticiantId": 927646,
+          "TeamId": 8370,
+          "TeamColor": "#EB3A32",
+          "StatValue": 0.03,
+          "SubStatValue": 0.13,
+          "MinutesPlayed": 713,
+          "MatchesPlayed": 10,
+          "StatValueCount": 5,
+          "Rank": 244,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Rayo Vallecano",
+          "Positions": [
+            38,
+            59
+          ]
+        },
+        {
+          "ParticipantName": "Marc Pubill",
+          "ParticiantId": 1323897,
+          "TeamId": 9906,
+          "TeamColor": "#C63527",
+          "StatValue": 0.03,
+          "SubStatValue": 0.12,
+          "MinutesPlayed": 763,
+          "MatchesPlayed": 10,
+          "StatValueCount": 4,
+          "Rank": 245,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Atlético Madrid",
+          "Positions": [
+            34,
+            32
+          ]
+        },
+        {
+          "ParticipantName": "Ilaix Moriba",
+          "ParticiantId": 1109046,
+          "TeamId": 9910,
+          "TeamColor": "#67ade0",
+          "StatValue": 0.03,
+          "SubStatValue": 0.1,
+          "MinutesPlayed": 897,
+          "MatchesPlayed": 12,
+          "StatValueCount": 5,
+          "Rank": 246,
+          "ParticipantCountryCode": "GUI",
+          "TeamName": "Celta de Vigo",
+          "Positions": [
+            76,
+            66
+          ]
+        },
+        {
+          "ParticipantName": "Andrés Lopez",
+          "ParticiantId": 1334767,
+          "TeamId": 8302,
+          "TeamColor": "#C90F20",
+          "StatValue": 0.03,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 856,
+          "MatchesPlayed": 11,
+          "StatValueCount": 3,
+          "Rank": 247,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Sevilla",
+          "Positions": [
+            34
+          ]
+        },
+        {
+          "ParticipantName": "Bernardo Silva",
+          "ParticiantId": 488139,
+          "TeamId": 8633,
+          "TeamColor": "#085098",
+          "StatValue": 0.03,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 544,
+          "MatchesPlayed": 10,
+          "StatValueCount": 2,
+          "Rank": 247,
+          "ParticipantCountryCode": "POR",
+          "TeamName": "Real Madrid",
+          "Positions": [
+            64,
+            84,
+            82,
+            73
+          ]
+        },
+        {
+          "ParticipantName": "Flavien Boyomo",
+          "ParticiantId": 1187734,
+          "TeamId": 8371,
+          "TeamColor": "#af1428",
+          "StatValue": 0.03,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 561,
+          "MatchesPlayed": 7,
+          "StatValueCount": 3,
+          "Rank": 247,
+          "ParticipantCountryCode": "CMR",
+          "TeamName": "Osasuna",
+          "Positions": [
+            36
+          ]
+        },
+        {
+          "ParticipantName": "Giacomo Quagliata",
+          "ParticiantId": 1077977,
+          "TeamId": 9783,
+          "TeamColor": "#00599D",
+          "StatValue": 0.03,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 964,
+          "MatchesPlayed": 12,
+          "StatValueCount": 5,
+          "Rank": 247,
+          "ParticipantCountryCode": "ITA",
+          "TeamName": "Deportivo A Coruña",
+          "Positions": [
+            38,
+            59
+          ]
+        },
+        {
+          "ParticipantName": "Hugo Rincón",
+          "ParticiantId": 1427819,
+          "TeamId": 8315,
+          "TeamColor": "#E2001A",
+          "StatValue": 0.03,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 547,
+          "MatchesPlayed": 7,
+          "StatValueCount": 2,
+          "Rank": 247,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Athletic Club",
+          "Positions": [
+            32
+          ]
+        },
+        {
+          "ParticipantName": "Javi Galán",
+          "ParticiantId": 695062,
+          "TeamId": 9910,
+          "TeamColor": "#67ade0",
+          "StatValue": 0.03,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 498,
+          "MatchesPlayed": 10,
+          "StatValueCount": 1,
+          "Rank": 247,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Celta de Vigo",
+          "Positions": [
+            38,
+            78,
+            59
+          ]
+        },
+        {
+          "ParticipantName": "Johnny Cardoso",
+          "ParticiantId": 1173678,
+          "TeamId": 9906,
+          "TeamColor": "#C63527",
+          "StatValue": 0.03,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 333,
+          "MatchesPlayed": 7,
+          "StatValueCount": 3,
+          "Rank": 247,
+          "ParticipantCountryCode": "USA",
+          "TeamName": "Atlético Madrid",
+          "Positions": [
+            76,
+            64
+          ]
+        },
+        {
+          "ParticipantName": "Juan Cruz",
+          "ParticiantId": 940608,
+          "TeamId": 9864,
+          "TeamColor": "#518EC7",
+          "StatValue": 0.03,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 242,
+          "MatchesPlayed": 7,
+          "StatValueCount": 3,
+          "Rank": 247,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Málaga",
+          "Positions": [
+            103,
+            107,
+            86,
+            72
+          ]
+        },
+        {
+          "ParticipantName": "Mouctar Diakhaby",
+          "ParticiantId": 561198,
+          "TeamId": 10267,
+          "TeamColor": "#ff671f",
+          "StatValue": 0.03,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 334,
+          "MatchesPlayed": 6,
+          "StatValueCount": 1,
+          "Rank": 247,
+          "ParticipantCountryCode": "GUI",
+          "TeamName": "Valencia CF",
+          "Positions": [
+            35
+          ]
+        },
+        {
+          "ParticipantName": "Nemanja Gudelj",
+          "ParticiantId": 178753,
+          "TeamId": 8305,
+          "TeamColor": "#084888",
+          "StatValue": 0.03,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 824,
+          "MatchesPlayed": 10,
+          "StatValueCount": 8,
+          "Rank": 247,
+          "ParticipantCountryCode": "SRB",
+          "TeamName": "Getafe",
+          "Positions": [
+            35,
+            64,
+            74
+          ]
+        },
+        {
+          "ParticipantName": "Pablo Maffeo",
+          "ParticiantId": 673356,
+          "TeamId": 10267,
+          "TeamColor": "#ff671f",
+          "StatValue": 0.03,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 707,
+          "MatchesPlayed": 11,
+          "StatValueCount": 4,
+          "Rank": 247,
+          "ParticipantCountryCode": "ARG",
+          "TeamName": "Valencia CF",
+          "Positions": [
+            32,
+            51
+          ]
+        },
+        {
+          "ParticipantName": "Sergi Cardona",
+          "ParticiantId": 1059657,
+          "TeamId": 10205,
+          "TeamColor": "#e19d00",
+          "StatValue": 0.03,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 511,
+          "MatchesPlayed": 7,
+          "StatValueCount": 3,
+          "Rank": 247,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Villarreal",
+          "Positions": [
+            38
+          ]
+        },
+        {
+          "ParticipantName": "Trent Alexander-Arnold",
+          "ParticiantId": 760712,
+          "TeamId": 8633,
+          "TeamColor": "#085098",
+          "StatValue": 0.03,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 356,
+          "MatchesPlayed": 7,
+          "StatValueCount": 2,
+          "Rank": 247,
+          "ParticipantCountryCode": "ENG",
+          "TeamName": "Real Madrid",
+          "Positions": [
+            32
+          ]
+        },
+        {
+          "ParticipantName": "Ximo Navarro",
+          "ParticiantId": 260659,
+          "TeamId": 9783,
+          "TeamColor": "#00599D",
+          "StatValue": 0.03,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 653,
+          "MatchesPlayed": 9,
+          "StatValueCount": 2,
+          "Rank": 247,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Deportivo A Coruña",
+          "Positions": [
+            32,
+            33
+          ]
+        },
+        {
+          "ParticipantName": "Ángel Recio",
+          "ParticiantId": 1260010,
+          "TeamId": 9864,
+          "TeamColor": "#518EC7",
+          "StatValue": 0.02,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 900,
+          "MatchesPlayed": 10,
+          "StatValueCount": 5,
+          "Rank": 261,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Málaga",
+          "Positions": [
+            34
+          ]
+        },
+        {
+          "ParticipantName": "Antonio Blanco",
+          "ParticiantId": 845998,
+          "TeamId": 9866,
+          "TeamColor": "#0351A3",
+          "StatValue": 0.02,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 843,
+          "MatchesPlayed": 11,
+          "StatValueCount": 6,
+          "Rank": 261,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Deportivo Alavés",
+          "Positions": [
+            75,
+            65
+          ]
+        },
+        {
+          "ParticipantName": "Fran Pérez",
+          "ParticiantId": 1284430,
+          "TeamId": 8370,
+          "TeamColor": "#EB3A32",
+          "StatValue": 0.02,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 152,
+          "MatchesPlayed": 6,
+          "StatValueCount": 1,
+          "Rank": 261,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Rayo Vallecano",
+          "Positions": [
+            87,
+            83
+          ]
+        },
+        {
+          "ParticipantName": "Francho Serrano",
+          "ParticiantId": 1183650,
+          "TeamId": 8305,
+          "TeamColor": "#084888",
+          "StatValue": 0.02,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 585,
+          "MatchesPlayed": 10,
+          "StatValueCount": 3,
+          "Rank": 261,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Getafe",
+          "Positions": [
+            83,
+            74,
+            64,
+            85
+          ]
+        },
+        {
+          "ParticipantName": "Gabriel Suazo",
+          "ParticiantId": 659490,
+          "TeamId": 8302,
+          "TeamColor": "#C90F20",
+          "StatValue": 0.02,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1077,
+          "MatchesPlayed": 12,
+          "StatValueCount": 4,
+          "Rank": 261,
+          "ParticipantCountryCode": "CHI",
+          "TeamName": "Sevilla",
+          "Positions": [
+            38,
+            59,
+            79
+          ]
+        },
+        {
+          "ParticipantName": "Gerard Martín",
+          "ParticiantId": 1598982,
+          "TeamId": 8634,
+          "TeamColor": "#971e48",
+          "StatValue": 0.02,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 759,
+          "MatchesPlayed": 11,
+          "StatValueCount": 2,
+          "Rank": 261,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Barcelona",
+          "Positions": [
+            36,
+            38
+          ]
+        },
+        {
+          "ParticipantName": "Héctor Fort",
+          "ParticiantId": 1490110,
+          "TeamId": 8560,
+          "TeamColor": "#0056B3",
+          "StatValue": 0.02,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 164,
+          "MatchesPlayed": 6,
+          "StatValueCount": 1,
+          "Rank": 261,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Real Sociedad",
+          "Positions": [
+            51,
+            71,
+            32
+          ]
+        },
+        {
+          "ParticipantName": "Iñigo Arguibide",
+          "ParticiantId": 1614872,
+          "TeamId": 8371,
+          "TeamColor": "#af1428",
+          "StatValue": 0.02,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 666,
+          "MatchesPlayed": 11,
+          "StatValueCount": 3,
+          "Rank": 261,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Osasuna",
+          "Positions": [
+            32,
+            51
+          ]
+        },
+        {
+          "ParticipantName": "Jesús Areso",
+          "ParticiantId": 1037537,
+          "TeamId": 8315,
+          "TeamColor": "#E2001A",
+          "StatValue": 0.02,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 396,
+          "MatchesPlayed": 7,
+          "StatValueCount": 2,
+          "Rank": 261,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Athletic Club",
+          "Positions": [
+            32
+          ]
+        },
+        {
+          "ParticipantName": "Johan Mojica",
+          "ParticiantId": 474673,
+          "TeamId": 8305,
+          "TeamColor": "#084888",
+          "StatValue": 0.02,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 811,
+          "MatchesPlayed": 10,
+          "StatValueCount": 4,
+          "Rank": 261,
+          "ParticipantCountryCode": "COL",
+          "TeamName": "Getafe",
+          "Positions": [
+            38,
+            59
+          ]
+        },
+        {
+          "ParticipantName": "Jon Aramburu",
+          "ParticiantId": 1249284,
+          "TeamId": 8560,
+          "TeamColor": "#0056B3",
+          "StatValue": 0.02,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 775,
+          "MatchesPlayed": 10,
+          "StatValueCount": 5,
+          "Rank": 261,
+          "ParticipantCountryCode": "VEN",
+          "TeamName": "Real Sociedad",
+          "Positions": [
+            32
+          ]
+        },
+        {
+          "ParticipantName": "Koke",
+          "ParticiantId": 184533,
+          "TeamId": 9906,
+          "TeamColor": "#C63527",
+          "StatValue": 0.02,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 520,
+          "MatchesPlayed": 9,
+          "StatValueCount": 2,
+          "Rank": 261,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Atlético Madrid",
+          "Positions": [
+            76,
+            66
+          ]
+        },
+        {
+          "ParticipantName": "Lucien Agoumé",
+          "ParticiantId": 971790,
+          "TeamId": 8302,
+          "TeamColor": "#C90F20",
+          "StatValue": 0.02,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1077,
+          "MatchesPlayed": 12,
+          "StatValueCount": 5,
+          "Rank": 261,
+          "ParticipantCountryCode": "FRA",
+          "TeamName": "Sevilla",
+          "Positions": [
+            75,
+            64
+          ]
+        },
+        {
+          "ParticipantName": "Mamadou Sarr",
+          "ParticiantId": 1426170,
+          "TeamId": 8560,
+          "TeamColor": "#0056B3",
+          "StatValue": 0.02,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 508,
+          "MatchesPlayed": 6,
+          "StatValueCount": 1,
+          "Rank": 261,
+          "ParticipantCountryCode": "SEN",
+          "TeamName": "Real Sociedad",
+          "Positions": [
+            36
+          ]
+        },
+        {
+          "ParticipantName": "Marc Roca",
+          "ParticiantId": 640220,
+          "TeamId": 8603,
+          "TeamColor": "#009048",
+          "StatValue": 0.02,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 776,
+          "MatchesPlayed": 9,
+          "StatValueCount": 3,
+          "Rank": 261,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Real Betis",
+          "Positions": [
+            66,
+            75
+          ]
+        },
+        {
+          "ParticipantName": "Moi Gómez",
+          "ParticiantId": 262592,
+          "TeamId": 8371,
+          "TeamColor": "#af1428",
+          "StatValue": 0.02,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 640,
+          "MatchesPlayed": 9,
+          "StatValueCount": 3,
+          "Rank": 261,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Osasuna",
+          "Positions": [
+            77,
+            85,
+            78,
+            87
+          ]
+        },
+        {
+          "ParticipantName": "Renato Veiga",
+          "ParticiantId": 1343750,
+          "TeamId": 10205,
+          "TeamColor": "#e19d00",
+          "StatValue": 0.02,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 990,
+          "MatchesPlayed": 11,
+          "StatValueCount": 3,
+          "Rank": 261,
+          "ParticipantCountryCode": "POR",
+          "TeamName": "Villarreal",
+          "Positions": [
+            36
+          ]
+        },
+        {
+          "ParticipantName": "Sergio Gómez",
+          "ParticiantId": 844477,
+          "TeamId": 8560,
+          "TeamColor": "#0056B3",
+          "StatValue": 0.02,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 886,
+          "MatchesPlayed": 12,
+          "StatValueCount": 4,
+          "Rank": 261,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Real Sociedad",
+          "Positions": [
+            38
+          ]
+        },
+        {
+          "ParticipantName": "Unai Núñez",
+          "ParticiantId": 805352,
+          "TeamId": 8558,
+          "TeamColor": "#1954B2",
+          "StatValue": 0.02,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 450,
+          "MatchesPlayed": 7,
+          "StatValueCount": 2,
+          "Rank": 261,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Espanyol",
+          "Positions": [
+            33,
+            32
+          ]
+        },
+        {
+          "ParticipantName": "Youssef Enríquez",
+          "ParticiantId": 1403692,
+          "TeamId": 9866,
+          "TeamColor": "#0351A3",
+          "StatValue": 0.02,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 358,
+          "MatchesPlayed": 9,
+          "StatValueCount": 3,
+          "Rank": 261,
+          "ParticipantCountryCode": "MAR",
+          "TeamName": "Deportivo Alavés",
+          "Positions": [
+            38,
+            79
+          ]
+        },
+        {
+          "ParticipantName": "Iván Martin",
+          "ParticiantId": 967871,
+          "TeamId": 8696,
+          "TeamColor": "#2D8E2D",
+          "StatValue": 0.01,
+          "SubStatValue": 0.11,
+          "MinutesPlayed": 789,
+          "MatchesPlayed": 10,
+          "StatValueCount": 2,
+          "Rank": 281,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Racing de Santander",
+          "Positions": [
+            64,
+            73,
+            84
+          ]
+        },
+        {
+          "ParticipantName": "Abel Bretones",
+          "ParticiantId": 1323398,
+          "TeamId": 8371,
+          "TeamColor": "#af1428",
+          "StatValue": 0.01,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 979,
+          "MatchesPlayed": 12,
+          "StatValueCount": 3,
+          "Rank": 282,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Osasuna",
+          "Positions": [
+            38,
+            59,
+            78
+          ]
+        },
+        {
+          "ParticipantName": "Ander Guevara",
+          "ParticiantId": 873827,
+          "TeamId": 9866,
+          "TeamColor": "#0351A3",
+          "StatValue": 0.01,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 274,
+          "MatchesPlayed": 7,
+          "StatValueCount": 1,
+          "Rank": 282,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Deportivo Alavés",
+          "Positions": [
+            75
+          ]
+        },
+        {
+          "ParticipantName": "Arnau Martínez",
+          "ParticiantId": 1194892,
+          "TeamId": 10267,
+          "TeamColor": "#ff671f",
+          "StatValue": 0.01,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 383,
+          "MatchesPlayed": 8,
+          "StatValueCount": 1,
+          "Rank": 282,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Valencia CF",
+          "Positions": [
+            32,
+            38,
+            34,
+            66
+          ]
+        },
+        {
+          "ParticipantName": "Clemens Riedel",
+          "ParticiantId": 1279557,
+          "TeamId": 8558,
+          "TeamColor": "#1954B2",
+          "StatValue": 0.01,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 543,
+          "MatchesPlayed": 8,
+          "StatValueCount": 2,
+          "Rank": 282,
+          "ParticipantCountryCode": "GER",
+          "TeamName": "Espanyol",
+          "Positions": [
+            34
+          ]
+        },
+        {
+          "ParticipantName": "Dani Ceballos",
+          "ParticiantId": 531629,
+          "TeamId": 8603,
+          "TeamColor": "#009048",
+          "StatValue": 0.01,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 258,
+          "MatchesPlayed": 8,
+          "StatValueCount": 1,
+          "Rank": 282,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Real Betis",
+          "Positions": [
+            66,
+            74
+          ]
+        },
+        {
+          "ParticipantName": "Davinchi",
+          "ParticiantId": 1676086,
+          "TeamId": 8305,
+          "TeamColor": "#084888",
+          "StatValue": 0.01,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 181,
+          "MatchesPlayed": 7,
+          "StatValueCount": 2,
+          "Rank": 282,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Getafe",
+          "Positions": [
+            59,
+            38
+          ]
+        },
+        {
+          "ParticipantName": "Fran García",
+          "ParticiantId": 750028,
+          "TeamId": 8603,
+          "TeamColor": "#009048",
+          "StatValue": 0.01,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 841,
+          "MatchesPlayed": 10,
+          "StatValueCount": 3,
+          "Rank": 282,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Real Betis",
+          "Positions": [
+            38
+          ]
+        },
+        {
+          "ParticipantName": "Guido Rodríguez",
+          "ParticiantId": 586768,
+          "TeamId": 10267,
+          "TeamColor": "#ff671f",
+          "StatValue": 0.01,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 736,
+          "MatchesPlayed": 9,
+          "StatValueCount": 2,
+          "Rank": 282,
+          "ParticipantCountryCode": "ARG",
+          "TeamName": "Valencia CF",
+          "Positions": [
+            76,
+            66
+          ]
+        },
+        {
+          "ParticipantName": "Izan Merino",
+          "ParticiantId": 1669619,
+          "TeamId": 9864,
+          "TeamColor": "#518EC7",
+          "StatValue": 0.01,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 482,
+          "MatchesPlayed": 8,
+          "StatValueCount": 1,
+          "Rank": 282,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Málaga",
+          "Positions": [
+            74,
+            66
+          ]
+        },
+        {
+          "ParticipantName": "Javi Morcillo",
+          "ParticiantId": 1732412,
+          "TeamId": 10268,
+          "TeamColor": "#00662D",
+          "StatValue": 0.01,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 745,
+          "MatchesPlayed": 10,
+          "StatValueCount": 3,
+          "Rank": 282,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Elche",
+          "Positions": [
+            75,
+            36
+          ]
+        },
+        {
+          "ParticipantName": "Jesus Vázquez",
+          "ParticiantId": 1220187,
+          "TeamId": 10267,
+          "TeamColor": "#ff671f",
+          "StatValue": 0.01,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 362,
+          "MatchesPlayed": 10,
+          "StatValueCount": 1,
+          "Rank": 282,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Valencia CF",
+          "Positions": [
+            38,
+            59,
+            79
+          ]
+        },
+        {
+          "ParticipantName": "Jon Moncayola",
+          "ParticiantId": 921825,
+          "TeamId": 8371,
+          "TeamColor": "#af1428",
+          "StatValue": 0.01,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 882,
+          "MatchesPlayed": 12,
+          "StatValueCount": 4,
+          "Rank": 282,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Osasuna",
+          "Positions": [
+            64,
+            73
+          ]
+        },
+        {
+          "ParticipantName": "Jonny Otto",
+          "ParticiantId": 360918,
+          "TeamId": 9866,
+          "TeamColor": "#0351A3",
+          "StatValue": 0.01,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 757,
+          "MatchesPlayed": 10,
+          "StatValueCount": 3,
+          "Rank": 282,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Deportivo Alavés",
+          "Positions": [
+            32,
+            33,
+            38
+          ]
+        },
+        {
+          "ParticipantName": "José Salinas",
+          "ParticiantId": 1187478,
+          "TeamId": 9864,
+          "TeamColor": "#518EC7",
+          "StatValue": 0.01,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 446,
+          "MatchesPlayed": 9,
+          "StatValueCount": 2,
+          "Rank": 282,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Málaga",
+          "Positions": [
+            38
+          ]
+        },
+        {
+          "ParticipantName": "Matteo Prati",
+          "ParticiantId": 1396089,
+          "TeamId": 8696,
+          "TeamColor": "#2D8E2D",
+          "StatValue": 0.01,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 684,
+          "MatchesPlayed": 9,
+          "StatValueCount": 3,
+          "Rank": 282,
+          "ParticipantCountryCode": "ITA",
+          "TeamName": "Racing de Santander",
+          "Positions": [
+            75,
+            64
+          ]
+        },
+        {
+          "ParticipantName": "Miguel Loureiro",
+          "ParticiantId": 800891,
+          "TeamId": 9783,
+          "TeamColor": "#00599D",
+          "StatValue": 0.01,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 470,
+          "MatchesPlayed": 8,
+          "StatValueCount": 1,
+          "Rank": 282,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Deportivo A Coruña",
+          "Positions": [
+            36,
+            32
+          ]
+        },
+        {
+          "ParticipantName": "Oriol Rey",
+          "ParticiantId": 914401,
+          "TeamId": 8581,
+          "TeamColor": "#335686",
+          "StatValue": 0.01,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 692,
+          "MatchesPlayed": 11,
+          "StatValueCount": 2,
+          "Rank": 282,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Levante",
+          "Positions": [
+            74,
+            65
+          ]
+        },
+        {
+          "ParticipantName": "Óscar Valentín",
+          "ParticiantId": 956622,
+          "TeamId": 8370,
+          "TeamColor": "#EB3A32",
+          "StatValue": 0.01,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 467,
+          "MatchesPlayed": 9,
+          "StatValueCount": 1,
+          "Rank": 282,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Rayo Vallecano",
+          "Positions": [
+            64,
+            75
+          ]
+        },
+        {
+          "ParticipantName": "Pedro Bigas",
+          "ParticiantId": 291635,
+          "TeamId": 10268,
+          "TeamColor": "#00662D",
+          "StatValue": 0.01,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 211,
+          "MatchesPlayed": 6,
+          "StatValueCount": 1,
+          "Rank": 282,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Elche",
+          "Positions": [
+            37,
+            38
+          ]
+        },
+        {
+          "ParticipantName": "Rafita",
+          "ParticiantId": 1717331,
+          "TeamId": 9864,
+          "TeamColor": "#518EC7",
+          "StatValue": 0.01,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 946,
+          "MatchesPlayed": 12,
+          "StatValueCount": 3,
+          "Rank": 282,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Málaga",
+          "Positions": [
+            38,
+            32
+          ]
+        },
+        {
+          "ParticipantName": "Roger Hinojo",
+          "ParticiantId": 1727689,
+          "TeamId": 8558,
+          "TeamColor": "#1954B2",
+          "StatValue": 0.01,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 695,
+          "MatchesPlayed": 10,
+          "StatValueCount": 1,
+          "Rank": 282,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Espanyol",
+          "Positions": [
+            38
+          ]
+        },
+        {
+          "ParticipantName": "Saba Sazonov",
+          "ParticiantId": 1179368,
+          "TeamId": 8305,
+          "TeamColor": "#084888",
+          "StatValue": 0.01,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 156,
+          "MatchesPlayed": 6,
+          "StatValueCount": 1,
+          "Rank": 282,
+          "ParticipantCountryCode": "GEO",
+          "TeamName": "Getafe",
+          "Positions": [
+            33
+          ]
+        },
+        {
+          "ParticipantName": "Yoel Lago",
+          "ParticiantId": 1578176,
+          "TeamId": 9910,
+          "TeamColor": "#67ade0",
+          "StatValue": 0.01,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 945,
+          "MatchesPlayed": 11,
+          "StatValueCount": 2,
+          "Rank": 282,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Celta de Vigo",
+          "Positions": [
+            35
+          ]
+        },
+        {
+          "ParticipantName": "Zaid Abner Romero",
+          "ParticiantId": 1118199,
+          "TeamId": 8305,
+          "TeamColor": "#084888",
+          "StatValue": 0.01,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 554,
+          "MatchesPlayed": 7,
+          "StatValueCount": 1,
+          "Rank": 282,
+          "ParticipantCountryCode": "ARG",
+          "TeamName": "Getafe",
+          "Positions": [
+            37
+          ]
+        },
+        {
+          "ParticipantName": "Robin Le Normand",
+          "ParticiantId": 609516,
+          "TeamId": 9906,
+          "TeamColor": "#C63527",
+          "StatValue": 0.0,
+          "SubStatValue": 0.24,
+          "MinutesPlayed": 378,
+          "MatchesPlayed": 7,
+          "StatValueCount": 1,
+          "Rank": 306,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Atlético Madrid",
+          "Positions": [
+            34
+          ]
+        },
+        {
+          "ParticipantName": "Buba Sangaré",
+          "ParticiantId": 1583872,
+          "TeamId": 10268,
+          "TeamColor": "#00662D",
+          "StatValue": 0.0,
+          "SubStatValue": 0.12,
+          "MinutesPlayed": 781,
+          "MatchesPlayed": 10,
+          "StatValueCount": 1,
+          "Rank": 307,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Elche",
+          "Positions": [
+            32,
+            51,
+            33,
+            71
+          ]
+        },
+        {
+          "ParticipantName": "Adrià Altimira",
+          "ParticiantId": 1256478,
+          "TeamId": 9783,
+          "TeamColor": "#00599D",
+          "StatValue": 0.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 571,
+          "MatchesPlayed": 9,
+          "StatValueCount": 1,
+          "Rank": 308,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Deportivo A Coruña",
+          "Positions": [
+            32,
+            72,
+            62,
+            83
+          ]
+        },
+        {
+          "ParticipantName": "Aïssa Mandi",
+          "ParticiantId": 210683,
+          "TeamId": 8581,
+          "TeamColor": "#335686",
+          "StatValue": 0.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 873,
+          "MatchesPlayed": 10,
+          "StatValueCount": 1,
+          "Rank": 308,
+          "ParticipantCountryCode": "ALG",
+          "TeamName": "Levante",
+          "Positions": [
+            36
+          ]
+        },
+        {
+          "ParticipantName": "Aleix Febas",
+          "ParticiantId": 671686,
+          "TeamId": 9910,
+          "TeamColor": "#67ade0",
+          "StatValue": 0.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 466,
+          "MatchesPlayed": 6,
+          "StatValueCount": 1,
+          "Rank": 308,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Celta de Vigo",
+          "Positions": [
+            77,
+            86
+          ]
+        },
+        {
+          "ParticipantName": "Beñat Gerenabarrena",
+          "ParticiantId": 1425173,
+          "TeamId": 8315,
+          "TeamColor": "#E2001A",
+          "StatValue": 0.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 670,
+          "MatchesPlayed": 10,
+          "StatValueCount": 1,
+          "Rank": 308,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Athletic Club",
+          "Positions": [
+            74,
+            66,
+            32
+          ]
+        },
+        {
+          "ParticipantName": "Carlos Puga",
+          "ParticiantId": 1668274,
+          "TeamId": 9864,
+          "TeamColor": "#518EC7",
+          "StatValue": 0.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 580,
+          "MatchesPlayed": 10,
+          "StatValueCount": 1,
+          "Rank": 308,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Málaga",
+          "Positions": [
+            32
+          ]
+        },
+        {
+          "ParticipantName": "Igor Zubeldia",
+          "ParticiantId": 698653,
+          "TeamId": 8560,
+          "TeamColor": "#0056B3",
+          "StatValue": 0.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 533,
+          "MatchesPlayed": 8,
+          "StatValueCount": 2,
+          "Rank": 308,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Real Sociedad",
+          "Positions": [
+            36,
+            32
+          ]
+        },
+        {
+          "ParticipantName": "Justin De Haas",
+          "ParticiantId": 969711,
+          "TeamId": 10267,
+          "TeamColor": "#ff671f",
+          "StatValue": 0.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 503,
+          "MatchesPlayed": 7,
+          "StatValueCount": 1,
+          "Rank": 308,
+          "ParticipantCountryCode": "NED",
+          "TeamName": "Valencia CF",
+          "Positions": [
+            36
+          ]
+        },
+        {
+          "ParticipantName": "Manuel Sánchez",
+          "ParticiantId": 1052330,
+          "TeamId": 8581,
+          "TeamColor": "#335686",
+          "StatValue": 0.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 881,
+          "MatchesPlayed": 10,
+          "StatValueCount": 2,
+          "Rank": 308,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Levante",
+          "Positions": [
+            38
+          ]
+        },
+        {
+          "ParticipantName": "Matías Dituro",
+          "ParticiantId": 592412,
+          "TeamId": 10268,
+          "TeamColor": "#00662D",
+          "StatValue": 0.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 1080,
+          "MatchesPlayed": 12,
+          "StatValueCount": 1,
+          "Rank": 308,
+          "ParticipantCountryCode": "ARG",
+          "TeamName": "Elche",
+          "Positions": [
+            11
+          ]
+        },
+        {
+          "ParticipantName": "Quilindschy Hartman",
+          "ParticiantId": 1393669,
+          "TeamId": 8558,
+          "TeamColor": "#1954B2",
+          "StatValue": 0.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 409,
+          "MatchesPlayed": 6,
+          "StatValueCount": 1,
+          "Rank": 308,
+          "ParticipantCountryCode": "NED",
+          "TeamName": "Espanyol",
+          "Positions": [
+            38
+          ]
+        },
+        {
+          "ParticipantName": "Urko González",
+          "ParticiantId": 1187767,
+          "TeamId": 8558,
+          "TeamColor": "#1954B2",
+          "StatValue": 0.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 480,
+          "MatchesPlayed": 9,
+          "StatValueCount": 1,
+          "Rank": 308,
+          "ParticipantCountryCode": "ESP",
+          "TeamName": "Espanyol",
+          "Positions": [
+            64,
+            74
+          ]
+        }
+      ],
+      "StatFormat": "fraction",
+      "SubstatFormat": "fraction",
+      "StatDecimals": 2,
+      "SubstatDecimals": 2,
+      "Order": 13,
+      "Category": "Attacking",
+      "LocalizedCategoryId": "attack"
+    }
+  ],
+  "LeagueName": "LaLiga"
+}

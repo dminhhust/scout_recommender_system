@@ -1,0 +1,16 @@
+README.md
+pyproject.toml
+src/football_pipeline/__init__.py
+src/football_pipeline/cli.py
+src/football_pipeline/ingest/__init__.py
+src/football_pipeline/ingest/audit_import.py
+src/football_pipeline/ingest/local_pilot.py
+src/football_pipeline/ingest/manifest_upgrade.py
+src/football_pipeline/ingest/offline_import.py
+src/football_pipeline/ingest/queue.py
+src/football_squad_pipeline.egg-info/PKG-INFO
+src/football_squad_pipeline.egg-info/SOURCES.txt
+src/football_squad_pipeline.egg-info/dependency_links.txt
+src/football_squad_pipeline.egg-info/entry_points.txt
+src/football_squad_pipeline.egg-info/requires.txt
+src/football_squad_pipeline.egg-info/top_level.txt

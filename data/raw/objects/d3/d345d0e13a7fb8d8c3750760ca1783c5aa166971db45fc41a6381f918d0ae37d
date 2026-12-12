@@ -1,0 +1,105 @@
+{
+  "TopLists": [
+    {
+      "StatName": "penalty_save",
+      "Title": "Penalty saves",
+      "Subtitle": "Penalties faced",
+      "LocalizedTitleId": "penalty_saves",
+      "LocalizedSubtitleId": "penalties_faced",
+      "StatList": [
+        {
+          "ParticipantName": "Stefano Turati",
+          "ParticiantId": 869054,
+          "TeamId": 7943,
+          "TeamColor": "#009A44",
+          "StatValue": 2.0,
+          "SubStatValue": 2.0,
+          "MinutesPlayed": 270,
+          "MatchesPlayed": 3,
+          "StatValueCount": 1,
+          "Rank": 1,
+          "ParticipantCountryCode": "ITA",
+          "TeamName": "Sassuolo"
+        },
+        {
+          "ParticipantName": "Christos Mandas",
+          "ParticiantId": 915156,
+          "TeamId": 8543,
+          "TeamColor": "#75acd4",
+          "StatValue": 1.0,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 990,
+          "MatchesPlayed": 11,
+          "StatValueCount": 1,
+          "Rank": 2,
+          "ParticipantCountryCode": "GRE",
+          "TeamName": "Lazio"
+        },
+        {
+          "ParticipantName": "Maduka Okoye",
+          "ParticiantId": 1091193,
+          "TeamId": 8600,
+          "TeamColor": "#101010",
+          "StatValue": 1.0,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 990,
+          "MatchesPlayed": 11,
+          "StatValueCount": 1,
+          "Rank": 2,
+          "ParticipantCountryCode": "NGA",
+          "TeamName": "Udinese"
+        },
+        {
+          "ParticipantName": "Filip Stanković",
+          "ParticiantId": 1130600,
+          "TeamId": 7881,
+          "TeamColor": "#101010",
+          "StatValue": 1.0,
+          "SubStatValue": 3.0,
+          "MinutesPlayed": 990,
+          "MatchesPlayed": 11,
+          "StatValueCount": 1,
+          "Rank": 4,
+          "ParticipantCountryCode": "SRB",
+          "TeamName": "Venezia"
+        },
+        {
+          "ParticipantName": "Łukasz Skorupski",
+          "ParticiantId": 178732,
+          "TeamId": 9857,
+          "TeamColor": "#102880",
+          "StatValue": 1.0,
+          "SubStatValue": 3.0,
+          "MinutesPlayed": 810,
+          "MatchesPlayed": 9,
+          "StatValueCount": 1,
+          "Rank": 4,
+          "ParticipantCountryCode": "POL",
+          "TeamName": "Bologna"
+        },
+        {
+          "ParticipantName": "Marco Carnesecchi",
+          "ParticiantId": 1013021,
+          "TeamId": 8524,
+          "TeamColor": "#004ca6",
+          "StatValue": 1.0,
+          "SubStatValue": 3.0,
+          "MinutesPlayed": 990,
+          "MatchesPlayed": 11,
+          "StatValueCount": 1,
+          "Rank": 4,
+          "ParticipantCountryCode": "ITA",
+          "TeamName": "Atalanta"
+        }
+      ],
+      "StatFormat": "number",
+      "SubstatFormat": "number",
+      "StatDecimals": 0,
+      "SubstatDecimals": 0,
+      "Order": 43,
+      "Category": "Goalkeeping",
+      "LocalizedCategoryId": "goalkeeping"
+    }
+  ],
+  "LeagueName": "Serie A"
+}

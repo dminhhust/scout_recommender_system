@@ -1,0 +1,203 @@
+{
+  "TopLists": [
+    {
+      "StatName": "red_card",
+      "Title": "Red cards",
+      "Subtitle": "Yellow cards",
+      "LocalizedTitleId": "red_cards",
+      "LocalizedSubtitleId": "yellow_cards",
+      "StatList": [
+        {
+          "ParticipantName": "Kialonda Gaspar",
+          "ParticiantId": 1206806,
+          "TeamId": 9888,
+          "TeamColor": "#e12300",
+          "StatValue": 1.0,
+          "SubStatValue": 3.0,
+          "MinutesPlayed": 606,
+          "MatchesPlayed": 7,
+          "StatValueCount": 1,
+          "Rank": 1,
+          "ParticipantCountryCode": "ANG",
+          "TeamName": "Lecce",
+          "Positions": [
+            34
+          ]
+        },
+        {
+          "ParticipantName": "Lorenzo Lucchesi",
+          "ParticiantId": 1524139,
+          "TeamId": 6504,
+          "TeamColor": "#e10032",
+          "StatValue": 1.0,
+          "SubStatValue": 3.0,
+          "MinutesPlayed": 771,
+          "MatchesPlayed": 10,
+          "StatValueCount": 1,
+          "Rank": 1,
+          "ParticipantCountryCode": "ITA",
+          "TeamName": "Monza",
+          "Positions": [
+            37
+          ]
+        },
+        {
+          "ParticipantName": "Johan Vásquez",
+          "ParticiantId": 914103,
+          "TeamId": 10233,
+          "TeamColor": "#CB1111",
+          "StatValue": 1.0,
+          "SubStatValue": 2.0,
+          "MinutesPlayed": 881,
+          "MatchesPlayed": 10,
+          "StatValueCount": 1,
+          "Rank": 3,
+          "ParticipantCountryCode": "MEX",
+          "TeamName": "Genoa",
+          "Positions": [
+            37,
+            38
+          ]
+        },
+        {
+          "ParticipantName": "Donyell Malen",
+          "ParticiantId": 660301,
+          "TeamId": 8686,
+          "TeamColor": "#96092B",
+          "StatValue": 1.0,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 652,
+          "MatchesPlayed": 10,
+          "StatValueCount": 1,
+          "Rank": 4,
+          "ParticipantCountryCode": "NED",
+          "TeamName": "Roma",
+          "Positions": [
+            105,
+            103
+          ]
+        },
+        {
+          "ParticipantName": "Eljif Elmas",
+          "ParticiantId": 741049,
+          "TeamId": 8524,
+          "TeamColor": "#004ca6",
+          "StatValue": 1.0,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 454,
+          "MatchesPlayed": 9,
+          "StatValueCount": 1,
+          "Rank": 4,
+          "ParticipantCountryCode": "MKD",
+          "TeamName": "Atalanta",
+          "Positions": [
+            86,
+            64,
+            83,
+            76,
+            107
+          ]
+        },
+        {
+          "ParticipantName": "Kristian Thorstvedt",
+          "ParticiantId": 921921,
+          "TeamId": 7943,
+          "TeamColor": "#009A44",
+          "StatValue": 1.0,
+          "SubStatValue": 1.0,
+          "MinutesPlayed": 409,
+          "MatchesPlayed": 9,
+          "StatValueCount": 1,
+          "Rank": 4,
+          "ParticipantCountryCode": "NOR",
+          "TeamName": "Sassuolo",
+          "Positions": [
+            77,
+            86
+          ]
+        },
+        {
+          "ParticipantName": "Abdoulaye Ndiaye",
+          "ParticiantId": 1053676,
+          "TeamId": 10167,
+          "TeamColor": "#000000",
+          "StatValue": 1.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 144,
+          "MatchesPlayed": 3,
+          "StatValueCount": 1,
+          "Rank": 7,
+          "ParticipantCountryCode": "SEN",
+          "TeamName": "Parma",
+          "Positions": [
+            37
+          ]
+        },
+        {
+          "ParticipantName": "Adam Obert",
+          "ParticiantId": 1289961,
+          "TeamId": 8529,
+          "TeamColor": "#B51F2B",
+          "StatValue": 1.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 891,
+          "MatchesPlayed": 10,
+          "StatValueCount": 1,
+          "Rank": 7,
+          "ParticipantCountryCode": "SVK",
+          "TeamName": "Cagliari",
+          "Positions": [
+            38,
+            79,
+            36,
+            59
+          ]
+        },
+        {
+          "ParticipantName": "Gianluca Gaetano",
+          "ParticiantId": 1012842,
+          "TeamId": 8524,
+          "TeamColor": "#004ca6",
+          "StatValue": 1.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 452,
+          "MatchesPlayed": 8,
+          "StatValueCount": 1,
+          "Rank": 7,
+          "ParticipantCountryCode": "ITA",
+          "TeamName": "Atalanta",
+          "Positions": [
+            75,
+            64,
+            86
+          ]
+        },
+        {
+          "ParticipantName": "Luca Marianucci",
+          "ParticiantId": 1529148,
+          "TeamId": 9875,
+          "TeamColor": "#12A0D7",
+          "StatValue": 1.0,
+          "SubStatValue": 0.0,
+          "MinutesPlayed": 120,
+          "MatchesPlayed": 2,
+          "StatValueCount": 1,
+          "Rank": 7,
+          "ParticipantCountryCode": "ITA",
+          "TeamName": "Napoli",
+          "Positions": [
+            33
+          ]
+        }
+      ],
+      "StatFormat": "number",
+      "SubstatFormat": "number",
+      "StatDecimals": 0,
+      "SubstatDecimals": 0,
+      "Order": 46,
+      "Category": "Discipline",
+      "LocalizedCategoryId": "discipline"
+    }
+  ],
+  "LeagueName": "Serie A"
+}
